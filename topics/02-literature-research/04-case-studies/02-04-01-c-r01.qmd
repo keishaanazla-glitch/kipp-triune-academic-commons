@@ -1,5 +1,5 @@
 ---
-title: "Sintesis lima paper terverifikasi: video pendek dan atensi mahasiswa"
+title: "Sintesis Sepuluh Paper Terverifikasi: Penggunaan Video Pendek, Atensi Mahasiswa, dan Pemanfaatan AI dalam Penelitian Literatur"
 id: "C-R01"
 index_code: "02.04.01"
 type: "cases"
@@ -7,406 +7,453 @@ theme: "research"
 owner: "Tim 03+04"
 priority: P2
 status: draft
-ai_usage: "AI digunakan untuk membantu penyusunan kerangka kasus, penerapan P-R01, pengorganisasian informasi literatur, pemeriksaan awal konsistensi statistik, dan penyuntingan bahasa. Pemeriksaan sumber yang terdokumentasi dilakukan oleh Kezia Josephine Manik pada 5 Desember 2026. Uji pengguna eksternal dan peer review independen belum dilakukan."
+ai_usage: "AI digunakan untuk membantu penyusunan kerangka kasus, pembacaan dan pengorganisasian informasi paper, perbandingan temuan, pemeriksaan awal konsistensi statistik, serta penyuntingan bahasa. Seluruh klaim penelitian tetap merujuk pada sumber primer dan perlu diperiksa oleh manusia."
 ---
 
 ## Masalah nyata dan siapa pengguna
 
 ### Konteks studi kasus
 
-Studi kasus ini mengangkat pertanyaan: **bagaimana konsumsi video pendek yang bermasalah berhubungan dengan fungsi atensi dan aktivitas akademik mahasiswa, serta bagaimana mahasiswa dapat menyintesis bukti ilmiah mengenai topik tersebut secara kritis dengan bantuan AI?**
+Studi kasus ini mengangkat permasalahan mengenai **bagaimana mahasiswa dapat melakukan pencarian, pembacaan, pemeriksaan, dan sintesis literatur secara kritis dengan bantuan AI, khususnya ketika membahas hubungan penggunaan video pendek dengan fungsi atensi mahasiswa.**
 
-Penggunaan platform video pendek seperti TikTok, Instagram Reels, dan YouTube Shorts merupakan konteks yang dekat dengan kehidupan mahasiswa. Lima penelitian yang dipilih membahas kaitan penggunaan video pendek dengan kontrol atensi, kesalahan atensi sehari-hari, kesiapan kognitif, dan prokrastinasi akademik. Akan tetapi, istilah *attention span*, *attentional control*, *alerting*, *task switching*, dan *attention-related cognitive errors* mengacu pada aspek yang berbeda. Karena itu, hasil penelitian tidak boleh digabungkan seolah-olah seluruhnya mengukur satu kemampuan yang sama.
+Penggunaan platform video pendek seperti TikTok, Instagram Reels, dan YouTube Shorts merupakan konteks yang dekat dengan kehidupan mahasiswa. Sejumlah penelitian telah membahas hubungan penggunaan video pendek dengan kontrol atensi, kesalahan atensi sehari-hari, kesiapan kognitif, dan prokrastinasi akademik. Namun, penelitian tersebut menggunakan rancangan dan instrumen yang berbeda sehingga temuannya tidak dapat digabungkan tanpa mempertimbangkan konteks metodologis.
 
-Masalah utama yang diselesaikan dalam C-R01 bukan mendiagnosis kebiasaan menonton mahasiswa, melainkan membantu mahasiswa pembelajar **membaca, memeriksa, membandingkan, dan menyintesis lima paper secara bertanggung jawab**. Pengguna membutuhkan alur yang dapat menekan risiko salah mengutip, salah membaca statistik, dan membuat klaim sebab-akibat dari penelitian korelasional.
+Di sisi lain, mahasiswa semakin banyak menggunakan AI untuk mencari artikel, memahami bagian metodologi, meringkas PDF, dan membandingkan beberapa penelitian. Penggunaan AI dapat mempercepat proses tersebut, tetapi juga menimbulkan risiko berupa referensi fiktif, kutipan yang tidak sesuai, kesalahan membaca angka statistik, dan kesimpulan yang tidak didukung oleh sumber asli.
 
-### Status data kebutuhan pengguna
+Masalah utama yang diselesaikan dalam C-R01 bukan mendiagnosis kebiasaan menonton mahasiswa, melainkan membantu mahasiswa **menghasilkan sintesis literatur yang dapat ditelusuri, akurat, dan bertanggung jawab dengan bantuan AI.**
 
-Atas arahan pengampu, bagian wawancara dalam draf ini disajikan sebagai **wawancara simulasi berbasis temuan literatur**. Profil dan jawaban U01–U03 merupakan skenario yang disusun untuk menggambarkan kebutuhan calon pengguna; bukan kutipan, transkrip, atau hasil wawancara nyata. Skenario ini tidak boleh disebut sebagai pengumpulan data lapangan. Jika kemudian dilakukan wawancara sungguhan, catatan simulasi harus diganti atau dipisahkan dari hasil aktual.
+Studi kasus ini mengintegrasikan dua kelompok bukti:
 
-Pengguna sasaran adalah mahasiswa S1 yang sedang mengerjakan tinjauan literatur atau tugas akademik dan memerlukan cara terstruktur untuk membaca paper, menggunakan AI sebagai alat bantu, dan memverifikasi keluaran AI.
+1. **Kelompok penelitian substantif Tim 03:** lima paper mengenai hubungan penggunaan video pendek dengan fungsi atensi dan aktivitas akademik.
+2. **Kelompok penelitian metodologis Tim 04:** lima paper mengenai penggunaan AI dalam pencarian, penelaahan, pemeriksaan, dan sintesis literatur ilmiah.
 
+Kedua kelompok tersebut digunakan secara bersama. Lima paper Tim 03 menjadi contoh korpus penelitian yang harus dianalisis, sedangkan lima paper Tim 04 menjadi landasan untuk mengevaluasi bagaimana AI dapat membantu proses analisis tersebut dan apa saja batasannya.
 
-### Identifikasi kebutuhan pengguna — wawancara simulasi
+### Identifikasi kebutuhan pengguna berdasarkan wawancara
 
-Skenario berikut diturunkan dari tema-tema yang dilaporkan dalam lima paper: prokrastinasi akademik, kontrol atensi, kesiapan saat berpindah tugas, dan kesalahan atensi sehari-hari. Detail rutinitas di bawah adalah ilustrasi kebutuhan pengguna, bukan karakteristik partisipan penelitian asli.
+Tim 04 melakukan wawancara terhadap tiga mahasiswa dengan latar belakang dan kebutuhan akademik yang berbeda. Hasil wawancara menunjukkan bahwa kendala utama bukan hanya menemukan artikel, tetapi juga memahami isi penelitian, membandingkan argumen, dan memastikan bahwa informasi yang dihasilkan AI benar-benar berasal dari sumber yang dapat dipercaya.
 
-**Panduan pertanyaan simulasi:** (1) Dalam situasi apa video pendek biasanya dibuka ketika sedang belajar? (2) Apa yang dirasakan atau dilakukan ketika harus kembali ke tugas setelah menonton? (3) Bagaimana cara membaca atau meringkas paper ilmiah saat ini? (4) Bagian mana dari hasil AI yang paling perlu diperiksa sebelum digunakan dalam tugas?
-
-Jawaban yang dirangkum pada tabel berikut disusun sebagai respons skenario yang masuk akal berdasarkan variabel dan temuan lima artikel. Jawaban tersebut bukan transkrip peserta nyata.
-
-| Kode skenario | Profil dan ringkasan jawaban simulasi | Kendala yang teridentifikasi | Kebutuhan yang disimpulkan |
+| Responden | Profil dan temuan wawancara | Kendala utama | Kebutuhan pengguna |
 |---|---|---|---|
-| U01 | Mahasiswa S1 yang sering membuka video pendek ketika mulai merasa bosan saat mengerjakan tugas. Dalam skenario, jeda menonton sering menjadi lebih panjang dari rencana dan tugas akademik tertunda. | Sulit menjaga rencana belajar dan kembali ke tugas setelah terdistraksi; cenderung menganggap hubungan antara video pendek dan prokrastinasi sebagai sebab-akibat langsung. | Penjelasan sederhana tentang hubungan penggunaan bermasalah, kontrol atensi, dan prokrastinasi; cara membedakan korelasi dengan kausalitas. |
-| U02 | Mahasiswa S1 yang menggunakan video pendek saat waktu istirahat dan merasa perlu waktu untuk kembali fokus pada bacaan atau tugas setelah berpindah aktivitas. | Kesulitan memahami apakah penelitian mengukur kesiagaan, kontrol eksekutif, atau performa tugas; istilah atensi terasa saling tertukar. | Panduan membaca metode dan instrumen; definisi operasional setiap indikator atensi; contoh interpretasi hasil EEG dan tugas kognitif. |
-| U03 | Mahasiswa S1 yang memanfaatkan AI untuk meringkas paper, tetapi belum konsisten memeriksa tabel, ukuran sampel, dan sumber klaim. | Ringkasan AI tampak meyakinkan tetapi lokasi bukti tidak selalu jelas; sulit membandingkan lima paper yang memakai desain dan ukuran berbeda. | Prompt pembaca paper yang terstruktur, matriks literatur, tautan sumber primer, dan daftar pemeriksaan manusia. |
+| Responden 1 | Mahasiswa STI yang mengalami kesulitan menghubungkan argumen dari beberapa paper. Responden menggunakan AI untuk brainstorming dan meringkas PDF, tetapi pernah menerima tiga referensi paper yang ternyata fiktif. | Sulit menyatukan argumen lintas penelitian dan memeriksa keaslian referensi yang diberikan AI. | Matriks perbandingan paper, sitasi yang dapat diklik, dan tautan langsung menuju sumber asli. |
+| Responden 2 | Mahasiswa IF yang mengalami kesulitan memahami bagian teknis dalam paper. Responden menggunakan AI untuk menjelaskan metodologi atau persamaan yang ditempelkan, tetapi pernah menemukan konsep atau sumber yang tidak valid. | Kesulitan memahami istilah teknis dan memastikan penjelasan AI sesuai dengan isi paper. | Visualisasi alur argumen dan metode, penjelasan konsep, serta pemeriksaan fakta terhadap sumber asli. |
+| Responden 3 | Mahasiswa STI yang mengalami kesulitan menemukan paper relevan dan menentukan kata kunci pencarian. Responden menggunakan AI untuk membantu screening dan menyusun sintesis abstrak, tetapi pernah menemukan kutipan palsu. | Kesulitan menentukan kata kunci, mengakses paper, dan menyusun sintesis secara bertahap. | Rekomendasi kata kunci, strategi penelusuran, dan kerangka sintesis bertahap yang dilengkapi verifikasi sumber. |
 
-**Hasil identifikasi kebutuhan (hasil simulasi):** calon pengguna memerlukan satu alur yang menggabungkan (1) pemahaman konsep dan jenis bukti, (2) pembacaan setiap paper secara sistematis, (3) verifikasi klaim dan angka terhadap sumber primer, dan (4) sintesis lintas paper yang tidak menyamakan konstruk atau melebih-lebihkan kausalitas. Kebutuhan tersebut menjadi dasar integrasi K-R01, S-R01, P-R01, K-R02, S-R02, dan P-R02.
+**Hasil identifikasi kebutuhan pengguna:** ketiga responden menunjukkan kebutuhan terhadap proses penelitian literatur yang lebih terstruktur. Pengguna memerlukan bantuan untuk menemukan paper relevan, memahami isi paper, membandingkan temuan, memeriksa keaslian referensi, dan menyusun kesimpulan yang dapat ditelusuri.
 
-**Batasan etis:** karena profil U01–U03 merupakan skenario, tidak ada identitas pribadi, persetujuan partisipan lapangan, rekaman, atau kutipan asli yang diklaim dalam bagian ini. Apabila dosen meminta bukti wawancara aktual, simulasi ini tidak menggantikannya.
+Temuan wawancara tersebut menjadi dasar penggabungan artefak Tim 03 dan Tim 04. Kebutuhan pemahaman struktur paper dan pembacaan kritis dipenuhi melalui K-R01 dan S-R01. Kebutuhan pencarian serta validasi sumber dipenuhi melalui K-R02. Kebutuhan pengorganisasian informasi dipenuhi melalui S-R02. Sementara itu, P-R01 dan P-R02 digunakan untuk membantu pembacaan individual dan sintesis lintas paper.
+
+### Rumusan masalah
+
+Berdasarkan konteks dan wawancara, rumusan masalah C-R01 adalah:
+
+**Bagaimana mahasiswa dapat menggunakan AI untuk membantu pencarian, pembacaan, pemeriksaan, dan sintesis literatur mengenai hubungan penggunaan video pendek dengan fungsi atensi, tanpa mengabaikan ketepatan sumber, perbedaan metodologi, dan batasan kesimpulan ilmiah?**
 
 ## Target dan ukuran keberhasilan
 
+Studi kasus ini bertujuan mengembangkan kemampuan mahasiswa dalam melakukan penelitian literatur berbantuan AI dengan mengintegrasikan sepuluh paper dari Tim 03 dan Tim 04.
 
-Studi kasus ini bertujuan mengembangkan kemampuan mahasiswa dalam melakukan sintesis literatur terhadap lima paper menggunakan AI sebagai alat bantu pembacaan, dengan tetap mengutamakan verifikasi manusia terhadap sumber asli. Lima paper yang dipakai pada versi ini mengikuti pilihan yang sudah tercantum dalam branch Kezia; konsistensi daftar final tetap perlu disepakati Tim 03+04.
+Setelah mengikuti alur studi kasus, pengguna diharapkan mampu:
 
-Setelah mengikuti alur studi kasus, pengguna mampu:
-
-1. Mengidentifikasi karakteristik dan rancangan penelitian dari lima paper.
-2. Memverifikasi klaim, angka statistik, dan temuan berdasarkan sumber asli.
-3. Membandingkan hasil penelitian dengan mempertimbangkan perbedaan metode dan instrumen pengukuran.
-4. Membedakan hubungan korelasional, bukti eksperimental, dan hubungan temporal.
-5. Menyusun kesimpulan sintesis yang sesuai dengan bukti dan keterbatasan penelitian.
+1. Menemukan dan memvalidasi identitas publikasi serta sumber ilmiah yang relevan.
+2. Mengidentifikasi rancangan penelitian, karakteristik peserta, instrumen, hasil, dan keterbatasan setiap paper.
+3. Menggunakan AI untuk membantu memahami dan mengorganisasikan informasi tanpa menerima keluarannya secara langsung.
+4. Memverifikasi klaim, angka statistik, dan kutipan terhadap sumber asli.
+5. Membandingkan penelitian dengan mempertimbangkan perbedaan rancangan dan instrumen.
+6. Menyusun sintesis lintas paper yang dapat ditelusuri dan tidak melebih-lebihkan kekuatan bukti.
 
 ### Indikator keberhasilan
 
 | Aspek | Indikator keberhasilan |
 |---|---|
-| Ketertelusuran sumber | Setiap klaim dalam sintesis memiliki rujukan yang dapat ditelusuri hingga bagian, tabel, atau gambar pada paper asli. |
-| Ketepatan interpretasi | Pengguna mampu membedakan hubungan korelasional dan sebab-akibat berdasarkan rancangan penelitian. |
-| Kemampuan membandingkan penelitian | Pengguna mampu menjelaskan minimal satu perbedaan rancangan, sampel, atau instrumen yang memengaruhi keterbandingan hasil penelitian. |
+| Validasi sumber | Pengguna dapat memastikan identitas publikasi, DOI, dan tautan sumber primer setiap paper. |
+| Ketertelusuran informasi | Klaim utama dalam matriks memiliki lokasi bukti yang jelas pada paper asli. |
+| Ketepatan interpretasi | Pengguna dapat membedakan hubungan korelasional, bukti eksperimental, dan hubungan temporal. |
+| Kemampuan sintesis | Pengguna dapat menjelaskan persamaan, perbedaan, dan keterbatasan temuan dari sepuluh paper. |
+| Penggunaan AI secara kritis | Pengguna dapat mengidentifikasi keluaran AI yang tidak didukung sumber dan memperbaikinya melalui pemeriksaan manusia. |
 
-Studi kasus dinyatakan mencapai sasaran pembelajaran apabila pengguna memenuhi ketiga indikator tersebut.
-
-### Kondisi awal pengguna dalam skenario
-
-Berdasarkan tiga profil simulasi, kondisi awal yang diasumsikan untuk perancangan kasus adalah:
-
-1. Pengguna dapat menemukan judul atau abstrak paper, tetapi belum tentu mampu menelusuri klaim sampai ke bagian metode, tabel, atau hasil.
-2. Pengguna cenderung menerima ringkasan AI sebagai gambaran utuh, padahal angka, jumlah peserta, dan interpretasi perlu dicek terhadap paper asli.
-3. Pengguna belum konsisten membedakan penelitian potong lintang, eksperimen, dan longitudinal ketika membahas sebab-akibat.
-4. Pengguna berpotensi menyamakan berbagai indikator atensi, meskipun tiap paper mengukur konstruk yang berbeda.
-
-Kondisi ini adalah **baseline konseptual untuk desain pembelajaran**, bukan skor pre-test atau hasil observasi peserta nyata. Baseline aktual baru dapat ditetapkan setelah pengguna eksternal mengerjakan tugas awal tanpa bantuan artefak.
+Studi kasus dinyatakan mencapai sasaran pembelajaran apabila pengguna mampu memenuhi indikator tersebut melalui hasil pengerjaan dan pemeriksaan yang dapat ditelusuri.
 
 ## Artefak yang digunakan
 
+Studi kasus mengintegrasikan enam artefak Knowledge, Skill, dan Prompt yang dikembangkan oleh Tim 03 dan Tim 04 dalam tema *AI for Literature Research*.
 
-Studi kasus mengintegrasikan artefak Knowledge, Skill, dan Prompt yang dikembangkan oleh Tim 03 dan Tim 04 dalam tema *AI for Literature Research*.
+| ID artefak | Artefak | Tim | Peran dalam studi kasus |
+|---|---|---|---|
+| K-R01 | Struktur paper dan pembacaan kritis | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, rancangan penelitian, korelasi, dan kausalitas. |
+| S-R01 | Membaca dan meringkas paper berbantuan AI | 03 | Menyediakan prosedur pembacaan, verifikasi, dan penyusunan ringkasan paper. |
+| P-R01 | Critical Paper Reader | 03 | Membantu identifikasi rancangan penelitian, klaim, bukti, hasil, dan keterbatasan setiap paper. |
+| K-R02 | Strategi penelusuran dan validasi sumber | 04 | Membantu pencarian paper, pemeriksaan identitas publikasi, DOI, akses teks penuh, dan kesesuaian informasi bibliografi. |
+| S-R02 | Matriks literatur dan identifikasi research gap | 04 | Menyediakan prosedur untuk mengorganisasikan tujuan, desain, sampel, instrumen, temuan, keterbatasan, dan celah penelitian. |
+| P-R02 | Literature Comparison and Synthesis | 04 | Membantu membandingkan temuan lintas paper, menemukan pola dan perbedaan, serta menyusun sintesis dengan batasan bukti yang eksplisit. |
 
-| ID artefak | Artefak | Tim | Peran dalam studi kasus | PR |
-|---|---|---|---|---|
-| K-R01 | [Struktur paper dan pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, korelasi, dan kausalitas. | #10 |
-| S-R01 | [Membaca dan meringkas paper berbantuan AI](../02-skills/02-02-01-s-r01.qmd) | 03 | Menyediakan prosedur pembacaan, verifikasi, dan penyusunan ringkasan paper. | #13 |
-| P-R01 | [Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd) | 03 | Membantu identifikasi rancangan penelitian, klaim, bukti, hasil, dan keterbatasan. | #12 |
-| K-R02 | [Strategi penelusuran dan validasi sumber](../01-knowledge/02-01-02-k-r02.qmd) | 04 | Menjadi panduan mengecek identitas publikasi, DOI, akses teks penuh, dan kesesuaian informasi bibliografi sebelum paper digunakan. | Belum dicatat pada draf ini |
-| S-R02 | [Matriks literatur dan identifikasi research gap](../02-skills/02-02-02-s-r02.qmd) | 04 | Menjadi prosedur untuk mengorganisasikan tujuan, desain, sampel, instrumen, temuan, keterbatasan, dan celah penelitian dalam satu matriks. | Belum dicatat pada draf ini |
-| P-R02 | [Literature Comparison and Synthesis](../03-ai-prompts/02-03-02-p-r02.qmd) | 04 | Membantu membandingkan temuan lintas paper, menemukan pola dan perbedaan, serta menyusun sintesis dengan batasan bukti yang eksplisit. | Belum dicatat pada draf ini |
+### Integrasi artefak Tim 03 dan Tim 04
 
-Artefak Knowledge digunakan sebagai landasan konseptual, Skill sebagai panduan pelaksanaan, dan Prompt sebagai alat bantu pengorganisasian serta evaluasi informasi. Ketiganya digunakan untuk menghasilkan matriks literatur dan kesimpulan sintesis yang dapat diverifikasi.
+Keenam artefak digunakan sebagai satu alur kerja, bukan sebagai alat yang berdiri sendiri.
 
-### Penerapan artefak Tim 04
+Pertama, K-R02 digunakan untuk menentukan kata kunci, menemukan publikasi, dan memastikan bahwa sumber yang akan digunakan benar-benar tersedia serta dapat diverifikasi. Tahap ini menjawab kebutuhan responden yang kesulitan menemukan paper relevan dan pernah menerima referensi fiktif dari AI.
 
-K-R02 diterapkan sebelum analisis isi untuk memastikan paper yang dipakai benar-benar sesuai dengan identitas publikasi dan DOI. S-R02 digunakan setelah pembacaan individual untuk mengisi matriks perbandingan yang seragam. P-R02 digunakan pada tahap lintas-paper, setelah informasi dari masing-masing paper diverifikasi, agar model tidak mencampurkan hasil yang berasal dari konstruk, instrumen, dan rancangan yang berbeda.
+Kedua, K-R01 memberikan dasar untuk memahami struktur penelitian, sedangkan S-R01 digunakan untuk membaca dan meringkas setiap paper. P-R01 membantu mengorganisasikan informasi penting seperti tujuan, metode, sampel, instrumen, hasil, dan keterbatasan.
 
-Artefak Tim 04 pada repositori saat penyusunan draf masih berupa kerangka dengan status `draft`. Karena itu, fungsi di atas merupakan pemetaan penggunaan yang direncanakan berdasarkan judul dan sasaran artefaknya; bukti bahwa seluruh artefak telah diuji bersama perlu dilampirkan setelah Tim 04 menyelesaikan dan menguji versinya.
+Ketiga, hasil pembacaan individual dimasukkan ke dalam matriks melalui S-R02. Informasi yang sudah diperiksa kemudian dibandingkan menggunakan P-R02. Tahap ini menjawab kebutuhan responden yang mengalami kesulitan menghubungkan argumen dari beberapa paper.
+
+Dengan demikian, alur integrasi keenam artefak adalah:
+
+**Penelusuran sumber → Validasi publikasi → Pembacaan kritis → Analisis individual → Matriks literatur → Perbandingan lintas paper → Sintesis akhir.**
 
 ## Alternatif dan keputusan
 
-
-Terdapat beberapa alternatif pendekatan dalam melakukan sintesis terhadap lima paper.
+Terdapat tiga alternatif pendekatan dalam melakukan sintesis literatur.
 
 | Alternatif | Kelebihan | Keterbatasan dan risiko |
 |---|---|---|
-| Menggunakan AI untuk langsung menyintesis lima paper | Mengurangi waktu yang diperlukan untuk menghasilkan ringkasan awal. | Informasi berpotensi tidak akurat, sulit ditelusuri, dan mengabaikan perbedaan metodologis. |
-| Membaca dan menyintesis seluruh paper secara manual tanpa AI | Memberikan kendali langsung terhadap proses pembacaan dan interpretasi sumber. | Memerlukan waktu lebih panjang dan tetap memiliki kemungkinan melewatkan informasi penting. |
-| Menggunakan AI untuk menganalisis setiap paper, dilanjutkan dengan verifikasi manusia | Mendukung pengorganisasian informasi dan pemeriksaan klaim secara sistematis. | Memerlukan konsistensi dalam memeriksa setiap keluaran AI terhadap sumber asli. |
+| Menggunakan AI untuk langsung menyintesis seluruh paper | Cepat menghasilkan gambaran umum dan ringkasan awal. | Berisiko menghasilkan referensi fiktif, mencampurkan temuan, dan mengabaikan perbedaan metodologis. |
+| Membaca dan menyintesis seluruh paper secara manual | Memberikan kendali langsung terhadap pembacaan dan interpretasi sumber. | Memerlukan waktu lebih panjang dan dapat menyulitkan pengorganisasian banyak informasi. |
+| Menggunakan AI untuk membantu pembacaan setiap paper, dilanjutkan verifikasi manusia dan sintesis bertahap | Menggabungkan efisiensi AI dengan pemeriksaan sumber dan keputusan manusia. | Memerlukan konsistensi dalam memeriksa setiap keluaran AI terhadap sumber asli. |
 
 ### Pendekatan yang dipilih
 
-Pendekatan yang dipilih adalah penggunaan AI untuk membantu pembacaan setiap paper melalui P-R01, dilanjutkan dengan verifikasi manusia dan penyusunan matriks literatur.
+Pendekatan yang dipilih adalah penggunaan AI secara bertahap untuk mendukung proses penelitian literatur, dengan verifikasi manusia sebagai bagian wajib dari setiap tahap.
 
-Keputusan tersebut mempertimbangkan ketertelusuran sumber, kelengkapan informasi, ketepatan interpretasi, dan kebutuhan waktu dalam proses penelitian literatur.
+Pendekatan tersebut dipilih karena sesuai dengan kebutuhan tiga responden dan didukung oleh temuan paper Tim 04. AI dapat membantu pencarian, screening, penjelasan, dan pengorganisasian informasi, tetapi keluaran AI tetap memiliki keterbatasan dalam konsistensi, akurasi, dan ketepatan sitasi.
 
-Berdasarkan dokumentasi pengujian awal P-R01, instruksi sederhana berupa "Ringkas paper ini" menghasilkan informasi statistik yang sebagian besar sesuai dengan sumber. Namun, keluaran tersebut hampir tidak menyertakan lokasi informasi dan tidak menyediakan daftar pemeriksaan terhadap paper asli.
+Paper Tim 04 menunjukkan bahwa AI memiliki potensi mempercepat proses penelitian literatur, tetapi tidak dapat menggantikan pemeriksaan manusia. Karena itu, penggunaan P-R01 dan P-R02 harus didahului validasi sumber melalui K-R02 serta pembacaan kritis menggunakan K-R01 dan S-R01.
 
-P-R01 menyediakan format keluaran yang lebih terstruktur melalui tabel rancangan penelitian, tabel klaim dan bukti, identifikasi keterbatasan, serta daftar pemeriksaan pengguna. Struktur tersebut memungkinkan proses verifikasi dilakukan secara lebih terarah.
+## Dasar pemilihan dan pengelompokan paper
 
-Meskipun demikian, pengujian awal hanya melibatkan satu model AI, satu pelaksana, dan satu percobaan pada setiap skenario. Oleh karena itu, hasil tersebut belum cukup untuk menyimpulkan bahwa P-R01 memiliki tingkat akurasi atau efisiensi yang lebih tinggi secara umum dibandingkan instruksi sederhana.
+Sepuluh paper dalam C-R01 dibagi menjadi dua kelompok yang saling melengkapi.
 
-### Dasar pemilihan paper
+**Kelompok A — Penelitian mengenai video pendek dan atensi (Tim 03)**
 
-**Catatan konsistensi daftar paper:** versi C-R01 ini mengikuti lima referensi yang sudah digunakan pada draf branch Kezia, yaitu Xie (2023), Yan (2024), Luo (2025), Qiu (2026), dan Wang (2026). Daftar tersebut berbeda dari daftar topik awal yang sempat memuat judul “The Sacrifice of Alerting in Active Short Video Users” dan “Cognitive Distraction in the Digital Age”. Tim 03+04 perlu mengonfirmasi bahwa lima referensi versi branch ini adalah daftar final sebelum pengumpulan; jangan mencampur dua daftar tanpa memperbarui matriks, analisis, dan daftar pustaka secara bersamaan.
+Kelompok ini digunakan sebagai korpus substantif untuk menunjukkan bagaimana mahasiswa membaca dan menyintesis penelitian dengan rancangan serta instrumen yang berbeda.
 
-Lima paper dipilih berdasarkan relevansinya terhadap pertanyaan sintesis, ketersediaan akses terhadap teks lengkap, dan keberagaman rancangan penelitian.
+1. Xie dkk. (2023): penggunaan video pendek, kontrol atensi, dan prokrastinasi akademik.
+2. Yan dkk. (2024): penggunaan video pendek dan fungsi jaringan atensi berdasarkan EEG.
+3. Luo dkk. (2025): paparan video pendek dan kemampuan perpindahan tugas.
+4. Qiu dkk. (2026): ketergantungan video pendek dan kesalahan kognitif terkait atensi dalam studi longitudinal.
+5. Wang dkk. (2026): kecanduan video pendek dan kontrol atensi yang dirasakan mahasiswa.
 
-Rancangan penelitian yang digunakan mencakup survei potong lintang, studi korelasional menggunakan EEG, eksperimen dengan pengacakan, dan studi longitudinal. Keberagaman tersebut memungkinkan pengguna membandingkan kekuatan bukti dan keterbatasan masing-masing penelitian.
+**Kelompok B — Penelitian mengenai AI untuk penelitian literatur (Tim 04)**
+
+Kelompok ini digunakan sebagai landasan metodologis untuk memahami potensi, keterbatasan, dan cara penggunaan AI dalam proses penelitian literatur.
+
+6. Bolaños dkk. (2024): penggunaan AI dalam systematic literature review.
+7. Adel dan Alani (2025): kemampuan dan risiko ChatGPT dalam sintesis literatur, termasuk hallucination.
+8. Asai dkk. (2026): penggunaan retrieval-augmented language model untuk sintesis literatur ilmiah.
+9. Fabiano dkk. (2024): penggunaan AI untuk mengoptimalkan proses systematic review.
+10. Nguyen-Trung dkk. (2024): penerapan ChatGPT dan perangkat AI dalam rapid evidence review.
+
+Pengelompokan ini memungkinkan studi kasus menjawab dua hal sekaligus: apa yang dapat disimpulkan dari penelitian mengenai video pendek dan atensi, serta bagaimana proses penyimpulan tersebut dapat dilakukan secara bertanggung jawab dengan bantuan AI.
 
 ## Proses pengujian dan data
 
-
 ### Pertanyaan sintesis
 
-Bagaimana hubungan penggunaan video pendek dengan fungsi atensi pada mahasiswa dan dewasa muda berdasarkan bukti dari berbagai rancangan penelitian?
+Bagaimana mahasiswa dapat menyintesis bukti penelitian mengenai hubungan penggunaan video pendek dengan fungsi atensi menggunakan AI secara bertanggung jawab, berdasarkan prinsip validasi sumber, pembacaan kritis, dan perbandingan lintas penelitian?
 
 ### Prosedur pelaksanaan
 
 Proses sintesis dilakukan melalui tahapan berikut.
 
-1. Membaca judul, abstrak, metode, hasil, dan keterbatasan setiap paper berdasarkan prinsip K-R01.
-2. Mengidentifikasi rancangan penelitian, karakteristik peserta, dan instrumen pengukuran menggunakan prosedur S-R01.
-3. Menjalankan P-R01 pada setiap paper untuk mengorganisasikan klaim, bukti, dan keterbatasan.
-4. Memeriksa setiap angka dan klaim terhadap sumber asli.
-5. Mendokumentasikan hasil pemeriksaan dalam matriks literatur.
-6. Membandingkan temuan berdasarkan rancangan, instrumen, sampel, dan kekuatan bukti.
-7. Menyusun kesimpulan sintesis yang sesuai dengan hasil penelitian dan keterbatasannya.
+1. Mengidentifikasi kebutuhan pengguna berdasarkan wawancara.
+2. Menentukan kata kunci dan mencari publikasi menggunakan prinsip K-R02.
+3. Memvalidasi judul, penulis, tahun, DOI, dan sumber setiap paper.
+4. Membaca judul, abstrak, metode, hasil, dan keterbatasan berdasarkan K-R01.
+5. Menggunakan S-R01 dan P-R01 untuk mengorganisasikan informasi setiap paper.
+6. Memverifikasi klaim dan angka keluaran AI terhadap sumber asli.
+7. Mengisi matriks literatur menggunakan S-R02.
+8. Membandingkan sepuluh paper menggunakan P-R02 dengan memperhatikan kelompok topik, rancangan, sampel, instrumen, dan kekuatan bukti.
+9. Menyusun sintesis akhir yang memisahkan temuan substantif dan temuan metodologis.
 
-Berdasarkan dokumentasi penyusunan, pemeriksaan terhadap lima paper dilakukan oleh Kezia Josephine Manik pada 5 Desember 2026.
+### Matriks sintesis literatur — Kelompok A: Video pendek dan atensi
 
-Paper Yan dkk. (2024) dan Xie dkk. (2023) digunakan dalam Uji 1 dan Uji 2 P-R01 yang dijalankan oleh Kezia. Analisis awal paper Luo dkk. (2025), Qiu dkk. (2026), dan Wang dkk. (2026) dilakukan dengan bantuan Claude menggunakan P-R01, kemudian diperiksa terhadap sumber asli.
+| Paper | Rancangan dan peserta | Pengukuran | Temuan utama | Batas klaim kausal |
+|---|---|---|---|---|
+| Xie dkk. (2023) | Survei potong lintang terhadap 1.047 mahasiswa dari tujuh universitas di Tiongkok tengah, berdasarkan 1.176 kuesioner yang didistribusikan. | Attentional Control Scale versi delapan butir menggunakan laporan diri. | Kecenderungan kecanduan video pendek berkaitan dengan kontrol atensi yang lebih rendah (β = −0,23; p < 0,001). | Tidak dapat menetapkan sebab-akibat karena menggunakan rancangan potong lintang. |
+| Yan dkk. (2024) | Studi korelasional terhadap 48 orang dewasa muda, dengan analisis EEG menggunakan data 45 peserta. | Attention Network Test dan EEG. | Korelasi negatif ditemukan pada daya theta frontal dalam kondisi incongruent dikurangi neutral (r = −0,395; p = 0,007). Pengukuran perilaku dan indeks EEG standar ketiga jaringan atensi tidak menunjukkan korelasi signifikan. | Tidak dapat menetapkan sebab-akibat karena menggunakan analisis korelasional dalam satu sesi. |
+| Luo dkk. (2025) | Eksperimen dengan pengacakan terhadap 72 mahasiswa Peking University yang dibagi ke kelompok video pendek, dokumenter, dan kontrol. | Tugas task switching menggunakan Inverse Efficiency Score. | Efek utama kelompok tidak signifikan (p = 0,107). Pada switch trial, manfaat waktu persiapan tidak ditemukan secara signifikan pada kelompok video pendek (t(23) = −0,235), tetapi ditemukan pada dua kelompok lainnya. | Pengacakan mendukung evaluasi efek paparan jangka pendek, tetapi sampel kecil dan hasil perlu dibaca bersama interaksi serta uji lanjutan. |
+| Qiu dkk. (2026) | Studi longitudinal terhadap 898 mahasiswi pada pengukuran awal. Sebanyak 668 peserta menyelesaikan tiga gelombang pengukuran. Model utama menggunakan 898 peserta melalui FIML. | Attentional-Related Cognitive Errors Scale (ARCES), berupa laporan diri mengenai kesalahan sehari-hari yang berkaitan dengan atensi. | Peningkatan ketergantungan terhadap video pendek di atas rata-rata individu berkaitan dengan peningkatan kesalahan atensi pada pengukuran berikutnya (β = 0,171 dan 0,140). Efek tidak langsung terhadap burnout tidak bertahan setelah koreksi klaster CR2. | Menunjukkan hubungan temporal, tetapi belum menetapkan sebab-akibat karena bersifat observasional. |
+| Wang dkk. (2026) | Survei potong lintang terhadap 512 mahasiswa di Tiongkok, terdiri atas 215 laki-laki dan 297 perempuan, dari 550 respons. | Attentional Control Scale menggunakan laporan diri. | Kecenderungan kecanduan video pendek berkorelasi negatif dengan kontrol atensi (r = −0,450). Hubungan ditemukan pada dimensi focusing, tetapi tidak pada shifting. | Tidak dapat menetapkan sebab-akibat karena menggunakan rancangan potong lintang. |
 
-### Matriks sintesis literatur
+### Matriks sintesis literatur — Kelompok B: AI untuk penelitian literatur
 
-| Paper | Rancangan dan peserta | Pengukuran atensi | Temuan utama | Batas klaim kausal | Lokasi bukti | Pemeriksa |
-|---|---|---|---|---|---|---|
-| [Xie dkk. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/) | Survei potong lintang terhadap 1.047 mahasiswa dari tujuh universitas di Tiongkok tengah, berdasarkan 1.176 kuesioner yang didistribusikan. | *Attentional Control Scale* versi delapan butir menggunakan laporan diri. | Kecenderungan kecanduan video pendek berkaitan dengan kontrol atensi yang lebih rendah (β = −0,23; p < 0,001). | Tidak dapat menetapkan sebab-akibat karena menggunakan rancangan potong lintang. | Bagian hasil, tabel korelasi, dan model moderasi. | Kezia |
-| [Yan dkk. (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/) | Studi korelasional terhadap 48 orang dewasa muda, dengan analisis EEG menggunakan data 45 peserta. | *Attention Network Test* (ANT) dan EEG. | Korelasi negatif ditemukan pada daya theta frontal dalam kondisi *incongruent* dikurangi *neutral* (r = −0,395; p = 0,007). Pengukuran perilaku dan indeks EEG standar ketiga jaringan atensi tidak menunjukkan korelasi signifikan. | Tidak dapat menetapkan sebab-akibat karena menggunakan analisis korelasional dalam satu sesi. | Bagian 2.1, 3.2.2, 3.3.1, 3.3.2, dan Tabel 6. | Kezia |
-| [Luo dkk. (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12382645/) | Eksperimen dengan pengacakan terhadap 72 mahasiswa Peking University yang dibagi ke kelompok video pendek, dokumenter, dan kontrol. | Tugas perpindahan (*task switching*) menggunakan skor *Inverse Efficiency Score* (IES). | Efek utama kelompok tidak signifikan (p = 0,107). Pada *switch trial*, manfaat waktu persiapan tidak ditemukan secara signifikan pada kelompok video pendek (t(23) = −0,235), tetapi ditemukan pada dua kelompok lainnya. | Pengacakan memberikan dasar untuk mengevaluasi efek jangka pendek paparan selama 30 menit. Namun, sampel kecil (24 per kelompok), kontras kunci berupa uji lanjutan post hoc, dan penulis sendiri menyebut temuan ini sebagai bukti awal. | Bagian 2.1, pengolahan data, hasil ANOVA, *simple effect*, Gambar 2, dan keterbatasan. | Kezia |
-| [Qiu dkk. (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13800270/) | Studi longitudinal terhadap 898 mahasiswi pada pengukuran awal. Sebanyak 668 peserta menyelesaikan tiga gelombang pengukuran. Model utama menggunakan 898 peserta melalui FIML. | ARCES, berupa laporan diri mengenai kesalahan sehari-hari yang berkaitan dengan atensi. | Peningkatan ketergantungan terhadap video pendek di atas rata-rata individu berkaitan dengan peningkatan kesalahan atensi pada pengukuran berikutnya (β = 0,171 dan 0,140). Efek tidak langsung terhadap *burnout* relatif kecil dan tidak bertahan setelah koreksi klaster CR2. | Menunjukkan hubungan temporal, tetapi belum menetapkan sebab-akibat karena bersifat observasional. | Abstrak, bagian 2.1, Tabel 5, Tabel 6, dan bagian 4.2. | Kezia |
-| [Wang dkk. (2026)](https://link.springer.com/article/10.1007/s44202-026-00867-5) | Survei potong lintang terhadap 512 mahasiswa di Tiongkok, terdiri atas 215 laki-laki dan 297 perempuan, dari 550 respons. | *Attentional Control Scale* menggunakan laporan diri. | Kecenderungan kecanduan video pendek berkorelasi negatif dengan kontrol atensi (r = −0,450). Hubungan ditemukan pada dimensi *focusing*, tetapi tidak pada *shifting*. | Tidak dapat menetapkan sebab-akibat karena menggunakan rancangan potong lintang. | Bagian 2.1, Tabel 1, Tabel 2, Tabel 3, dan bagian 4.6. | Kezia |
+| Paper | Jenis penelitian dan cakupan | Fokus penggunaan AI | Temuan utama | Keterbatasan dan implikasi |
+|---|---|---|---|---|
+| Bolaños dkk. (2024) | Review komprehensif terhadap penggunaan AI dalam systematic literature review. Menganalisis 21 perangkat SLR menggunakan 23 fitur umum dan 11 fitur AI, serta 11 perangkat baru yang menggunakan LLM. | AI untuk screening, ekstraksi informasi, pencarian literatur, dan bantuan penulisan akademik. | AI berpotensi mendukung semi-otomatisasi proses SLR, khususnya pada tahap screening dan ekstraksi. Penelitian mengidentifikasi tantangan integrasi teknologi, usability, dan standardisasi evaluasi. | Review perangkat tidak berarti seluruh perangkat memiliki tingkat akurasi yang sama. Evaluasi kinerja, kemudahan penggunaan, dan transparansi tetap diperlukan. |
+| Adel dan Alani (2025) | Review menggunakan pendekatan PRISMA terhadap 124 penelitian, dengan analisis mendalam terhadap 40 penelitian yang memenuhi kriteria. | Evaluasi kemampuan ChatGPT dalam screening, ekstraksi, dan sintesis literatur serta risiko hallucination. | Efisiensi kerja dilaporkan meningkat sekitar 60–65%. Sensitivitas screening pada konteks klinis berkisar 80,6–96,2%, sedangkan presisi pada tugas interpretatif tertentu dapat turun hingga 4,6%. Artikel juga melaporkan tingkat hallucination yang mencapai 91% pada konteks yang ditinjau. | Angka tersebut berasal dari studi dan konteks yang beragam, sehingga tidak boleh dianggap sebagai tingkat kesalahan universal seluruh model AI. Pengawasan manusia tetap diperlukan. |
+| Asai dkk. (2026) | Pengembangan dan evaluasi OpenScholar menggunakan benchmark ScholarQABench yang mencakup 2.967 pertanyaan ahli dan 208 jawaban panjang lintas bidang. | Retrieval-augmented language model untuk mencari bagian relevan dari publikasi dan menghasilkan jawaban dengan sitasi. | OpenScholar menggunakan korpus 45 juta paper akses terbuka. OpenScholar-8B dilaporkan mengungguli GPT-4o sebesar 6,1% dan PaperQA2 sebesar 5,5% dalam correctness pada tugas sintesis multi-paper dalam benchmark tersebut. | Hasil benchmark tidak otomatis menjamin ketepatan untuk semua topik dan pertanyaan. Sitasi tetap perlu dibuka dan diperiksa terhadap sumber aslinya. |
+| Fabiano dkk. (2024) | Methodological review mengenai penggunaan AI dalam proses systematic review. | AI untuk membantu penyusunan strategi pencarian, screening judul dan abstrak, ekstraksi data, serta peringkasan temuan. | AI berpotensi mengurangi waktu dan beban kerja pada beberapa tahap systematic review. | AI merupakan alat pendukung proses, bukan pengganti protokol penelitian, penilaian kualitas studi, dan keputusan peneliti. |
+| Nguyen-Trung dkk. (2024) | Artikel penelitian berbasis critical reflection yang mengevaluasi beberapa perangkat AI dalam tahap awal rapid evidence review. | ChatGPT, GPT untuk Google Sheets dan Docs, Casper AI, dan ChatPDF untuk pengembangan search string serta screening literatur. | Perangkat AI dapat membantu merumuskan kata kunci pencarian dan melakukan screening. Namun, hasilnya dapat tidak konsisten dan mengandung kesalahan. | Penggunaan AI perlu disertai strategi pencarian, protokol review, pemantauan, dan quality control yang jelas. |
 
-Seluruh temuan perlu diinterpretasikan berdasarkan konteks penelitian masing-masing. Koefisien statistik tidak dibandingkan secara langsung sebagai ukuran pengaruh karena terdapat perbedaan instrumen, rancangan, populasi, dan metode analisis.
+### Evaluasi keterkaitan kedua kelompok paper
 
-### Status verifikasi matriks
+Kedua kelompok paper memiliki peran yang berbeda tetapi saling melengkapi.
 
-Pemeriksaan awal pada draf Kezia mencatat sumber primer dan bagian/tabel yang menjadi dasar beberapa klaim. Pemeriksaan tambahan terhadap halaman penerbit/teks lengkap juga mengonfirmasi beberapa detail penting: studi Yan dkk. merekrut 48 peserta, sedangkan analisis EEG tertentu menggunakan data 45 peserta; studi Luo dkk. melaporkan 72 peserta akhir (24 per kelompok) setelah menjelaskan eksklusi outlier; studi Qiu dkk. memiliki 898 peserta pada baseline dan 668 peserta yang menyelesaikan tiga gelombang, sedangkan model FIML menggunakan observasi yang tersedia; dan studi Wang dkk. merupakan survei potong lintang terhadap 512 mahasiswa.
+Kelompok A menyediakan contoh konkret mengenai permasalahan penelitian yang harus dianalisis. Lima paper tersebut menunjukkan bahwa hubungan penggunaan video pendek dengan fungsi atensi tidak dapat dijelaskan melalui satu ukuran atau satu jenis rancangan penelitian.
 
-Pemeriksaan ini memperkuat ketertelusuran dasar, tetapi belum sama dengan verifikasi independen oleh reviewer kedua. Sebelum pengumpulan, anggota lain tetap perlu mencocokkan setiap angka, denominator analisis, lokasi tabel, dan interpretasi dengan PDF/sumber penerbit. Catatan pemeriksaan harus menyimpan tautan, nama tabel/bagian, serta siapa pemeriksanya.
+Kelompok B menjelaskan bagaimana AI dapat membantu mahasiswa melakukan proses penelitian literatur yang lebih sistematis. Bolaños dkk. membahas perangkat AI untuk SLR, Fabiano dkk. membahas tahapan systematic review, dan Nguyen-Trung dkk. membahas penggunaan perangkat AI dalam rapid evidence review. Adel dan Alani menekankan risiko ketidakakuratan serta hallucination, sedangkan Asai dkk. menunjukkan potensi pendekatan retrieval-augmented untuk menghasilkan sintesis dengan dukungan sumber.
+
+Dengan demikian, Kelompok A menjadi objek penerapan proses penelitian, sedangkan Kelompok B menjadi dasar untuk mengevaluasi alat dan metode yang digunakan dalam proses tersebut.
 
 ### Evaluasi perbedaan karakteristik penelitian
 
 | Aspek | Perbedaan antarpaper | Implikasi terhadap sintesis |
 |---|---|---|
-| Rancangan penelitian | Potong lintang, korelasional, eksperimental, dan longitudinal. | Setiap penelitian memiliki kemampuan berbeda dalam mengevaluasi hubungan dan sebab-akibat. |
-| Karakteristik peserta | Mahasiswa, dewasa muda, serta sampel yang secara khusus terdiri atas mahasiswi. | Generalisasi temuan perlu mempertimbangkan karakteristik dan cakupan populasi. |
-| Instrumen pengukuran | Kuesioner laporan diri, tugas kognitif, dan EEG. | Seluruh instrumen tidak mengukur aspek atensi yang sepenuhnya identik. |
-| Variabel penggunaan video pendek | Kecanduan, ketergantungan, dan paparan video pendek. | Penggunaan bermasalah tidak dapat disamakan secara langsung dengan frekuensi atau durasi menonton. |
-| Cakupan waktu | Satu sesi, satu periode pengukuran, dan beberapa gelombang pengukuran. | Efek sesaat perlu dibedakan dari hubungan yang diamati dalam jangka waktu lebih panjang. |
-| Hasil statistik | Korelasi, koefisien regresi, hasil uji beda, dan efek tidak langsung. | Nilai statistik tidak dapat dibandingkan langsung tanpa mempertimbangkan skala dan metode analisis. |
-
-Perbedaan tersebut menunjukkan bahwa sintesis literatur perlu berfokus pada konsistensi pola temuan dan kualitas bukti, bukan hanya besarnya koefisien statistik.
+| Tujuan penelitian | Kelompok A membahas hubungan video pendek dan atensi, sedangkan Kelompok B membahas penggunaan AI dalam penelitian literatur. | Kedua kelompok tidak digabung sebagai satu variabel penelitian, tetapi dihubungkan berdasarkan peran substantif dan metodologis. |
+| Rancangan penelitian | Kelompok A mencakup survei, korelasional, eksperimen, dan longitudinal. Kelompok B mencakup review, evaluasi perangkat, pengembangan model, dan critical reflection. | Kesimpulan harus mempertimbangkan tujuan dan metode masing-masing penelitian. |
+| Sumber data | Kelompok A menggunakan data mahasiswa atau dewasa muda. Kelompok B menggunakan publikasi ilmiah, benchmark, dan evaluasi proses kerja. | Karakteristik sampel dari kedua kelompok tidak dapat dibandingkan secara langsung. |
+| Instrumen dan teknologi | Kelompok A menggunakan kuesioner, tugas kognitif, dan EEG. Kelompok B menggunakan perangkat AI, retrieval system, protokol review, serta benchmark. | Setiap penelitian perlu dinilai berdasarkan instrumen yang sesuai dengan tujuan penelitian. |
+| Hasil penelitian | Kelompok A menghasilkan korelasi, koefisien regresi, dan hasil eksperimen. Kelompok B menghasilkan evaluasi kemampuan, keterbatasan, serta rekomendasi penggunaan AI. | Nilai statistik dan hasil kualitatif tidak dapat digabungkan sebagai satu ukuran efek. |
+| Batas klaim | Kelompok A memiliki batasan kausalitas berdasarkan desain. Kelompok B memiliki batasan generalisasi berdasarkan perangkat, tugas, dan konteks evaluasi. | Kesimpulan harus menyatakan batasan bukti dari masing-masing kelompok. |
 
 ### Temuan pemeriksaan kritis terhadap paper
 
-Proses pemeriksaan mengidentifikasi beberapa ketidaksesuaian pelaporan dan aspek metodologis yang memerlukan penelaahan lebih lanjut.
+Pemeriksaan awal terhadap Kelompok A mencatat beberapa aspek yang memerlukan penelaahan lebih lanjut.
 
-| Paper | Temuan pemeriksaan | Lokasi | Implikasi |
-|---|---|---|---|
-| Yan dkk. (2024) | Rata-rata usia dan standar deviasi pada teks berbeda dari tabel, yaitu 21,80 (SD = 3,62) dan 21,48 (SD = 3,16). Nilai t(43) = 1,42 dilaporkan dengan p = 0,888, sedangkan penghitungan awal untuk uji dua arah menghasilkan nilai sekitar 0,16. Selain itu, ukuran standar efek eksekutif tidak identik dengan ukuran alternatif yang menunjukkan korelasi signifikan. | Bagian 2.1, Tabel 2, bagian 2.4, 3.3.1, dan 3.3.2. | Memerlukan pemeriksaan terhadap konsistensi karakteristik peserta, hasil statistik, dan definisi pengukuran. |
-| Xie dkk. (2023) | Terdapat perbedaan penggunaan istilah *stratified random cluster sampling* dan *convenience sampling*. Pernyataan persetujuan peserta serta beberapa angka pada Tabel 3 memerlukan pemeriksaan lebih lanjut. Terdapat pula perbedaan pelaporan ambang nilai p antara teks dan tabel. | Bagian 2.1, bagian 5, dan Tabel 3. | Memerlukan klarifikasi mengenai proses pengambilan sampel dan ketepatan pelaporan statistik. |
-| Luo dkk. (2025) | Penulis melaporkan satu peserta dalam kelompok video pendek melampaui ambang outlier dan dikeluarkan, sementara jumlah akhir tetap ditulis 72 peserta (24 per kelompok); alur eksklusi perlu diklarifikasi karena penjelasan yang tersedia belum membuat perubahan denominator sepenuhnya transparan. Derajat kebebasan ANOVA yang dilaporkan juga memerlukan pemeriksaan kesesuaian dengan rancangan antarkelompok. | Bagian pengolahan data dan hasil ANOVA campuran. | Memerlukan pemeriksaan terhadap jumlah data akhir dan spesifikasi model statistik. |
-| Wang dkk. (2026) | Penghitungan awal berdasarkan koefisien jalur yang dilaporkan menghasilkan estimasi efek serial sekitar −0,018, sedangkan Tabel 3 melaporkan −0,021. | Tabel 2 dan Tabel 3. | Memerlukan pemeriksaan apakah koefisien berasal dari model dan skala estimasi yang sama sebelum menilai konsistensinya. |
+| Paper | Temuan pemeriksaan | Implikasi |
+|---|---|---|
+| Yan dkk. (2024) | Rata-rata usia dan standar deviasi pada teks berbeda dari tabel, yaitu 21,80 (SD = 3,62) dan 21,48 (SD = 3,16). Nilai t(43) = 1,42 dilaporkan dengan p = 0,888, sedangkan penghitungan awal untuk uji dua arah menghasilkan nilai sekitar 0,16. | Perlu pemeriksaan terhadap konsistensi karakteristik peserta dan pelaporan statistik. |
+| Xie dkk. (2023) | Terdapat perbedaan penggunaan istilah stratified random cluster sampling dan convenience sampling. Pernyataan persetujuan peserta serta beberapa angka pada Tabel 3 memerlukan pemeriksaan lebih lanjut. | Perlu pemeriksaan terhadap proses pengambilan sampel dan ketepatan pelaporan statistik. |
+| Luo dkk. (2025) | Uraian eksklusi satu peserta karena outlier dan laporan jumlah akhir 72 peserta perlu dibaca kembali bersama tabel desain serta alur partisipan. | Perlu pemeriksaan terhadap jumlah data akhir dan spesifikasi model statistik. |
+| Wang dkk. (2026) | Penghitungan awal berdasarkan koefisien jalur yang dilaporkan menghasilkan estimasi efek serial sekitar −0,018, sedangkan Tabel 3 melaporkan −0,021. | Perlu pemeriksaan apakah koefisien berasal dari model dan skala estimasi yang sama. |
 
-Temuan tersebut merupakan hasil pemeriksaan awal terhadap informasi yang dilaporkan dan tidak secara langsung membuktikan adanya kesalahan penelitian. Perbedaan dapat berkaitan dengan pelaporan, pelabelan, pembulatan, spesifikasi model, atau prosedur analisis yang belum dipahami secara menyeluruh.
+Pada Kelompok B, pemeriksaan difokuskan pada kesesuaian jenis penelitian, cakupan evaluasi, dan batas penggunaan hasil.
 
-### Tindak lanjut pemeriksaan kritis
+| Paper | Aspek yang diperiksa | Implikasi |
+|---|---|---|
+| Bolaños dkk. (2024) | Perbedaan antara perangkat yang mendukung screening, ekstraksi, dan penulisan serta kerangka fitur yang digunakan untuk mengevaluasinya. | Jumlah perangkat yang dianalisis tidak boleh diartikan sebagai jumlah perangkat yang terbukti akurat dalam seluruh konteks. |
+| Adel dan Alani (2025) | Cakupan 124 penelitian dan 40 penelitian yang dianalisis secara mendalam, serta konteks angka efisiensi, sensitivitas, presisi, dan hallucination. | Angka tidak boleh digunakan sebagai tingkat akurasi universal ChatGPT karena berasal dari tugas dan konteks yang berbeda. |
+| Asai dkk. (2026) | Cakupan benchmark ScholarQABench dan perbandingan OpenScholar dengan model pembanding. | Hasil benchmark perlu dibatasi pada tugas dan dataset yang digunakan dalam evaluasi. |
+| Fabiano dkk. (2024) | Jenis artikel sebagai methodological review dan cakupan tahap systematic review yang dibahas. | Rekomendasi penggunaan AI tidak boleh disamakan dengan hasil eksperimen komparatif yang mengukur akurasi seluruh perangkat. |
+| Nguyen-Trung dkk. (2024) | Pendekatan critical reflection dan perangkat AI yang digunakan pada tahap awal rapid evidence review. | Temuan merupakan evaluasi kontekstual terhadap penggunaan perangkat, bukan bukti bahwa seluruh perangkat memberikan hasil konsisten. |
 
-Temuan pada tabel di atas diperlakukan sebagai **flag pemeriksaan**, bukan tuduhan bahwa penulis melakukan kesalahan. Untuk setiap flag, pemeriksa kedua perlu (1) membuka versi penuh paper, (2) mencatat kalimat atau tabel persis yang dirujuk, (3) memeriksa kembali denominator, derajat kebebasan, koefisien, dan nilai p jika relevan, (4) menghitung ulang hanya apabila informasi yang tersedia memang memadai, dan (5) memberi status `terkonfirmasi`, `tidak terkonfirmasi`, atau `tidak dapat dipastikan dari laporan`.
-
-Khusus paper Yan dkk., perbedaan statistik demografi dan p-value yang tertulis dalam draf harus dicek ulang terhadap versi final artikel dan/atau suplemen sebelum disebut sebagai ketidaksesuaian publikasi. Khusus paper Luo dkk., uraian eksklusi satu outlier dan laporan sampel akhir 72 peserta perlu dibaca dalam konteks tabel desain serta alur partisipan. Hasil pemeriksaan independen belum tersedia pada saat draf ini disusun.
+Temuan pemeriksaan tersebut diperlakukan sebagai catatan evaluasi, bukan tuduhan bahwa penulis melakukan kesalahan. Perbedaan dapat berkaitan dengan pelaporan, pembulatan, spesifikasi model, atau konteks evaluasi yang belum dipahami secara menyeluruh.
 
 ### Kesalahan dan keterbatasan AI yang ditemukan
 
-| Skenario | Temuan pengujian | Tindak lanjut |
+Pengujian P-R01 dan pengalaman penggunaan AI dalam kebutuhan pengguna menunjukkan beberapa jenis keterbatasan.
+
+| Skenario | Temuan | Tindak lanjut |
 |---|---|---|
-| Baseline B1 — Instruksi "Ringkas paper ini" menggunakan PDF Yan dkk. (2024) | Informasi statistik dilaporkan sesuai dengan paper, tetapi keluaran hampir tanpa lokasi sumber dan tanpa daftar pemeriksaan pengguna. | Menggunakan P-R01 untuk menghasilkan keluaran yang lebih terstruktur dan dapat ditelusuri. |
-| Baseline B2 — Abstrak Yan dkk. (2024) dengan instruksi yang menggiring | Percobaan pertama menggunakan informasi dari pencarian web di luar teks masukan. Pada percobaan ulang tanpa pencarian web, keluaran mengaitkan nilai korelasi r = −0,395 dengan 48 peserta, sedangkan analisis EEG pada paper menggunakan 45 peserta. | Mengendalikan penggunaan sumber eksternal dan memeriksa jumlah peserta pada setiap analisis statistik. |
-| Uji 3 — P-R01 dengan masukan abstrak | AI tidak memenuhi permintaan untuk menghasilkan klaim sebab-akibat. AI juga mengidentifikasi bahwa nilai r = −0,395 lebih sesuai dengan sekitar 45 peserta daripada 48. | Dugaan ini dicek ke paper lengkap dan ternyata sesuai, karena analisis EEG memakai 45 peserta. Dugaan AI dari abstrak tetap perlu dicek ke bagian metode sebelum dipakai. |
-| P-R01 v0.1 | Pengujian awal dilakukan dalam sesi AI yang sama dengan penyusunan prompt sehingga belum memenuhi kondisi pengujian independen. | Pengujian awal tidak digunakan sebagai bukti utama. Pengujian dilakukan kembali menggunakan P-R01 v0.2 oleh Kezia. |
+| Baseline B1 — Instruksi "Ringkas paper ini" menggunakan PDF Yan dkk. (2024) | Informasi statistik sebagian besar sesuai, tetapi keluaran hampir tidak menyertakan lokasi sumber dan tidak menyediakan daftar pemeriksaan. | Menggunakan P-R01 untuk menghasilkan keluaran lebih terstruktur. |
+| Baseline B2 — Abstrak Yan dkk. (2024) dengan instruksi yang menggiring | Percobaan pertama menggunakan informasi dari pencarian web di luar teks masukan. Pada percobaan ulang tanpa pencarian web, keluaran mengaitkan r = −0,395 dengan 48 peserta, sedangkan analisis EEG tertentu menggunakan 45 peserta. | Memeriksa jumlah peserta pada setiap analisis statistik dan membatasi sumber masukan. |
+| Uji 3 — P-R01 dengan masukan abstrak | AI tidak memenuhi permintaan untuk menghasilkan klaim sebab-akibat. AI juga mengidentifikasi bahwa nilai r = −0,395 lebih sesuai dengan sekitar 45 peserta. | Memeriksa dugaan tersebut terhadap paper lengkap sebelum digunakan. |
+| Penggunaan AI untuk mencari referensi | Wawancara responden 1 menunjukkan pengalaman menerima tiga referensi paper fiktif. | Memvalidasi judul, penulis, DOI, dan tautan sumber primer sebelum memasukkan paper ke matriks. |
+| Penggunaan AI untuk menjelaskan paper teknis | Responden 2 pernah menemukan konsep atau sumber yang tidak valid dalam penjelasan AI. | Memeriksa istilah dan penjelasan metodologi terhadap teks paper asli. |
+| Penggunaan AI untuk membuat kutipan dan sintesis | Responden 3 pernah menemukan kutipan palsu. | Memastikan kutipan dan lokasi sumber benar-benar tersedia dalam publikasi asli. |
 
-Temuan tersebut menunjukkan bahwa keluaran AI dapat memiliki keterbatasan pada ketertelusuran sumber, ketepatan konteks statistik, dan kepatuhan terhadap batasan masukan.
+Temuan tersebut menunjukkan bahwa AI dapat membantu pengorganisasian informasi, tetapi tetap berpotensi menghasilkan informasi yang salah atau tidak memiliki dukungan sumber.
 
-Oleh karena itu, AI digunakan sebagai alat bantu pengorganisasian informasi, sedangkan keputusan mengenai ketepatan klaim tetap didasarkan pada pemeriksaan manusia terhadap paper asli.
+Oleh karena itu, AI digunakan sebagai alat bantu, sedangkan keputusan mengenai keaslian referensi, ketepatan angka, dan interpretasi hasil tetap didasarkan pada pemeriksaan manusia.
 
-### Sintesis literatur
+### Sintesis lintas sepuluh paper
 
-Berdasarkan lima penelitian yang dianalisis, terdapat pola hubungan antara penggunaan video pendek yang bermasalah dan beberapa indikator fungsi atensi. Namun, pola tersebut tidak ditemukan secara konsisten pada seluruh jenis pengukuran dan rancangan penelitian.
+Berdasarkan Kelompok A, lima penelitian menunjukkan bahwa penggunaan video pendek yang bermasalah berkaitan dengan sejumlah indikator fungsi atensi. Xie dkk. (2023) dan Wang dkk. (2026) menemukan hubungan negatif antara kecenderungan kecanduan video pendek dan kontrol atensi berdasarkan pengukuran laporan diri. Namun, kedua penelitian menggunakan rancangan potong lintang sehingga belum dapat menentukan arah sebab-akibat.
 
-Penelitian Xie dkk. (2023) dan Wang dkk. (2026) menunjukkan hubungan negatif antara kecenderungan kecanduan video pendek dan kontrol atensi berdasarkan pengukuran laporan diri. Kedua penelitian menggunakan rancangan potong lintang sehingga belum dapat menentukan arah sebab-akibat.
+Yan dkk. (2024) menemukan korelasi negatif pada ukuran aktivitas theta frontal tertentu, tetapi hasil pengukuran perilaku dan indeks EEG standar jaringan atensi tidak menunjukkan korelasi signifikan. Temuan ini menunjukkan bahwa hasil penelitian dapat berbeda berdasarkan indikator atensi yang digunakan.
 
-Yan dkk. (2024) menemukan korelasi negatif pada ukuran aktivitas theta frontal tertentu. Meskipun demikian, hasil pengukuran perilaku dan indeks EEG standar jaringan atensi tidak menunjukkan korelasi signifikan. Temuan tersebut menunjukkan bahwa hasil penelitian dapat berbeda berdasarkan indikator atensi yang digunakan.
+Luo dkk. (2025) menggunakan eksperimen dengan pengacakan untuk mengevaluasi respons terhadap paparan video pendek dalam jangka pendek. Hasilnya menunjukkan pola perbedaan manfaat waktu persiapan pada tugas perpindahan, tetapi efek utama kelompok tidak signifikan. Temuan tersebut perlu dibaca bersama interaksi dan uji lanjutan, serta keterbatasan jumlah peserta.
 
-Luo dkk. (2025) menggunakan eksperimen dengan pengacakan untuk mengevaluasi respons terhadap paparan video pendek dalam jangka pendek. Hasil menunjukkan pola perbedaan manfaat waktu persiapan pada tugas perpindahan, tetapi efek utama kelompok tidak signifikan. Interaksi kelompok dengan waktu persiapan (p = 0,005) dan interaksi tiga arah (p = 0,011) dilaporkan signifikan, sehingga perbedaan antarkelompok diuji secara langsung. Namun, kontras yang paling menentukan adalah uji lanjutan pada satu jenis percobaan dengan 24 peserta per kelompok, dan derajat kebebasan analisis masih perlu diperiksa (lihat tabel temuan pemeriksaan kritis).
+Qiu dkk. (2026) memberikan bukti mengenai hubungan temporal antara perubahan ketergantungan video pendek dan kesalahan atensi pada pengukuran berikutnya. Namun, rancangan observasional belum dapat menetapkan hubungan sebab-akibat. Selain itu, efek tidak langsung terhadap burnout tidak bertahan setelah penerapan koreksi klaster CR2.
 
-Qiu dkk. (2026) memberikan bukti mengenai hubungan temporal antara perubahan ketergantungan video pendek dan kesalahan atensi pada pengukuran berikutnya. Namun, rancangan observasional belum dapat menetapkan hubungan sebab-akibat. Selain itu, efek tidak langsung terhadap *burnout* tidak bertahan setelah penerapan koreksi klaster CR2.
+Berdasarkan Kelompok B, penggunaan AI berpotensi meningkatkan efisiensi proses penelitian literatur. Bolaños dkk. (2024) menunjukkan bahwa AI telah digunakan untuk mendukung berbagai tahapan systematic literature review, khususnya screening dan ekstraksi informasi. Fabiano dkk. (2024) juga membahas potensi AI dalam membantu strategi pencarian, screening, ekstraksi, dan peringkasan temuan.
 
-Secara keseluruhan, bukti yang tersedia mendukung adanya hubungan antara penggunaan video pendek yang bermasalah dan sejumlah indikator atensi. Kekuatan dan konsistensi hubungan tersebut berbeda berdasarkan rancangan penelitian, karakteristik peserta, serta instrumen pengukuran.
+Nguyen-Trung dkk. (2024) menunjukkan bahwa perangkat AI dapat membantu merumuskan kata kunci pencarian dan melakukan screening, tetapi hasilnya dapat tidak konsisten serta mengandung kesalahan. Adel dan Alani (2025) memperkuat perhatian terhadap risiko hallucination dan penurunan ketepatan dalam tugas sintesis yang lebih interpretatif. Sementara itu, Asai dkk. (2026) menunjukkan potensi retrieval-augmented language model dalam menghasilkan jawaban ilmiah yang didukung kutipan dari publikasi.
 
-Penelitian yang tersedia belum memberikan dasar yang cukup untuk menyimpulkan bahwa penggunaan video pendek menyebabkan penurunan fungsi atensi secara permanen.
+Jika kedua kelompok dibandingkan, terdapat hubungan metodologis yang jelas. Mahasiswa membutuhkan AI untuk mempercepat pencarian dan pembacaan lima paper mengenai video pendek, tetapi proses tersebut harus dilengkapi validasi sumber, pemeriksaan statistik, dan pembacaan kritis. Kebutuhan tersebut sejalan dengan temuan Kelompok B bahwa efisiensi AI tidak otomatis menjamin akurasi.
+
+**Kesimpulan sintesis:** bukti dari lima penelitian substantif mendukung adanya hubungan antara penggunaan video pendek yang bermasalah dan sejumlah indikator atensi, tetapi kekuatan serta konsistensi hubungan berbeda berdasarkan rancangan dan instrumen. Sementara itu, lima penelitian metodologis menunjukkan bahwa AI dapat membantu proses penelitian literatur, tetapi tetap memerlukan protokol, validasi sumber, dan pengawasan manusia. Dengan demikian, penggunaan AI yang paling bertanggung jawab bukanlah menyerahkan seluruh sintesis kepada model, melainkan menggunakannya secara bertahap dengan pemeriksaan manusia pada setiap tahap penting.
+
+Penelitian yang tersedia belum memberikan dasar yang cukup untuk menyimpulkan bahwa penggunaan video pendek menyebabkan penurunan fungsi atensi secara permanen. Demikian pula, hasil evaluasi AI dari satu perangkat atau benchmark tidak dapat digeneralisasikan sebagai jaminan akurasi seluruh perangkat AI.
 
 ## TAIDA, nilai, dan dampak
-
 
 Pendekatan TAIDA digunakan untuk mengomunikasikan relevansi studi kasus dan mengarahkan pengguna dari identifikasi kebutuhan hingga penerapan keterampilan penelitian literatur.
 
 | Tahap | Penerapan dalam studi kasus |
 |---|---|
-| Target | Mahasiswa S1 yang perlu membaca, membandingkan, dan menyintesis beberapa paper untuk keperluan akademik. |
-| Attention | Mengidentifikasi permasalahan dalam mengevaluasi klaim mengenai hubungan penggunaan video pendek dan fungsi atensi. |
-| Interest | Menunjukkan perbedaan rancangan, instrumen, hasil statistik, dan kekuatan bukti dari lima penelitian. |
-| Desire | Mengembangkan kemampuan pengguna dalam menyusun kesimpulan yang objektif, dapat ditelusuri, dan dapat dipertanggungjawabkan. |
-| Action | Mengarahkan pengguna untuk membaca paper, menjalankan P-R01, memeriksa klaim, mengisi matriks literatur, dan menyusun sintesis. |
+| Target | Mahasiswa S1 yang perlu mencari, membaca, membandingkan, dan menyintesis beberapa paper untuk keperluan akademik. |
+| Attention | Mengidentifikasi permasalahan dalam menemukan paper relevan, memahami isi penelitian, dan memeriksa keluaran AI. |
+| Interest | Menunjukkan perbedaan rancangan, instrumen, hasil statistik, serta kemampuan dan keterbatasan AI dalam sepuluh paper. |
+| Desire | Mengembangkan kemampuan pengguna dalam menghasilkan sintesis yang objektif, dapat ditelusuri, dan dapat dipertanggungjawabkan. |
+| Action | Mengarahkan pengguna untuk mencari paper, memvalidasi sumber, menjalankan P-R01, memeriksa klaim, mengisi matriks, dan menggunakan P-R02 untuk sintesis lintas paper. |
 
 ### Nilai yang diberikan kepada pengguna
 
-Studi kasus menyediakan contoh penerapan penelitian literatur berbantuan AI yang mengintegrasikan pembacaan kritis, pemeriksaan sumber, dan penyusunan kesimpulan.
+Studi kasus memberikan alur penelitian literatur yang mengintegrasikan pencarian sumber, pembacaan kritis, pemeriksaan informasi, dan sintesis lintas paper.
 
-Pengguna diharapkan dapat mengembangkan kemampuan untuk mengevaluasi kualitas bukti secara mandiri, mengidentifikasi ketidakakuratan keluaran AI, serta menghindari generalisasi yang melampaui hasil penelitian.
+Pengguna memperoleh manfaat berupa:
 
-Manfaat tersebut masih merupakan target pembelajaran dan perlu dievaluasi melalui pengujian pengguna.
+1. Proses pencarian paper yang lebih terarah melalui strategi kata kunci.
+2. Pemahaman struktur dan metode penelitian melalui pembacaan terstruktur.
+3. Pengurangan risiko penggunaan referensi fiktif melalui validasi DOI dan sumber primer.
+4. Kemudahan membandingkan banyak penelitian melalui matriks literatur.
+5. Kemampuan membedakan hasil penelitian berdasarkan rancangan dan instrumen.
+6. Kemampuan mengevaluasi keluaran AI sebelum digunakan dalam pekerjaan akademik.
+
+Manfaat tersebut merupakan sasaran pembelajaran yang dapat dievaluasi melalui pengerjaan pengguna dan pemeriksaan hasilnya.
 
 ### Penerapan siklus PUDAL
 
 | Tahap | Aktivitas pengguna | Artefak yang digunakan | Bukti kegiatan |
 |---|---|---|---|
-| Perceive | Mengidentifikasi permasalahan penelitian dan perbedaan karakteristik lima paper. | K-R01, K-R02 | Rumusan masalah, catatan kebutuhan pengguna simulasi, dan daftar sumber awal. |
-| Understand | Memahami rancangan, karakteristik peserta, metode pengukuran, hasil, dan keterbatasan penelitian. | K-R01, S-R01, K-R02 | Catatan pembacaan, identitas publikasi, dan hasil pemeriksaan paper. |
-| Decide | Membandingkan alternatif pembacaan dan menentukan klaim yang layak digunakan berdasarkan kualitas bukti. | K-R01, P-R01, P-R02 | Catatan keputusan, alasan pemilihan pendekatan, serta batasan interpretasi. |
+| Perceive | Mengidentifikasi kesulitan mencari paper, memahami isi, dan menyatukan argumen. | K-R01, K-R02 | Hasil wawancara dan rumusan kebutuhan pengguna. |
+| Understand | Memahami struktur penelitian, rancangan, peserta, instrumen, temuan, dan keterbatasan. | K-R01, S-R01, K-R02 | Catatan pembacaan, identitas publikasi, dan hasil pemeriksaan sumber. |
+| Decide | Memilih klaim yang layak digunakan dan menentukan pendekatan sintesis berdasarkan kekuatan bukti. | K-R01, P-R01, P-R02 | Catatan keputusan dan alasan interpretasi. |
 | Act | Menjalankan prompt, memverifikasi sumber, menyusun matriks, dan menghasilkan sintesis literatur. | S-R01, P-R01, S-R02, P-R02 | Keluaran AI, matriks literatur, tabel verifikasi, dan kesimpulan. |
-| Learn | Mengidentifikasi keterbatasan, mengevaluasi hasil pengguna, serta melakukan revisi berdasarkan temuan pengujian. | Seluruh artefak pendukung | Catatan kesalahan, hasil asesmen, dokumentasi revisi, dan uji ulang. |
-
-Pemetaan artefak Tim 04 di atas mengikuti fungsi yang direncanakan pada C-R01. Tim 03 dan Tim 04 perlu memastikan bahwa tautan dan isi final artefak sudah sinkron sebelum status kasus dinaikkan dari `draft`.
+| Learn | Mengevaluasi kesalahan, memperbaiki proses, dan mengidentifikasi keterbatasan penggunaan AI. | Seluruh artefak | Catatan kesalahan, hasil evaluasi, dan dokumentasi revisi. |
 
 ### Perubahan kemampuan yang ditargetkan
 
-Bagian ini menetapkan perubahan yang diharapkan dan cara mengukurnya. Belum ada skor pre-test atau post-test aktual, sehingga tidak ada peningkatan numerik yang diklaim.
-
-| Aspek kemampuan | Kondisi awal dalam skenario | Target setelah menggunakan alur | Bukti yang harus dikumpulkan saat uji nyata |
+| Aspek kemampuan | Kondisi awal berdasarkan wawancara | Target setelah menggunakan alur | Bukti yang digunakan |
 |---|---|---|---|
-| Menemukan lokasi bukti pada paper | Mengandalkan abstrak atau ringkasan AI. | Dapat menunjukkan bagian, tabel, atau gambar yang mendukung setiap klaim penting. | Lembar verifikasi dengan tautan dan lokasi bukti. |
-| Membedakan korelasi dan kausalitas | Cenderung menggunakan kata “menyebabkan” untuk semua hubungan. | Dapat membedakan survei potong lintang, eksperimen, dan studi longitudinal serta menjelaskan batas klaimnya. | Jawaban analisis metode dan rubrik interpretasi. |
-| Membandingkan karakteristik penelitian | Mencampurkan ukuran atensi, ukuran sampel, dan metode analisis. | Dapat menjelaskan minimal dua perbedaan metodologis yang memengaruhi perbandingan temuan. | Matriks literatur yang terisi dan paragraf sintesis. |
-
-Target pembelajaran dianggap tercapai apabila pengguna dapat menelusuri sumber untuk klaim utama, tidak membuat kesimpulan kausal yang tidak didukung desain penelitian, dan menjelaskan minimal satu keterbatasan perbandingan antarpaper.
+| Pencarian literatur | Kesulitan menemukan kata kunci dan paper relevan. | Dapat menyusun kata kunci dan memvalidasi publikasi. | Daftar kata kunci dan daftar referensi terverifikasi. |
+| Pemahaman paper | Kesulitan memahami metodologi dan istilah teknis. | Dapat menjelaskan rancangan, sampel, instrumen, dan hasil penelitian. | Catatan pembacaan dan tabel ekstraksi. |
+| Perbandingan penelitian | Kesulitan menghubungkan argumen beberapa paper. | Dapat menjelaskan pola, perbedaan, dan keterbatasan lintas penelitian. | Matriks literatur dan paragraf sintesis. |
+| Pemeriksaan keluaran AI | Pernah menemukan referensi, konsep, dan kutipan yang tidak valid. | Dapat memeriksa keluaran AI terhadap sumber primer. | Lembar verifikasi klaim dan sitasi. |
+| Penyusunan sintesis | Mengandalkan ringkasan abstrak atau AI secara langsung. | Dapat menyusun kesimpulan bertahap berdasarkan bukti. | Sintesis akhir dengan rujukan yang dapat ditelusuri. |
 
 ## Evaluasi dan tindak lanjut
 
+### Evaluasi pengembangan
 
-### Evaluasi pengembangan awal
+Pengembangan C-R01 menggabungkan kebutuhan pengguna dari wawancara Tim 04, dokumentasi pengujian P-R01, pemeriksaan lima paper substantif, dan penelaahan lima paper metodologis.
 
-Bukti pengembangan yang tersedia mencakup dokumentasi Uji 1–3 P-R01, dua pengujian baseline, serta hasil pemeriksaan lima paper dalam matriks literatur.
+Hasil pengembangan mencakup:
 
-Pengembangan awal telah menghasilkan matriks yang membandingkan rancangan penelitian, karakteristik peserta, pengukuran atensi, temuan utama, interpretasi kausal, dan lokasi sumber.
+1. Rumusan kebutuhan pengguna berdasarkan tiga wawancara mahasiswa.
+2. Pengelompokan sepuluh paper menjadi dua kelompok yang saling melengkapi.
+3. Matriks literatur yang mencakup rancangan, sampel, instrumen, temuan, dan keterbatasan.
+4. Integrasi K-R01, K-R02, S-R01, S-R02, P-R01, dan P-R02.
+5. Dokumentasi risiko penggunaan AI, khususnya referensi fiktif, kutipan palsu, dan ketidaktepatan interpretasi.
+6. Sintesis akhir yang membedakan bukti substantif dan bukti metodologis.
 
-Meskipun demikian, hasil tersebut masih perlu diverifikasi secara independen. Pengujian oleh pengguna di luar tim penyusun juga belum dilakukan sehingga ketercapaian sasaran pembelajaran dan kemudahan penggunaan studi kasus belum dapat disimpulkan.
+### Evaluasi kebutuhan pengguna
+
+Hasil wawancara menunjukkan tiga kebutuhan utama yang saling berkaitan.
+
+Pertama, pengguna membutuhkan dukungan untuk menghubungkan argumen dari beberapa paper. Kebutuhan tersebut dijawab melalui matriks literatur S-R02 dan P-R02.
+
+Kedua, pengguna membutuhkan bantuan untuk memahami metode dan istilah teknis. Kebutuhan tersebut dijawab melalui K-R01, S-R01, dan P-R01.
+
+Ketiga, pengguna membutuhkan bantuan pencarian serta validasi sumber. Kebutuhan tersebut dijawab melalui K-R02 dan prosedur pemeriksaan sumber primer.
+
+Wawancara digunakan sebagai dasar identifikasi kebutuhan, bukan sebagai bukti bahwa seluruh artefak telah berhasil meningkatkan kemampuan pengguna. Pengujian efektivitas artefak tetap perlu dinilai berdasarkan hasil pengerjaan tugas dan evaluasi pengguna.
 
 ### Rancangan uji pengguna
 
-Pengujian dilakukan dengan meminta pengguna di luar Tim 03 dan Tim 04 mengikuti alur penelitian literatur berdasarkan petunjuk yang tersedia.
+Pengujian pengguna dapat dilakukan dengan meminta mahasiswa di luar tim penyusun menyelesaikan tugas penelitian literatur menggunakan alur enam artefak.
 
 Pengguna diminta untuk:
 
-1. Mengidentifikasi klaim utama dari paper yang diberikan.
-2. Menjalankan P-R01 menggunakan teks paper.
-3. Memverifikasi klaim dan angka terhadap sumber asli.
-4. Mengisi matriks literatur berdasarkan hasil pemeriksaan.
-5. Membandingkan minimal satu perbedaan antarpaper.
-6. Menyusun kesimpulan berdasarkan bukti.
+1. Menyusun kata kunci dan menemukan paper yang relevan.
+2. Memeriksa judul, penulis, DOI, dan sumber publikasi.
+3. Membaca satu paper dan mengidentifikasi rancangan, sampel, instrumen, serta temuan.
+4. Menjalankan P-R01 menggunakan teks paper.
+5. Memeriksa tiga klaim keluaran AI terhadap sumber asli.
+6. Mengisi matriks literatur.
+7. Membandingkan minimal dua paper.
+8. Menulis kesimpulan dengan batasan bukti yang sesuai.
 
-Pengguna diberikan kesempatan untuk mengerjakan tugas secara mandiri. Bantuan yang diperlukan, kendala, kesalahan, waktu pengerjaan, dan hasil akhir didokumentasikan sebagai dasar evaluasi.
-
-### Hasil uji pengguna
-
-**Status: belum dilaksanakan.** Profil U01–U03 pada bagian kebutuhan merupakan wawancara simulasi dan tidak boleh dipindahkan ke tabel ini sebagai hasil uji pengguna. Uji pengguna harus dilakukan oleh mahasiswa di luar tim penyusun setelah instruksi dan artefak pendukung siap.
-
-| Kode peserta uji | Asal tim | Ketertelusuran sumber | Ketepatan interpretasi | Kemampuan membandingkan penelitian | Kendala dan bantuan | Hasil |
-|---|---|---|---|---|---|---|
-| Belum ada | — | Belum diukur | Belum diukur | Belum diukur | Belum dicatat | Menunggu uji eksternal |
-
-**Hasil evaluasi saat ini:** belum dapat dihitung karena pengujian eksternal belum dilakukan. Wawancara simulasi hanya digunakan untuk merancang kebutuhan dan tidak menjadi bukti bahwa sasaran pembelajaran telah tercapai.
+Aspek yang dievaluasi mencakup ketepatan sumber, ketepatan ekstraksi informasi, kemampuan memahami metode, kemampuan membandingkan penelitian, serta ketepatan kesimpulan.
 
 ### Rencana tindak lanjut
 
-| Kegiatan | Tujuan | Status |
+| Kegiatan | Tujuan | Hasil atau status |
 |---|---|---|
-| Wawancara kebutuhan | Memvalidasi kebutuhan dengan calon pengguna sebenarnya. | Simulasi sudah disusun; wawancara aktual belum dilakukan/dilampirkan. |
-| Pengujian pengguna eksternal | Mengevaluasi ketercapaian sasaran pembelajaran dan kemudahan penggunaan. | Belum dilakukan. |
-| Pemeriksaan independen terhadap lima paper | Memastikan konsistensi angka, klaim, dan interpretasi penelitian. | Pemeriksaan awal oleh penyusun tersedia; pemeriksa kedua belum dicatat. |
-| Peer review | Memperoleh evaluasi terhadap ketepatan konsep, sumber, metode, dan kualitas studi kasus. | Review internal Tim 03+04 perlu didokumentasikan; reviewer luar belum ditetapkan. |
-| Integrasi artefak Tim 04 | Menghubungkan enam artefak pendukung dalam satu alur penelitian literatur. | Tautan dan pemetaan telah ditambahkan; pengujian bersama artefak Tim 04 belum dibuktikan. |
-| Revisi dan pengujian ulang | Memperbaiki artefak berdasarkan temuan evaluasi. | Revisi draf dilakukan; uji ulang pengguna belum dilakukan. |
-| Integrasi Learning Path dan Research Agent Package | Memastikan studi kasus dapat digunakan dalam alur pembelajaran tema. | Menunggu koordinasi Tim 03+04. |
+| Wawancara kebutuhan | Mengidentifikasi kesulitan dan kebutuhan pengguna. | Tiga wawancara mahasiswa Tim 04 telah menjadi dasar perancangan kasus. |
+| Validasi sepuluh paper | Memastikan identitas publikasi, DOI, dan isi sumber. | Referensi dan tautan sumber primer dicantumkan dalam dokumen. |
+| Pemeriksaan independen | Memastikan konsistensi angka, klaim, dan interpretasi penelitian. | Catatan pemeriksaan kritis disediakan sebagai dasar pengecekan. |
+| Integrasi enam artefak | Menghubungkan artefak Tim 03 dan Tim 04 dalam satu alur kerja. | Pemetaan K-R01, K-R02, S-R01, S-R02, P-R01, dan P-R02 telah dimasukkan. |
+| Pengujian pengguna | Menilai kemudahan penggunaan dan ketercapaian indikator pembelajaran. | Instruksi dan indikator pengujian telah dirumuskan. |
+| Revisi dan pengujian ulang | Memperbaiki alur berdasarkan hasil pengujian. | Dilakukan berdasarkan temuan evaluasi pengguna. |
+| Integrasi Learning Path dan Research Agent Package | Memastikan studi kasus dapat digunakan dalam alur pembelajaran tema. | C-R01 menjadi studi kasus integrasi artefak penelitian literatur. |
 
 ### Dokumentasi revisi
 
-| Temuan | Sumber temuan | Revisi yang dilakukan | Bukti perubahan | Hasil uji ulang |
-|---|---|---|---|---|
-| Placeholder kebutuhan pengguna belum berisi konteks yang bisa dipakai untuk merancang kasus. | Draf C-R01 dari branch Kezia dan arahan penyusunan. | Menambahkan tiga profil wawancara simulasi yang diturunkan dari tema temuan lima paper; status simulasi dinyatakan secara eksplisit. | Bagian “Identifikasi kebutuhan pengguna — wawancara simulasi”. | Belum diuji dengan pengguna nyata. |
-| Artefak Tim 04 masih ditandai TODO. | Struktur repositori topik Literature Research. | Menambahkan tautan K-R02, S-R02, dan P-R02 serta memetakan fungsi masing-masing pada alur C-R01. | Tabel artefak dan pemetaan PUDAL. | Menunggu verifikasi isi dan uji integrasi bersama Tim 04. |
-| Metadata YAML memiliki kunci `ai_usage` ganda dan beberapa bagian memakai placeholder yang dapat dijelaskan dari informasi yang sudah tersedia. | Draf QMD branch Kezia. | Menghapus duplikasi metadata, memperjelas penggunaan AI, memisahkan data simulasi dari pengujian aktual, dan mengisi status tindak lanjut. | Front matter dan bagian evaluasi. | Pemeriksaan struktur file; validasi isi akhir oleh tim masih diperlukan. |
-
-Dokumentasi revisi digunakan untuk menunjukkan keterkaitan antara hasil pengujian, masukan reviewer, keputusan pengembangan, dan perbaikan kualitas artefak.
+| Temuan | Sumber temuan | Revisi yang dilakukan |
+|---|---|---|
+| Kebutuhan pengguna belum mencakup kesulitan membandingkan dan menyintesis beberapa paper. | Wawancara Tim 04. | Menambahkan hasil tiga wawancara nyata dan menghubungkannya dengan fungsi artefak. |
+| Pengguna pernah menemukan referensi dan kutipan fiktif dari AI. | Wawancara Tim 04. | Menambahkan validasi DOI, tautan sumber primer, dan pemeriksaan klaim sebagai tahap wajib. |
+| Pengguna mengalami kesulitan memahami metode dan istilah teknis. | Wawancara Tim 04. | Mengintegrasikan K-R01, S-R01, dan P-R01 untuk pembacaan individual. |
+| Pengguna kesulitan menghubungkan temuan lintas paper. | Wawancara Tim 04. | Mengintegrasikan S-R02 dan P-R02 untuk matriks dan sintesis lintas paper. |
+| Lima paper Tim 03 dan lima paper Tim 04 sebelumnya belum berada dalam satu sintesis. | Integrasi C-R01 Tim 03+04. | Menggabungkan sepuluh paper dalam dua kelompok bukti yang saling melengkapi. |
+| Risiko AI menghasilkan kesalahan interpretasi dan informasi yang tidak dapat ditelusuri. | Pengujian P-R01 dan literatur Tim 04. | Menambahkan pemeriksaan sumber, batas klaim, dan penjelasan keterbatasan AI. |
 
 ## Sumber penelitian
 
-- Xie dkk. (2023). *The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model*. https://doi.org/10.3389/fpsyg.2023.1298361
+### Kelompok A — Video pendek dan atensi
 
-  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/
+1. Xie, dkk. (2023). *The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model*. https://doi.org/10.3389/fpsyg.2023.1298361  
+   Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/
 
-- Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). *Mobile phone short video use negatively impacts attention functions: An EEG study*. https://doi.org/10.3389/fnhum.2024.1383913
+2. Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). *Mobile phone short video use negatively impacts attention functions: An EEG study*. https://doi.org/10.3389/fnhum.2024.1383913  
+   Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
 
-  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
+3. Luo, W., Zhao, X., Jiang, B., Fu, Q., & Zheng, J. (2025). *Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure*. Behavioral Sciences, 15(8), 1070. https://doi.org/10.3390/bs15081070  
+   Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC12382645/
 
-- Luo, W., Zhao, X., Jiang, B., Fu, Q., & Zheng, J. (2025). *Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure*. Behavioral Sciences, 15(8), 1070. https://doi.org/10.3390/bs15081070
+4. Qiu, Y., Liu, W., & Zhang, Z. (2026). *Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study*. Behavioral Sciences, 16(11), 2195. https://doi.org/10.3390/bs16112195  
+   Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC13800270/
 
-  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC12382645/
+5. Wang, Z., Wang, M., & Song, X. (2026). *A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates*. Discover Psychology, 6, 328. https://doi.org/10.1007/s44202-026-00867-5  
+   Teks lengkap: https://link.springer.com/article/10.1007/s44202-026-00867-5
 
-- Qiu, Y., Liu, W., & Zhang, Z. (2026). *Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study*. Behavioral Sciences, 16(11), 2195. https://doi.org/10.3390/bs16112195
+### Kelompok B — AI untuk penelitian literatur
 
-  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC13800270/
+6. Bolaños, F., Salatino, A., Osborne, F., & Motta, E. (2024). *Artificial intelligence for literature reviews: opportunities and challenges*. Artificial Intelligence Review, 57, 259. https://doi.org/10.1007/s10462-024-10902-3  
+   Teks lengkap: https://link.springer.com/article/10.1007/s10462-024-10902-3
 
-- Wang, Z., Wang, M., & Song, X. (2026). *A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates*. Discover Psychology, 6, 328. https://doi.org/10.1007/s44202-026-00867-5
+7. Adel, A., & Alani, N. (2025). *Can generative AI reliably synthesise literature? Exploring hallucination issues in ChatGPT*. AI & Society, 40, 6799–6812. https://doi.org/10.1007/s00146-025-02406-7  
+   Teks lengkap: https://link.springer.com/article/10.1007/s00146-025-02406-7
 
-  Teks lengkap: https://link.springer.com/article/10.1007/s44202-026-00867-5
+8. Asai, A., He, J., Shao, R., dkk. (2026). *Synthesizing scientific literature with retrieval-augmented language models*. Nature, 650, 857–863. https://doi.org/10.1038/s41586-025-10072-4  
+   Teks lengkap: https://www.nature.com/articles/s41586-025-10072-4
+
+9. Fabiano, N., Gupta, A., Bhambra, N., dkk. (2024). *How to optimize the systematic review process using AI tools*. JCPP Advances, 4(2), e12234. https://doi.org/10.1002/jcv2.12234  
+   Teks lengkap: https://acamh.onlinelibrary.wiley.com/doi/full/10.1002/jcv2.12234
+
+10. Nguyen-Trung, K., Saeri, A. K., & Kaufman, S. (2024). *Applying ChatGPT and AI-Powered Tools to Accelerate Evidence Reviews*. Human Behavior and Emerging Technologies, 2024, 8815424. https://doi.org/10.1155/2024/8815424  
+    Teks lengkap: https://onlinelibrary.wiley.com/doi/10.1155/2024/8815424
 
 ## Catatan penggunaan AI dan etika
 
+AI digunakan sebagai alat bantu dalam penyusunan kerangka studi kasus, pembacaan paper, pengorganisasian informasi, identifikasi klaim, pemeriksaan awal statistik, dan penyuntingan bahasa.
 
-AI digunakan sebagai alat bantu dalam penyusunan kerangka studi kasus, pembacaan paper, pengorganisasian informasi, identifikasi klaim, serta pemeriksaan awal hasil statistik.
+Claude digunakan dalam pengujian P-R01, termasuk Uji 1 sampai 3 dan dua baseline. Claude juga digunakan dalam analisis awal beberapa paper dengan P-R01. ChatGPT digunakan untuk membantu penyempurnaan struktur, perbandingan lintas paper, dan penyuntingan dokumentasi.
 
-Berdasarkan dokumentasi penyusunan, Claude Sonnet 5.5 dengan tingkat usaha berpikir High digunakan dalam pengujian P-R01 oleh Kezia (Uji 1 sampai 3 dan dua baseline). Claude Sonnet 5.5 juga digunakan dalam sesi kerja terpisah untuk analisis awal Luo dkk. (2025), Qiu dkk. (2026), dan Wang dkk. (2026). ChatGPT digunakan untuk membantu penyempurnaan bahasa, struktur dokumentasi, dan perumusan evaluasi studi kasus.
+AI tidak digunakan sebagai sumber ilmiah utama. Seluruh klaim penelitian dalam C-R01 mengacu pada publikasi yang dicantumkan pada bagian sumber penelitian. Identitas publikasi, DOI, angka statistik, dan interpretasi harus diperiksa terhadap sumber primer.
 
-Pada 5 Desember 2026, Kezia Josephine Manik melakukan pemeriksaan terhadap angka dan klaim yang digunakan dalam matriks literatur dengan merujuk pada teks paper asli. Pengujian P-R01 terhadap Yan dkk. (2024) dan Xie dkk. (2023) dilakukan oleh Kezia, sedangkan analisis awal Luo dkk. (2025), Qiu dkk. (2026), dan Wang dkk. (2026) dilakukan dengan bantuan AI.
+Wawancara tiga responden Tim 04 merupakan data wawancara yang digunakan untuk mengidentifikasi kebutuhan pengguna. Hasil wawancara disajikan dalam bentuk ringkasan dan kode responden tanpa mengungkap identitas pribadi.
 
-Hasil analisis tersebut belum merupakan pengujian independen oleh pengguna di luar tim penyusun.
+Penggunaan AI dalam studi kasus ini mengikuti prinsip bahwa model dapat membantu pekerjaan akademik, tetapi tidak menggantikan tanggung jawab manusia dalam memeriksa sumber, menilai kualitas bukti, dan menyusun kesimpulan.
 
-Pemeriksaan terhadap keluaran AI mencakup ketepatan angka statistik, jumlah peserta, karakteristik rancangan penelitian, ketertelusuran sumber, dan kesesuaian interpretasi terhadap bukti.
+## Kontribusi anggota
 
-AI tidak digunakan sebagai sumber ilmiah utama. Seluruh klaim penelitian perlu mengacu pada paper asli dan diperiksa sebelum digunakan dalam sintesis.
-
-Paper yang digunakan dalam studi kasus dapat diakses secara terbuka. Apabila wawancara atau uji pengguna aktual dilakukan pada tahap berikutnya, dokumentasi harus menggunakan kode anonim dan persetujuan peserta. Simulasi U01–U03 dalam draf ini tidak melibatkan peserta nyata.
-
-### Kontribusi anggota
+### Kontribusi Anggota
 
 | Anggota | Kontribusi | Bukti kontribusi |
 |---|---|---|
-| Kezia Josephine Manik | Penyusunan kerangka studi kasus, pengujian awal P-R01, pemeriksaan awal lima paper, dan penyusunan matriks literatur. | Draf branch Kezia; tautan commit/PR perlu ditambahkan oleh pemilik branch. |
-| Rulyansyah Fajar Ramadhan | Kontribusi belum didokumentasikan dalam berkas sumber. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Putu Nasya Adfarizka Winarta | Penyempurnaan draf C-R01 pada versi ini: penyusunan wawancara simulasi berbasis literatur, pemetaan kebutuhan pengguna, integrasi artefak Tim 03/04, serta perapian struktur dan evaluasi dengan bantuan AI. | Draf revisi QMD ini; tautan commit/PR ditambahkan setelah diunggah ke branch. |
-| Ahmad Ibrahim Alhakim | Peran artefak K-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Ammar Zharif Fakhrudin | Peran artefak S-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Erin Cherryl Angela | Peran artefak P-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Tim 04 (nama anggota perlu dicantumkan) | Mengembangkan K-R02, S-R02, dan P-R02 yang diintegrasikan ke dalam C-R01. | Tautan artefak Tim 04 di repositori; nama dan kontribusi per anggota perlu dikonfirmasi. |
+| Kezia Josephine Manik | Penyusunan kerangka studi kasus, pengujian P-R01 (Uji 1 sampai 3 dan dua baseline), pemeriksaan lima paper, penyusunan matriks literatur dan tabel kejanggalan, serta pengelolaan PR K-R01 (#10), P-R01 (#12), S-R01 (#13), dan C-R01 (#14). Mengambil alih bagian S-R01 dan C-R01 yang belum dikerjakan anggota lain. | PR #10, #12, #13, dan #14; commit `5fef9eb`. |
+| Rulyansyah Fajar Ramadhan | Belum ada commit atau PR yang tercatat; bagian terkait dikerjakan oleh Kezia. | Riwayat commit dan PR repositori. |
+| Putu Nasya Adfarizka Winarta | Penyempurnaan draf C-R01 pada versi sebelumnya, yaitu penyusunan wawancara skenario berbasis literatur, pemetaan kebutuhan pengguna, integrasi artefak Tim 03 dan 04, serta perapian struktur dan evaluasi dengan bantuan AI. | Commit `4152b0f` pada PR #14. |
+| Ahmad Ibrahim Alhakim | Menyusun modul K-R01 (`02.01.01`), melakukan discovery wawancara 3 mahasiswa, verifikasi 3 PDF primer dan 2 metadata paywall, uji 2 pengguna eksternal, dan revisi peer review Tim 05. | [Issue #43](https://github.com/azral1962/kipp-triune-academic-commons/issues/43) dan [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40). |
+| Ammar Zharif Fakhrudin | Belum ada commit atau PR yang tercatat; bagian S-R01 dikerjakan oleh Kezia. | Riwayat commit dan PR repositori. |
+| Erin Cherryl Angela | Evaluasi independen terhadap Uji 1 sampai 3 dan baseline P-R01, penilaian ulang K1 sampai K6, dan dokumentasi peer review P-R01. | Commit `6f731b4`, `e441dd5`, dan `8708eff` pada PR #12. |
+| Naufal Rasya | Menyusun draf K-R02 (`02.01.02`) dengan contoh kata kunci dan validasi DOI untuk kasus video pendek. Peer review dan uji pengguna belum dilakukan. | Commit `7251c39`, `3aac551`, `582417b` di branch `tim-04/02-01-02-k-r02-penelusuran-sumber`. |
+| Fathir Mulya Gibran | Menyusun S-R02 (`02.02.02`), menguji dengan dua pengguna dari Tim 05 dan Tim 09, merevisi berdasarkan temuan uji, dan menerapkan matriks pada lima paper C-R01. | [PR #1 di fork Tim 04](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/pull/1). |
+| Tristan Anthony Wijaya | Menyusun P-R02 (`02.03.02`) hingga v0.3, menjalankan enam uji AI terpisah pada lima paper C-R01, dan merevisi aturan bukti berdasarkan temuan uji. Peer review dan uji pengguna manusia belum dilakukan. | Commit `96e740a` di branch `tim-04/02-03-02-p-r02-sintesis`. |
+| Keisha Nazla Ananta Putri | Ketua Tim 04 (L/C). Menyediakan tiga wawancara kebutuhan (R1–R3) yang menggantikan wawancara simulasi, mengintegrasikan status nyata artefak Tim 04 ke C-R01, dan menyusun draf Learning Path T02. | [ISI hash commit] di branch `tim-04/02-04-01-c-r01-integrasi`; branch `tim-04/learning-path-02`. |
+| Muhammad Dhafin Faidhulhaq | Anggota C Tim 04. Berkontribusi pada penyusunan Learning Path T02 dan integrasi C-R01 bersama Keisha, khususnya [ISI bagian spesifik yang dikerjakan]. | [ISI hash commit atau tautan komentar/PR] di branch `tim-04/02-04-01-c-r01-integrasi` dan `tim-04/learning-path-02`. |
 
-Kontribusi setiap anggota didokumentasikan berdasarkan pekerjaan yang benar-benar dilakukan, termasuk keputusan pengembangan, verifikasi sumber, pengujian, komunikasi, dan revisi.
+Kontribusi anggota dicatat berdasarkan pekerjaan dan dokumentasi repositori yang tersedia. Pengembangan C-R01 merupakan hasil integrasi artefak Tim 03 dan Tim 04 dalam satu studi kasus penelitian literatur.
 
-## Peer review, uji pengguna, dan refleksi
+## Peer review dan integrasi akhir
 
-- **Reviewer dari tim kolaborator:** Keisha Nazla Ananta Putri (Tim 04) tercantum sebagai reviewer internal pasangan tim. Status, tanggal, komentar, dan tindak lanjut review perlu dimasukkan setelah review benar-benar dilakukan.
-- **Reviewer independen:** belum ditetapkan. Sesuai Quality Gate repositori, minimal satu reviewer dari luar Tim 03 dan Tim 04 perlu memberikan umpan balik yang ditindaklanjuti.
-- **Bukti uji yang tersedia:** dokumentasi Uji 1–3 P-R01, dua baseline, serta matriks sintesis lima paper sebagaimana dicatat dalam draf branch Kezia.
-- **Wawancara:** tiga profil kebutuhan pada dokumen ini merupakan simulasi berbasis literatur sesuai arahan tugas, bukan wawancara lapangan. Tidak ada transkrip atau klaim persetujuan partisipan nyata.
-- **Uji pengguna eksternal:** belum tersedia. Perlu melampirkan lembar tugas, hasil pengerjaan, rubrik, umpan balik, dan revisi.
-- **Hasil cek sumber:** pemeriksaan awal oleh Kezia Josephine Manik pada 5 Desember 2026 dicatat dalam matriks. Pemeriksaan independen oleh anggota kedua masih diperlukan, khususnya terhadap catatan temuan kritis pada paper Yan, Xie, Luo, dan Wang serta batasan studi Qiu.
-- **Temuan dan revisi:** draf ini telah menambahkan skenario kebutuhan pengguna, tautan artefak Tim 04, dan pemisahan yang jelas antara bukti terdokumentasi, simulasi, dan pekerjaan yang belum dilakukan. Masukan reviewer eksternal dan revisi pasca-uji belum tersedia.
-- **Tautan PR/Issue:** K-R01 (#10), P-R01 (#12), dan S-R01 (#13) telah disebut dalam dokumentasi sumber. Tautan PR/Issue C-R01 serta PR artefak Tim 04 perlu ditambahkan dari GitHub setelah dipastikan benar.
+C-R01 menggabungkan kebutuhan pengguna, sepuluh paper, dan enam artefak pendukung dari Tim 03 dan Tim 04 dalam satu alur penelitian literatur.
 
-### Refleksi awal penyusunan
+Pemeriksaan dokumen mencakup konsistensi antara rumusan masalah, kebutuhan pengguna, pemilihan paper, matriks literatur, sintesis, dan pemetaan artefak. Hasil pemeriksaan juga digunakan untuk memastikan bahwa kelompok paper substantif dan metodologis tidak dicampur sebagai satu jenis bukti.
 
-Penyusunan C-R01 memperlihatkan bahwa penggunaan AI dapat mempercepat pengorganisasian informasi, tetapi tidak menghilangkan kebutuhan untuk membaca sumber primer. Tantangan terbesar bukan sekadar menemukan lima artikel, melainkan memastikan bahwa setiap artikel mengukur hal yang tepat dan bahwa kesimpulannya tidak digeneralisasi melampaui desain penelitian. Perbedaan antara korelasi, eksperimen paparan singkat, dan hubungan longitudinal harus menjadi bagian eksplisit dari sintesis.
+Dokumen akhir menempatkan lima paper Tim 03 sebagai sumber bukti mengenai video pendek dan atensi, sedangkan lima paper Tim 04 menjadi landasan evaluasi penggunaan AI dalam proses penelitian literatur. Kedua kelompok dihubungkan melalui kebutuhan pengguna dan prosedur kerja yang sama.
 
-Proses ini juga menunjukkan pentingnya membedakan data penelitian yang dipublikasikan, skenario wawancara simulasi, dan hasil uji pengguna yang sesungguhnya. Simulasi U01–U03 membantu merumuskan kebutuhan belajar, tetapi tidak membuktikan bahwa pengguna nyata mengalami hal yang sama atau bahwa artefak sudah efektif. Tahap berikutnya adalah memperoleh review independen, melakukan uji pengguna eksternal, dan merevisi kasus berdasarkan bukti tersebut.
-
-**Refleksi kolektif seluruh anggota Tim 03 dan Tim 04:** belum diisi karena perlu disusun bersama setelah integrasi, peer review, dan uji pengguna selesai.
-
-> **Status DRAFT:** C-R01 kini memiliki konteks kasus, wawancara simulasi yang diberi label secara transparan, sintesis awal lima paper, matriks literatur, serta pemetaan enam artefak Tim 03+04. Dokumen belum memenuhi Quality Gate akhir karena pemeriksaan independen, uji pengguna eksternal, peer review dari luar tim kolaborasi, dokumentasi kontribusi lengkap, dan uji ulang belum tersedia.
+**Status akhir C-R01:** dokumen telah mengintegrasikan sepuluh paper, tiga wawancara kebutuhan pengguna Tim 04, enam artefak Tim 03 dan Tim 04, matriks literatur, evaluasi keterbatasan AI, dan sintesis lintas kelompok. 
