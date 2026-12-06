@@ -1,4 +1,3 @@
-
 ---
 title: "Strategi Penelusuran dan Validasi Sumber"
 id: "K-R02"
