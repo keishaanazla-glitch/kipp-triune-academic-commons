@@ -4,34 +4,148 @@ title: "Alur Belajar — AI for Literature Research"
 
 # AI for Literature Research
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** 4–6 jam pembelajaran mandiri, tidak termasuk pengerjaan tugas integratif  
+**Tingkat:** Dasar–Menengah  
+**Status:** DRAFT
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Setelah menyelesaikan alur belajar ini, peserta mampu melakukan penelusuran, pemeriksaan kredibilitas, pembacaan kritis, perbandingan, dan sintesis beberapa paper ilmiah dengan bantuan AI secara bertanggung jawab. Kompetensi dibuktikan melalui satu matriks literatur yang memuat sekurang-kurangnya lima paper relevan, ringkasan metode dan temuan, keterbatasan penelitian, serta identifikasi research gap yang didukung sumber asli. Peserta juga mampu memeriksa kembali setiap klaim dan sitasi yang dihasilkan AI menggunakan dokumen sumber.
 
 ## Prasyarat
-[ISI]
+
+Peserta diharapkan:
+- Memahami fungsi dasar paper ilmiah dan bagian-bagian utamanya, seperti abstrak, pendahuluan, metode, hasil, diskusi, dan kesimpulan.
+- Mampu menggunakan mesin pencari akademik seperti Google Scholar.
+- Mampu mengakses dan membaca dokumen PDF atau halaman publikasi ilmiah.
+- Memiliki kemampuan dasar dalam membaca informasi penelitian, seperti tujuan, sampel, metode, hasil, dan keterbatasan.
+- Memiliki akses ke alat AI generatif untuk membantu proses penelusuran, pembacaan, dan pengolahan informasi. Penggunaan AI bukan pengganti pemeriksaan sumber primer.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+1. **Target** — Peserta beralih dari sekadar mengumpulkan paper menjadi mampu menghasilkan sintesis literatur yang terstruktur dan dapat diverifikasi. Pada akhir pembelajaran, peserta dapat menelusuri sumber, memeriksa minimal lima paper, mengisi matriks perbandingan, serta menyusun kesimpulan dan research gap berdasarkan bukti.
+
+2. **Attention** — Peserta diperkenalkan pada masalah umum dalam penelitian literatur: kesulitan menemukan paper yang relevan, memahami metode penelitian, membandingkan hasil dari beberapa sumber, serta risiko penggunaan AI yang menghasilkan referensi, kutipan, atau informasi yang tidak akurat.
+
+3. **Interest** — Peserta mempelajari bagaimana AI dapat membantu mempercepat proses pencarian kata kunci, penyaringan sumber, penjelasan bagian paper yang sulit, dan penyusunan perbandingan literatur. Contoh penerapan menggunakan topik video pendek dan atensi mahasiswa, sehingga peserta dapat melihat bagaimana beberapa penelitian dengan metode dan hasil berbeda perlu dibandingkan secara kritis.
+
+4. **Desire** — Peserta diharapkan mampu menggunakan AI sebagai asisten penelitian tanpa kehilangan kendali atas kualitas informasi. Hasil akhirnya bukan hanya kumpulan ringkasan, melainkan pemahaman hubungan antarpaper, perbedaan temuan, keterbatasan bukti, dan peluang penelitian lanjutan.
+
+5. **Action** — Peserta menjalankan latihan secara bertahap: menentukan topik dan kata kunci, menemukan paper, memvalidasi DOI dan sumber publikasi, membaca paper dengan bantuan AI, menyusun matriks literatur, membandingkan temuan, dan menghasilkan sintesis. Peserta kemudian memeriksa ulang klaim AI terhadap sumber asli serta merevisi hasil berdasarkan umpan balik rekan.
 
 ## Urutan artefak
 
-- [K-R01 — Struktur paper dan pembacaan kritis](../topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd)
-- [K-R02 — Strategi penelusuran dan validasi sumber](../topics/02-literature-research/01-knowledge/02-01-02-k-r02.qmd)
-- [S-R01 — Membaca dan meringkas paper berbantuan AI](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd)
-- [S-R02 — Matriks literatur dan identifikasi research gap](../topics/02-literature-research/02-skills/02-02-02-s-r02.qmd)
-- [P-R01 — Critical Paper Reader](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd)
-- [P-R02 — Literature Comparison and Synthesis](../topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd)
-- [C-R01 — Sintesis lima paper yang terverifikasi](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd)
+Pembelajaran dilakukan secara berurutan. Setiap artefak membangun kemampuan yang diperlukan untuk menyelesaikan artefak berikutnya.
+
+### 1. K-R01 — Struktur paper dan pembacaan kritis
+
+[Pelajari K-R01](../topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd)
+
+Peserta mengenali struktur umum paper ilmiah dan fungsi setiap bagiannya. Fokus pembelajaran adalah menemukan informasi utama, seperti pertanyaan penelitian, landasan teori, metode, hasil, diskusi, dan keterbatasan penelitian.
+
+**Hasil belajar:** Peserta mampu mengidentifikasi informasi penting dari sebuah paper dan membedakan tujuan, metode, hasil, serta kesimpulan penelitian.
+
+### 2. K-R02 — Strategi penelusuran dan validasi sumber
+
+[Pelajari K-R02](../topics/02-literature-research/01-knowledge/02-01-02-k-r02.qmd)
+
+Peserta mempelajari penyusunan kata kunci, penggunaan kombinasi istilah pencarian, penelusuran melalui mesin pencari akademik, serta pemeriksaan identitas dan kredibilitas sumber. Peserta juga mempelajari cara memvalidasi DOI, metadata publikasi, dan kesesuaian antara informasi bibliografi dengan dokumen asli.
+
+**Hasil belajar:** Peserta mampu menemukan sumber yang relevan dan memeriksa keaslian serta kesesuaian informasi publikasinya sebelum menggunakan paper.
+
+### 3. S-R01 — Membaca dan meringkas paper berbantuan AI
+
+[Pelajari S-R01](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd)
+
+Peserta berlatih menggunakan AI untuk membantu memahami bagian paper, menjelaskan istilah atau metode yang sulit, serta menyusun ringkasan berdasarkan dokumen yang diberikan. Hasil AI harus dibandingkan dengan isi paper asli agar tidak terjadi kesalahan interpretasi atau munculnya informasi yang tidak didukung sumber.
+
+**Hasil belajar:** Peserta mampu menghasilkan ringkasan paper yang memuat tujuan, metode, temuan, dan keterbatasan dengan tetap merujuk pada sumber primer.
+
+### 4. S-R02 — Matriks literatur dan identifikasi research gap
+
+[Pelajari S-R02](../topics/02-literature-research/02-skills/02-02-02-s-r02.qmd)
+
+Peserta mempelajari cara mengorganisasi beberapa paper dalam matriks literatur. Aspek perbandingan meliputi fokus penelitian, metode, karakteristik sampel, variabel, temuan utama, keterbatasan, dan hubungan antarpaper. Peserta kemudian menggunakan hasil perbandingan untuk menemukan kesamaan, perbedaan, dan kemungkinan research gap.
+
+**Hasil belajar:** Peserta mampu menyusun matriks literatur yang konsisten dan mengidentifikasi celah penelitian berdasarkan perbandingan bukti, bukan sekadar dugaan.
+
+### 5. P-R01 — Critical Paper Reader
+
+[Pelajari P-R01](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd)
+
+Peserta menggunakan prompt AI untuk membantu membaca paper secara kritis. AI diarahkan untuk mengidentifikasi tujuan penelitian, metode, hasil, keterbatasan, serta klaim yang perlu diperiksa lebih lanjut. Peserta juga memeriksa apakah jawaban AI benar-benar didukung oleh isi dokumen.
+
+**Hasil belajar:** Peserta mampu menggunakan AI untuk membantu analisis kritis satu paper dan menemukan bagian yang membutuhkan verifikasi manual.
+
+### 6. P-R02 — Literature Comparison and Synthesis
+
+[Pelajari P-R02](../topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd)
+
+Peserta menggunakan prompt AI untuk membandingkan beberapa paper berdasarkan matriks literatur. Fokusnya adalah menghubungkan temuan, mengidentifikasi pola dan pertentangan, membedakan kekuatan bukti, serta menyusun sintesis yang tidak menyamaratakan hasil penelitian.
+
+**Hasil belajar:** Peserta mampu menghasilkan perbandingan dan sintesis beberapa paper dengan klaim yang memiliki dukungan sumber jelas.
+
+### 7. C-R01 — Sintesis sepuluh paper: video pendek, atensi, dan AI for Literature Research
+
+[Pelajari C-R01](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd)
+
+Peserta mempelajari penerapan seluruh kompetensi melalui studi kasus gabungan Tim 03 dan Tim 04. Studi kasus mengintegrasikan dua kelompok literatur:
+
+- **Lima paper bidang penelitian:** membahas hubungan penggunaan video pendek dengan atensi, kontrol perhatian, dan aspek kognitif mahasiswa.
+- **Lima paper metodologis:** membahas penggunaan AI dalam penelusuran literatur, systematic review, pemeriksaan sumber, serta sintesis penelitian.
+
+Kedua kelompok paper digunakan untuk memahami substansi topik sekaligus mengevaluasi cara AI dapat membantu proses penelitian literatur. Peserta menelaah hasil penelitian, membandingkan kekuatan dan keterbatasan bukti, serta menilai risiko penggunaan AI dalam menghasilkan ringkasan dan sintesis.
+
+**Hasil belajar:** Peserta mampu menyusun sintesis literatur yang menghubungkan bukti penelitian dengan penggunaan AI secara kritis, transparan, dan dapat diverifikasi.
 
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+### Tugas integratif
+
+Peserta memilih satu topik penelitian yang relevan, kemudian menyelesaikan tugas berikut:
+
+1. Menentukan pertanyaan atau fokus penelitian dan menyusun kata kunci pencarian.
+2. Menemukan sekurang-kurangnya lima paper ilmiah yang relevan.
+3. Memeriksa identitas publikasi, DOI, metadata, dan ketersediaan sumber primer.
+4. Membaca paper dan mencatat tujuan, metode, sampel, hasil, serta keterbatasan penelitian.
+5. Menyusun matriks literatur untuk membandingkan seluruh paper.
+6. Menggunakan AI untuk membantu pembacaan atau sintesis, kemudian memverifikasi klaim dan sitasi yang dihasilkan.
+7. Menulis sintesis yang menjelaskan pola temuan, perbedaan hasil, keterbatasan bukti, dan research gap.
+8. Menyerahkan hasil untuk memperoleh umpan balik dari rekan dan melakukan revisi.
+
+### Rubrik penilaian
+
+| Kriteria | Indikator keberhasilan | Bobot |
+|---|---|---:|
+| Penelusuran dan validasi sumber | Paper relevan, identitas publikasi dan DOI sesuai, serta sumber dapat ditelusuri kembali. | 20% |
+| Pembacaan kritis | Tujuan, metode, sampel, hasil, dan keterbatasan paper diidentifikasi dengan tepat. | 20% |
+| Matriks literatur | Informasi antarpaper disusun secara konsisten dan dapat dibandingkan. | 20% |
+| Sintesis dan research gap | Sintesis menunjukkan hubungan, kesamaan, perbedaan, dan celah penelitian yang didukung bukti. | 25% |
+| Penggunaan AI dan verifikasi | Penggunaan AI transparan, klaim diperiksa terhadap sumber asli, dan kesalahan tidak diteruskan ke hasil akhir. | 15% |
+| **Total** | | **100%** |
+
+### Mekanisme umpan balik
+
+Umpan balik diberikan melalui pemeriksaan rekan terhadap hasil tugas integratif. Pemeriksa menilai ketepatan sumber, kelengkapan matriks, keterhubungan argumen, dan keterlacakan klaim. Peserta kemudian memperbaiki bagian yang belum memenuhi kriteria dan mencatat perubahan yang dilakukan.
+
+Hasil asesmen dapat didokumentasikan melalui pull request (PR), komentar pemeriksaan, dan revisi pada repositori pembelajaran.
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+Learning Path ini dikembangkan dengan mengintegrasikan artefak Tim 03 dan Tim 04 serta kebutuhan pengguna yang diperoleh melalui tiga wawancara nyata (R1–R3). Wawancara tersebut menunjukkan beberapa kebutuhan utama: kesulitan membandingkan paper, memahami metode dan istilah teknis, menemukan sumber relevan, serta memeriksa keakuratan kutipan dan referensi yang dihasilkan AI.
+
+Bukti pengembangan dan penerapan yang digunakan meliputi:
+
+- **K-R01:** modul struktur paper dan pembacaan kritis, termasuk kegiatan penelusuran serta pemeriksaan sumber.
+- **K-R02:** strategi penelusuran dan validasi sumber, termasuk contoh kata kunci dan pemeriksaan DOI.
+- **S-R01:** keterampilan membaca dan meringkas paper dengan bantuan AI.
+- **S-R02:** matriks literatur yang diuji kepada dua pengguna dari Tim 05 dan Tim 09 serta diterapkan pada lima paper C-R01.
+- **P-R01:** pengujian prompt Critical Paper Reader melalui Uji 1–3 dan dua baseline, evaluasi independen, serta penilaian ulang K1–K6.
+- **P-R02:** enam pengujian AI terpisah pada lima paper C-R01 dan revisi aturan bukti berdasarkan temuan pengujian.
+- **C-R01:** integrasi sepuluh paper dari Tim 03 dan Tim 04 serta kebutuhan pengguna dari tiga wawancara nyata.
+
+### Batasan penggunaan
+
+AI digunakan sebagai alat bantu, bukan sebagai sumber bukti utama. Informasi mengenai penulis, judul, DOI, metode, hasil, dan kutipan harus diperiksa kembali melalui paper atau halaman publikasi asli. Ringkasan AI tidak boleh dianggap sebagai pengganti pembacaan kritis. Research gap juga tidak boleh ditetapkan hanya berdasarkan keluaran AI tanpa membandingkan bukti dari beberapa penelitian.
+
+Hasil pembelajaran ini terutama menunjukkan penerapan alur kerja pada kumpulan paper dan artefak yang digunakan dalam studi kasus. Temuan dari wawancara kebutuhan, pengujian prompt AI, dan pengujian pengguna pada artefak tertentu harus dibedakan sesuai jenis bukti dan cakupan pengujiannya.
