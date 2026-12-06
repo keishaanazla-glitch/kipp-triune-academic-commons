@@ -1,3 +1,4 @@
+
 ---
 title: "Strategi Penelusuran dan Validasi Sumber"
 id: "K-R02"
@@ -7,396 +8,479 @@ theme: "research"
 owner: "Tim 04"
 priority: P0
 status: draft
-ai_usage: "AI generatif digunakan untuk membantu penyusunan kerangka dan penyuntingan bahasa. Seluruh konsep dan referensi harus diperiksa kembali oleh penulis melalui sumber aslinya."
+ai_usage: "AI generatif digunakan untuk membantu penyusunan kerangka, pengembangan contoh strategi pencarian, dan penyuntingan bahasa. Identitas publikasi, DOI, metadata, serta isi referensi harus diperiksa melalui sumber asli oleh manusia."
 ---
 
 ## Sasaran pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 
-1. Memahami cara menentukan kebutuhan informasi sebelum melakukan pencarian literatur.
-2. Menentukan kata kunci yang tepat berdasarkan topik penelitian.
-3. Menggunakan berbagai teknik pencarian, seperti Boolean Operators dan pencarian frasa.
-4. Memilih database dan sumber informasi akademik yang sesuai.
-5. Memvalidasi kredibilitas sumber menggunakan metode TRAAP.
-6. Mengidentifikasi sumber yang relevan dan dapat dipertanggungjawabkan untuk kebutuhan akademik.
+1. Menentukan kata kunci yang relevan untuk mencari penelitian mengenai penggunaan video pendek dan fungsi atensi mahasiswa.
+2. Menggunakan database akademik dan mesin pencari ilmiah untuk menemukan paper yang sesuai dengan kebutuhan penelitian.
+3. Memeriksa identitas publikasi, nama penulis, tahun terbit, nama jurnal, dan DOI.
+4. Memastikan bahwa tautan DOI mengarah pada publikasi yang sesuai dengan referensi yang digunakan.
+5. Memeriksa ketersediaan dan kesesuaian teks lengkap dengan informasi bibliografi.
+6. Mengidentifikasi ketidaksesuaian metadata sebelum sebuah paper digunakan dalam proses analisis literatur.
 
 ## Masalah dan relevansi
 
-Dalam kegiatan akademik, mahasiswa sering mengalami kesulitan ketika mencari referensi untuk menyelesaikan tugas, membuat makalah, maupun melakukan penelitian. Salah satu penyebabnya adalah kurangnya pemahaman mengenai strategi penelusuran informasi yang efektif. Banyak mahasiswa hanya mengandalkan mesin pencari umum tanpa memperhatikan kualitas dan kredibilitas informasi yang ditemukan.
+Dalam kegiatan penelitian akademik, menemukan artikel ilmiah yang sesuai dengan topik penelitian merupakan salah satu tahap penting sebelum melakukan analisis literatur. Namun, proses pencarian tidak selalu mudah. Mahasiswa dapat menemukan banyak artikel dengan topik serupa, tetapi belum tentu seluruh artikel tersebut memiliki identitas publikasi yang jelas atau sesuai dengan kebutuhan penelitian.
 
-Selain itu, tidak semua informasi yang tersedia di internet dapat digunakan sebagai referensi akademik. Beberapa sumber mungkin tidak memiliki penulis yang jelas, tidak mencantumkan referensi, atau menyampaikan informasi yang belum dapat dibuktikan kebenarannya. Penggunaan sumber yang kurang tepat dapat memengaruhi kualitas argumentasi dan hasil penelitian.
+Permasalahan juga dapat muncul ketika mahasiswa menggunakan referensi yang diperoleh melalui mesin pencari atau bantuan AI tanpa memeriksa sumber aslinya. Contohnya adalah kesalahan penulisan nama penulis, ketidaksesuaian tahun publikasi, DOI yang tidak mengarah ke artikel yang dimaksud, atau penggunaan abstrak yang berbeda dari versi artikel lengkap.
 
-Oleh karena itu, kemampuan melakukan penelusuran dan validasi sumber menjadi keterampilan penting bagi mahasiswa. Dengan strategi pencarian yang tepat dan proses evaluasi yang sistematis, mahasiswa dapat menemukan informasi yang relevan, menghemat waktu, serta meningkatkan kualitas karya akademik.
+Permasalahan tersebut relevan dengan studi kasus C-R01 yang membahas hubungan penggunaan video pendek dengan fungsi atensi dan aktivitas akademik mahasiswa.
+
+Dalam studi kasus tersebut, lima paper digunakan sebagai dasar penyusunan sintesis literatur. Setiap paper memiliki identitas publikasi, karakteristik penelitian, dan sumber akses yang berbeda. Oleh karena itu, diperlukan proses penelusuran dan validasi agar seluruh referensi yang digunakan benar-benar dapat ditemukan dan diperiksa kembali.
+
+K-R02 berperan sebagai panduan awal sebelum proses pembacaan kritis dan sintesis dilakukan. Fokus utamanya adalah memastikan bahwa sumber yang akan digunakan memiliki identitas publikasi yang dapat ditelusuri, DOI yang sesuai, akses teks lengkap yang jelas, serta informasi bibliografi yang konsisten.
 
 ## Konsep inti
 
-### 1. Pengertian Penelusuran Sumber
+### 1. Pengertian Penelusuran Sumber Akademik
 
-Penelusuran sumber merupakan proses mencari, menemukan, dan mengumpulkan informasi dari berbagai sumber untuk memenuhi kebutuhan akademik atau penelitian.
+Penelusuran sumber akademik merupakan proses mencari dan menemukan publikasi ilmiah yang relevan dengan kebutuhan penelitian melalui database, katalog perpustakaan, mesin pencari akademik, dan situs penerbit jurnal.
 
-Proses ini tidak hanya berfokus pada menemukan sebanyak mungkin referensi, tetapi juga memastikan bahwa informasi yang diperoleh sesuai dengan topik yang sedang dibahas.
+Dalam penelitian literatur, penelusuran sumber dilakukan untuk menemukan artikel yang sesuai dengan topik, variabel, dan pertanyaan penelitian.
 
-Dalam melakukan penelusuran, mahasiswa perlu memperhatikan beberapa hal:
+Pada studi kasus mengenai video pendek dan fungsi atensi mahasiswa, penelusuran dapat diarahkan pada beberapa konsep utama:
 
-- Topik atau permasalahan yang ingin diteliti.
-- Kata kunci yang sesuai dengan topik.
-- Jenis sumber informasi yang dibutuhkan.
-- Database atau platform pencarian yang digunakan.
-- Kesesuaian informasi dengan tujuan penelitian.
+- Short-form video.
+- Short video addiction.
+- Attention control.
+- Attentional functions.
+- Cognitive errors.
+- Academic procrastination.
+- University students.
 
-### 2. Jenis-Jenis Sumber Informasi
+Penggunaan kata kunci tersebut membantu mempersempit pencarian menuju penelitian yang membahas hubungan antara penggunaan video pendek dan berbagai indikator fungsi atensi.
 
-Secara umum, sumber informasi dapat dibedakan menjadi tiga jenis.
+### 2. Menentukan Kata Kunci Penelitian
 
-**a. Sumber Primer**
-
-Sumber primer merupakan sumber yang menyajikan informasi atau bukti secara langsung dari hasil penelitian maupun kejadian asli.
-
-Contoh:
-- Artikel penelitian asli.
-- Hasil eksperimen.
-- Data hasil survei.
-- Dokumen resmi.
-- Hasil wawancara penelitian.
-
-**b. Sumber Sekunder**
-
-Sumber sekunder merupakan sumber yang membahas, menganalisis, atau menginterpretasikan informasi dari sumber primer.
-
-Contoh:
-- Literature review.
-- Systematic review.
-- Buku akademik yang membahas penelitian sebelumnya.
-- Artikel analisis ilmiah.
-
-**c. Sumber Tersier**
-
-Sumber tersier merupakan sumber yang mengumpulkan dan merangkum informasi dari sumber primer maupun sekunder.
-
-Contoh:
-- Ensiklopedia.
-- Kamus.
-- Direktori.
-- Buku referensi umum.
-
-Pemilihan jenis sumber perlu disesuaikan dengan tujuan penelitian. Jika ingin menganalisis hasil eksperimen, sumber primer biasanya lebih tepat. Sementara itu, sumber sekunder dapat membantu memahami perkembangan penelitian dalam suatu bidang.
-
-### 3. Strategi Penelusuran Sumber
-
-Agar pencarian informasi lebih efektif, mahasiswa dapat menerapkan beberapa strategi berikut.
-
-**a. Menentukan Kata Kunci (Keywords)**
-
-Kata kunci merupakan istilah utama yang digunakan untuk mencari informasi. Kata kunci sebaiknya diambil dari konsep penting dalam topik penelitian.
+Sebelum melakukan pencarian, mahasiswa perlu mengidentifikasi konsep utama dalam topik penelitian.
 
 Contoh topik:
 
-"Penggunaan Artificial Intelligence dalam meningkatkan efektivitas pembelajaran mahasiswa."
+"Hubungan penggunaan video pendek dengan fungsi atensi mahasiswa."
 
-Kata kunci yang dapat digunakan:
-- Artificial Intelligence.
-- AI in Education.
-- Student Learning.
-- Learning Effectiveness.
-- Higher Education.
+Kata kunci dapat dikelompokkan sebagai berikut:
 
-Penggunaan sinonim dan istilah dalam bahasa Inggris juga dapat memperluas hasil pencarian.
+| Konsep | Kata kunci utama | Alternatif |
+|---|---|---|
+| Video pendek | Short-form video | Short video, short-video platform |
+| Penggunaan bermasalah | Video addiction | Short-video dependence |
+| Fungsi atensi | Attention | Attentional control, attention function |
+| Kesalahan kognitif | Cognitive errors | Attention-related cognitive errors |
+| Mahasiswa | University students | Undergraduates, college students |
+| Aktivitas akademik | Academic procrastination | Academic performance |
 
-**b. Menggunakan Boolean Operators**
+Kata kunci dapat dikombinasikan untuk memperoleh hasil pencarian yang lebih spesifik.
 
-Boolean Operators merupakan operator logika yang digunakan untuk menggabungkan atau membatasi kata kunci dalam pencarian.
+### 3. Teknik Penelusuran Menggunakan Boolean Operators
+
+Boolean Operators merupakan operator logika yang membantu menggabungkan atau membatasi istilah dalam pencarian.
 
 | Operator | Fungsi | Contoh |
 |---|---|---|
-| AND | Menggabungkan dua konsep agar keduanya muncul | AI AND Education |
-| OR | Mencari salah satu atau kedua istilah | Student OR University |
-| NOT | Mengecualikan istilah tertentu | AI NOT Robotics |
+| AND | Menggabungkan dua konsep | Short-form video AND Attention |
+| OR | Menggabungkan istilah yang memiliki makna serupa | Short video OR Short-form video |
+| NOT | Mengecualikan istilah tertentu | Attention NOT Visual attention |
 
-Contoh penggunaan:
+Contoh kueri pencarian:
 
-`("Artificial Intelligence" OR AI) AND ("Higher Education" OR University Students)`
+`("short-form video" OR "short video") AND ("attentional control" OR attention) AND ("university students" OR undergraduates)`
 
-Kueri tersebut digunakan untuk menemukan informasi mengenai AI dalam konteks pendidikan tinggi.
+Kueri tersebut dapat digunakan untuk menemukan penelitian yang membahas penggunaan video pendek dan fungsi atensi pada mahasiswa.
 
-**c. Menggunakan Pencarian Frasa**
-
-Tanda kutip digunakan untuk mencari kombinasi kata yang berurutan secara spesifik.
+Selain Boolean Operators, mahasiswa dapat menggunakan tanda kutip untuk mencari frasa tertentu.
 
 Contoh:
 
-`"Artificial Intelligence in Education"`
+`"short video addiction"`
 
-Teknik ini membantu mempersempit pencarian ketika mahasiswa membutuhkan informasi dengan istilah tertentu.
+Penggunaan teknik tersebut membantu mengurangi hasil pencarian yang tidak relevan.
 
-**d. Menggunakan Filter Pencarian**
+### 4. Platform Penelusuran Artikel Ilmiah
 
-Beberapa database menyediakan filter untuk mempersempit hasil pencarian, seperti:
-
-- Tahun publikasi.
-- Nama penulis.
-- Jenis publikasi.
-- Bahasa.
-- Bidang penelitian.
-- Status peer-reviewed jika tersedia.
-
-Filter perlu digunakan sesuai kebutuhan penelitian. Artikel lama tidak selalu tidak relevan, terutama jika membahas teori dasar.
-
-### 4. Platform Penelusuran Sumber Akademik
-
-Beberapa platform yang dapat digunakan mahasiswa untuk menemukan referensi akademik adalah:
+Beberapa platform yang dapat digunakan untuk menemukan paper akademik adalah:
 
 **a. Google Scholar**
 
-Google Scholar merupakan mesin pencari yang membantu menemukan artikel ilmiah, buku akademik, tesis, dan publikasi lainnya.
+Google Scholar merupakan mesin pencari akademik yang membantu menemukan artikel jurnal, buku, tesis, dan publikasi ilmiah lainnya.
 
 Fitur yang dapat dimanfaatkan:
 - Pencarian berdasarkan kata kunci.
 - Melihat jumlah sitasi.
-- Melihat artikel yang mengutip suatu penelitian.
+- Melihat publikasi yang mengutip artikel tertentu.
 - Menemukan versi lain dari sebuah publikasi.
 
 Website: https://scholar.google.com/
 
-**b. PubMed**
+**b. PubMed Central (PMC)**
 
-PubMed merupakan database yang menyediakan akses pencarian literatur dalam bidang biomedis dan ilmu kesehatan.
+PMC merupakan repositori yang menyediakan akses teks lengkap berbagai artikel ilmiah, khususnya dalam bidang biomedis dan ilmu kesehatan.
 
-Website: https://pubmed.ncbi.nlm.nih.gov/
+Platform ini dapat digunakan untuk menemukan dan membuka beberapa paper yang digunakan dalam studi kasus C-R01.
+
+Website: https://pmc.ncbi.nlm.nih.gov/
 
 **c. ScienceDirect**
 
-ScienceDirect menyediakan akses ke berbagai artikel jurnal dan buku ilmiah dalam berbagai bidang penelitian.
+ScienceDirect menyediakan akses ke berbagai artikel jurnal dan buku ilmiah dari berbagai bidang penelitian.
 
 Website: https://www.sciencedirect.com/
 
-**d. JSTOR**
+**d. SpringerLink**
 
-JSTOR merupakan platform yang menyediakan koleksi jurnal akademik, buku, dan sumber penelitian, terutama dalam bidang humaniora dan ilmu sosial.
+SpringerLink menyediakan koleksi jurnal, buku, dan publikasi ilmiah dari berbagai bidang.
 
-Website: https://www.jstor.org/
+Website: https://link.springer.com/
 
 **e. Portal Perpustakaan Perguruan Tinggi**
 
-Mahasiswa juga dapat menggunakan portal perpustakaan kampus untuk memperoleh akses ke koleksi jurnal dan publikasi akademik yang telah dilanggan oleh institusi.
+Portal perpustakaan kampus dapat dimanfaatkan untuk mengakses jurnal dan publikasi akademik yang telah dilanggan oleh institusi.
 
-Perlu diperhatikan bahwa kemunculan suatu dokumen pada mesin pencari akademik tidak otomatis menjamin bahwa dokumen tersebut telah melalui proses peer review.
+Pemilihan platform perlu disesuaikan dengan bidang penelitian dan ketersediaan akses terhadap artikel.
 
-### 5. Validasi dan Evaluasi Sumber Menggunakan TRAAP
+### 5. Validasi Identitas Publikasi
 
-Setelah menemukan sumber, mahasiswa perlu melakukan evaluasi untuk memastikan bahwa informasi tersebut layak digunakan.
+Setelah menemukan sebuah artikel, mahasiswa perlu memeriksa identitas publikasi sebelum menggunakannya sebagai referensi.
 
-Salah satu metode yang dapat digunakan adalah TRAAP, yaitu:
+Beberapa komponen yang perlu diperiksa adalah:
 
-| Aspek | Penjelasan | Pertanyaan Evaluasi |
+**a. Judul Artikel**
+
+Pastikan judul artikel sesuai dengan dokumen yang ditemukan dan tidak mengalami perubahan penulisan.
+
+**b. Nama Penulis**
+
+Periksa nama seluruh penulis dan urutannya berdasarkan publikasi asli.
+
+**c. Tahun Publikasi**
+
+Pastikan tahun publikasi sesuai dengan informasi pada halaman penerbit atau dokumen artikel.
+
+**d. Nama Jurnal**
+
+Periksa apakah artikel benar-benar diterbitkan dalam jurnal yang tercantum pada referensi.
+
+**e. DOI (Digital Object Identifier)**
+
+DOI merupakan pengenal digital permanen yang digunakan untuk mengidentifikasi suatu publikasi.
+
+DOI dapat digunakan untuk membuka halaman publikasi melalui format:
+
+`https://doi.org/[DOI]`
+
+Contohnya:
+
+`https://doi.org/10.3389/fpsyg.2023.1298361`
+
+Mahasiswa perlu memastikan bahwa DOI tersebut mengarah ke artikel dengan judul dan identitas penulis yang sesuai.
+
+Keberadaan DOI tidak otomatis menjamin kualitas atau kebenaran suatu artikel. DOI hanya membantu identifikasi dan penelusuran publikasi.
+
+### 6. Memeriksa Akses dan Kesesuaian Teks Lengkap
+
+Selain memeriksa identitas publikasi, mahasiswa perlu memastikan bahwa teks lengkap artikel dapat ditemukan dan sesuai dengan informasi yang digunakan.
+
+Langkah pemeriksaan:
+
+1. Membuka tautan DOI atau halaman resmi penerbit.
+2. Memastikan judul dan nama penulis sesuai dengan referensi.
+3. Membuka teks lengkap apabila tersedia.
+4. Memeriksa apakah dokumen merupakan versi artikel yang sesuai.
+5. Membandingkan informasi bibliografi pada halaman penerbit dengan dokumen PDF.
+6. Mencatat tautan sumber yang dapat digunakan untuk pemeriksaan ulang.
+
+Hal ini penting karena abstrak, metadata, dan dokumen lengkap dapat memiliki informasi yang berbeda atau tidak seluruhnya tersedia pada satu platform.
+
+### 7. Memahami Perbedaan Validasi Sumber dan Evaluasi Isi
+
+Dalam penelitian literatur, validasi sumber dan evaluasi isi merupakan dua proses yang saling berkaitan tetapi memiliki fokus berbeda.
+
+| Aspek | Validasi sumber (K-R02) | Evaluasi isi (K-R01) |
 |---|---|---|
-| Timeliness | Kebaruan informasi | Apakah sumber masih relevan dengan perkembangan topik? |
-| Relevance | Kesesuaian informasi | Apakah isi sumber menjawab pertanyaan penelitian? |
-| Authority | Kredibilitas penulis dan penerbit | Apakah penulis memiliki keahlian yang sesuai? |
-| Accuracy | Ketepatan informasi | Apakah informasi didukung data dan referensi? |
-| Purpose | Tujuan penerbitan | Apakah sumber bertujuan memberikan informasi, menjual, atau memengaruhi pembaca? |
+| Fokus | Identitas dan keterlacakan publikasi | Kualitas dan interpretasi penelitian |
+| Pemeriksaan | Judul, penulis, jurnal, tahun, DOI | Metode, sampel, instrumen, hasil |
+| Tujuan | Memastikan sumber yang digunakan benar dan dapat ditemukan | Memahami kekuatan serta keterbatasan bukti |
+| Hasil | Referensi yang teridentifikasi dan tervalidasi | Pemahaman kritis terhadap penelitian |
 
-**Contoh penerapan TRAAP:**
+Setelah sumber berhasil diidentifikasi dan divalidasi, mahasiswa dapat melanjutkan proses pembacaan kritis menggunakan K-R01 dan S-R01.
 
-Ketika menemukan artikel tentang penggunaan AI dalam pendidikan, mahasiswa dapat melakukan pemeriksaan berikut:
+### 8. Kesalahan Umum dalam Penelusuran dan Validasi Sumber
 
-- Timeliness: Memeriksa tahun publikasi artikel.
-- Relevance: Memastikan pembahasan berkaitan dengan penggunaan AI dalam pendidikan.
-- Authority: Memeriksa identitas penulis dan penerbit jurnal.
-- Accuracy: Memeriksa metode penelitian, data, serta referensi yang digunakan.
-- Purpose: Memahami tujuan penelitian dan kemungkinan kepentingan tertentu.
+Beberapa kesalahan yang perlu dihindari:
 
-TRAAP membantu mahasiswa mengevaluasi sumber secara sistematis. Namun, metode ini bukan jaminan bahwa suatu sumber pasti benar. Hasil evaluasi tetap membutuhkan penilaian kritis.
+- Menggunakan artikel tanpa memeriksa identitas penulis.
+- Menganggap semua hasil Google Scholar telah melalui peer review.
+- Menggunakan DOI yang tidak sesuai dengan judul artikel.
+- Mengandalkan abstrak tanpa memastikan ketersediaan teks lengkap.
+- Menyalin referensi dari AI tanpa memeriksa sumber asli.
+- Menggunakan versi artikel yang berbeda tanpa mencatat perbedaannya.
+- Tidak menyimpan tautan sumber sehingga referensi sulit ditelusuri kembali.
 
-### 6. Memeriksa Kredibilitas Artikel Ilmiah
-
-Selain menggunakan TRAAP, mahasiswa perlu memperhatikan beberapa komponen berikut:
-
-1. Identitas penulis: Pastikan nama dan afiliasi penulis dapat ditemukan.
-2. Identitas jurnal: Periksa nama jurnal dan penerbitnya.
-3. DOI: Periksa apakah DOI mengarah ke artikel dengan metadata yang sesuai.
-4. Metode penelitian: Pastikan metode yang digunakan dijelaskan secara jelas.
-5. Referensi: Periksa apakah artikel memiliki sumber pendukung yang relevan.
-6. Peer review: Periksa informasi mengenai proses penilaian artikel oleh ahli di bidang terkait.
-7. Koreksi publikasi: Periksa apakah terdapat pemberitahuan koreksi atau penarikan artikel.
-
-Peer review merupakan proses evaluasi oleh ahli sebelum suatu artikel diterbitkan pada jurnal yang menerapkan proses tersebut. Namun, peer review tidak menjamin bahwa seluruh isi artikel bebas dari kesalahan.
-
-### 7. Kesalahan Umum dalam Penelusuran Sumber
-
-Beberapa kesalahan yang sering dilakukan mahasiswa antara lain:
-
-- Menggunakan sumber tanpa memeriksa identitas penulis.
-- Mengandalkan satu mesin pencari saja.
-- Menggunakan kata kunci yang terlalu umum.
-- Menganggap semua hasil Google Scholar sudah peer-reviewed.
-- Mengutip informasi hanya berdasarkan abstrak.
-- Menggunakan referensi yang tidak sesuai dengan topik.
-- Mengandalkan AI tanpa memeriksa sumber aslinya.
-
-Untuk menghindari kesalahan tersebut, mahasiswa perlu melakukan pemeriksaan terhadap sumber secara langsung dan membandingkan informasi dari beberapa referensi yang relevan.
+Kesalahan tersebut dapat menyebabkan referensi yang digunakan tidak akurat dan mengganggu proses sintesis literatur.
 
 ## Peta konsep atau visual
 
-Berikut merupakan alur proses penelusuran dan validasi sumber akademik.
+Berikut merupakan alur penelusuran dan validasi sumber untuk penelitian mengenai video pendek dan fungsi atensi mahasiswa.
 
 ```text
        MENENTUKAN TOPIK
               |
               v
-     MENENTUKAN KATA KUNCI
+       MENENTUKAN KATA KUNCI
+              |
+              v
+      MEMILIH DATABASE AKADEMIK
               |
               v
        MELAKUKAN PENCARIAN
               |
               v
-     MEMILIH SUMBER RELEVAN
+       MENEMUKAN ARTIKEL
               |
               v
-       VALIDASI SUMBER
+     MEMERIKSA IDENTITAS ARTIKEL
               |
-        +-----+-----+
-        |           |
-        v           v
-    TRAAP TEST   CEK METADATA
-        |           |
-        +-----+-----+
+       +------+------+
+       |             |
+       v             v
+   CEK DOI       CEK METADATA
+       |             |
+       +------+------+
               |
               v
-      MEMERIKSA ISI ARTIKEL
+      MEMERIKSA TEKS LENGKAP
+              |
+              v
+      MEMASTIKAN KESESUAIAN
+       INFORMASI PUBLIKASI
               |
               v
       MENYIMPAN REFERENSI
               |
               v
-       MENGGUNAKAN SUMBER
-       DALAM KARYA ILMIAH
+      PEMBACAAN KRITIS
+           (K-R01)
+              |
+              v
+       ANALISIS LITERATUR
 ```
 
-Diagram tersebut menunjukkan bahwa penelusuran sumber merupakan proses bertahap. Setiap sumber yang ditemukan perlu diperiksa sebelum digunakan dalam karya akademik.
+**Caption:** Alur tersebut menunjukkan bahwa validasi identitas dan akses publikasi dilakukan sebelum artikel digunakan untuk pembacaan kritis dan analisis literatur.
 
 ## Contoh penerapan
 
-### Studi Kasus: Mencari Referensi tentang Penggunaan AI dalam Pendidikan
+### Studi Kasus: Penelusuran dan Validasi Lima Paper tentang Video Pendek dan Fungsi Atensi
 
-Seorang mahasiswa mendapatkan tugas untuk membuat makalah mengenai pengaruh penggunaan Artificial Intelligence terhadap proses pembelajaran di perguruan tinggi.
+Dalam C-R01, digunakan lima penelitian untuk menganalisis hubungan penggunaan video pendek dengan fungsi atensi dan aktivitas akademik mahasiswa.
 
-Untuk memperoleh referensi yang sesuai, mahasiswa dapat melakukan langkah berikut.
+Sebelum kelima paper tersebut digunakan, mahasiswa perlu melakukan pemeriksaan identitas dan keterlacakan publikasi.
 
-**Langkah 1: Menentukan Topik**
+### Langkah 1: Menentukan kebutuhan pencarian
 
-Topik yang akan dibahas adalah penggunaan AI dalam pendidikan tinggi.
+Topik penelitian:
 
-**Langkah 2: Menentukan Kata Kunci**
+"Hubungan penggunaan video pendek dengan fungsi atensi dan aktivitas akademik mahasiswa."
 
-Mahasiswa menentukan beberapa kata kunci:
+Kata kunci yang digunakan:
 
-- Artificial Intelligence.
-- AI in Education.
-- Higher Education.
-- Student Learning.
-- Learning Effectiveness.
+- Short-form video.
+- Short video addiction.
+- Attentional control.
+- Attention-related cognitive errors.
+- Academic procrastination.
 
-**Langkah 3: Melakukan Pencarian**
+### Langkah 2: Melakukan pencarian
 
-Mahasiswa membuka Google Scholar dan memasukkan kombinasi kata kunci:
+Mahasiswa dapat menggunakan Google Scholar, PubMed Central, dan halaman penerbit untuk menemukan artikel yang sesuai.
 
-`("Artificial Intelligence" OR AI) AND ("Higher Education" OR University) AND Learning`
+Contoh kueri:
 
-Mahasiswa kemudian memeriksa hasil pencarian berdasarkan judul, abstrak, dan tahun publikasi.
+`("short video addiction" OR "short-form video") AND ("attention" OR "attentional control") AND students`
 
-**Langkah 4: Memilih Artikel**
+Hasil pencarian kemudian diperiksa berdasarkan judul, penulis, tahun publikasi, dan kesesuaian topik.
 
-Mahasiswa memilih artikel yang pembahasannya sesuai dengan topik dan membaca teks lengkapnya jika tersedia.
+### Langkah 3: Memeriksa lima paper yang digunakan C-R01
 
-**Langkah 5: Melakukan Validasi**
+Berikut adalah daftar referensi yang digunakan dalam studi kasus kelompok.
 
-Artikel yang dipilih kemudian diperiksa menggunakan TRAAP.
+**Paper 1 — Xie dkk. (2023)**
 
-Mahasiswa memeriksa tahun publikasi, relevansi isi, identitas penulis, ketepatan metode, serta tujuan penerbitan.
+Judul: *The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model.*
 
-**Langkah 6: Mencatat Referensi**
+DOI: https://doi.org/10.3389/fpsyg.2023.1298361
 
-Informasi artikel yang telah diperiksa dicatat, seperti:
+Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/
 
-- Judul artikel.
-- Nama penulis.
-- Tahun publikasi.
-- Nama jurnal.
-- DOI atau tautan artikel.
-- Ringkasan hasil penelitian.
-- Keterbatasan penelitian.
+Pemeriksaan:
+- Mencocokkan judul artikel dengan halaman publikasi.
+- Memeriksa nama penulis dan tahun publikasi.
+- Memastikan DOI mengarah ke artikel yang sesuai.
+- Memastikan teks lengkap tersedia melalui PMC.
 
-**Langkah 7: Menggunakan Referensi**
+**Paper 2 — Yan dkk. (2024)**
 
-Setelah memastikan sumber sesuai dengan kebutuhan tugas, mahasiswa dapat menggunakan informasi tersebut dalam makalah dengan mencantumkan sitasi sesuai format yang diminta.
+Judul: *Mobile phone short video use negatively impacts attention functions: An EEG study.*
 
-Contoh tersebut menunjukkan bahwa pencarian referensi tidak berhenti ketika artikel ditemukan. Proses validasi merupakan bagian penting sebelum informasi digunakan dalam karya akademik.
+DOI: https://doi.org/10.3389/fnhum.2024.1383913
+
+Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
+
+Pemeriksaan:
+- Memeriksa identitas publikasi.
+- Mencocokkan informasi DOI.
+- Memastikan dokumen lengkap dapat diakses.
+- Mencatat sumber yang digunakan sebagai dasar referensi.
+
+**Paper 3 — Luo dkk. (2025)**
+
+Judul: *Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure.*
+
+DOI: https://doi.org/10.3390/bs15081070
+
+Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC12382645/
+
+Pemeriksaan:
+- Mencocokkan judul dan penulis.
+- Memastikan informasi jurnal dan tahun publikasi.
+- Memeriksa DOI dan halaman publikasi.
+- Memastikan teks lengkap tersedia.
+
+**Paper 4 — Qiu dkk. (2026)**
+
+Judul: *Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study.*
+
+DOI: https://doi.org/10.3390/bs16112195
+
+Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC13800270/
+
+Pemeriksaan:
+- Memeriksa identitas publikasi.
+- Mencocokkan judul, penulis, dan tahun.
+- Memastikan DOI mengarah ke artikel yang sesuai.
+- Memeriksa ketersediaan teks lengkap.
+
+**Paper 5 — Wang dkk. (2026)**
+
+Judul: *A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates.*
+
+DOI: https://doi.org/10.1007/s44202-026-00867-5
+
+Teks lengkap: https://link.springer.com/article/10.1007/s44202-026-00867-5
+
+Pemeriksaan:
+- Mencocokkan judul dan penulis.
+- Memeriksa tahun dan nama jurnal.
+- Memastikan DOI sesuai dengan publikasi.
+- Memeriksa akses melalui halaman resmi Springer.
+
+### Langkah 4: Membuat tabel validasi referensi
+
+Setelah melakukan pemeriksaan, mahasiswa dapat mengorganisasikan hasilnya menggunakan tabel berikut.
+
+| Paper | Identitas publikasi | DOI | Teks lengkap | Status pencatatan |
+|---|---|---|---|---|
+| Xie dkk. (2023) | Sesuai referensi C-R01 | Tersedia | PMC | Tautan sumber tercatat |
+| Yan dkk. (2024) | Sesuai referensi C-R01 | Tersedia | PMC | Tautan sumber tercatat |
+| Luo dkk. (2025) | Sesuai referensi C-R01 | Tersedia | PMC | Tautan sumber tercatat |
+| Qiu dkk. (2026) | Sesuai referensi C-R01 | Tersedia | PMC | Tautan sumber tercatat |
+| Wang dkk. (2026) | Sesuai referensi C-R01 | Tersedia | Springer | Tautan sumber tercatat |
+
+Tabel tersebut merupakan pencatatan awal berdasarkan daftar referensi dalam C-R01. Pemeriksaan aktual terhadap setiap metadata dan versi dokumen tetap harus dilakukan sebelum pengumpulan akhir.
+
+### Langkah 5: Menyiapkan sumber untuk analisis berikutnya
+
+Setelah identitas publikasi dan akses sumber diperiksa, mahasiswa dapat melanjutkan ke tahapan berikut:
+
+1. Menggunakan K-R01 untuk memahami struktur dan membaca paper secara kritis.
+2. Menggunakan S-R01 untuk membaca dan meringkas setiap paper.
+3. Menggunakan P-R01 untuk membantu mengidentifikasi klaim, bukti, dan keterbatasan.
+4. Menggunakan S-R02 untuk mengorganisasikan informasi ke dalam matriks literatur.
+5. Menggunakan P-R02 untuk membantu membandingkan dan menyintesis kelima paper.
+
+Dengan demikian, K-R02 berfungsi sebagai tahap awal untuk memastikan bahwa paper yang akan dianalisis memiliki identitas dan sumber yang dapat ditelusuri.
 
 ## Latihan dan uji pemahaman
 
 ### Pertanyaan 1
 
-Seorang mahasiswa sedang mencari jurnal tentang penggunaan Artificial Intelligence dalam pendidikan. Ia menemukan sebuah artikel melalui Google Scholar, tetapi belum mengetahui apakah artikel tersebut telah melalui proses peer review.
+Seorang mahasiswa menemukan sebuah artikel tentang penggunaan video pendek dan fungsi atensi melalui Google Scholar. Artikel tersebut memiliki judul yang sesuai, tetapi DOI yang tercantum mengarah ke artikel dengan judul berbeda.
 
 Apa tindakan yang paling tepat?
 
-A. Langsung menggunakan artikel karena muncul di Google Scholar.
+A. Tetap menggunakan artikel karena judulnya sesuai dengan topik penelitian.
 
-B. Memeriksa identitas jurnal, penerbit, metadata, dan informasi peer review artikel tersebut.
+B. Mengabaikan perbedaan DOI karena tidak memengaruhi isi penelitian.
 
-C. Menggunakan artikel apabila jumlah sitasinya tinggi.
+C. Memeriksa kembali identitas publikasi melalui halaman penerbit dan mencocokkan judul, penulis, serta DOI.
 
-D. Menggunakan abstrak tanpa membaca isi artikel.
+D. Menggunakan informasi yang diberikan oleh AI tanpa pemeriksaan tambahan.
 
-**Jawaban: B.**
+**Jawaban: C.**
 
-**Penjelasan:** Google Scholar merupakan mesin pencari akademik, bukan jaminan bahwa seluruh dokumen yang ditampilkan telah melalui peer review. Oleh karena itu, mahasiswa perlu memeriksa informasi publikasi dan isi sumber secara langsung.
+**Penjelasan:** DOI merupakan pengenal publikasi yang membantu menelusuri identitas artikel. Ketidaksesuaian DOI perlu diperiksa sebelum artikel digunakan sebagai referensi.
 
 ### Pertanyaan 2
 
-Seorang mahasiswa menemukan dua artikel dengan topik yang sama. Artikel pertama diterbitkan lima tahun lalu oleh peneliti yang memiliki keahlian di bidang tersebut. Artikel kedua lebih baru, tetapi tidak memiliki informasi penulis dan referensi yang jelas.
+Dalam penyusunan C-R01, seorang mahasiswa menemukan lima artikel yang membahas penggunaan video pendek dan fungsi atensi. Namun, salah satu artikel hanya tersedia dalam bentuk abstrak, sedangkan mahasiswa membutuhkan informasi lengkap mengenai metode dan hasil penelitian.
 
-Apakah artikel kedua harus dipilih karena lebih baru?
+Apa yang sebaiknya dilakukan?
 
-**Jawaban: Tidak.**
+**Jawaban:** Mahasiswa perlu mencari versi teks lengkap melalui halaman penerbit, repositori akademik, atau portal perpustakaan. Jika teks lengkap tetap tidak tersedia, keterbatasan akses tersebut harus dicatat dan artikel tidak boleh diperlakukan seolah-olah seluruh isinya telah diperiksa.
 
-**Penjelasan:** Kebaruan bukan satu-satunya faktor dalam menentukan kualitas sumber. Mahasiswa perlu mengevaluasi relevansi, otoritas, akurasi, dan tujuan sumber menggunakan TRAAP. Artikel pertama dapat lebih layak digunakan apabila informasi dan bukti yang disajikan sesuai dengan kebutuhan penelitian.
+**Penjelasan:** Abstrak memberikan gambaran umum mengenai penelitian, tetapi tidak selalu menyediakan informasi yang cukup untuk memeriksa identitas lengkap, metode, hasil, dan keterbatasan penelitian.
 
 ## Referensi terverifikasi
 
-1. Australian National University. (n.d.). *Finding and evaluating sources*. ANU Academic Skills.  
-   https://www.anu.edu.au/students/academic-skills/study-skills/finding-and-evaluating-sources
+Referensi berikut digunakan sebagai sumber penelitian utama yang menjadi dasar studi kasus C-R01.
 
-2. Australian National University Library. (n.d.). *The TRAAP Test*.  
-   https://libguides.anu.edu.au/c.php?g=985596&p=7185441
+1. Xie, J., et al. (2023). *The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model.* Frontiers in Psychology.  
+   https://doi.org/10.3389/fpsyg.2023.1298361
 
-3. Harvard University Library. (n.d.). *Evaluating Sources*. Harvard Guide to Using Sources.  
-   https://usingsources.fas.harvard.edu/evaluating-sources-0
+2. Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). *Mobile phone short video use negatively impacts attention functions: An EEG study.* Frontiers in Human Neuroscience.  
+   https://doi.org/10.3389/fnhum.2024.1383913
 
-4. Google Scholar. (n.d.). *Google Scholar Search Help*.  
+3. Luo, W., Zhao, X., Jiang, B., Fu, Q., & Zheng, J. (2025). *Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure.* Behavioral Sciences, 15(8), 1070.  
+   https://doi.org/10.3390/bs15081070
+
+4. Qiu, Y., Liu, W., & Zhang, Z. (2026). *Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study.* Behavioral Sciences, 16(11), 2195.  
+   https://doi.org/10.3390/bs16112195
+
+5. Wang, Z., Wang, M., & Song, X. (2026). *A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates.* Discover Psychology, 6, 328.  
+   https://doi.org/10.1007/s44202-026-00867-5
+
+Referensi pendukung:
+
+6. Google Scholar. *Google Scholar Search Help.*  
    https://scholar.google.com/intl/en-us/scholar/help.html
 
-Referensi tersebut digunakan sebagai panduan mengenai proses penelusuran, teknik pencarian, evaluasi sumber, dan penggunaan mesin pencari akademik.
+7. Crossref. *DOI and Metadata Services.*  
+   https://www.crossref.org/documentation/
 
 ## Catatan penggunaan AI dan etika
 
-Dalam penyusunan materi ini, AI generatif digunakan sebagai alat bantu untuk:
+AI generatif digunakan sebagai alat bantu dalam penyusunan materi, pengembangan kata kunci pencarian, penyusunan contoh kueri, dan pengorganisasian informasi bibliografi.
 
-- Membantu menyusun struktur materi.
-- Mengembangkan contoh penggunaan kata kunci dan Boolean Operators.
-- Membantu memperjelas penjelasan konsep.
-- Membantu menyusun contoh penerapan dan latihan.
+Dalam penggunaannya, AI dapat membantu:
+- Mengembangkan variasi kata kunci pencarian.
+- Membantu menemukan kemungkinan referensi yang relevan.
+- Membantu mengorganisasikan metadata artikel.
+- Membantu menyusun tabel pemeriksaan sumber.
+- Membantu memperjelas penjelasan materi.
 
-Meskipun demikian, AI tidak digunakan sebagai satu-satunya sumber informasi. Setiap referensi harus diperiksa melalui halaman penerbit atau sumber aslinya.
+Namun, AI tidak dapat dijadikan satu-satunya dasar untuk menyatakan bahwa sebuah referensi valid.
 
-Mahasiswa perlu memperhatikan beberapa prinsip etika:
+Mahasiswa tetap harus:
+1. Membuka sumber asli.
+2. Memeriksa judul, penulis, dan tahun publikasi.
+3. Memastikan DOI sesuai dengan artikel.
+4. Memeriksa akses dan versi teks lengkap.
+5. Mencatat setiap ketidaksesuaian yang ditemukan.
+6. Tidak menggunakan referensi yang belum dapat diverifikasi.
 
-1. Tidak menggunakan referensi yang dibuat atau direkomendasikan AI tanpa melakukan pemeriksaan.
-2. Tidak mencantumkan informasi yang belum dapat dibuktikan.
-3. Tidak menggunakan karya orang lain tanpa memberikan atribusi.
-4. Tidak memasukkan data pribadi atau informasi sensitif ke dalam layanan AI.
-5. Tetap bertanggung jawab terhadap seluruh isi karya akademik yang dihasilkan.
+Mahasiswa juga perlu menjaga etika akademik dengan tidak mencantumkan referensi fiktif, tidak mengubah informasi bibliografi, dan memberikan atribusi terhadap seluruh sumber yang digunakan.
 
 ## Peer review, uji pengguna, dan refleksi
 - Reviewer dari tim lain: [ISI]
