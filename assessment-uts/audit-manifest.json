@@ -1,0 +1,29 @@
+{
+  "tanggal": "2026-12-10",
+  "files": {
+    "C:\\gh2\\kipp-triune-academic-commons\\peserta.csv": "17cf7e81826b9ec9583162fdb3f2fa296f0c69d158fffcff1109c022c0e88bdd",
+    "C:\\gh2\\kipp-triune-academic-commons\\rubrik.md": "7f049c2b36346250ab771bf69e13ccb86b2bc9f6ab0c99c8b827fc2d2f6796ab",
+    "C:\\github\\kipp-students\\assessment\\llm-assessment-prompts.md": "52955994b2730d8d3b2a7c84ee0177baf0abf73dc901cc362ad621db3f3677f3"
+  },
+  "counts": {
+    "mahasiswa": 65,
+    "tautan_makalah": 64,
+    "tautan_sesi": 247,
+    "sesi_numerik": 165,
+    "sesi_bt": 160,
+    "cpmk2_numerik": 35,
+    "cpmk2_bt": 30,
+    "cpmk4_numerik": 36,
+    "cpmk4_bt": 29
+  },
+  "source_counts": {
+    "makalah": 64,
+    "uts-1": 49,
+    "uts-2a": 49,
+    "uts-2b": 49,
+    "uts-3a": 49,
+    "uts-3b": 51
+  },
+  "nilai_resmi": false,
+  "input_csv_modified": false
+}

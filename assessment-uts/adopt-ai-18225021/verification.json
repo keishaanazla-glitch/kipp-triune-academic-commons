@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "nim": "18225021",
+  "source": "Usulan AI diadopsi dosen 12 Desember 2026",
+  "nilai_sesi": [
+    95.83333333333334,
+    100.0,
+    100.0,
+    100.0,
+    95.83333333333334
+  ],
+  "CPMK2_4": 3.8333333333333335,
+  "CPMK4_UTS_4": 3.9583333333333335,
+  "CPMK4_semester_4": 3.6604166666666664,
+  "nilai_akhir": 96.8359375,
+  "huruf": "A",
+  "UTS_administratif": "BT — makalah belum bernilai",
+  "other_students_unchanged": true,
+  "weekly_and_UAS_unchanged": true,
+  "formula_errors": 0,
+  "letter_counts": {
+    "AB": 21,
+    "A": 11,
+    "BC": 4,
+    "B": 13,
+    "BT": 14
+  }
+}

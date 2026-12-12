@@ -1,0 +1,210 @@
+{
+  "passed": true,
+  "reviewed": 28,
+  "new_numeric_CPMK2": 16,
+  "remaining_BT_CPMK2": 12,
+  "numeric_CPMK2_total": 51,
+  "final_letters": {
+    "AB": 21,
+    "A": 10,
+    "BC": 4,
+    "B": 13,
+    "BT": 15
+  },
+  "final_numeric_total": 48,
+  "native_links": 425,
+  "unchanged_CPMK1_3_4_and_other_UTS": true,
+  "formula_errors": [],
+  "changed": [
+    {
+      "nim": "18225001",
+      "nama": "Kezia Josephine Manik",
+      "CPMK2_skor_4": 3.3333333333333335,
+      "CPMK2_nilai_100": 83.33333333333334,
+      "nilai_akhir": 91.22395833333334,
+      "huruf": "A"
+    },
+    {
+      "nim": "18225003",
+      "nama": "Erin Cherryl Angela",
+      "CPMK2_skor_4": 2.6666666666666665,
+      "CPMK2_nilai_100": 66.66666666666666,
+      "nilai_akhir": 80,
+      "huruf": "AB"
+    },
+    {
+      "nim": "18225013",
+      "nama": "Ahmad Ibrahim Alhakim",
+      "CPMK2_skor_4": 2.3333333333333335,
+      "CPMK2_nilai_100": 58.333333333333336,
+      "nilai_akhir": 68.61979166666666,
+      "huruf": "BC"
+    },
+    {
+      "nim": "18225015",
+      "nama": "Nathanael Louis Cahyono",
+      "CPMK2_skor_4": 3.1666666666666665,
+      "CPMK2_nilai_100": 79.16666666666666,
+      "nilai_akhir": 91.04166666666667,
+      "huruf": "A"
+    },
+    {
+      "nim": "18225021",
+      "nama": "Ihsan Fadhlih Akbar",
+      "CPMK2_skor_4": 3.8333333333333335,
+      "CPMK2_nilai_100": 95.83333333333334,
+      "nilai_akhir": 94.97395833333333,
+      "huruf": "A"
+    },
+    {
+      "nim": "18225041",
+      "nama": "Azka Fathiyya Haryadi",
+      "CPMK2_skor_4": 3.0,
+      "CPMK2_nilai_100": 75.0,
+      "nilai_akhir": 60.83333333333334,
+      "huruf": "BC"
+    },
+    {
+      "nim": "18225047",
+      "nama": "Rijal Kholis Al-Ausath",
+      "CPMK2_skor_4": 2.6666666666666665,
+      "CPMK2_nilai_100": 66.66666666666666,
+      "nilai_akhir": 88.54166666666666,
+      "huruf": "AB"
+    },
+    {
+      "nim": "18225061",
+      "nama": "Olsen Danilson Sitohang",
+      "CPMK2_skor_4": 2.8333333333333335,
+      "CPMK2_nilai_100": 70.83333333333334,
+      "nilai_akhir": 89.81770833333333,
+      "huruf": "AB"
+    },
+    {
+      "nim": "18225065",
+      "nama": "Sarah Christine R. Tambunan",
+      "CPMK2_skor_4": 3.0,
+      "CPMK2_nilai_100": 75.0,
+      "nilai_akhir": 79.02777777777779,
+      "huruf": "B"
+    },
+    {
+      "nim": "18225077",
+      "nama": "Aqila Zahra Athaya",
+      "CPMK2_skor_4": 2.6666666666666665,
+      "CPMK2_nilai_100": 66.66666666666666,
+      "nilai_akhir": 83.23784722222223,
+      "huruf": "AB"
+    },
+    {
+      "nim": "18225085",
+      "nama": "Muhammad Faisal Ramadhan",
+      "CPMK2_skor_4": 3.3333333333333335,
+      "CPMK2_nilai_100": 83.33333333333334,
+      "nilai_akhir": 80.72916666666667,
+      "huruf": "AB"
+    },
+    {
+      "nim": "18225091",
+      "nama": "Muhammad Orkhan",
+      "CPMK2_skor_4": 2.8333333333333335,
+      "CPMK2_nilai_100": 70.83333333333334,
+      "nilai_akhir": 70.90277777777779,
+      "huruf": "B"
+    },
+    {
+      "nim": "18225005",
+      "nama": "Virdhi Yastana Buma",
+      "CPMK2_skor_4": 2.5,
+      "CPMK2_nilai_100": 62.5,
+      "nilai_akhir": "BT",
+      "huruf": "BT"
+    },
+    {
+      "nim": "18225023",
+      "nama": "Maximillian Jose Andreas A",
+      "CPMK2_skor_4": 3.0,
+      "CPMK2_nilai_100": 75.0,
+      "nilai_akhir": 76.64930555555556,
+      "huruf": "B"
+    },
+    {
+      "nim": "18225073",
+      "nama": "Sabrina Aurelyn Sibarani",
+      "CPMK2_skor_4": 2.0,
+      "CPMK2_nilai_100": 50.0,
+      "nilai_akhir": 77.17447916666667,
+      "huruf": "B"
+    },
+    {
+      "nim": "18225079",
+      "nama": "Grasella",
+      "CPMK2_skor_4": 3.0,
+      "CPMK2_nilai_100": 75.0,
+      "nilai_akhir": 86.20225694444444,
+      "huruf": "AB"
+    }
+  ],
+  "remaining": [
+    {
+      "nim": "18225025",
+      "nama": "Rulyansyah Fajar Ramadhan",
+      "penyebab": "Template hasil_1.qmd tidak berubah; identitas dan transkrip belum terisi."
+    },
+    {
+      "nim": "18225057",
+      "nama": "Tio Christian Doly Silitonga",
+      "penyebab": "Tidak ada pesan self-talk yang diperagakan; U002–U004 dialog pembanding; Tidak ada respons/uji ulang diri setelah pesan; buffer time ditujukan kepada Budi"
+    },
+    {
+      "nim": "18225059",
+      "nama": "Keisha Nazla Ananta Putri",
+      "penyebab": "Tidak tersedia pesan dialog diri yang diperagakan; simulasi utama kepada Dimas"
+    },
+    {
+      "nim": "18225075",
+      "nama": "Davindra Rasya Nugroho",
+      "penyebab": "Berkas parsial tidak berubah; refleksi mahasiswa tidak tersedia sehingga dimensi6 tetap BT."
+    },
+    {
+      "nim": "18225095",
+      "nama": "Tirta Wening Putri Harsono",
+      "penyebab": "Template hasil_1.qmd tidak berubah; tidak ditemukan pengganti beridentitas mahasiswa."
+    },
+    {
+      "nim": "18225099",
+      "nama": "Lana Dzakira Cahyadi",
+      "penyebab": "Laporan ringkasan tanpa kutipan/transkrip dialog diri untuk memeriksa eksekusi"
+    },
+    {
+      "nim": "18225113",
+      "nama": "Naufal Rasya",
+      "penyebab": "Berkas parsial tidak berubah; ringkasan tanpa transkrip yang memadai. Tautan bernomor NIM belum memiliki berkas pada cabang yang diperiksa."
+    },
+    {
+      "nim": "18222041",
+      "nama": "Kezia Caren Cahyadi",
+      "penyebab": "Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder."
+    },
+    {
+      "nim": "18225027",
+      "nama": "Pelangi Putri Sanyoto",
+      "penyebab": "Berkas parsial tidak berubah; bukti evaluasi/adaptasi belum tersedia sehingga dimensi5 tetap BT."
+    },
+    {
+      "nim": "18225119",
+      "nama": "Mouristio R. A. K. L. Praing",
+      "penyebab": "Berkas parsial tidak berubah; pesan diri dan respons aktual belum tersedia untuk dimensi4."
+    },
+    {
+      "nim": "18225123",
+      "nama": "Leroy Keane Muhammad Del Oro A",
+      "penyebab": "Tidak ditemukan laporan UTS-1 beridentitas mahasiswa; kartu Minggu08 masih kosong."
+    },
+    {
+      "nim": "18225121",
+      "nama": "Farrel Garuda Haryono",
+      "penyebab": "Tidak ada pesan dialog diri yang diperagakan; U003/U004 untuk Budi"
+    }
+  ]
+}

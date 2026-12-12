@@ -1,0 +1,918 @@
+[
+  {
+    "index": 1,
+    "nim": "18225001",
+    "nama": "Kezia Josephine Manik",
+    "csv_repo": "https://github.com/kazei0/kipp-students",
+    "resolved_repo": "kazei0/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 2,
+    "nim": "18225003",
+    "nama": "Erin Cherryl Angela",
+    "csv_repo": "https://github.com/SilinderPejal/kipp-students",
+    "resolved_repo": "SilinderPejal/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 5,
+    "nim": "18225013",
+    "nama": "Ahmad Ibrahim Alhakim",
+    "csv_repo": "https://github.com/Rawrwrwr/Hikumikum",
+    "resolved_repo": "Rawrwrwr/Hikumikum",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": []
+    }
+  },
+  {
+    "index": 6,
+    "nim": "18225015",
+    "nama": "Nathanael Louis Cahyono",
+    "csv_repo": "https://github.com/nathanaellouis/kipp-students",
+    "resolved_repo": "nathanaellouis/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 8,
+    "nim": "18225021",
+    "nama": "Ihsan Fadhlih Akbar",
+    "csv_repo": "https://github.com/frnkensteinn/kipp-students",
+    "resolved_repo": "frnkensteinn/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 9,
+    "nim": "18225025",
+    "nama": "Rulyansyah Fajar Ramadhan",
+    "csv_repo": "https://github.com/Rulyansyahfr/kipp-students",
+    "resolved_repo": "Rulyansyahfr/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 14,
+    "nim": "18225041",
+    "nama": "Azka Fathiyya Haryadi",
+    "csv_repo": "https://github.com/satepadanh/kipp-students",
+    "resolved_repo": "satepadanh/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_1.qmd",
+      "sha256": "75351230ee7712186cec92465aa4a166eb70251fe55090e8d17008b4c263000f",
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 16,
+    "nim": "18225047",
+    "nama": "Rijal Kholis Al-Ausath",
+    "csv_repo": "https://github.com/ouksigen/kipp-students",
+    "resolved_repo": "ouksigen/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 21,
+    "nim": "18225057",
+    "nama": "Tio Christian Doly Silitonga",
+    "csv_repo": "https://github.com/YooFromLV/kipp-students",
+    "resolved_repo": "YooFromLV/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 22,
+    "nim": "18225059",
+    "nama": "Keisha Nazla Ananta Putri",
+    "csv_repo": "https://github.com/keishaanazla-glitch/kipp-students",
+    "resolved_repo": "keishaanazla-glitch/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": []
+    }
+  },
+  {
+    "index": 23,
+    "nim": "18225061",
+    "nama": "Olsen Danilson Sitohang",
+    "csv_repo": "https://github.com/CPU-61/kipp-students",
+    "resolved_repo": "CPU-61/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 25,
+    "nim": "18225065",
+    "nama": "Sarah Christine R. Tambunan",
+    "csv_repo": "https://github.com/sarah-chreta/kipp-students",
+    "resolved_repo": "sarah-chreta/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": []
+    }
+  },
+  {
+    "index": 29,
+    "nim": "18225075",
+    "nama": "Davindra Rasya Nugroho",
+    "csv_repo": "https://github.com/davindrarn-commits/repo",
+    "resolved_repo": "davindrarn-commits/repo",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Parsial/BT",
+      "catatan": "U003 self-talk dan penelusuran error sepuluh menit; U005 hanya placeholder menyampaikan evaluasi tanpa ucapan. Berkas terputus di tabel evaluasi; refleksi substantif belum tersedia.",
+      "url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_1.qmd",
+      "sha256": "08f145c579d41bb32577467b8ba2abcf80d72a6defcc56cffac35f1d996fde65",
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": [
+        {
+          "locator": "U003",
+          "excerpt": "### U003 - Mahasiswa - Simulasi Awal (Dialog Diri) 1. Pesan Penguat/Revisi Keyakinan: “Gue nggak harus langsung bisa menyelesaikan soal ini. Error itu bagian dari proses belajar, bukan berarti gue nggak mampu. Daripada frustrasi dan berhenti, mending gue cari tahu dulu letak kesalahannya. Gue juga punya tugas lain, jadi gue harus belajar secara efektif, bukan sekadar menghabiskan waktu.” 2. Langkah Konkret: Memeriksa pesan error dan menelusuri kode dari bagian yang paling mun … [petikan dipotong]",
+          "source_url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U005",
+          "excerpt": "### U005 - Mahasiswa - Evaluasi, Refleksi & Konfirmasi Menyampaikan analisis perbandingan gaya komunikasi (diri vs Fajar), estimasi ASK/SWOT terbaru, revisi dugaan awal, serta rumusan *checklist debugging* 3 langkah (Identifikasi 5m, Uji & Perbaiki 10m, Evaluasi 5m) beserta rencana uji coba 3 hari.",
+          "source_url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 30,
+    "nim": "18225077",
+    "nama": "Aqila Zahra Athaya",
+    "csv_repo": "https://github.com/qilooooow/kipp-students",
+    "resolved_repo": "qilooooow/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 32,
+    "nim": "18225085",
+    "nama": "Muhammad Faisal Ramadhan",
+    "csv_repo": "https://github.com/blackcrowcrowd/repo",
+    "resolved_repo": "blackcrowcrowd/repo",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": []
+    }
+  },
+  {
+    "index": 34,
+    "nim": "18225091",
+    "nama": "Muhammad Orkhan",
+    "csv_repo": "https://github.com/vescentongit/kipp-students",
+    "resolved_repo": "vescentongit/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  },
+  {
+    "index": 36,
+    "nim": "18225095",
+    "nama": "Tirta Wening Putri Harsono",
+    "csv_repo": "https://github.com/1py1h9fg8/kipp-students",
+    "resolved_repo": "1py1h9fg8/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 38,
+    "nim": "18225099",
+    "nama": "Lana Dzakira Cahyadi",
+    "csv_repo": "https://github.com/cinnamonerd/kipp-students",
+    "resolved_repo": "cinnamonerd/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/cinnamonerd/kipp-students/blob/77a092f8bee13a60ebeccc7e382048eba0bc5751/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/cinnamonerd/kipp-students/blob/77a092f8bee13a60ebeccc7e382048eba0bc5751/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/cinnamonerd/kipp-students/blob/77a092f8bee13a60ebeccc7e382048eba0bc5751/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 42,
+    "nim": "18225113",
+    "nama": "Naufal Rasya",
+    "csv_repo": "https://github.com/NaufalRasya/kipp-students",
+    "resolved_repo": "NaufalRasya/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Parsial/BT",
+      "catatan": "Bagian C secara eksplisit hanya ringkasan interaksi; teks asli dan ID giliran belum tersedia. Sumber menyatakan ringkasan bukan pengganti transkrip wajib; enam dimensi demonstrasi BT.",
+      "url": "https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UTS/hasil_1.qmd",
+      "sha256": "e80fab8e9c71ba9caeb80f3fff0ac28630ff89020065712d1229fffd28596b06",
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": [
+        {
+          "locator": "Bagian laporan",
+          "excerpt": "# C) Skrip Percakapan **Status: transkrip parsial, bukan transkrip verbatim lengkap.** Bahan yang tersedia berupa ringkasan percakapan. Oleh karena itu, saya tidak mengubah ringkasan menjadi kutipan langsung atau menciptakan nomor giliran yang belum diverifikasi. Bagian ini perlu dilengkapi dari riwayat percakapan asli sebelum laporan dinyatakan lengkap. ## Ringkasan interaksi yang tersedia 1. **Pembahasan kekuatan dan keterbatasan diri.** Saya mengidentifikasi kemampuan bers … [petikan dipotong]",
+          "source_url": "https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 46,
+    "nim": "18222041",
+    "nama": "Kezia Caren Cahyadi",
+    "csv_repo": "https://github.com/keziachyd/kipp-students",
+    "resolved_repo": "keziachyd/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 48,
+    "nim": "18225005",
+    "nama": "Virdhi Yastana Buma",
+    "csv_repo": "https://github.com/kyevins/kipp-students",
+    "resolved_repo": "kyevins/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak memadai/atribusi belum sah",
+      "catatan": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
+      "url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_1.qmd",
+      "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
+      "target_paket_lokal": "Fajar, ID K1-06",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U001",
+          "excerpt": "### U001 - Mahasiswa - [Tahap] [Tempel pesan mahasiswa persis seperti sumber.]",
+          "source_url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 50,
+    "nim": "18225023",
+    "nama": "Maximillian Jose Andreas A",
+    "csv_repo": "https://github.com/ilovecomputer-python/kipp-students",
+    "resolved_repo": "ilovecomputer-python/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": []
+    }
+  },
+  {
+    "index": 51,
+    "nim": "18225027",
+    "nama": "Pelangi Putri Sanyoto",
+    "csv_repo": "https://github.com/pelangips/kipp-students",
+    "resolved_repo": "pelangips/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        3,
+        2,
+        2,
+        3,
+        null,
+        2
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Parsial/BT",
+      "catatan": "U003 hanya kutipan pendek self-talk dengan elipsis; U006 menyebut tindakan tiga tahap sebagai ringkasan, bukan dialog/perilaku uji ulang. Tidak cukup untuk menilai dimensi adaptasi dari bukti langsung.",
+      "url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_1.qmd",
+      "sha256": "ca80d3fa58ef95541fd8f572067715f54cfcb22cecebc998831fe3e3f9470560",
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": [
+        {
+          "locator": "U003",
+          "excerpt": "* **U003:** (Dialog Diri): \"Oke, tenang dulu Pelangi... Langkah kamu sekarang: 1. Set batas waktu... 2. Tawarkan opsi... 3. Eksekusi Plan B...\" Merasakan cemas karena melepas kontrol, konflik batin, lalu lega secara bertahap.",
+          "source_url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U006",
+          "excerpt": "* **U006:** Menetapkan tindakan aktual 3-tahap (Boundary Notice, Pembatasan Akses Mandiri, Eksekusi Plan B otomatis). Alasan: redefinisi kontrol ke prosedur. Indikator evaluasi: kepatuhan waktu tunggu, distribusi beban Plan B maksimal 50%, kecemasan terkendali. **[Tahap Refleksi dan Konfirmasi]**",
+          "source_url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 54,
+    "nim": "18225073",
+    "nama": "Sabrina Aurelyn Sibarani",
+    "csv_repo": "https://github.com/sabsibb/kipp-students",
+    "resolved_repo": "sabsibb/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": []
+    }
+  },
+  {
+    "index": 55,
+    "nim": "18225079",
+    "nama": "Grasella",
+    "csv_repo": "https://github.com/grasella07/kipp-students",
+    "resolved_repo": "grasella07/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": []
+    }
+  },
+  {
+    "index": 61,
+    "nim": "18225119",
+    "nama": "Mouristio R. A. K. L. Praing",
+    "csv_repo": "https://github.com/csd-hub/kipp-students",
+    "resolved_repo": "csd-hub/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        3,
+        2,
+        2,
+        null,
+        2,
+        2
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Parsial/BT",
+      "catatan": "Tabel U001–20 memuat rencana latihan musik dan kebiasaan, tetapi tidak ada pesan dialog diri beserta responsnya. U023 belum tahu strategi selain konsisten; latihan pembanding tidak menggantikan eksekusi komunikasi diri. Dimensi empat BT.",
+      "url": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/hasil_1.qmd",
+      "sha256": "f9d1a8882263a6dc684cc1c7b54685759c34828a1dd433f4b6ccaaa7023039e3",
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": [
+        {
+          "locator": "U001",
+          "excerpt": "| U001 | Identifikasi | “Bermain Musik, Saya nggak terlalu peka sama nada” |",
+          "source_url": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U023",
+          "excerpt": "| U023 | Simulasi awal | “saya belum tau apa yang bisa diubah, cuman tetp konsisten” |",
+          "source_url": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/hasil_1.qmd"
+        },
+        {
+          "locator": "U020",
+          "excerpt": "| U020 | Prioritas | “menyelesaikan apa yang saya prioritaskan yaitu akademik baru diselingin sama musik” |",
+          "source_url": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/hasil_1.qmd"
+        }
+      ]
+    }
+  },
+  {
+    "index": 62,
+    "nim": "18225123",
+    "nama": "Leroy Keane Muhammad Del Oro A",
+    "csv_repo": "https://github.com/leroyykeanee/kipp-students",
+    "resolved_repo": "leroyykeanee/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Dimas, ID K1-04",
+      "petikan": []
+    }
+  },
+  {
+    "index": 63,
+    "nim": "18225121",
+    "nama": "Farrel Garuda Haryono",
+    "csv_repo": "https://github.com/Fargudd/kipp-students",
+    "resolved_repo": "Fargudd/kipp-students",
+    "branch": "main",
+    "old": {
+      "sesi": "uts-1",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "jumlah_24": null,
+      "skor_4": null,
+      "nilai_100": null,
+      "status": "Tidak ada tautan",
+      "catatan": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
+      "url": "",
+      "sha256": null,
+      "target_paket_lokal": "Budi, ID K1-02",
+      "petikan": []
+    }
+  }
+]

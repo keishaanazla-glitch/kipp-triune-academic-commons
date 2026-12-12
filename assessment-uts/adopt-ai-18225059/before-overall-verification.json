@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "sheets": [
+    "Sheet-1",
+    "Sheet-2",
+    "Sheet-3",
+    "Sheet-4"
+  ],
+  "CSV_rows_preserved": 65,
+  "numeric_CPMK": [
+    58,
+    35,
+    57,
+    60
+  ],
+  "final_grades": 33,
+  "BT_students": 30,
+  "nonstudents": 2,
+  "letter_counts": {
+    "AB": 15,
+    "BT": 30,
+    "B": 9,
+    "A": 7,
+    "BC": 2,
+    "\u2014": 2
+  },
+  "native_links": 410,
+  "formula_errors": 0,
+  "raw_UTS_TAIDA_project_weekly_reconciled": true,
+  "four_CPMK_required_for_final": true,
+  "weights": {
+    "UTS_CPMK4": 0.5,
+    "UAS_CPMK4": 0.5,
+    "TAIDA_UAS": 0.5,
+    "project_UAS": 0.5,
+    "missing": "BT; bobot unit tersedia dibagi proporsional. Nilai akhir memerlukan empat CPMK numerik."
+  },
+  "boundary_tests": "14 exact/adjacent thresholds checked in authoring engine",
+  "driver_tests": "Missing UTS dimension propagated to CPMK2 and final BT; UTS/UAS weight change propagated; all inputs restored."
+}

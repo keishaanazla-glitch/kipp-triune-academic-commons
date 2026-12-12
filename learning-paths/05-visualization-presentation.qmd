@@ -4,34 +4,79 @@ title: "Alur Belajar — AI for Visualization & Presentation"
 
 # AI for Visualization & Presentation
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** lebih dari 4 jam (K-V01 sekitar 50 menit, S-V01 sekitar 20 menit, P-V01 sekitar 15 menit, K-V02 sekitar 40 menit, S-V02 sekitar 145 menit, P-V02 sekitar 15 menit) · **Tingkat:** pemula (S1) · **Status:** DRAFT · **Penyusun:** ketua Tim 09 dan Tim 10
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Setelah mengikuti alur ini, mahasiswa S1 yang sudah bisa membaca abstrak, tabel, dan grafik sederhana dapat mengubah temuan satu paper menjadi infografik satu halaman dan presentasi lima menit. Setiap angka di infografik dan slide tercatat lokasinya di paper, dan seorang rekan bisa memeriksanya lewat Tabel verifikasi angka.
+
+Rekan menilai keberhasilan dengan tiga cara: semua angka cocok dengan paper, pembaca di luar tim menjawab benar minimal 4 dari 5 pertanyaan uji pembaca, dan presentasi selesai dalam 5 menit dengan angka yang sama dengan infografik.
 
 ## Prasyarat
-[ISI]
+
+- Bisa membaca abstrak, tabel, dan grafik sederhana (jumlah, rata-rata, persentase).
+- Satu paper open access dalam bentuk PDF teks, bukan hasil pindai.
+- Alat gratis: Google Sheets atau LibreOffice Calc, Canva versi gratis, dan editor Mermaid. Python dengan matplotlib bersifat opsional.
+- Akses ke satu layanan AI generatif. Jangan memasukkan data pribadi atau dokumen yang tidak boleh dibagikan.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+1. **Target** — mahasiswa bisa membuat infografik dan presentasi dari satu paper yang setiap angkanya dapat dicek ke sumber.
+2. **Attention** — dalam wawancara Tim 09 (R01–R04, Desember 2026), tiga dari empat responden pernah mendapat angka atau data dari AI yang berbeda dari sumbernya, dan satu responden pernah salah menyalin angka dari tabel paper.
+3. **Interest** — pekerjaan ini muncul di tugas sehari-hari: poster seminar, infografik tugas kuliah, slide presentasi paper, dan proposal lomba. Responden meminta panduan yang langkahnya runtut, contoh visual benar dan keliru, serta checklist pencocokan angka.
+4. **Desire** — pengguna bisa mempertanggungjawabkan setiap angka di visualnya. Case C-V01 menunjukkan contohnya: 12 angka dari paper Freeman dkk. (2014) dicocokkan satu per satu sebelum infografik dipakai.
+5. **Action** — pilih satu paper, jalankan urutan artefak di bawah, isi Tabel verifikasi angka, lalu minta satu rekan melakukan uji pembaca dan menonton latihan presentasi Anda.
+
+## Aktivitas PUDAL
+
+| Tahap | Kegiatan pengguna | Artefak yang dipakai | Bukti yang disimpan |
+| --- | --- | --- | --- |
+| Perceive | Memilih paper, menulis audiens dan satu kalimat pesan utama, mencatat 3–5 temuan beserta lokasinya di paper | C-V01 (bagian Masalah sebagai contoh) | Daftar temuan dan lokasinya |
+| Understand | Memahami prinsip visual ilmiah dan menandai mana hasil ukur, perkiraan penulis, dan rasio | K-V01, lalu K-V02 untuk sisi presentasi | Visual Knowledge Specification (VKS) |
+| Decide | Membandingkan dua alternatif visual per temuan dan memilih dengan alasan | S-V01, P-V01 | Catatan keputusan |
+| Act | Membuat infografik, lalu mengubahnya menjadi presentasi lima menit | S-V01, P-V01, S-V02, P-V02 | Infografik, slide, dan naskah |
+| Learn | Mencocokkan angka ke paper, meminta uji pembaca, berlatih presentasi, lalu merevisi | C-V01 (Tabel verifikasi angka dan Tabel jejak perbaikan) | Tabel verifikasi, hasil uji pembaca, versi revisi |
+
+Jika ada angka yang tidak cocok atau pembaca salah menangkap pesan, kembali ke tahap Understand atau Decide, catat alasannya, lalu ulangi Act.
 
 ## Urutan artefak
 
-- [K-V01 — Prinsip komunikasi visual ilmiah](../topics/05-visualization-presentation/01-knowledge/05-01-01-k-v01.qmd)
-- [K-V02 — Presentasi akademik, storytelling, dan TAIDA](../topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd)
-- [S-V01 — Diagram konsep dan grafik yang benar](../topics/05-visualization-presentation/02-skills/05-02-01-s-v01.qmd)
-- [S-V02 — Presentasi akademik lima menit](../topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd)
-- [P-V01 — Scientific Visual Designer](../topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd)
-- [P-V02 — Academic Presentation Coach](../topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd)
-- [C-V01 — Paper menjadi infografik dan presentasi akurat](../topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd)
+| Urutan | Artefak | Fungsi dalam alur | Perkiraan waktu |
+| --- | --- | --- | --- |
+| 1 | [K-V01 — Prinsip komunikasi visual ilmiah](../topics/05-visualization-presentation/01-knowledge/05-01-01-k-v01.qmd) | Prinsip dan daftar periksa visual yang jujur | 30 menit baca + 20 menit latihan |
+| 2 | [S-V01 — Diagram konsep dan grafik yang benar](../topics/05-visualization-presentation/02-skills/05-02-01-s-v01.qmd) | Memilih jenis grafik, menjaga sumbu dan skala | Sekitar 20 menit |
+| 3 | [P-V01 — Scientific Visual Designer](../topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd) | Meminta alternatif visual dari AI tanpa menambah angka | Sekitar 15 menit |
+| 4 | [C-V01 — Paper menjadi infografik dan presentasi akurat](../topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd), bagian infografik | Contoh lengkap dari paper ke infografik | Dibaca sebagai contoh |
+| 5 | [K-V02 — Presentasi akademik, storytelling, dan TAIDA](../topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd) | Menyusun alur cerita presentasi dengan TAIDA | 25 menit baca + 15 menit latihan |
+| 6 | [S-V02 — Presentasi akademik lima menit](../topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) | Menyusun slide dan naskah hingga durasi ≤ 5:00 | Sekitar 145 menit |
+| 7 | [P-V02 — Academic Presentation Coach](../topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd) | Latihan presentasi dengan umpan balik AI | 15 menit |
+| 8 | [C-V01](../topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd), bagian presentasi | Contoh dari infografik ke presentasi | Dibaca sebagai contoh |
+
+Pengguna yang hanya butuh infografik bisa berhenti setelah urutan 4. Untuk menjalankan alur ini dengan bantuan AI secara terpandu, gunakan spesifikasi [Agent Package: Visualization Agent](../topics/05-visualization-presentation/index.qmd).
 
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+**Tugas integratif:** pilih satu paper open access yang berbeda dari contoh C-V01. Hasilkan VKS, infografik satu halaman, Tabel verifikasi angka, dan presentasi lima menit.
+
+| Kriteria | Lulus jika |
+| --- | --- |
+| Akurasi angka | Setiap angka di infografik dan slide punya lokasi di paper dan cocok saat dicek rekan |
+| Kejujuran visual | Sumbu, skala, dan pembulatan mengikuti daftar periksa K-V01 dan aturan S-V01 |
+| Pesan tersampaikan | Pembaca di luar tim menjawab benar minimal 4 dari 5 pertanyaan uji pembaca |
+| Presentasi | Durasi ≤ 5:00 dan angka di slide sama dengan Tabel verifikasi |
+| Transparansi AI | Bagian yang dibantu AI, pemeriksaannya, dan koreksinya dicatat |
+
+Umpan balik bisa disampaikan lewat Issue di repositori kelas dengan templat **Laporan perbaikan kualitas**, atau lewat komentar di [Issue #50](https://github.com/azral1962/kipp-triune-academic-commons/issues/50).
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+- K-V01 sudah dibaca dan dikerjakan oleh satu penguji di luar Tim 09 dan 10 (U01, 6 Desember 2026); waktu bacanya sesuai perkiraan 30 menit.
+- C-V01 sudah menjalankan bagian infografik dengan paper Freeman dkk. (2014); 12 angka dicocokkan ke paper.
+- P-V01 v0.2 sudah diuji pada empat skenario (normal, kurang lengkap, menyesatkan, dan paper contoh).
+- P-V01 v0.2 dicoba Azka (7 Desember 2026, Claude) dengan masukan paper contoh C-V01 sampai menghasilkan rancangan visual dan tabel verifikasi. Dua tahap jawaban AI selesai dalam sekitar 3 menit; perkiraan 15 menit sudah termasuk waktu mengisi masukan dan membaca keluaran. AI tidak menambah angka di luar paper dan mengingatkan definisi "gagal" (nilai D, F, atau mundur) yang belum ada di masukan.
+- S-V01 sudah diuji dua pengguna di luar Tim 09 dan 10 (U01 dan U02, 6 Desember 2026) dengan data BPS; keduanya lulus rubrik (5/5 dan 4/5) dan membuat satu grafik dalam 16–19 menit.
+- S-V02 sudah direview Tim 11 ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)) dan diuji dua pengguna di luar Tim 10 (Langkah 1–9 selesai dengan durasi presentasi akhir ≤ 5:00).
+- P-V02 v0.1 sudah diuji pada tiga skenario (T1–T3 menggunakan Gemini Neon, 6 Desember 2026) dengan data kasus C-V01.
+- Bagian infografik dari alur ini diuji dua pengguna di luar Tim 09 dan 10 lewat skenario T4 Agent Package (U01 dan U02, 6 Desember 2026). Keduanya menyelesaikan satu infografik dengan angka yang cocok dengan paper, dalam 50 dan 55 menit. Yang membingungkan: memilih jenis grafik, memeriksa label tahun dan sumbu, serta membedakan effect size dari perkiraan penulis. Saran mereka dicatat untuk revisi P-V01 di spesifikasi Agent Package.
+- Infografik C-V01 diuji ke dua pembaca yang sama (uji pembaca lima pertanyaan); keduanya menjawab benar 5 dari 5.
+- Batasan: bagian presentasi (urutan 5–8) belum diuji pengguna sebagai satu alur, kedua penguji berasal dari prodi dan angkatan yang sama, dan U02 memakai paper yang sama dengan C-V01.

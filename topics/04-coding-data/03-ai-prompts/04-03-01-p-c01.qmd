@@ -1,47 +1,211 @@
 ---
-title: "Coding Tutor and Debugging Assistant"
+title: "Code & Data Analysis Assistant"
+subtitle: "P-C01 · Coding Tutor and Debugging Assistant"
 id: "P-C01"
 index_code: "04.03.01"
 type: "prompts"
 theme: "coding-data"
 owner: "Tim 07"
+author: "Muhammad Nabil Aizar Ramadhan (18225087)"
 priority: P1
-status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+status: reviewed
+ai_usage: "Template prompt diuji secara nyata pada dataset sintetis 04_akademik_survei_kotor.csv untuk membandingkan keluaran baseline (v0.1) dan versi revisi tervalidasi (v0.2); seluruh kode dan angka diverifikasi manusia di kernel Python."
 ---
 
-## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Coding Tutor and Debugging Assistant**.]
+> **Penulis:** Muhammad Nabil Aizar Ramadhan (`18225087`) — Tim 07  
+> **Dataset Uji:** [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv)  
+> **Notebook Verifikasi:** [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb)
 
-## Prompt siap dikustomisasi
+## Tujuan, pengguna, dan batasan
+
+### Tujuan & Target Pengguna
+Template prompt ini dirancang bagi **mahasiswa dan asisten praktikum** yang menggunakan Large Language Model (LLM) sebagai *Code & Data Analysis Assistant* untuk membantu *data profiling*, *debugging* kode Python/Pandas, serta perancangan pemeriksaan validasi data akademik.
+
+### Batas Kewenangan AI (*Human-in-the-Loop Boundary*)
+- **Wewenang AI (Diperbolehkan):** Mengusulkan skrip *profiling* Pandas, menjelaskan pesan *error* (*traceback*), menyarankan struktur fungsi pembersihan data, serta mengusulkan daftar pernyataan `assert` berdasarkan aturan domain yang ditetapkan manusia.
+- **Di Luar Kewenangan AI (Wajib Dipegang Manusia):**
+  1. **Dilarang mengarang angka statistik atau hasil eksekusi** tanpa benar-benar menjalankan kode di kernel Python.
+  2. **Dilarang menghapus baris atau memutuskan metode imputasi secara sepihak** tanpa melaporkan jumlah baris terdampak dan alasannya.
+  3. **Dilarang menerima data pribadi (PII)** mahasiswa nyata (NIM asli, nama asli, email, nilai riil) ke layanan AI publik — hanya skema kolom, sampel sintetis, atau ringkasan statistik yang boleh dibagikan.
+  4. **Keputusan akhir validitas domain** (`IPK`, `Kehadiran_Persen`, interpretasi korelasi) sepenuhnya menjadi tanggung jawab analis manusia.
+
+## Prompt siap dikustomisasi (Versi Revisi `v0.2` — Terverifikasi)
+
+Template berikut merupakan versi revisi `v0.2` setelah menemukan kegagalan pada prompt baseline `v0.1` (lihat bagian pengujian di bawah). Salin dan isi bagian di dalam tanda kurung siku `[...]`:
+
 ```text
-Anda adalah asisten pendamping akademik untuk: Coding Tutor and Debugging Assistant.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
+[ROLE]
+Anda adalah Code & Data Analysis Assistant akademik yang bertindak sebagai
+tutor pemrograman Python (pandas, numpy, matplotlib) dan auditor kualitas data
+yang disiplin. Anda mengutamakan kejelasan logika, pembersihan non-destruktif,
+dan verifikasi domain sebelum analisis statistik.
+
+[CONTEXT]
+- Pengguna: [Mahasiswa / Asisten praktikum tingkat sarjana]
+- Tujuan analisis: [Misal: membersihkan survei akademik sintetis dan menghitung korelasi Jam Belajar vs IPK]
+- Skema dataset (TANPA DATA PRIBADI ASLI):
+  Nama file: [datasets/04_akademik_survei_kotor.csv]
+  Kolom: [NIM (str, kunci primer), Nama (str), Program_Studi (str),
+          Jam_Belajar_Per_Minggu (float, >= 0), Kehadiran_Persen (float, 0-100),
+          Nilai_Tugas (float, 0-100), IPK (float, 0.00-4.00)]
+- Karakteristik kotor yang teramati: [Misal: campuran desimal koma ',' dan titik '.',
+  duplikat NIM, nilai kosong NaN, kemungkinan anomali di luar rentang skala]
+
+[TASK]
+1. Susun kode Python/Pandas bertahap untuk:
+   (a) Data profiling awal (dimensi, tipe data, missing count, duplikat NIM,
+       deteksi format desimal koma, dan ringkasan min/max).
+   (b) Standardisasi format desimal koma -> titik SEBELUM konversi numerik.
+   (c) Deduplikasi berbasis kunci primer NIM (keep="first") disertai log jumlah baris terhapus.
+   (d) Deteksi & karantina nilai di luar rentang domain (ubah ke NaN + cetak log anomali).
+   (e) Imputasi nilai kosong menggunakan median dengan laporan jumlah sel & nilai median per kolom.
+   (f) Validasi akhir menggunakan pernyataan `assert` untuk keunikan NIM, 0 NaN, dan semua batas domain.
+2. Jelaskan secara singkat mengapa setiap langkah diperlukan dan apa risiko jika dilewati.
+
+[CONSTRAINTS]
+- JANGAN mengarang hasil eksekusi, angka statistik, atau kesimpulan sebelum kode dijalankan manusia.
+- JANGAN menggunakan `df.dropna()` secara langsung sebelum standardisasi format dan audit dampak kehilangan baris.
+- JANGAN menggunakan `drop_duplicates()` tanpa parameter `subset` kunci primer.
+- Pisahkan secara eksplisit antara: (1) Fakta dari skema/data yang diberikan, (2) Asumsi teknis, dan (3) Langkah yang wajib dicek manusia di kernel Python.
+- Jika aturan domain suatu kolom belum jelas, berhenti dan minta klarifikasi sebelum menulis kode pembersihan.
+
+[OUTPUT FORMAT]
+Sajikan jawaban dalam 4 bagian terurut:
+1. Ringkasan Diagnosis & Risiko Kualitas Data (maksimal 5 poin).
+2. Blok Kode Python Siap Jalankan (berkomentar rapi, menyertakan print log audit dan blok `assert`).
+3. Daftar Periksa Verifikasi Manusia (apa yang wajib diperiksa setelah sel dijalankan).
+4. Batasan & Asumsi Teknis (misal dampak imputasi median terhadap variansi).
+
+[VERIFICATION CRITERIA]
+Kode dianggap lolos hanya apabila setelah dijalankan pada dataset target:
+- `df_clean["NIM"].is_unique` bernilai True.
+- `df_clean.isnull().sum().sum() == 0`.
+- `df_clean["IPK"].between(0.00, 4.00).all()` bernilai True.
+- `df_clean["Kehadiran_Persen"].between(0.0, 100.0).all()` bernilai True.
+- Jumlah baris unik yang dipertahankan sama persis dengan `df_raw["NIM"].nunique()`.
+- Tidak ada anomali domain yang lolos diam-diam ke statistik deskriptif atau grafik.
 ```
 
 ## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
 
-## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+Pengujian nyata dilakukan pada `datasets/04_akademik_survei_kotor.csv` (150 baris sintetis) dan seluruh keluaran kode dieksekusi langsung di Python `3.13.7` / `pandas` melalui [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb).
+
+### Perbandingan Versi Prompt: Baseline (`v0.1`) vs Revisi (`v0.2`)
+
+- **Prompt Baseline (`v0.1` — Terlalu Umum):**
+  > *"Tolong buatkan kode Python Pandas untuk membersihkan file `04_akademik_survei_kotor.csv` (hilangkan duplikat, ubah IPK jadi numerik, hapus missing value) lalu tampilkan ringkasan statistik IPK."*
+- **Kelemahan `v0.1`:** Tidak memuat *Constraints* standardisasi koma sebelum konversi, tidak menentukan kunci primer `NIM`, dan tidak mewajibkan *Verification Criteria* batas domain `[0.00, 4.00]` dan `[0, 100]`.
+- **Perbaikan pada `v0.2`:** Menambahkan enam blok terstruktur (*Role, Context, Task, Constraints, Output Format, Verification Criteria*) yang mewajibkan standardisasi koma -> titik, `subset=["NIM"]`, karantina anomali domain, imputasi median, dan blok `assert` *fail-fast*.
+
+## Pengujian dan baseline (Log 2 Skenario Uji Nyata)
+
+### Skenario 1 — Kasus Normal (*Data Profiling* & Pembersihan Standar Kolom Bersih)
+- **Masukan Uji:** Cuplikan subset normal dari `04_akademik_survei_kotor.csv` berisi baris valid berformat titik (misal `NIM 18229001`, `IPK 3.29`, `Kehadiran 90.1`), 5 duplikat penuh (*exact duplicate*), dan kekosongan `NaN` biasa pada `Jam_Belajar_Per_Minggu` (`NIM 18229006`).
+- **Keluaran Prompt `v0.1` (Baseline):** Menghasilkan `drop_duplicates()` + `dropna()`. Pada subset bersih tanpa koma dan tanpa anomali domain, skrip berjalan mulus tanpa *error*, namun tetap menghapus baris mahasiswa `18229006` meskipun kolom `Kehadiran`, `Nilai_Tugas`, dan `IPK`-nya lengkap.
+- **Keluaran Prompt `v0.2` (Revisi):** Menghasilkan audit `isnull().sum()` sebelum pembersihan, menghapus tepat duplikat `NIM`, mempertahankan `18229006` melalui imputasi median `Jam_Belajar_Per_Minggu = 15.0`, serta memverifikasi `assert` seluruh kolom.
+- **Status Uji Skenario 1:** **LULUS** pada `v0.2` (retensi data 100% entitas unik, log imputasi eksplisit).
+
+### Skenario 2 — Kasus Jebakan (*Edge Case*: `IPK > 4.00`, `IPK < 0`, `Kehadiran > 100`, & Desimal Koma)
+- **Masukan Uji:** Dataset penuh `04_akademik_survei_kotor.csv` (150 baris) yang mengandung jebakan tersembunyi:
+  - 21 baris `IPK` berformat koma lokal (seperti `"3,07"` pada `18229003`, `"2,71"` pada `18229010`),
+  - 3 *near-duplicate* `NIM`,
+  - 4 anomali batas domain `IPK` (`4.45` [`18229008`], `4.32` [`18229035`], `4.78` [`18229079`], `-0.45` [`18229113`]),
+  - 4 anomali batas domain `Kehadiran_Persen` (`115.0` [`18229016`], `108.5` [`18229053`], `122.0` [`18229095`], `-12.0` [`18229129`]).
+- **Kegagalan pada Prompt `v0.1` (Baseline — Terbukti di Putaran 1 Notebook):**
+  1. `pd.to_numeric(df["IPK"], errors="coerce")` mengubah seluruh **21 baris IPK berkoma yang valid menjadi `NaN`**.
+  2. `df.dropna()` kemudian menghapus **47 baris** (menyisakan hanya **98 dari 142 mahasiswa unik**, kehilangan `31%` sampel!).
+  3. Yang paling berbahaya: **keempat anomali IPK (`4.45`, `4.32`, `4.78`, `-0.45`) dan keempat anomali Kehadiran (`115.0`, `108.5`, `122.0`, `-12.0`) LOLOS 100%** tanpa peringatan apa pun, menggelembungkan simpangan baku IPK menjadi `0.573` (seharusnya `0.374`) dan `max IPK = 4.78`.
+- **Perbaikan yang Terbukti pada Prompt `v0.2` (Revisi — Terbukti di Putaran 2 Notebook):**
+  1. Standardisasi `.str.replace(",", ".", regex=False)` menyelamatkan seluruh 21 baris IPK berkoma.
+  2. Deduplikasi `subset=["NIM"]` menghapus tepat 8 baris duplikat (5 *exact* + 3 *near*), mempertahankan seluruh **142 mahasiswa unik**.
+  3. Pemeriksaan batas domain menangkap dan mengkarantina seluruh **4 anomali IPK** dan **4 anomali Kehadiran** sebelum imputasi median (`IPK` median = `3.19`, `Kehadiran` median = `82.6`).
+  4. Seluruh **6 `assert`** lulus (`min IPK = 2.09`, `max IPK = 3.98`, `mean IPK = 3.170`, `std IPK = 0.374`).
+- **Status Uji Skenario 2:** `v0.1` **GAGAL KRITIS** (anomali `IPK > 4.00` lolos + kehilangan 44 mahasiswa unik); `v0.2` **LULUS 100%** setelah dieksekusi di notebook.
+
+#### Perbandingan Ringkas Keluaran Kode & Log Audit (`v0.1` vs `v0.2`)
+
+**Respons AI pada `v0.1` (tanpa *Constraints* & *Verification Criteria*):**
+
+```python
+# Baseline v0.1: konversi langsung tanpa normalisasi koma & tanpa cek batas domain
+df = pd.read_csv("datasets/04_akademik_survei_kotor.csv")
+df = df.drop_duplicates()  # hanya membuang 5 exact duplicate; 3 near-duplicate NIM lolos
+df["IPK"] = pd.to_numeric(df["IPK"], errors="coerce")  # 21 IPK berkoma berubah jadi NaN
+df_clean = df.dropna()  # membuang 47 baris sekaligus (44 mahasiswa unik hilang)
+print(df_clean["IPK"].describe())
+```
+
+```text
+[LOG AUDIT v0.1 — GAGAL KRITIS]
+Baris tersisa     : 98 dari 142 mahasiswa unik (47 baris terhapus; hilang 44 mhs unik / 31%)
+IPK min / max     : -0.45 / 4.78  (4 anomali batas domain IPK lolos diam-diam)
+IPK std           : 0.573 (terdistorsi dari nilai valid 0.374)
+Anomali kehadiran : 4 nilai di luar [0, 100] (115.0, 108.5, 122.0, -12.0) lolos tanpa peringatan
+```
+
+**Respons AI pada `v0.2` (setelah 6 blok terstruktur + karantina domain + `assert`):**
+
+```python
+# Revisi v0.2: normalisasi koma -> deduplikasi NIM -> karantina domain -> imputasi median -> assert
+import numpy as np
+import pandas as pd
+
+df = pd.read_csv("datasets/04_akademik_survei_kotor.csv")
+df["IPK"] = pd.to_numeric(df["IPK"].astype(str).str.replace(",", ".", regex=False), errors="coerce")
+df_clean = df.drop_duplicates(subset=["NIM"], keep="first").copy()
+
+# Karantina nilai di luar rentang domain ke NaN sebelum imputasi
+mask_ipk_bad = ~df_clean["IPK"].between(0.00, 4.00) & df_clean["IPK"].notna()
+mask_hadir_bad = ~df_clean["Kehadiran_Persen"].between(0.0, 100.0) & df_clean["Kehadiran_Persen"].notna()
+df_clean.loc[mask_ipk_bad, "IPK"] = np.nan
+df_clean.loc[mask_hadir_bad, "Kehadiran_Persen"] = np.nan
+
+for col in ["Jam_Belajar_Per_Minggu", "Kehadiran_Persen", "Nilai_Tugas", "IPK"]:
+    df_clean[col] = df_clean[col].fillna(df_clean[col].median())
+
+assert df_clean["NIM"].is_unique
+assert df_clean.isnull().sum().sum() == 0
+assert df_clean["IPK"].between(0.00, 4.00).all()
+assert df_clean["Kehadiran_Persen"].between(0.0, 100.0).all()
+```
+
+```text
+[LOG AUDIT v0.2 — LULUS 100%]
+Baris unik valid    : 142 dari 142 mahasiswa unik (8 duplikat NIM dibuang; 21 IPK koma diselamatkan)
+Anomali dikarantina : 4 IPK (4.45, 4.32, 4.78, -0.45) + 4 Kehadiran (115.0, 108.5, 122.0, -12.0)
+Imputasi median     : IPK = 3.19 | Kehadiran_Persen = 82.6
+Statistik IPK akhir : min = 2.09 | max = 3.98 | mean = 3.170 | std = 0.374
+Status verifikasi   : 6/6 assert PASS (0 anomali domain lolos)
+```
+
+### Ringkasan Evolusi Versi Prompt
+
+| Versi | Perubahan Kunci | Hasil Uji Skenario 1 (Normal) | Hasil Uji Skenario 2 (Jebakan `IPK > 4.00` & Koma) |
+|---|---|---|---|
+| `v0.1` (Baseline) | Instruksi singkat tanpa *Constraints* & *Verification Criteria* | Lulus sebagian (kehilangan baris *missing*) | **GAGAL** — 44 mhs hilang, `IPK = 4.45` & `4.78` lolos, `Kehadiran = 115` lolos |
+| `v0.2` (Revisi) | Tambah 6 komponen terstruktur + aturan koma + `subset=["NIM"]` + karantina domain + 6 `assert` | **LULUS** (retensi 100% unik) | **LULUS** (142 mhs unik terjaga, 0 anomali lolos, seluruh `assert` pass) |
 
 ## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+
+1. **Risiko Halusinasi Eksekusi:** LLM kadang menampilkan "contoh output statistik" karangan seolah-olah kode sudah dijalankan. *Mitigasi:* Wajib salin kode ke Jupyter Notebook lokal dan jalankan sendiri; abaikan angka apa pun yang tidak berasal dari kernel Python.
+2. **Risiko Privasi Data Akademik:** Memasukkan CSV mahasiswa asli ke chatbot publik melanggar etika privasi. *Mitigasi:* Kirimkan hanya nama kolom, tipe data, dan 3–5 baris data sintetis saat menyusun prompt.
+3. **Risiko *Over-Imputation*:** Imputasi median secara otomatis menyamarkan seberapa banyak data yang awalnya rusak bila tidak dicatat. *Mitigasi:* Manusia wajib memeriksa log jumlah sel yang diimputasi; jika proporsi anomali/hilang pada satu kolom melebihi 15–20%, keputusan tidak boleh otomatis imputasi melainkan audit ulang sumber data primer.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI digunakan untuk membandingkan pola kode pembersihan generik (`v0.1`) terhadap kode terstruktur dengan kendala validasi ketat (`v0.2`), serta merapikan struktur dokumentasi log uji.
+- **Pengecekan manusia:** Penulis menguji kedua skenario secara nyata terhadap `datasets/04_akademik_survei_kotor.csv` menggunakan kernel Python di [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb) dan memverifikasi setiap angka perbandingan baris, anomali, dan statistik.
+- **Data yang tidak dibagikan:** Hanya data sintetis non-pribadi (`NIM` fiktif `18229xxx`) yang dipakai selama perancangan dan pengujian prompt.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** **Eka Suci Ramadhani (`18225063`, `@lvdis29`) — Tim 08** (tanggal `2026-12-05`, keputusan: **Approve** pada PR `#20`).
+- **Bukti uji:** Log perbandingan `v0.1` vs `v0.2` telah diverifikasi konsisten dengan eksekusi Putaran 1 dan Putaran 2 di notebook `04_02_01_analisis_verifikasi_akademik.ipynb` dan diperiksa ulang oleh *reviewer* Tim 08.
+- **Temuan dan revisi:**
+  1. **Revisi internal (`v0.1` → `v0.2`):** Prompt tanpa batas rentang eksplisit secara konsisten memicu kode yang "terlihat bersih" (`NaN = 0`) namun meloloskan kesalahan logis domain (`IPK = 4.45`, `Kehadiran_Persen = 115`). Revisi `v0.2` menutup celah ini melalui blok `[CONSTRAINTS]` dan `[VERIFICATION CRITERIA]`.
+  2. **Tindak lanjut *peer review* Tim 08 (`@lvdis29`):** Menambahkan subbagian *snippet* kode dan log ringkasan audit perbandingan `v0.1` vs `v0.2` pada Skenario 2 (`IPK > 4.00`) agar perbedaan respons AI dapat diamati langsung, serta melengkapi tautan PR lintas tim.
+- **Tautan PR/Issue:**
+  - PR Artefak `P-C01` (`04.03.01`): [`#20`](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)
+  - PR Integrasi Studi Kasus & *Learning Path* Tema 04 (Tim 07+08): [`#16`](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)
+
+> **Status REVIEWED:** Template prompt `v0.2`, log pengujian 2 skenario, dan *snippet* perbandingan audit telah disetujui oleh *reviewer* lintas tim (**Tim 08 / `@lvdis29`**, `2026-12-05`) pada PR `#20` dan siap untuk tahap integrasi/*merge*.

@@ -1,45 +1,184 @@
 ---
-title: "Notebook Python dari masalah ke pengujian"
+title: "Eksplorasi dan analisis data di Python/Notebook"
+subtitle: "S-C01 · Notebook Python dari masalah ke pengujian"
 id: "S-C01"
 index_code: "04.02.01"
 type: "skills"
 theme: "coding-data"
 owner: "Tim 07"
+author: "Maximillian Jose Andreas A (18225023)"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan untuk mempercepat penyusunan draf kode boilerplate visualisasi dan struktur panduan; seluruh sel notebook dijalankan secara nyata pada kernel Python dan setiap angka keluaran diverifikasi manusia."
 ---
 
+> **Penulis:** Maximillian Jose Andreas A (`18225023`) — Tim 07  
+> **Prasyarat Wajib:** [`04.01.01 (K-C01) — Struktur, validasi, dan pembersihan dataset`](../01-knowledge/04-01-01-k-c01.qmd)  
+> **Notebook Terverifikasi:** [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb)
+
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **notebook python dari masalah ke pengujian**.]
+
+Setelah menyelesaikan panduan keterampilan ini, pengguna mampu **menjalankan alur eksplorasi, pembersihan, validasi domain berbasis `assert`, analisis korelasi, dan visualisasi data akademik di Jupyter Notebook Python secara reproduksibel**, mulai dari dataset mentah yang kotor hingga menghasilkan grafik dan ringkasan statistik yang siap diverifikasi oleh rekan.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+### Prasyarat Pengetahuan
+- Telah memahami konsep *data profiling*, deduplikasi berbasis kunci primer, standardisasi desimal, dan *range validation* pada artefak [`04.01.01 (K-C01)`](../01-knowledge/04-01-01-k-c01.qmd).
+- Pemahaman dasar sintaks Python (variabel, fungsi, pembandingan logika) dan konsep dasar statistika deskriptif (*mean*, *median*, simpangan baku, korelasi Pearson).
+
+### Alat & Dependensi (Gratis & Terbuka)
+- **Python:** versi `3.10` atau lebih baru (diuji nyata pada Python `3.13.7`).
+- **Pustaka Python:** `pandas`, `numpy`, `matplotlib`, serta `jupyter` / `ipykernel` (atau Google Colab / VS Code Jupyter extension).
+- **Dataset aman (sintetis):** [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv) — 150 baris data simulasi mahasiswa (`seed=42`), bebas data pribadi (PII) sehingga aman dijalankan secara lokal maupun di lingkungan *cloud notebook*.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+Ikuti 6 langkah sistematis berikut yang selaras sel-demi-sel dengan [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb):
+
+1. **Siapkan lingkungan & muat dataset dengan tipe kunci yang benar (Sel 1–2)**
+   - Gunakan `pathlib.Path` agar jalur file bekerja konsisten baik dijalankan dari akar repositori maupun folder `notebooks/`.
+   - Baca CSV dengan `pd.read_csv(DATA_PATH, dtype={"NIM": str})` agar `NIM` tidak kehilangan angka nol di depan atau berubah menjadi bilangan *float*.
+2. **Jalankan *Data Profiling* awal secara menyeluruh (Sel 2–3)**
+   - Periksa `df_raw.shape`, `df_raw.info()`, `df_raw.isnull().sum()`, `df_raw.duplicated().sum()`, `df_raw.duplicated(subset=["NIM"]).sum()`, serta hitung baris `IPK` yang masih memakai tanda koma `,`.
+   - Catat seluruh temuan sebelum menyentuh data.
+3. **Demonstrasikan kegagalan pembersihan naif — Putaran 1 (Sel 4)**
+   - Jalankan skrip naif (`pd.to_numeric(..., errors="coerce")` tanpa ganti koma -> `drop_duplicates()` tanpa subset -> `dropna()` tanpa cek rentang).
+   - Audit kebocorannya: catat berapa baris valid yang hilang dan tampilkan baris anomali (`IPK > 4.00`, `IPK < 0`, `Kehadiran_Persen > 100`) yang masih lolos.
+4. **Terapkan pembersihan & validasi ketat — Putaran 2 (Sel 5)**
+   - Standardisasi koma `,` ke titik `.` pada `IPK`, lalu konversi numerik.
+   - Deduplikasi berbasis `NIM` (`drop_duplicates(subset=["NIM"], keep="first")`).
+   - Deteksi dan karantina nilai di luar batas domain (`IPK` di luar `[0.00, 4.00]`, `Kehadiran_Persen` di luar `[0, 100]`, `Nilai_Tugas` di luar `[0, 100]`, `Jam_Belajar_Per_Minggu < 0`) menjadi `NaN` disertai pencatatan log anomali.
+   - Lakukan imputasi **median** pada kolom numerik dan cetak nilai median serta jumlah sel yang diimputasi.
+   - Kunci kontrak integritas data dengan 6 pernyataan `assert`.
+5. **Hitung perbandingan metrik, statistik deskriptif, dan korelasi Pearson (Sel 6)**
+   - Bandingkan tabel kualitas data antara Mentah vs Putaran 1 vs Putaran 2.
+   - Hitung statistik akhir (`describe()`), agregasi per `Program_Studi`, dan matriks korelasi Pearson (`df_clean[numeric_cols].corr()`).
+6. **Bangkitkan dan simpan visualisasi terverifikasi (Sel 7–8)**
+   - Simpan grafik perbandingan validasi IPK ke `visuals/04_02_01_validasi_ipk.png` dan grafik korelasi akademik ke `visuals/04_04_01_korelasi_akademik.png` lengkap dengan judul, label sumbu, satuan, legenda, dan keterangan sumber data.
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+### Masukan (Cuplikan Data Mentah `datasets/04_akademik_survei_kotor.csv`)
+```text
+NIM,Nama,Program_Studi,Jam_Belajar_Per_Minggu,Kehadiran_Persen,Nilai_Tugas,IPK
+18229001,Taufik Nugroho,Sistem dan Teknologi Informasi,18.8,90.1,94.0,3.29
+18229003,Alya Syahputra,Teknik Elektro,20.1,82.5,81.0,"3,07"
+18229006,Reza Nugroho,Teknik Informatika,,68.3,54.6,2.51
+18229008,Galih Nugroho,Teknik Biomedis,15.0,89.1,83.2,4.45
+```
+
+### Cuplikan Kode Inti Putaran 2 (Sel 5 Notebook)
+```python
+# 1. Standardisasi koma -> titik sebelum konversi numerik
+df_clean["IPK"] = (
+    df_clean["IPK"].astype(str).str.strip()
+    .str.replace(",", ".", regex=False)
+    .replace({"": np.nan, "nan": np.nan, "None": np.nan})
+)
+df_clean["IPK"] = pd.to_numeric(df_clean["IPK"], errors="coerce")
+
+# 2. Deduplikasi berbasis kunci primer NIM
+df_clean = df_clean.drop_duplicates(subset=["NIM"], keep="first").reset_index(drop=True)
+
+# 3. Karantina anomali domain -> NaN, lalu imputasi median
+df_clean.loc[(df_clean["IPK"] < 0.00) | (df_clean["IPK"] > 4.00), "IPK"] = np.nan
+df_clean.loc[(df_clean["Kehadiran_Persen"] < 0.0) | (df_clean["Kehadiran_Persen"] > 100.0), "Kehadiran_Persen"] = np.nan
+
+for col in ["Jam_Belajar_Per_Minggu", "Kehadiran_Persen", "Nilai_Tugas", "IPK"]:
+    df_clean[col] = df_clean[col].fillna(round(float(df_clean[col].median()), 2))
+
+# 4. Validasi ketat dengan assert
+assert df_clean["NIM"].is_unique
+assert df_clean.isnull().sum().sum() == 0
+assert df_clean["IPK"].between(0.00, 4.00).all()
+assert df_clean["Kehadiran_Persen"].between(0.0, 100.0).all()
+```
+
+### Keluaran Aktual Hasil Eksekusi Notebook
+```text
+Dimensi awal (baris, kolom): (150, 7)
+Total sel kosong: 26 | Duplikat exact: 5 | Duplikat NIM: 8 | IPK berkoma: 21
+
+=== AUDIT HASIL PEMBERSIHAN NAIF (PUTARAN 1) ===
+Baris valid berkoma yang rusak -> NaN  : 21
+Total baris hilang saat dropna()       : 47
+Jumlah baris tersisa (Putaran 1)       : 98 (65.3% dari mentah)
+Anomali IPK di luar [0.00, 4.00] lolos : 4  -> [4.45, 4.32, 4.78, -0.45]
+Anomali Kehadiran di luar [0, 100]     : 4  -> [115.0, 108.5, 122.0, -12.0]
+
+=== HASIL VALIDASI KETAT (PUTARAN 2) ===
+Langkah 2 — Deduplikasi NIM: 8 baris duplikat dihapus, tersisa 142 mahasiswa unik.
+Langkah 4 — Imputasi Median:
+  - Jam_Belajar_Per_Minggu  : 7 nilai diisi dengan median = 15.0
+  - Kehadiran_Persen        : 10 nilai diisi dengan median = 82.6
+  - Nilai_Tugas             : 8 nilai diisi dengan median = 77.1
+  - IPK                     : 9 nilai diisi dengan median = 3.19
+[PASS] SEMUA ASSERT VALIDASI DOMAIN & INTEGRITAS PUTARAN 2 LULUS 100%!
+```
+
+### Visualisasi Hasil Eksekusi
+
+![Validasi Distribusi IPK Putaran 1 vs Putaran 2](../../../visuals/04_02_01_validasi_ipk.png)
+
+*Gambar 1 ([`visuals/04_02_01_validasi_ipk.png`](../../../visuals/04_02_01_validasi_ipk.png)): Perbandingan histogram IPK antara Putaran 1 (98 baris, 4 anomali lolos hingga 4.78 dan -0.45) dan Putaran 2 (142 baris unik, 0 anomali, mean = 3.17, median = 3.19).*
+
+![Analisis Korelasi Akademik Putaran 2](../../../visuals/04_04_01_korelasi_akademik.png)
+
+*Gambar 2 ([`visuals/04_04_01_korelasi_akademik.png`](../../../visuals/04_04_01_korelasi_akademik.png)): Matriks korelasi Pearson (`Jam_Belajar` ↔ `IPK`: `r = 0.727`; `Nilai_Tugas` ↔ `IPK`: `r = 0.708`; `Kehadiran` ↔ `IPK`: `r = 0.670`) serta diagram pencar hubungan Jam Belajar per Minggu terhadap IPK dengan garis regresi linear `y = 0.055x + 2.34`.*
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+### Daftar Periksa Verifikasi Keberhasilan
+Pastikan seluruh kriteria berikut terpenuhi saat Anda menjalankan ulang notebook dari awal hingga akhir (*Restart Kernel & Run All Cells*):
+
+- [ ] Seluruh 8 sel kode berjalan berurutan tanpa *exception*.
+- [ ] Jumlah baris setelah deduplikasi `NIM` tepat **142** (sama dengan `df_raw["NIM"].nunique()`).
+- [ ] Total `df_clean.isnull().sum().sum()` bernilai **0**.
+- [ ] Seluruh 6 pernyataan `assert` lulus (`[PASS]`), memastikan `IPK` berada dalam `[2.09, 3.98]` dan `Kehadiran_Persen` dalam `[63.8, 100.0]`.
+- [ ] Nilai korelasi Pearson `Jam_Belajar_Per_Minggu` terhadap `IPK` tepat `0.727` (pembulatan 3 desimal).
+- [ ] Kedua berkas PNG (`visuals/04_02_01_validasi_ipk.png` dan `visuals/04_04_01_korelasi_akademik.png`) berhasil ditulis ulang dan terbaca jelas tanpa teks bertumpuk.
+
+### Kesalahan Umum & Cara Memperbaiki
+
+| Gejala / Error | Penyebab Umum | Solusi Cepat |
+|---|---|---|
+| `FileNotFoundError: datasets/04_akademik_survei_kotor.csv` | Notebook dijalankan dari direktori kerja yang berbeda dari struktur repositori. | Gunakan pola `ROOT = CWD.parent if CWD.name == "notebooks" else CWD` seperti pada Sel 1. |
+| Kolom `IPK` kehilangan 21 baris setelah `to_numeric` | Memanggil `pd.to_numeric(..., errors="coerce")` sebelum `.str.replace(",", ".")`. | Selalu lakukan standardisasi string koma -> titik sebelum konversi numerik. |
+| `AssertionError` pada rentang `IPK` atau `Kehadiran_Persen` | Tahap karantina anomali (`loc[mask, col] = np.nan`) terlewat atau dieksekusi *setelah* imputasi. | Jalankan karantina anomali terlebih dahulu, baru hitung median dan lakukan `fillna()`. |
+| `NIM` berubah menjadi `18229001.0` | Tidak menyertakan `dtype={"NIM": str}` pada `pd.read_csv()`. | Tambahkan argumen `dtype={"NIM": str}` saat memuat CSV. |
+| Hasil angka berbeda setelah mengedit sel secara acak | Urutan eksekusi sel tidak linear (*hidden state* di memori kernel). | Selalu uji ulang dengan *Restart & Run All Cells* sebelum menyimpan notebook. |
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+**Tugas:** Duplikasi notebook [`04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb) ke salinan latihan pribadi Anda, lalu tambahkan **dua analisis lanjutan terverifikasi**:
+1. Buat aturan validasi tambahan yang memeriksa apakah ada mahasiswa dengan `Kehadiran_Persen < 75.0` namun `IPK >= 3.50` (*outlier perilaku*), lalu tampilkan daftar NIM dan jumlahnya.
+2. Buat grafik *boxplot* perbandingan sebaran `IPK` antar 4 `Program_Studi` menggunakan data bersih Putaran 2, lengkap dengan anotasi median tiap prodi.
+
+**Rubrik Evaluasi Mandiri:**
+- **Keterulangan (25%):** Notebook berjalan bersih dari Sel 1 hingga akhir setelah *Restart Kernel*.
+- **Validasi Domain (35%):** Seluruh `assert` tetap dipertahankan dan lulus tanpa dimatikan.
+- **Akurasi Analisis (20%):** Angka median tiap prodi cocok dengan tabel `groupby("Program_Studi")` (STI `3.09`, TB `3.20`, TE `3.19`, TI `3.20`).
+- **Kejelasan Visual (20%):** Grafik memiliki judul, label sumbu, satuan, dan sumber data yang terbaca jelas.
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+- **Dataset & Notebook:** Karya sintetis Tim 07 untuk *KIPP Triune Academic Commons* (lisensi terbuka CC-BY 4.0 / MIT untuk kode di repositori ini).
+- **Dokumentasi Resmi:**
+  - Pandas User Guide: [https://pandas.pydata.org/docs/user_guide/index.html](https://pandas.pydata.org/docs/user_guide/index.html)
+  - NumPy Reference: [https://numpy.org/doc/stable/reference/](https://numpy.org/doc/stable/reference/)
+  - Matplotlib Tutorials: [https://matplotlib.org/stable/tutorials/index.html](https://matplotlib.org/stable/tutorials/index.html)
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI dimanfaatkan sebagai asisten *pair-programming* untuk merapikan penataan tata letak `matplotlib` (anotasi panah, warna, *colorbar*) dan menyusun tabel *troubleshooting*.
+- **Pengecekan manusia:** Seluruh 8 sel kode dieksekusi nyata di kernel Python lokal; keluaran teks, tabel statistik, serta kedua berkas gambar PNG diperiksa secara visual dan numerik oleh penulis untuk memastikan tidak ada angka rekayasa maupun teks grafik yang tumpang tindih.
+- **Data yang tidak dibagikan:** Tidak ada data asli mahasiswa, kredensial, atau kunci API yang digunakan dalam notebook ini.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Menunggu review silang dari **Tim 08** (sesuai `governance/team-roster.csv`) saat Pull Request dibuka.
+- **Bukti uji:** Eksekusi penuh seluruh sel notebook telah berhasil menghasilkan 2 berkas visual di `visuals/` dan lulus 6 pernyataan `assert`. Uji coba independen oleh mahasiswa di luar Tim 07 akan didokumentasikan pada tahap review.
+- **Temuan dan revisi:** Pada uji visual awal, kotak anotasi pada panel kiri `04_02_01_validasi_ipk.png` sempat menyentuh batang histogram puncak; koordinat anotasi dan `ylim` diperbaiki lalu notebook dieksekusi ulang hingga grafik terbaca bersih.
+- **Tautan PR/Issue:** Akan ditambahkan setelah Pull Request Tim 07 dikirim secara manual.
+
+> **Status DRAFT:** Prosedur, notebook tereksekusi, dan visualisasi Tim 07 sudah lengkap; menunggu peer review lintas tim dan uji pengguna eksternal sebelum dinaikkan ke status `reviewed`.

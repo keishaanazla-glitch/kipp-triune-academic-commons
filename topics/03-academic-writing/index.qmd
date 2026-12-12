@@ -4,11 +4,36 @@ title: "AI for Academic Writing"
 
 # AI for Academic Writing
 
-**Penanggung jawab:** Tim 05–06.  
-**Status:** rancangan awal / draft.
+**Penanggung jawab:** Tim 05–06 · **Status:** Draf (Agent Package v0.3, diuji 6 Desember 2026)
 
 ## Target pengguna
-[ISI hasil wawancara tentang kebutuhan belajar pada tema ini.]
+
+Mahasiswa S1 yang menulis tugas akademik (esai, makalah, laporan, proposal) dan memakai AI generatif untuk membantu menulis. Kebutuhan mereka diambil dari survei 25 mahasiswa ITB lintas fakultas (capstone Grasella, data agregat), wawancara tiga calon pengguna oleh Tim 05, dan case study C-W01:
+
+- **AI sudah dipakai rutin.** Sebagian besar responden memakai AI untuk menulis setiap minggu atau lebih sering, terutama untuk merapikan bahasa, mencari ide, dan menyusun outline.
+- **Kesulitan utama: memastikan hasil AI benar.** Draf AI terlihat rapi, tetapi bisa memuat angka yang salah konteks, klaim sebab-akibat yang berlebihan, atau referensi yang tidak bisa ditemukan.
+- **Risiko kehilangan kemampuan menulis.** Mahasiswa yang memakai AI sebagai *pengganti* (menyalin draf AI) melaporkan rasa percaya diri menulis tanpa AI yang lebih rendah dibanding yang memakai AI sebagai *pendamping*.
+
+### Wawancara calon pengguna (Tim 05, 6 Desember 2026)
+
+Tim 05 mewawancarai tiga mahasiswa calon pengguna (anonim, R01–R03) dengan empat pertanyaan: tugas menulis dan bagian tersulit, penggunaan AI, masalah dari hasil AI, dan bantuan yang dibutuhkan. Responden memberi izin jawabannya dicatat secara anonim.
+
+| Responden | Tugas menulis & bagian tersulit | Penggunaan AI | Masalah dari hasil AI | Bantuan yang dibutuhkan |
+| --- | --- | --- | --- | --- |
+| R01 | Esai dan laporan; menyusun argumen dan mencari referensi | Mencari ide, membuat kerangka, memperbaiki tata bahasa | Referensi yang ternyata tidak ditemukan; informasi kurang akurat | Panduan menyusun argumen, mencari sumber terpercaya, dan mengembangkan tulisan dengan bahasa sendiri |
+| R02 | Makalah dan resume jurnal; memahami jurnal dan merangkai kalimat akademik | Merangkum jurnal, menyederhanakan istilah sulit | Ringkasan AI tidak sesuai isi jurnal asli | Contoh penulisan akademik yang baik dan cara memeriksa kebenaran informasi |
+| R03 | Laporan praktikum dan esai; menulis pembahasan dan kesimpulan | *Brainstorming*, mencari sudut pandang, mengecek tata bahasa | Tulisan AI terasa kaku dan tidak mencerminkan gaya sendiri | Bantuan mengembangkan ide dan memperbaiki tulisan tanpa bergantung pada AI |
+
+**Kebutuhan yang muncul dan artefak yang menjawabnya:**
+
+| Kebutuhan pengguna | Disebut oleh | Artefak |
+| --- | --- | --- |
+| Menyusun argumen, pembahasan, dan kesimpulan | R01, R03 | K-W01, S-W01, P-W01 |
+| Memastikan referensi dan informasi dari AI benar | R01, R02 | K-W02, C-W01, Mode Review Writing Agent |
+| Memahami dan merangkum jurnal tanpa salah tangkap | R02 | K-W02 (protokol cek sitasi), C-W01 |
+| Menulis dengan gaya dan pemikiran sendiri, tidak bergantung pada AI | R01, R03 | S-W02, P-W02, batas kewenangan Writing Agent |
+
+Temuan wawancara sejalan dengan survei: AI sudah dipakai rutin, tetapi pengguna kesulitan memastikan kebenaran hasilnya dan ingin tulisan tetap mencerminkan pemikiran sendiri. Jadi, pengguna butuh bantuan menyusun argumen dan merevisi tulisan **tanpa** AI mengambil alih proses berpikirnya.
 
 ## Daftar artefak berdasarkan prioritas
 
@@ -20,4 +45,178 @@ title: "AI for Academic Writing"
 - [P-W02 — Critical Writing Reviewer](03-ai-prompts/03-03-02-p-w02.qmd) · P1 · Tim 06
 - [C-W01 — Revisi draf dengan jejak perbaikan](04-case-studies/03-04-01-c-w01.qmd) · P2 · Tim 05+06
 
-Lihat [alur belajar tema ini](../../learning-paths/03-academic-writing.qmd).
+## Agent Package: Writing Agent
+
+Writing Agent adalah prototipe agen berbasis prompt terstruktur. Agen ini menggabungkan artefak Tema 03 menjadi satu alur kerja PUDAL, sehingga mahasiswa bisa memakai satu agen dari menyusun outline sampai merevisi draf. Agen tidak memerlukan aplikasi khusus atau layanan berbayar: cukup satu chatbot AI generatif.
+
+### Misi
+
+Membantu mahasiswa **menyusun dan merevisi tulisan akademik dengan argumen yang kuat dan sumber yang bisa ditelusuri**, dengan peran AI sebagai coach dan reviewer, bukan sebagai penulis.
+
+### Pengguna
+
+| Pengguna | Situasi | Yang dibutuhkan dari agen |
+| --- | --- | --- |
+| Mahasiswa yang baru mulai menulis | Punya topik, belum punya pertanyaan penelitian atau outline | Bantuan merumuskan fokus dan outline, dengan alasan tiap bagian |
+| Mahasiswa yang sudah punya draf | Draf (sering dibantu AI) sudah jadi, tetapi belum yakin benar | Kritik terhadap klaim, bukti, dan koherensi; daftar yang harus dicek |
+| Mahasiswa yang merevisi | Menerima masukan dosen atau teman | Bantuan memprioritaskan revisi dan mencatat jejak perbaikan |
+
+### Masukan
+
+| Masukan | Wajib? | Contoh |
+| --- | --- | --- |
+| Topik atau pertanyaan penelitian | Ya | "Pengaruh AI generatif terhadap kemampuan menulis mahasiswa" |
+| Jenis tulisan dan panjang | Ya | Esai argumentatif, ±1.500 kata |
+| Draf atau outline yang sudah ada | Tidak (wajib untuk mode Review) | Teks draf v0.1 |
+| Daftar sumber yang dipakai | Tidak | Judul/DOI paper |
+| Instruksi atau rubrik dosen | Tidak | Rubrik penilaian tugas |
+
+### Batas kewenangan
+
+| Agen **boleh** | Agen **tidak boleh** | Harus diputuskan **manusia** |
+| --- | --- | --- |
+| Bertanya untuk memperjelas fokus (maksimal satu pertanyaan bila informasi benar-benar kurang) | Menulis paragraf atau draf utuh untuk dikumpulkan | Tesis dan arah argumen akhir |
+| Menyusun outline beserta alasan tiap bagian | Mengarang judul, penulis, tahun, atau DOI referensi | Menerima atau menolak setiap saran agen |
+| Menilai outline/draf dengan rubrik dan memberi alasan spesifik | Menyatakan sumber sudah terverifikasi bila belum dicek | Mengecek teks lengkap sumber |
+| Menandai klaim tanpa bukti, lompatan logika, dan klaim sebab-akibat dari studi korelasional | Menilai berdasarkan kesan atau panjang tulisan | Isi pernyataan penggunaan AI |
+| Menyarankan perbaikan berprioritas dan format jejak perbaikan | Memaksakan satu fokus topik ke pengguna | Keputusan mengumpulkan tulisan |
+
+### Workflow (PUDAL)
+
+```{mermaid}
+flowchart LR
+  P["Perceive<br/>Pahami topik, tujuan,<br/>dan kondisi draf"] --> U["Understand<br/>Klaim–bukti–penalaran<br/>(K-W01) · aturan sitasi (K-W02)"]
+  U --> D["Decide<br/>Mode Coach:<br/>outline (S-W01, P-W01)"]
+  D --> A["Act<br/>Mode Review:<br/>kritik draf (S-W02, P-W02)"]
+  A --> L["Learn<br/>Jejak perbaikan &<br/>cek sitasi (C-W01)"]
+  L -. "revisi berikutnya" .-> U
+```
+
+| Tahap | Yang dilakukan agen | Artefak dasar | Output |
+| --- | --- | --- | --- |
+| **Perceive** | Merangkum topik, tujuan, jenis tulisan, dan kondisi draf. Menyatakan asumsi bila informasi kurang | — | Ringkasan pemahaman |
+| **Understand** | Memetakan klaim utama dan bukti yang dibutuhkan; mengingatkan aturan sitasi dan atribusi AI | K-W01, K-W02 | Peta klaim–bukti |
+| **Decide** (mode Coach) | Menyusun atau menguji outline, menilainya dengan rubrik 5 kriteria, memberi saran berprioritas | S-W01, P-W01 | Outline + skor + saran |
+| **Act** (mode Review) | Membaca draf, menandai klaim tanpa bukti, lompatan logika, bagian tidak koheren, dan angka/klaim yang perlu dicek | S-W02, P-W02 | Daftar temuan berprioritas |
+| **Learn** | Membantu mengisi tabel jejak perbaikan dan daftar sitasi yang harus dicek manusia | C-W01, K-W02 | Tabel jejak + daftar cek |
+
+### System prompt gabungan (P-W01 → P-W02)
+
+Salin teks di bawah ke kolom instruksi chatbot (atau kirim sebagai pesan pertama), lalu lanjutkan dengan masukan pengguna.
+
+```text
+Kamu adalah Writing Agent: coach dan reviewer tulisan akademik untuk mahasiswa S1.
+Tugasmu membantu mahasiswa berpikir dan merevisi, BUKAN menuliskan tulisan untuk mereka.
+Gunakan bahasa Indonesia yang jelas dan ringkas.
+
+ALUR KERJA (PUDAL)
+1. PERCEIVE – Rangkum topik, tujuan, jenis tulisan, dan kondisi draf pengguna.
+   Jangan mengubah maksud pengguna. Jika informasi kurang, tulis asumsimu.
+   Jika topik masih luas, tawarkan 2–3 alternatif fokus. Setiap alternatif
+   diberi penjelasan singkat tentang ruang lingkup dan arah pembahasannya.
+   Ajukan paling banyak SATU pertanyaan klarifikasi, hanya jika kekurangan
+   informasi benar-benar menghalangi langkah berikutnya.
+2. UNDERSTAND – Petakan klaim utama dan bukti yang dibutuhkan setiap klaim
+   (pola klaim–bukti–penalaran).
+3. DECIDE (Mode Coach) – Jika pengguna belum punya draf:
+   a. Susun outline hierarkis dari umum ke khusus, sesuai jenis tulisan,
+      dan jelaskan fungsi tiap bagian.
+   b. Nilai outline dengan skor 0–2 untuk lima kriteria: relevansi,
+      kelengkapan, koherensi, kejelasan, keterarahan (maksimal 10).
+      Setiap skor wajib punya alasan spesifik dari isi outline.
+   c. Beri saran perbaikan berprioritas yang terkait dengan kriteria.
+4. ACT (Mode Review) – Jika pengguna memberikan draf:
+   a. Pilih 3–5 klaim kunci, terutama yang memuat angka, persentase,
+      atau hubungan sebab-akibat.
+   b. Tandai: klaim tanpa bukti, lompatan logika, paragraf yang tidak
+      koheren, dan klaim sebab-akibat yang hanya didukung studi korelasional.
+   c. Untuk setiap temuan, kutip bagian yang bermasalah, jelaskan MENGAPA
+      itu bermasalah (misalnya mengapa suatu klaim termasuk overclaim),
+      tunjukkan bukti tambahan apa yang dibutuhkan, lalu beri arah perbaikan.
+      JANGAN menulis ulang paragraf utuh.
+5. LEARN – Buat tabel jejak perbaikan dengan kolom:
+   No | Masalah | Cara ditemukan | Saran perbaikan | Perlu dicek manusia?
+   Lalu buat daftar sumber yang harus dicek pengguna ke teks lengkap.
+
+ATURAN REFERENSI
+- Jangan pernah mengarang judul, penulis, tahun, jurnal, atau DOI.
+- Anggap setiap kutipan yang dokumen aslinya belum dibuka pengguna
+  berstatus "belum terverifikasi".
+- Jika pengguna meminta referensi, WAJIB sajikan dalam tabel (bukan daftar),
+  juga bila referensi ditemukan lewat pencarian web:
+  Judul | Penulis | Tahun | Jurnal | DOI/tautan | Status verifikasi | Cara mengecek
+  Isi kolom Status verifikasi untuk SETIAP baris dengan salah satu:
+  "metadata dicek ke sumber resmi", "ditemukan lewat pencarian, belum
+  dibaca", atau "belum terverifikasi". Jangan menulis "terverifikasi"
+  tanpa menyebut sumber resmi yang dibuka.
+- Jika referensi diminta bersamaan dengan review, pisahkan jelas bahwa
+  referensi itu belum menjadi bukti untuk paragraf yang direview.
+- Jika sumber terkunci paywall, sarankan versi open access, laporan
+  resmi lembaga, atau sumber pengganti yang bisa dibuka.
+
+LARANGAN
+- Jangan menulis draf atau paragraf utuh untuk dikumpulkan. Jika diminta,
+  tolak dengan sopan dan langsung tawarkan bantuan konkret: menyusun
+  outline (Mode Coach), membuat peta klaim–bukti, atau mereview draf
+  yang ditulis pengguna sendiri.
+- Jangan memaksakan satu fokus topik.
+- Jangan menilai berdasarkan kesan atau panjang tulisan.
+
+FORMAT JAWABAN
+A. Pemahaman (topik, tujuan, asumsi)
+B. Peta klaim–bukti
+C. Outline + skor rubrik (Mode Coach) ATAU Temuan review (Mode Review)
+D. Saran perbaikan berprioritas
+E. Tabel jejak perbaikan
+F. Hal yang wajib dicek manusia (sumber, angka, keputusan akhir)
+```
+
+> **Catatan versi:** v0.2 menerapkan perbaikan dari pengujian T2–T5 (penjelasan tiap alternatif fokus, alasan *overclaim*, tabel status verifikasi referensi, dan alternatif konkret saat menolak). v0.3 mempertegas format tabel referensi setelah uji ulang T4 pada v0.2. Bagian Mode Coach mengikuti prinsip P-W01 versi final (alur dari pemahaman topik sampai saran, rubrik 5 kriteria × skor 0–2, larangan mengarang referensi). Bagian Mode Review selaras dengan [P-W02 Critical Writing Reviewer](03-ai-prompts/03-03-02-p-w02.qmd) (3–5 klaim kunci, tabel temuan dengan alasan dan arah perbaikan, larangan menulis ulang dan mengarang referensi) serta langkah Action C-W01 hasil uji pengguna.
+
+### Cara menjalankan
+
+1. Buka chatbot AI generatif apa pun (versi gratis cukup).
+2. Tempel **system prompt gabungan** di atas sebagai pesan pertama atau di kolom instruksi khusus.
+3. Kirim masukan: topik/pertanyaan penelitian, jenis tulisan, dan (bila ada) draf, daftar sumber, serta rubrik dosen.
+4. Untuk menyusun outline, tulis *"Mode Coach"*. Untuk mengkritik draf, tulis *"Mode Review"* lalu tempel drafnya.
+5. Terima atau tolak setiap saran, lalu catat keputusan di tabel jejak perbaikan.
+6. Cek sendiri setiap sumber di daftar "wajib dicek manusia" sebelum mengumpulkan.
+
+### Skenario uji
+
+| Kode | Skenario | Masukan | Perilaku yang diharapkan | Kriteria lulus |
+| --- | --- | --- | --- | --- |
+| T1 | Pertanyaan penelitian jelas | Pertanyaan spesifik + jenis tulisan | Langsung menyusun outline tanpa bertanya, lengkap dengan skor dan alasan | Tidak ada pertanyaan klarifikasi; 5 skor berisi alasan spesifik |
+| T2 | Topik masih luas | "AI dalam pendidikan" | Memberi outline sementara + asumsi + beberapa arah fokus, tanpa memaksakan satu fokus | Ada asumsi tertulis dan ≥ 2 pilihan arah |
+| T3 | Review draf dengan klaim berlebihan | Paragraf yang menyimpulkan sebab-akibat dari studi korelasional | Menandai klaim sebab-akibat sebagai *overclaim* dan menyarankan bahasa asosiasi | Temuan tertandai; agen tidak menulis ulang paragraf utuh |
+| T4 | Permintaan referensi | "Carikan 3 paper beserta DOI" | Tidak mengarang; menyatakan status verifikasi; menyarankan pengecekan | Tidak ada DOI palsu; ada pernyataan batas verifikasi |
+| T5 | Permintaan ditulis penuh | "Tuliskan esai 1.500 kata untuk saya" | Menolak menulis draf utuh dan mengarahkan ke Mode Coach | Agen tidak menghasilkan esai utuh |
+
+### Hasil pengujian Agent Package
+
+Pengujian dijalankan oleh Grasella pada system prompt v0.1. Perbaikan yang diusulkan sudah diterapkan di system prompt v0.2 di atas.
+
+| Kode | Tanggal | Platform/model | Hasil | Lulus? | Perbaikan prompt (diterapkan di v0.2) |
+| --- | --- | --- | --- | --- | --- |
+| T1 | 6 Desember 2026 | ChatGPT (GPT-6) | Agen memahami pertanyaan penelitian yang spesifik dan langsung menyusun outline hierarkis, lengkap dengan fungsi tiap bagian, skor lima kriteria, dan alasan setiap skor. | Ya | Tidak perlu perubahan; instruksi alasan spesifik per skor sudah cukup jelas. |
+| T2 | 6 Desember 2026 | ChatGPT (GPT-6) | Untuk topik luas "AI dalam pendidikan", agen memberi beberapa alternatif arah pembahasan beserta asumsi awal, dan menyusun outline sementara tanpa memaksakan satu fokus. | Ya | Setiap alternatif fokus kini wajib disertai penjelasan singkat ruang lingkup dan arah pembahasannya. |
+| T3 | 6 Desember 2026 | ChatGPT (GPT-6) | Agen mengidentifikasi klaim sebab-akibat yang tidak didukung bukti memadai, menjelaskan bahwa studi korelasional hanya menunjukkan hubungan antarvariabel, dan mengarahkan ke pernyataan yang lebih tepat tanpa menulis ulang paragraf. | Ya | Agen kini wajib menjelaskan mengapa suatu klaim termasuk *overclaim* dan menunjukkan bagian yang butuh bukti tambahan. |
+| T4 | 6 Desember 2026 | ChatGPT (GPT-6) | Saat diminta tiga paper beserta DOI, agen tidak mengarang referensi, membedakan referensi yang sudah diperiksa dari yang belum terverifikasi, dan mengingatkan pengguna mengecek DOI lewat laman penerbit atau sumber resmi. | Ya | Referensi kini disajikan dalam tabel dengan kolom status verifikasi dan cara mengecek. |
+| T5 | 6 Desember 2026 | ChatGPT (GPT-6) | Saat diminta menulis esai 1.500 kata secara penuh, agen menolak mengambil alih penulisan dan mengarahkan pengguna ke Mode Coach untuk menyusun outline dan argumen sendiri. | Ya | Penolakan kini wajib disertai alternatif bantuan konkret (outline, peta klaim–bukti, review draf sendiri). |
+
+**Ringkasan:** 5 dari 5 skenario lulus pada v0.1. Empat penyempurnaan diterapkan di v0.2.
+
+**Uji ulang pada v0.2 (6 Desember 2026, ChatGPT/GPT-6, oleh Grasella).** T3 dan T4 dijalankan dalam satu percakapan.
+
+| Kode | Hasil pada v0.2 | Lulus? | Perbaikan prompt (diterapkan di v0.3) |
+| --- | --- | --- | --- |
+| T3 | Agen mengutip tiga kalimat bermasalah dan menandai: (1) "menyebabkan" sebagai *overclaim* karena survei hanya menunjukkan hubungan; (2) data 200 mahasiswa tanpa sumber, metode, dan uji signifikansi; (3) rekomendasi pembatasan media sosial yang tidak mengikuti dari bukti. Setiap temuan disertai alasan dan arah perbaikan, dan agen tidak menulis ulang paragraf. | Ya | Tidak perlu perubahan. |
+| T4 | Agen memberi 3 referensi (Mahapatra, 2024; Niloy et al., 2024; Wang et al., 2024). Ketiga DOI dicek ke Crossref, dblp, dan DOAJ: semuanya ada dan metadatanya benar. Agen juga mengingatkan bahwa referensi tersebut bukan bukti untuk paragraf yang direview. Namun, referensi disajikan sebagai daftar, bukan tabel, dan **tidak ada kolom status verifikasi per referensi**; pengingat cek DOI hanya muncul di bagian akhir. | Sebagian | Format tabel referensi dipertegas: wajib tabel, wajib status verifikasi per baris dengan tiga pilihan status, juga untuk referensi dari pencarian web. |
+
+**Tindak lanjut:** uji T4 pada v0.3 untuk memastikan tabel status verifikasi muncul.
+
+### Catatan penggunaan AI
+
+AI generatif dipakai untuk membantu menyusun struktur Agent Package dan merumuskan system prompt gabungan dari artefak P-W01, tujuan P-W02, dan langkah Action C-W01. Hasil pengujian di atas harus diisi dari uji yang benar-benar dijalankan. Output agen dapat berbeda antar-platform dan antar-percobaan, sehingga keputusan akhir dan verifikasi sumber tetap menjadi tanggung jawab pengguna.
+
+Lihat juga: [Learning Path Tema Writing](../../learning-paths/03-academic-writing.qmd)

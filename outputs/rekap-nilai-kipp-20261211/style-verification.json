@@ -1,0 +1,103 @@
+{
+  "workbook": "C:\\gh2\\kipp-triune-academic-commons\\outputs\\rekap-nilai-kipp-20261211\\rekap-nilai-akhir-kipp.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 4,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 4,
+    "cells": 11519,
+    "ordinaryTableRows": 8
+  },
+  "titleRanges": {
+    "Sheet-1!B2:O2": {
+      "expectedColumns": 14,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Sheet-2!B2:Z2": {
+      "expectedColumns": 25,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Sheet-3!B2:P2": {
+      "expectedColumns": 15,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Sheet-4!B2:S2": {
+      "expectedColumns": 18,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Sheet-1": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Sheet-2": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Sheet-3": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Sheet-4": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {
+    "Sheet-1!F8:M72": 520,
+    "Sheet-3!D8:M72": 650,
+    "Sheet-4!D8:Q72": 910
+  },
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [
+    "Sheet-1!B7:O7",
+    "Sheet-2!B7:Z7",
+    "Sheet-3!B7:O7",
+    "Sheet-4!B7:S7"
+  ],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Sheet-1": {
+      "bodySizePt": 10,
+      "checkedCells": 555
+    },
+    "Sheet-3": {
+      "bodySizePt": 10,
+      "checkedCells": 438
+    },
+    "Sheet-4": {
+      "bodySizePt": 10,
+      "checkedCells": 849
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

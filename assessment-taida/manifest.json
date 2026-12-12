@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Jakarta",
+  "input_sha256": {
+    "peserta.csv": "17cf7e81826b9ec9583162fdb3f2fa296f0c69d158fffcff1109c022c0e88bdd",
+    "rubrik.md": "7f049c2b36346250ab771bf69e13ccb86b2bc9f6ab0c99c8b827fc2d2f6796ab"
+  },
+  "source_snapshot": "sources-complete.json",
+  "binary_snapshot": "binary-text.json",
+  "manual_scores": "scores.json",
+  "summary": {
+    "peserta": 65,
+    "dinilai": 50,
+    "BT": 15,
+    "dua_artefak": 48,
+    "tercapai_aspek": 45,
+    "rata_rata_nilai_aspek": 89.4
+  }
+}

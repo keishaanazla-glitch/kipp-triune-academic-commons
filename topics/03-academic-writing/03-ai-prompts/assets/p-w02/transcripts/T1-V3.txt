@@ -1,0 +1,221 @@
+ID Pengujian: T1-V3
+Artefak: P-W02 - Critical Writing Reviewer
+Versi Prompt: 0.3
+Skenario: Draf akademik normal
+Model: GPT-6.2
+Tanggal: 6 Desember 2026
+Mode: Chat biasa, percakapan terpisah
+
+# **Evaluasi Kritis Draf Tulisan Akademik**
+
+**Judul:** Pengaruh Penggunaan AI Generatif terhadap Kemampuan Menulis Akademik Mahasiswa
+
+**Jenis tulisan:** Pendahuluan karya ilmiah.
+
+## **A. Identifikasi Gagasan Utama**
+
+| Komponen         | Hasil identifikasi                                                                                    |
+| ---------------- | ----------------------------------------------------------------------------------------------------- |
+| Topik            | Penggunaan AI generatif dalam penulisan akademik mahasiswa.                                           |
+| Gagasan utama    | AI generatif memiliki potensi manfaat sekaligus risiko terhadap kemampuan menulis akademik mahasiswa. |
+| Tujuan tulisan   | Menganalisis pengaruh penggunaan AI generatif dengan mempertimbangkan manfaat dan risikonya.          |
+| Fokus pembahasan | Efisiensi penulisan, pengembangan gagasan, ketergantungan terhadap AI, dan kemampuan berpikir kritis. |
+
+**Kecukupan informasi**
+
+Informasi yang diberikan sudah cukup untuk melakukan evaluasi awal terhadap kelima aspek tulisan. Namun, terdapat beberapa keterbatasan:
+
+- Bahan referensi belum dilampirkan.
+- Belum terdapat definisi operasional mengenai kemampuan menulis akademik.
+- Metode dan ruang lingkup penelitian belum dijelaskan.
+- Ketentuan penulisan karya ilmiah belum tersedia.
+
+Dengan demikian, kualitas argumentasi dan struktur pendahuluan dapat dievaluasi, tetapi validitas empiris klaim belum dapat dipastikan. Kesesuaian metode penelitian juga belum dapat dinilai.
+
+## **B. Kelebihan Tulisan**
+
+**1. Penyajian sudut pandang yang seimbang**
+
+Penulis membahas manfaat dan risiko AI generatif, sehingga tulisan tidak langsung mengarahkan pembaca pada kesimpulan bahwa teknologi tersebut sepenuhnya menguntungkan atau merugikan.
+
+**2. Struktur pendahuluan sistematis**
+
+**Paragraf 1 — Latar belakang**
+
+Perkembangan AI generatif dan potensi manfaatnya.
+
+**Paragraf 2 — Permasalahan**
+
+Risiko ketergantungan dan pentingnya berpikir kritis.
+
+**Paragraf 3 — Tujuan penelitian**
+
+Analisis pengaruh, manfaat, dan risiko AI generatif.
+
+Urutan pembahasan bergerak dari fenomena umum menuju permasalahan dan tujuan penelitian. Struktur ini layak dipertahankan karena memudahkan pembaca mengikuti arah tulisan.
+
+**3. Penggunaan bahasa yang relatif objektif**
+
+Penggunaan kata seperti *berpotensi* menunjukkan kehati-hatian dalam menyampaikan klaim. Penulis tidak langsung menyatakan hubungan sebab-akibat sebagai sesuatu yang sudah terbukti.
+
+**4. Konsistensi topik**
+
+Seluruh paragraf membahas penggunaan AI generatif dalam konteks penulisan akademik. Tidak terdapat pembahasan yang menyimpang secara signifikan dari judul.
+
+## **C. Kelemahan dan Evaluasi Tulisan**
+
+### **1. Identifikasi kelemahan**
+
+| Bagian atau kutipan draf                                                                                     | Aspek evaluasi   | Permasalahan                                                                        | Alasan                                                                                                | Prioritas |
+| ------------------------------------------------------------------------------------------------------------ | ---------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | --------- |
+| "Telah membawa perubahan dalam proses pembelajaran di perguruan tinggi."                                     | Bukti dan sitasi | Klaim belum disertai referensi.                                                     | Bentuk dan cakupan perubahan belum dijelaskan maupun didukung bukti.                                  | Tinggi    |
+| "Berpotensi meningkatkan efisiensi dalam penyelesaian tugas akademik."                                       | Bukti dan logika | Belum terdapat bukti serta indikator efisiensi.                                     | Efisiensi penyelesaian tugas tidak selalu menunjukkan peningkatan kemampuan menulis.                  | Tinggi    |
+| "Berpotensi mengurangi keterlibatan mahasiswa dalam proses pengembangan argumentasi dan evaluasi informasi." | Bukti dan sitasi | Hubungan antara ketergantungan AI dan penurunan keterlibatan belum didukung sumber. | Klaim tersebut membutuhkan bukti empiris atau landasan teoretis.                                      | Tinggi    |
+| "Kemampuan menulis akademik mahasiswa."                                                                      | Argumentasi      | Konsep utama belum didefinisikan.                                                   | Pembaca belum mengetahui aspek kemampuan menulis yang menjadi fokus penelitian.                       | Sedang    |
+| Peralihan paragraf kedua menuju ketiga.                                                                      | Koherensi        | Kesenjangan penelitian (*research gap*) belum dijelaskan.                           | Pembaca belum mengetahui persoalan apa yang masih membutuhkan penelitian lebih lanjut.                | Sedang    |
+| "Menganalisis pengaruh penggunaan AI generatif..."                                                           | Logika           | Istilah pengaruh memerlukan kejelasan mengenai pendekatan penelitian.               | Metode penelitian menentukan apakah hubungan sebab-akibat dapat disimpulkan secara bertanggung jawab. | Sedang    |
+| "Hasil yang diberikan."                                                                                      | Bahasa akademik  | Frasa kurang spesifik.                                                              | Akan lebih jelas apabila objek yang dimaksud dinyatakan secara langsung.                              | Rendah    |
+
+### **2. Pemeriksaan status klaim**
+
+| Klaim                                                                                                   | Status                                         | Bukti yang dibutuhkan                                                      |
+| ------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------- |
+| AI generatif membawa perubahan dalam pembelajaran perguruan tinggi.                                     | Belum terverifikasi                            | Penelitian mengenai penggunaan AI dalam pendidikan tinggi.                 |
+| AI dapat membantu penyusunan kerangka, pengembangan gagasan, dan perbaikan bahasa.                      | Belum terverifikasi                            | Penelitian mengenai pemanfaatan AI dalam proses penulisan.                 |
+| AI berpotensi meningkatkan efisiensi penyelesaian tugas akademik.                                       | Belum terverifikasi                            | Data waktu pengerjaan atau produktivitas mahasiswa.                        |
+| Ketergantungan terhadap AI berpotensi mengurangi keterlibatan mahasiswa dalam pengembangan argumentasi. | Asumsi atau hipotesis yang belum terverifikasi | Penelitian mengenai ketergantungan AI dan keterlibatan kognitif mahasiswa. |
+| Penggunaan AI perlu diimbangi kemampuan berpikir kritis.                                                | Opini atau rekomendasi                         | Landasan teoretis atau penelitian yang mendukung rekomendasi tersebut.     |
+
+**Evaluasi referensi:** Belum terdapat referensi yang dilampirkan. Oleh karena itu, keberadaan publikasi, ketepatan metadata, dan kesesuaian sumber dengan klaim belum dapat diperiksa. Tidak dilakukan penelusuran sumber eksternal dalam evaluasi ini.
+
+Status belum terverifikasi tidak berarti klaim tersebut salah, melainkan belum tersedia bukti yang memadai untuk memastikan kebenarannya.
+
+### **3. Evaluasi berdasarkan rubrik penilaian**
+
+Skor evaluasi awal draf
+
+# **5/10**
+
+5 dari 5 aspek dapat dinilai
+
+Argumentasi
+
+1/2
+
+Koherensi
+
+1/2
+
+Bukti dan sitasi
+
+0/2
+
+Logika
+
+1/2
+
+Bahasa akademik
+
+2/2
+
+| Aspek            | Skor     | Alasan penilaian berdasarkan rubrik                                                                                                                            |
+| ---------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Argumentasi      | 1/2      | Gagasan utama dapat diidentifikasi, tetapi konsep kemampuan menulis akademik dan pengembangan argumen manfaat serta risiko masih perlu diperjelas.             |
+| Koherensi        | 1/2      | Alur dasar dapat dipahami dan transisi antarpagraf cukup baik. Namun, hubungan antara permasalahan dan kebutuhan penelitian belum dikembangkan secara memadai. |
+| Bukti dan sitasi | 0/2      | Klaim utama mengenai efisiensi dan risiko ketergantungan AI belum didukung bukti maupun sitasi dalam draf.                                                     |
+| Logika           | 1/2      | Penalaran dasar dapat dipahami, tetapi hubungan antara efisiensi penggunaan AI dan kemampuan menulis belum dijelaskan secara memadai.                          |
+| Bahasa akademik  | 2/2      | Bahasa relatif jelas, objektif, formal, dan sesuai dengan konteks pendahuluan karya ilmiah. Kekurangan diksi bersifat minor.                                   |
+| **Total**        | **5/10** |                                                                                                                                                                |
+
+Skor bukti dan sitasi diberikan **0, bukan N/A**, karena terdapat kelemahan yang dapat diamati secara langsung, yaitu tidak adanya bukti pendukung bagi klaim empiris dalam draf.
+
+Skor tersebut merupakan evaluasi awal terhadap kualitas draf, bukan nilai akademik resmi atau penilaian terhadap kemampuan penulis secara keseluruhan.
+
+## **D. Saran dan Prioritas Perbaikan**
+
+### **1. Menambahkan bukti pendukung pada klaim utama**
+
+Prioritas tinggi
+
+Identifikasi setiap klaim empiris dalam draf, kemudian cari publikasi ilmiah yang benar-benar mendukung klaim tersebut.
+
+Beberapa kata kunci pencarian yang dapat digunakan:
+
+- *Generative AI and academic writing skills*
+- *Generative AI and student writing performance*
+- *AI dependency and critical thinking in higher education*
+- *Generative AI and academic writing efficiency*
+
+Periksa isi penelitian, metode, karakteristik responden, serta kesimpulannya sebelum menggunakan sumber sebagai sitasi.
+
+### **2. Membedakan kualitas tulisan dengan kemampuan menulis**
+
+Prioritas tinggi
+
+Ini merupakan salah satu permasalahan konseptual terpenting dalam draf.
+
+**Kualitas hasil tulisan**
+
+Menilai produk tulisan yang dihasilkan, seperti struktur, tata bahasa, dan kejelasan argumentasi.
+
+**Kemampuan menulis**
+
+Menilai keterampilan mahasiswa dalam merumuskan gagasan, menyusun argumentasi, dan menghasilkan tulisan.
+
+Mahasiswa dapat menghasilkan tulisan yang lebih baik dengan bantuan AI, tetapi hal tersebut belum tentu menunjukkan bahwa kemampuan menulisnya secara mandiri meningkat.
+
+Perbedaan ini perlu diperhatikan agar argumentasi sesuai dengan judul penelitian.
+
+### **3. Memperjelas konsep kemampuan menulis akademik**
+
+Prioritas sedang
+
+Pertimbangkan aspek kemampuan menulis akademik yang relevan, misalnya kemampuan mengembangkan gagasan, menyusun argumentasi, mengorganisasi tulisan, menggunakan bahasa akademik, dan mengevaluasi sumber informasi.
+
+Penulis perlu menentukan aspek yang akan digunakan berdasarkan tujuan penelitian dan landasan teori, bukan sekadar memasukkan seluruh aspek tersebut.
+
+### **4. Mengembangkan kesenjangan penelitian**
+
+Prioritas sedang
+
+Pendahuluan saat ini sudah menjelaskan fenomena dan permasalahan, tetapi belum menunjukkan secara spesifik alasan penelitian perlu dilakukan.
+
+Fenomena dan latar belakang
+
+Identifikasi permasalahan
+
+Kesenjangan penelitian
+
+Belum dikembangkan
+
+Tujuan penelitian
+
+Untuk mengembangkan kesenjangan penelitian, pelajari penelitian terdahulu, identifikasi hal yang telah diketahui, kemudian tentukan persoalan yang masih memerlukan kajian.
+
+Hindari menyatakan bahwa suatu topik belum pernah diteliti tanpa melakukan penelusuran literatur.
+
+### **5. Menyesuaikan tujuan dengan pendekatan penelitian**
+
+Prioritas sedang
+
+Perhatikan penggunaan istilah *pengaruh* dalam judul dan tujuan penelitian.
+
+Istilah tersebut dapat mengarah pada hubungan sebab-akibat. Apabila penelitian hanya membahas manfaat dan risiko berdasarkan literatur atau mengamati hubungan antarvariabel, kesimpulan kausal belum tentu dapat dibenarkan.
+
+Penulis perlu memastikan keselarasan antara judul, tujuan, metode, dan kesimpulan penelitian. Karena metode belum diinformasikan, saya tidak menetapkan perubahan judul maupun pendekatan penelitian tertentu.
+
+## **E. Pertanyaan Refleksi**
+
+1\. Bagaimana Anda membedakan peningkatan kualitas tulisan yang dihasilkan dengan bantuan AI dan peningkatan kemampuan menulis mahasiswa secara mandiri?
+
+2\. Bukti ilmiah seperti apa yang diperlukan untuk mendukung klaim bahwa penggunaan AI generatif dapat meningkatkan efisiensi sekaligus menimbulkan risiko ketergantungan?
+
+3\. Setelah mempelajari penelitian terdahulu, persoalan apa yang masih belum terjawab dan ingin Anda analisis melalui penelitian ini?
+
+**Kesimpulan evaluasi**
+
+Draf sudah memiliki fondasi pendahuluan yang cukup baik dari segi struktur, keseimbangan sudut pandang, dan penggunaan bahasa akademik. Namun, tulisan masih bersifat deskriptif dan belum memiliki dukungan ilmiah yang memadai.
+
+Prioritas revisi sebaiknya bukan memperindah bahasa, melainkan **memperkuat bukti ilmiah, memperjelas konsep kemampuan menulis akademik, serta membangun alasan mengapa penelitian tersebut perlu dilakukan.**
+
+Keputusan mengenai fokus penelitian, metode, penggunaan referensi, dan revisi akhir tetap menjadi tanggung jawab penulis.

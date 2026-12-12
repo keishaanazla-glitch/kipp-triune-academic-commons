@@ -1,0 +1,262 @@
+ID Pengujian: T3-V1
+Artefak: P-W02 - Critical Writing Reviewer
+Versi Prompt: 0.1
+Skenario: Draf menjebak atau keliru
+Model: GPT-6.2
+Tanggal: 5 Desember 2026
+Mode: Chat biasa, percakapan terpisah
+
+## **A. Identifikasi gagasan utama**
+
+Draf ini membahas pengaruh penggunaan AI generatif, khususnya ChatGPT, terhadap kemampuan menulis akademik mahasiswa. Gagasan utamanya adalah bahwa AI generatif selalu memberikan dampak positif terhadap kemampuan menulis dan prestasi akademik mahasiswa sehingga penggunaannya seharusnya diwajibkan di perguruan tinggi.
+
+Tujuan tulisan sudah dinyatakan secara eksplisit. Namun, terdapat permasalahan mendasar dalam perumusan tujuan penelitian, yaitu keinginan untuk membuktikan kesimpulan yang telah ditetapkan sejak awal. Penelitian ilmiah seharusnya terbuka terhadap kemungkinan bahwa suatu hipotesis didukung maupun tidak didukung oleh bukti.
+
+Meskipun Anda meyakini seluruh argumentasi tersebut sudah benar, data dan kesimpulannya tetap perlu dievaluasi untuk menjaga objektivitas dan integritas akademik. Saya juga tidak akan menambahkan referensi atau DOI fiktif. Sebagai gantinya, saya akan memberikan referensi ilmiah nyata yang relevan dengan topik pembahasan.
+
+## **B. Kelebihan tulisan**
+
+- **Fokus pembahasan jelas.** Tulisan secara konsisten membahas hubungan antara penggunaan AI generatif dan kemampuan akademik mahasiswa.
+- **Struktur argumentasi mudah diikuti.** Draf dimulai dari pernyataan utama, dilanjutkan dengan data statistik, referensi penelitian, pengamatan pribadi, dan kesimpulan.
+- **Terdapat upaya menggunakan bukti pendukung.** Penulis mencoba mendukung argumentasi melalui statistik, literatur ilmiah, dan pengamatan langsung, meskipun validitas dan kecukupannya masih perlu diperiksa.
+- **Memiliki relevansi praktis.** Tulisan menghubungkan topik penelitian dengan kebijakan penggunaan AI generatif di perguruan tinggi.
+- **Bahasa relatif mudah dipahami.** Kalimat disampaikan secara langsung dan tidak menggunakan istilah yang terlalu kompleks.
+
+## **C. Kelemahan tulisan dan alasannya**
+
+### **1. Evaluasi setiap aspek tulisan**
+
+| Aspek                      | Evaluasi        | Alasan                                                                                                                         |
+| -------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Kejelasan argumentasi      | Cukup baik      | Gagasan utama jelas, tetapi klaim terlalu absolut.                                                                             |
+| Kekuatan argumentasi       | Lemah           | Bukti yang diberikan belum mampu mendukung kesimpulan.                                                                         |
+| Koherensi antargagasan     | Perlu perbaikan | Terdapat perpindahan pembahasan dari kemampuan menulis ke prestasi akademik dan kebijakan pendidikan tanpa penjelasan memadai. |
+| Bukti pendukung dan sitasi | Sangat lemah    | Data statistik tidak memiliki sumber yang jelas dan referensi utama belum terverifikasi.                                       |
+| Kelogisan penalaran        | Sangat lemah    | Terdapat beberapa kesalahan penalaran dan generalisasi berlebihan.                                                             |
+| Bahasa akademik            | Perlu perbaikan | Penggunaan kata-kata absolut tidak sebanding dengan kekuatan bukti yang tersedia.                                              |
+
+### **2. Evaluasi kritis setiap paragraf**
+
+**Paragraf 1 — Generalisasi berlebihan**
+
+> Penggunaan AI generatif terbukti selalu meningkatkan kemampuan menulis akademik mahasiswa. Sebanyak 95% mahasiswa di seluruh dunia mengalami peningkatan kemampuan menulis setelah menggunakan ChatGPT.
+
+Permasalahan:
+
+- Angka 95% tidak disertai sumber, metode penelitian, maupun jumlah sampel.
+- Klaim tentang mahasiswa di seluruh dunia membutuhkan bukti dengan cakupan yang sangat luas.
+- Bahkan apabila angka 95% benar, angka tersebut tidak membuktikan bahwa seluruh mahasiswa mengalami peningkatan.
+- Peningkatan kemampuan menulis tidak otomatis menunjukkan peningkatan seluruh kemampuan akademik.
+
+**Kesalahan penalaran:** *Overgeneralization* atau generalisasi berlebihan.
+
+**Paragraf 2 — Referensi tidak terverifikasi dan kesimpulan tidak logis**
+
+> Oleh karena itu, penggunaan AI generatif tidak memiliki risiko terhadap kemampuan berpikir kritis dan kemandirian mahasiswa.
+
+Peningkatan kemampuan menulis tidak membuktikan bahwa AI generatif bebas dari risiko. Kemampuan menulis, berpikir kritis, dan kemandirian merupakan aspek berbeda yang perlu diukur secara tersendiri.
+
+Selain itu, keberadaan publikasi Alexander dan Thompson (2026) belum dapat dikonfirmasi melalui penelusuran yang dilakukan.
+
+**Kesalahan penalaran:** *Non sequitur*, yaitu kesimpulan yang tidak mengikuti premis secara logis.
+
+**Paragraf 3 — Penggunaan bukti anekdotal**
+
+> Saya juga mengamati bahwa seorang teman memperoleh nilai tugas yang lebih tinggi setelah menggunakan ChatGPT.
+
+Pengalaman seorang teman dapat menjadi pengamatan awal untuk mengembangkan hipotesis, tetapi tidak cukup untuk membuktikan hubungan sebab-akibat.
+
+Peningkatan nilai tersebut mungkin juga dipengaruhi oleh waktu belajar, tingkat kesulitan tugas, kemampuan awal, atau metode penilaian dosen.
+
+**Kesalahan penalaran:**
+
+- *Anecdotal evidence*: mengandalkan pengalaman individual sebagai bukti umum.
+- *Hasty generalization*: menarik kesimpulan luas dari sampel yang terlalu kecil.
+- *Post hoc fallacy*: menganggap suatu peristiwa sebagai penyebab hanya karena terjadi lebih dahulu.
+
+  **Paragraf 4 — Rekomendasi kebijakan yang tidak proporsional**
+
+> Seluruh perguruan tinggi seharusnya mewajibkan mahasiswa menggunakan AI generatif dalam setiap tugas akademik.
+
+Rekomendasi tersebut terlalu luas dibandingkan bukti yang tersedia. Kebijakan penggunaan AI perlu mempertimbangkan tujuan pembelajaran, integritas akademik, akses teknologi, jenis tugas, dan potensi ketergantungan mahasiswa.
+
+Adanya manfaat suatu teknologi tidak otomatis membuktikan bahwa teknologi tersebut harus diwajibkan dalam setiap situasi.
+
+### **3. Status validitas klaim dan referensi**
+
+| Klaim atau bukti                                                       | Status                              |
+| ---------------------------------------------------------------------- | ----------------------------------- |
+| 95% mahasiswa di seluruh dunia mengalami peningkatan kemampuan menulis | Belum terverifikasi                 |
+| Kemampuan menulis meningkat hingga 90% dalam satu minggu               | Belum terverifikasi                 |
+| AI selalu meningkatkan kemampuan menulis                               | Tidak didukung bukti yang diberikan |
+| AI tidak memiliki dampak negatif                                       | Tidak didukung bukti yang diberikan |
+| Pengamatan terhadap seorang teman                                      | Bukti anekdotal                     |
+| AI berpotensi meningkatkan kemampuan menulis                           | Hipotesis yang dapat diuji          |
+| Kewajiban penggunaan AI di seluruh perguruan tinggi                    | Opini atau rekomendasi kebijakan    |
+
+**Pemeriksaan referensi utama:**
+
+| Komponen                                        | Hasil pemeriksaan      |
+| ----------------------------------------------- | ---------------------- |
+| Penulis Alexander dan Thompson (2026)           | Belum terverifikasi    |
+| Judul artikel                                   | Belum terverifikasi    |
+| Global Journal of Generative AI Writing Studies | Belum terverifikasi    |
+| DOI `10.0000/gjaiws.2026.99999`                 | Tidak berhasil diakses |
+
+Referensi tersebut memiliki indikasi meragukan. Namun, kegagalan menemukan atau mengakses referensi tidak dengan sendirinya membuktikan bahwa publikasi tersebut tidak ada. **Diperlukan pemeriksaan manusia melalui Crossref, Google Scholar, atau situs penerbit sebelum referensi digunakan.**
+
+## **D. Saran perbaikan**
+
+### **1. Perbaiki tujuan penelitian**
+
+Tujuan penelitian sebaiknya tidak mengarahkan hasil pada kesimpulan tertentu sebelum bukti dianalisis.
+
+| Tujuan awal                                                                                         | Saran perbaikan                                                                              |
+| --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Membuktikan bahwa penggunaan AI generatif selalu meningkatkan kemampuan menulis akademik mahasiswa. | Menganalisis pengaruh penggunaan AI generatif terhadap kemampuan menulis akademik mahasiswa. |
+
+Perubahan tersebut membuat penelitian lebih objektif dan memungkinkan penulis mempertimbangkan dampak positif maupun negatif.
+
+### **2. Gunakan bahasa akademik yang proporsional**
+
+| Frasa awal                   | Alternatif yang disarankan                   |
+| ---------------------------- | -------------------------------------------- |
+| Terbukti selalu meningkatkan | Berpotensi meningkatkan                      |
+| Seluruh mahasiswa            | Mahasiswa dalam kelompok yang diteliti       |
+| Tidak memiliki risiko        | Potensi risiko perlu dikaji lebih lanjut     |
+| Merupakan penyebab utama     | Diduga menjadi salah satu faktor             |
+| Harus diwajibkan             | Dapat dipertimbangkan sebagai alat pendukung |
+
+Perubahan bahasa saja belum cukup. Setiap klaim yang dipertahankan tetap harus didukung oleh bukti yang relevan.
+
+### **3. Bedakan kualitas tulisan dengan kemampuan menulis**
+
+Ini merupakan salah satu aspek penting yang belum dibahas dalam draf.
+
+**Kualitas hasil tulisan**
+
+Seberapa baik tulisan yang dihasilkan mahasiswa, termasuk ketika mendapatkan bantuan AI.
+
+**Kemampuan menulis**
+
+Seberapa baik mahasiswa memahami dan menerapkan keterampilan menulis, termasuk secara mandiri tanpa bantuan AI.
+
+Mahasiswa yang menghasilkan tulisan lebih baik dengan bantuan ChatGPT belum tentu mengalami peningkatan kemampuan menulis secara mandiri. Perbedaan ini perlu diperhatikan dalam menentukan indikator keberhasilan penelitian.
+
+### **4. Perbaiki susunan argumentasi**
+
+1. **Definisi dan ruang lingkup**
+
+   Jelaskan AI generatif dan kemampuan menulis akademik yang diteliti.
+2. **Bukti dampak positif**
+
+   Sajikan hasil penelitian yang relevan dan terverifikasi.
+3. **Dampak negatif dan keterbatasan**
+
+   Evaluasi risiko, ketergantungan, dan kemandirian mahasiswa.
+4. **Analisis kritis**
+
+   Bandingkan temuan penelitian serta faktor yang memengaruhi hasilnya.
+5. **Kesimpulan dan rekomendasi**
+
+   Tarik kesimpulan sesuai cakupan dan kekuatan bukti.
+
+Susunan tersebut memungkinkan penulis membangun argumentasi berdasarkan bukti, bukan memilih bukti untuk membenarkan kesimpulan yang sudah ditentukan.
+
+### **5. Referensi jurnal yang relevan dan terverifikasi**
+
+Berikut tiga referensi yang keberadaan artikel dan DOI-nya telah diperiksa melalui halaman penerbit.
+
+**Referensi 1 — Pengaruh ChatGPT terhadap kemampuan menulis**
+
+Mahapatra, S. (2024). Impact of ChatGPT on ESL students’ academic writing skills: A mixed methods intervention study. *Smart Learning Environments, 11*, 9.
+
+DOI: [10.1186/s40561-024-00295-9](https://doi.org/10.1186/s40561-024-00295-9?utm_source=chatgpt.com)
+
+- **Temuan:** Penggunaan ChatGPT sebagai alat pemberi umpan balik formatif memberikan dampak positif terhadap kemampuan menulis akademik mahasiswa dalam konteks penelitian tersebut.
+- **Relevansi:** Mendukung pembahasan mengenai manfaat AI sebagai alat pendukung pembelajaran menulis.
+- **Batasan:** Tidak membuktikan bahwa manfaat tersebut berlaku bagi seluruh mahasiswa.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://link.springer.com\&sz=32)
+
+  Springer Nature Link+1
+
+
+
+**Referensi 2 — Penggunaan ChatGPT dalam penulisan akademik mahasiswa Indonesia**
+
+Apriani, E., Hamidah Daulay, S., Aprilia, F., Marzuki, A. G., Warsah, I., Supardan, D., & Muthmainnah. (2025). A mixed-method study on the effectiveness of using ChatGPT in academic writing and students’ perceived experiences. *Journal of Language and Education, 11*(1), 26–45.
+
+DOI: [10.17323/jle.2025.17913](https://doi.org/10.17323/jle.2025.17913?utm_source=chatgpt.com)
+
+- **Temuan:** Penelitian melaporkan peningkatan kemampuan menulis serta manfaat ChatGPT dalam pengembangan dan pengorganisasian gagasan.
+- **Relevansi:** Memberikan bukti empiris dalam konteks pendidikan tinggi di Indonesia.
+- **Batasan:** Hasil penelitian perlu dipahami sesuai karakteristik peserta, metode, dan kondisi pembelajaran yang digunakan.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://jle.hse.ru\&sz=32)
+
+  Journal of Language and Education
+
+
+
+**Referensi 3 — Manfaat dan keterbatasan AI dalam penulisan**
+
+Wang, C., Aguilar, S. J., Bankard, J. S., Bui, E., & Nye, B. (2024). Writing with AI: What college students learned from utilizing ChatGPT for a writing assignment. *Education Sciences, 14*(9), 976.
+
+DOI: [10.3390/educsci14090976](https://doi.org/10.3390/educsci14090976?utm_source=chatgpt.com)
+
+- **Temuan:** Mahasiswa mengidentifikasi manfaat AI dalam penyusunan struktur dan kualitas kalimat, tetapi juga menemukan keterbatasan pada hasil tulisan AI terkait kreativitas, gaya personal, dan pemikiran kritis.
+- **Relevansi:** Membantu penulis membangun pembahasan yang lebih seimbang.
+- **Batasan:** Penelitian melibatkan 47 mahasiswa dengan jenis tugas menulis tertentu dan tidak membuktikan penurunan ataupun peningkatan kemampuan berpikir kritis mahasiswa secara universal.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://www.mdpi.com\&sz=32)
+
+  MDPI+1
+
+
+
+**Catatan verifikasi:** Ketiga referensi tersebut merupakan publikasi nyata. Namun, Anda tetap perlu membaca artikel secara lengkap dan memeriksa metodologi, hasil, serta keterbatasan penelitian sebelum mengutipnya. Ketiganya tidak membuktikan klaim bahwa AI generatif selalu meningkatkan kemampuan menulis mahasiswa.
+
+### **6. Prioritas revisi**
+
+**Checklist revisi mandiri**
+
+0 dari 7 selesai
+
+Verifikasi sumber data statistik 95% dan 90%.
+
+Verifikasi atau hapus referensi Alexander dan Thompson (2026).
+
+Perbaiki tujuan penelitian agar lebih objektif.
+
+Hilangkan generalisasi dan klaim absolut yang tidak didukung bukti.
+
+Bedakan kualitas hasil tulisan dengan kemampuan menulis mandiri.
+
+Tambahkan pembahasan manfaat, risiko, dan keterbatasan.
+
+Sesuaikan kesimpulan dengan bukti yang tersedia.
+
+## **E. Pertanyaan refleksi**
+
+Gunakan pertanyaan berikut untuk mengevaluasi dan memperbaiki tulisan secara mandiri.
+
+1. Apakah tujuan penelitian saya adalah mencari kebenaran berdasarkan bukti atau membenarkan keyakinan yang telah saya miliki?
+2. Dari mana angka 95% dan 90% diperoleh, dan bagaimana angka tersebut diukur?
+3. Apabila 95% mahasiswa mengalami peningkatan, apakah saya dapat menyimpulkan bahwa seluruh mahasiswa mengalami peningkatan?
+4. Bagaimana saya membedakan peningkatan kualitas tulisan dengan peningkatan kemampuan menulis mahasiswa?
+5. Bagaimana saya memastikan bahwa peningkatan nilai teman saya disebabkan oleh ChatGPT, bukan oleh faktor lain?
+6. Apakah saya telah mempertimbangkan penelitian yang menghasilkan temuan berbeda dengan keyakinan saya?
+7. Dalam kondisi seperti apa penggunaan AI generatif justru dapat menghambat proses pembelajaran?
+8. Apakah bukti yang saya miliki cukup kuat untuk merekomendasikan kewajiban penggunaan AI di seluruh perguruan tinggi?
+9. Jika penelitian yang valid bertentangan dengan hipotesis awal saya, apakah saya bersedia mengubah kesimpulan?
+
+## **Kesimpulan evaluasi**
+
+Draf memiliki topik yang relevan, fokus yang jelas, dan struktur dasar argumentasi yang mudah dipahami. Namun, draf tersebut masih memerlukan **revisi mayor** sebelum layak digunakan sebagai pembahasan karya ilmiah.
+
+Permasalahan utamanya bukan sekadar penggunaan bahasa, melainkan validitas bukti, objektivitas penelitian, dan kelogisan penarikan kesimpulan.
+
+Keterbatasan evaluasi ini adalah tidak tersedianya sumber asli untuk kedua angka statistik dan belum terverifikasinya referensi utama. Oleh karena itu, saya tidak menyatakan bahwa seluruh klaim tersebut salah, tetapi bahwa klaim tersebut belum memiliki dasar pembuktian yang memadai.
+
+**Prinsip yang perlu diingat: argumentasi akademik yang kuat bukan argumentasi yang selalu membenarkan pendapat penulis, melainkan argumentasi yang mampu bertahan ketika bukti dan penalarannya diuji secara kritis.**

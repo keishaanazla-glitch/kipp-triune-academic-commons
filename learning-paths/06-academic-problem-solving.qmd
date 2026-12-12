@@ -4,34 +4,87 @@ title: "Alur Belajar — AI for Academic Problem Solving"
 
 # AI for Academic Problem Solving
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** sekitar 6 jam belajar aktif, tersebar dalam 3 minggu (termasuk 2 minggu mencatat kendala) · **Tingkat:** pemula (mahasiswa S1 tingkat 1–2) · **Status:** draft, sedang direview lintas tim
+
+**Penyusun:** Tim 11 dan Tim 12.
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Setelah menyelesaikan alur ini, mahasiswa dapat **menganalisis satu masalah nyata dalam kehidupan akademiknya sampai menjadi keputusan yang bisa diuji**: problem statement, 2–3 akar penyebab yang didukung data, perbandingan minimal tiga alternatif dengan decision matrix berbobot, dan satu putaran evaluasi. AI dipakai sebagai penanya dan pengkritik, bukan pengambil keputusan.
+
+Unjuk kemampuan yang bisa diperiksa rekan: satu **laporan PUDAL satu halaman** (lihat Asesmen) beserta lampiran catatan kendala dan tabel skor.
 
 ## Prasyarat
-[ISI]
+
+- Bisa memakai spreadsheet (Google Sheets, LibreOffice Calc, atau Excel).
+- Punya akses ke satu chatbot AI umum. Tidak perlu akun berbayar.
+- Punya satu masalah akademik yang sedang dialami dan bersedia mencatat kejadiannya selama dua minggu, tanpa data pribadi orang lain.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+1. **Target** — Mahasiswa mampu mengubah keluhan ("tugas saya numpuk") menjadi rencana yang bisa diuji. Ukurannya: laporan PUDAL dengan skor rubrik minimal 3 pada setiap kriteria.
+2. **Attention** — Data wawancara R01–R03: tiga sampai empat tugas besar dalam satu minggu, rata-rata 38 jam kerja dan lima malam kurang tidur ([C-P01](../topics/06-academic-problem-solving/04-case-studies/06-04-01-c-p01.qmd)). Penyebab terbesarnya ternyata perkiraan jam yang terlalu optimis, bukan "malas".
+3. **Interest** — Cara yang sama bisa dipakai untuk masalah akademik lain, misalnya nilai kuis yang turun atau sering terlambat kelas pagi. Teknik intinya (5 Whys, Ishikawa, Pareto, decision matrix) juga dipakai di dunia kerja.
+4. **Desire** — Manfaat yang realistis: keputusan yang punya alasan dan bisa diperbaiki, bukan solusi instan. Pada ketiga responden, rata-rata jam kerja minggu puncak turun dari 38 ke 24 jam setelah dua putaran.
+5. **Action** — Kerjakan alur di bawah pada masalah Anda sendiri, lalu kumpulkan laporan PUDAL dan refleksi singkat.
 
 ## Urutan artefak
 
-- [K-P01 — Problem framing dan identifikasi kebutuhan](../topics/06-academic-problem-solving/01-knowledge/06-01-01-k-p01.qmd)
-- [K-P02 — Alternatif solusi, keputusan, dan evaluasi nilai](../topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd)
-- [S-P01 — Analisis masalah berbantuan AI](../topics/06-academic-problem-solving/02-skills/06-02-01-s-p01.qmd)
-- [S-P02 — Decision matrix, simulasi, dan risiko](../topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd)
-- [P-P01 — Problem Framing and Root Cause Analyst](../topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd)
-- [P-P02 — Solution Critic and Decision Support](../topics/06-academic-problem-solving/03-ai-prompts/06-03-02-p-p02.qmd)
-- [C-P01 — Solusi untuk masalah nyata kehidupan akademik](../topics/06-academic-problem-solving/04-case-studies/06-04-01-c-p01.qmd)
+| Urutan | Artefak | Tahap PUDAL | Waktu | Pindah ke tahap berikutnya jika… |
+|---|---|---|---|---|
+| 1 | [K-P01 — Problem framing dan identifikasi kebutuhan](../topics/06-academic-problem-solving/01-knowledge/06-01-01-k-p01.qmd) | Perceive, Understand | 45 menit | Soal latihan 1–3 benar, atau sesuai indikator jawaban |
+| 2 | [S-P01 — Analisis masalah berbantuan AI](../topics/06-academic-problem-solving/02-skills/06-02-01-s-p01.qmd) | Understand | 2 minggu mencatat + 90 menit analisis | Punya ≥ 20 catatan kendala, Pareto, dan 2–3 akar penyebab berbukti |
+| 3 | [P-P01 — Problem Framing and Root Cause Analyst](../topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd) | Perceive, Understand | 30 menit | Keluaran AI lulus kriteria V1–V6 dan Anda punya ringkasan serah-terima |
+| 4 | [K-P02 — Alternatif solusi, keputusan, dan evaluasi nilai](../topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd) | Decide | 45 menit | Bisa menyebut minimal tiga alternatif dan kriteria penilaiannya |
+| 5 | [S-P02 — Decision matrix, simulasi, dan risiko](../topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd) | Decide | 60 menit | Punya tabel skor berbobot, uji sensitivitas, dan tabel risiko |
+| 6 | [P-P02 — Solution Critic and Decision Support](../topics/06-academic-problem-solving/03-ai-prompts/06-03-02-p-p02.qmd) | Decide, Learn | 30 menit | Kritik AI sudah ditanggapi; keputusan tetap dibuat sendiri |
+| 7 | [C-P01 — Solusi untuk masalah nyata kehidupan akademik](../topics/06-academic-problem-solving/04-case-studies/06-04-01-c-p01.qmd) | Semua | 45 menit | Dipakai sebagai model laporan PUDAL Anda |
+
+**Titik masuk**
+
+- **Belum pernah menganalisis masalah secara terstruktur:** mulai dari langkah 1.
+- **Sudah tahu 5 Whys atau Ishikawa:** baca bagian miskonsepsi K-P01, lalu langsung ke langkah 2.
+- **Sudah punya akar penyebab yang berbukti:** mulai dari langkah 4.
+- **Ingin melihat hasil akhirnya dulu:** baca C-P01 lebih dulu, lalu kembali ke langkah 1.
+
+Untuk pemakaian yang lebih cepat, keenam artefak juga dirangkum sebagai satu system prompt dalam [Agent Package Problem-Solving Agent](../topics/06-academic-problem-solving/index.qmd#agent-package-problem-solving-agent). Agent Package tidak menggantikan pengumpulan data di langkah 2.
+
+> Catatan: artefak Tim 12 untuk tahap Decide, yaitu [K-P02](../topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd), [S-P02](../topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd), dan [P-P02](../topics/06-academic-problem-solving/03-ai-prompts/06-03-02-p-p02.qmd), diajukan di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28).
+
+## Aktivitas PUDAL
+
+| Tahap | Aktivitas | Hasil yang dikumpulkan |
+|---|---|---|
+| **Perceive** | Tulis keluhan apa adanya. Catat kendala selama dua minggu, satu kejadian per baris. | Keluhan awal dan ≥ 20 catatan kendala |
+| **Understand** | Pisahkan gejala, kendala, dan wilayah kendali (K-P01). Kerjakan 5 Whys bersama P-P01, gambar Ishikawa, lalu buat Pareto (S-P01). | Problem statement, 5 Whys berbukti, Ishikawa, Pareto, dan need statement |
+| **Decide** | Tulis ≥ 3 alternatif. Tetapkan bobot sebelum memberi skor. Minta P-P02 mengkritik, lalu isi decision matrix dan uji sensitivitas (S-P02). | Tabel skor, sensitivitas, risiko, dan alasan keputusan |
+| **Act** | Jalankan alternatif terpilih selama 1–2 minggu. Catat apa yang dilakukan dan hasilnya. | Catatan pelaksanaan dengan ukuran yang sama seperti baseline |
+| **Learn** | Bandingkan hasil dengan target. Jika gagal, tentukan harus kembali ke tahap mana dan mengapa (lihat contoh di C-P01). | Satu kegagalan atau kejutan, tahap tujuan kembali, dan revisi |
 
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+**Tugas integratif:** laporan PUDAL satu halaman tentang masalah akademik Anda sendiri, dengan lampiran catatan kendala dan tabel skor. Unggah ke GitHub Discussions repositori ini (lihat [Forum](../forum/index.qmd)), atau lampirkan ke PR bila diminta dosen. Hilangkan data pribadi sebelum mengunggah.
+
+**Rubrik singkat (skor 1–4 per kriteria)**
+
+| Kriteria | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Rumusan masalah | Berisi solusi atau keluhan | Ada pengguna dan kondisi, tanpa bukti | Lolos 4 dari 5 kriteria K-P01 | Lolos 5 kriteria dan membedakan kendala |
+| Akar penyebab | Tebakan tanpa data | Satu alat (5 Whys saja) | 5 Whys + Ishikawa + Pareto | Ditambah uji hipotesis dengan data kedua |
+| Keputusan | Satu opsi | ≥ 3 opsi tanpa bobot | Decision matrix berbobot | Ditambah sensitivitas, risiko, dan alasan kualitatif |
+| Evaluasi | Tidak ada | Hasil tanpa target | Hasil dibandingkan target | Ditambah kegagalan, tahap tujuan kembali, dan revisi |
+| Penggunaan AI | Menyalin keluaran AI | AI dipakai tanpa pemeriksaan | Keluaran AI diperiksa dengan kriteria | Dicatat apa yang diubah dari saran AI dan alasannya |
+
+**Umpan balik:** minta satu rekan dari tim lain menilai laporan Anda dengan rubrik ini, lalu tanggapi minimal satu komentarnya. Ini mengikuti format `templates/peer-review.md`.
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+| Penguji | Yang dicoba | Hasil |
+|---|---|---|
+| Anggota Tim 11, kasus tugas besarnya sendiri (Claude Sonnet 5.5; P-P01 diuji 4 Desember 2026, Agent Package 6 Desember 2026) | P-P01 v0.1 dan v0.2 (T1–T3), Agent Package (T1–T4) | v0.2 dan Agent Package bertanya lalu berhenti saat masukan kurang, dan menolak memilihkan solusi. Rincian di [P-P01](../topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd) dan [paket Tema 06](../topics/06-academic-problem-solving/index.qmd) |
+| U01 dan U02, mahasiswa di luar Tim 11, masing-masing dengan masalah akademiknya sendiri (4 Desember 2026) | P-P01 v0.2 | Keduanya menyampaikan bahwa prompt membantu mengidentifikasi akar penyebab masalah. Rincian di [P-P01](../topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd) |
+| U05–U07, tiga mahasiswa tingkat 2 di luar Tim 11 (6 Desember 2026) | Soal 1–3 K-P01 (langkah 1 learning path) | Soal 1 dijawab benar oleh ketiganya. Pada Soal 2, ketiganya ikut memasukkan solusi ke problem statement, sehingga soal direvisi. Rincian di [K-P01](../topics/06-academic-problem-solving/01-knowledge/06-01-01-k-p01.qmd) |
+| U03 dan U04, mahasiswa di luar Tim 11 dan Tim 12 (penguji yang ditambahkan Tim 12) | Agent Package, tahap P sampai L, untuk masalah tenggat masing-masing | Pada kedua sesi, alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Hasil putaran nyata belum ada. Rincian di [C-P01](../topics/06-academic-problem-solving/04-case-studies/06-04-01-c-p01.qmd) |
+| **[TODO – Tim 11]** penguji dari luar tim | Learning path utuh, langkah 1–3 berurutan | Belum dilakukan |
+
+**Batasan:** setiap penguji luar tim baru mencoba satu artefak, bukan learning path secara utuh. Umpan balik U01–U02 masih berupa kesan kualitatif, dan U03–U04 belum menyelesaikan putaran nyata.

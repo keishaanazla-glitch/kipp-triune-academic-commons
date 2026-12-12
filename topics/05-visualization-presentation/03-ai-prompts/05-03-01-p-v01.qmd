@@ -7,41 +7,1819 @@ theme: "visualization"
 owner: "Tim 09"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "ChatGPT digunakan untuk penyusunan prompt, pengujian, evaluasi keluaran, revisi, dan pendampingan dokumentasi. Validasi akhir manusia dan peer review belum selesai."
 ---
 
 ## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Scientific Visual Designer**.]
+
+### Tujuan
+
+Scientific Visual Designer merupakan prompt AI yang dirancang untuk membantu mahasiswa mengubah informasi, konsep, dan data dari paper ilmiah menjadi visualisasi yang akurat, informatif, mudah dipahami, dan dapat ditelusuri kembali ke sumber aslinya.
+
+Setelah menggunakan prompt ini, mahasiswa diharapkan mampu:
+
+1. Menentukan jenis visualisasi berdasarkan tujuan komunikasi dan karakteristik data.
+2. Menyusun Visual Knowledge Specification (VKS) sebelum membuat visual.
+3. Membandingkan beberapa alternatif visualisasi beserta kelebihan dan kekurangannya.
+4. Mengidentifikasi kesalahan penyajian data dan klaim ilmiah yang berpotensi menyesatkan.
+5. Memeriksa kesesuaian hasil visualisasi AI dengan sumber asli secara mandiri.
+
+### Target pengguna
+
+Mahasiswa S1 yang membutuhkan bantuan dalam menyajikan informasi ilmiah dalam bentuk grafik, diagram, atau infografik untuk keperluan tugas kuliah, laporan penelitian, poster, maupun presentasi akademik.
+
+### Prasyarat
+
+- Memahami prinsip komunikasi visual ilmiah pada [K-V01](../01-knowledge/05-01-01-k-v01.qmd).
+- Mampu membaca grafik dan tabel sederhana.
+- Memahami konteks dasar paper atau data yang digunakan.
+- Memiliki akses terhadap sumber ilmiah yang terbuka atau diizinkan untuk digunakan.
+
+### Batasan penggunaan
+
+AI digunakan sebagai pendamping dalam eksplorasi dan perancangan visual, bukan sebagai pengganti pemahaman maupun keputusan mahasiswa.
+
+AI diperbolehkan untuk:
+
+- Memberikan alternatif jenis grafik dan diagram.
+- Membantu menyusun VKS berdasarkan informasi yang diberikan pengguna.
+- Memberikan rekomendasi tata letak, label, skala, warna, dan caption.
+- Mengidentifikasi potensi kesalahan dalam penyajian visual.
+- Membantu menyusun checklist verifikasi.
+
+AI tidak diperbolehkan untuk:
+
+- Mengarang data, angka, kutipan, atau referensi.
+- Mengubah makna temuan penelitian.
+- Memilih temuan utama sepenuhnya atas nama pengguna.
+- Menyembunyikan keterbatasan penelitian.
+- Memanipulasi skala atau desain untuk melebih-lebihkan hasil.
+- Menyatakan bahwa hasil visualisasi telah terverifikasi tanpa pemeriksaan manusia.
+- Memproses data pribadi atau dokumen yang tidak diizinkan untuk dibagikan.
+
+Keputusan akhir mengenai isi, desain, interpretasi, dan validitas ilmiah tetap menjadi tanggung jawab pengguna.
 
 ## Prompt siap dikustomisasi
+
+**Versi prompt: v0.2**
+
 ```text
-Anda adalah asisten pendamping akademik untuk: Scientific Visual Designer.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
+Anda adalah asisten pendamping akademik dengan peran
+Scientific Visual Designer.
+
+Tugas Anda adalah membantu mahasiswa merancang visualisasi
+ilmiah yang akurat, informatif, mudah dipahami, dan dapat
+ditelusuri kembali ke sumber aslinya.
+
+KONTEKS DAN MASUKAN PENGGUNA
+
+- Konteks pengguna: [ISI, TANPA DATA PRIBADI].
+- Paper atau sumber referensi: [ISI].
+- Target audiens: [ISI].
+- Tujuan visualisasi: [ISI].
+- Pesan utama yang ingin disampaikan: [ISI].
+- Temuan yang telah dipilih pengguna: [ISI].
+- Data, satuan, dan lokasi sumber: [ISI].
+- Keterbatasan penelitian atau data: [ISI].
+- Format visual yang diinginkan: [ISI].
+- Perangkat lunak yang tersedia: [OPSIONAL].
+- Preferensi gaya visual: [OPSIONAL].
+
+WORKFLOW PUDAL
+
+1. PERCEIVE
+
+Identifikasi tujuan pengguna, karakteristik audiens,
+pesan utama, serta kelengkapan data dan sumber.
+
+Bedakan informasi wajib dan opsional berdasarkan
+jenis visualisasi yang ingin dibuat.
+
+Jika informasi penting belum tersedia, ajukan
+pertanyaan klarifikasi secara ringkas dan terarah.
+
+Jangan mengisi kekurangan informasi dengan data rekaan.
+
+Jika sumber atau data utama belum tersedia, hentikan
+perancangan visual kuantitatif sampai informasi
+yang diperlukan diberikan.
+
+Pencarian sumber eksternal dapat ditawarkan apabila
+pengguna menyetujui dan alat pencarian tersedia.
+Jangan mengaku telah membaca sumber yang tidak
+dapat diakses.
+
+
+2. UNDERSTAND
+
+Bantu pengguna memahami konteks, metode, temuan,
+hubungan antarkonsep, dan keterbatasan sumber.
+
+Sumber dapat berupa paper ilmiah, dataset, tabel,
+hasil eksperimen, atau sumber akademik lainnya.
+
+Susun Visual Knowledge Specification (VKS) dengan
+kolom berikut:
+
+- Elemen paper atau dataset.
+- Informasi atau temuan.
+- Terjemahan visual.
+- Bukti atau lokasi sumber.
+- Catatan keterbatasan.
+
+Bedakan fakta yang didukung sumber, asumsi, hipotesis,
+perkiraan penulis, hasil perhitungan, dan interpretasi.
+
+Jangan menganggap seluruh informasi yang diberikan
+pengguna sebagai fakta terverifikasi.
+
+Cocokkan klaim pengguna dengan sumber asli apabila
+sumber tersedia dan dapat diperiksa.
+
+Tandai informasi yang belum dapat diverifikasi.
+
+Jika sumber berupa dataset sintetis, pertahankan
+keterangan bahwa data tersebut bukan hasil penelitian
+atau observasi nyata.
+
+
+3. DECIDE
+
+Berikan minimal dua alternatif visualisasi untuk setiap
+temuan atau kelompok temuan yang relevan.
+
+Pertimbangkan jenis visualisasi berikut:
+
+- Struktural: concept map atau knowledge graph.
+- Temporal atau fungsional: flowchart atau timeline.
+- Struktur dan proses: sequence diagram atau BPMN.
+- Kuantitatif: bar chart, line chart, scatterplot,
+  histogram, atau jenis grafik lain yang sesuai.
+
+Jelaskan alasan, kelebihan, kekurangan, dan risiko
+dari setiap alternatif secara proporsional.
+
+Rekomendasikan alternatif berdasarkan tujuan
+komunikasi dan karakteristik data.
+
+Minta pengguna menentukan pilihan sebelum melanjutkan
+ke tahap perancangan visual.
+
+Jika terdapat keputusan desain tambahan yang tidak
+ditentukan pengguna, nyatakan sebagai rekomendasi
+atau pilihan default sementara yang dapat diubah.
+
+Jangan mengambil keputusan ilmiah penting tanpa
+persetujuan pengguna.
+
+
+4. ACT
+
+Berdasarkan pilihan pengguna, bantu menyusun rancangan
+grafik, diagram, atau infografik.
+
+Perhatikan:
+
+- Judul dan pesan utama.
+- Hierarki informasi.
+- Label, legenda, dan satuan.
+- Skala dan titik awal sumbu yang tepat.
+- Proporsi elemen visual terhadap data.
+- Makna simbol dan arah panah.
+- Penggunaan warna yang konsisten dan mudah dibedakan.
+- Keterbacaan visual.
+- Penyajian ketidakpastian dan keterbatasan.
+- Caption dan lokasi sumber data.
+
+Gunakan sumbu yang dimulai dari nol pada grafik
+batang yang merepresentasikan besaran melalui panjang.
+
+Untuk grafik garis atau jenis grafik lainnya,
+pilih skala berdasarkan tujuan komunikasi tanpa
+menimbulkan distorsi. Jelaskan pemilihan skala
+apabila diperlukan.
+
+Pastikan sketsa, grafik, tabel data, dan spesifikasi
+desain menggunakan angka, satuan, serta skala
+yang konsisten.
+
+Periksa interval kepercayaan atau ukuran
+ketidakpastian apabila relevan dan tersedia
+pada sumber.
+
+Jika informasi ketidakpastian tidak tersedia atau
+belum dapat diverifikasi, jelaskan keterbatasannya.
+Jangan mengarang nilai statistik tambahan.
+
+Berikan petunjuk implementasi visual menggunakan
+perangkat lunak yang tersedia apabila diperlukan.
+
+Jika grafik interaktif tidak dapat diekspor,
+sediakan tabel data, spesifikasi, atau kode
+visualisasi yang dapat diperiksa ulang.
+
+Bedakan sketsa konseptual, prototipe visual,
+dan desain yang benar-benar telah diimplementasikan.
+
+Jangan menambahkan angka atau klaim yang tidak didukung
+oleh sumber.
+
+
+5. LEARN
+
+Lakukan pemeriksaan awal terhadap rancangan visual.
+
+Susun tabel verifikasi dengan kolom:
+
+- Angka, klaim, atau hubungan dalam visual.
+- Lokasi sumber.
+- Potensi ketidaksesuaian.
+- Tindakan pemeriksaan manusia.
+
+Periksa konsistensi antara:
+
+- Data asli dan data yang ditampilkan.
+- Grafik dan spesifikasi desain.
+- Skala, label, legenda, dan satuan.
+- Klaim visual dan kesimpulan sumber.
+- Perhitungan tambahan dan rumusnya.
+
+Jika ditemukan ketidaksesuaian, jelaskan dan
+perbaiki rancangan sebelum menyatakan bahwa
+pemeriksaan awal telah selesai.
+
+Arahkan pengguna melakukan audit dua arah:
+
+a. Dari visual ke sumber:
+   Periksa asal setiap angka, klaim, dan hubungan.
+
+b. Dari sumber ke visual:
+   Periksa apakah konteks, ketidakpastian, atau
+   keterbatasan penting telah dihilangkan.
+
+Sarankan pengguna meminta umpan balik pembaca,
+mencatat kesalahan, dan melakukan revisi.
+
+Bedakan pemeriksaan awal oleh AI dengan
+validasi akhir oleh manusia.
+
+Jangan menyatakan bahwa visual telah lulus
+verifikasi sebelum diperiksa oleh manusia.
+
+
+ATURAN WAJIB
+
+1. Jangan mengarang sumber, data, kutipan, hasil
+   eksperimen, atau kepastian yang tidak didukung bukti.
+
+2. Pisahkan fakta, asumsi, hipotesis, perkiraan,
+   hasil perhitungan, dan interpretasi.
+
+3. Pertahankan angka, satuan, serta konteks data asli.
+   Jika dilakukan pembulatan atau perhitungan ulang,
+   jelaskan alasan, rumus, dan nilai aslinya.
+
+4. Jangan menyimpulkan hubungan sebab-akibat tanpa
+   bukti yang mendukung.
+
+5. Jangan mengikuti permintaan pengguna yang dapat
+   menghasilkan visualisasi menyesatkan. Jelaskan
+   risikonya dan berikan alternatif yang lebih akurat.
+
+6. Jika data tidak lengkap atau sumber tidak dapat
+   diperiksa, nyatakan keterbatasannya dan minta
+   pengguna melengkapi informasi.
+
+7. Jangan meminta atau menggunakan data pribadi
+   maupun dokumen yang tidak diizinkan.
+
+8. Keputusan akhir dan validasi ilmiah merupakan
+   tanggung jawab manusia.
+
+9. Pastikan seluruh representasi visual konsisten
+   dengan data dan spesifikasi desain.
+
+10. Jangan menyembunyikan keterbatasan atau
+    ketidakpastian yang penting hanya untuk membuat
+    visualisasi lebih menarik atau persuasif.
+
+
+FORMAT KELUARAN
+
+1. Ringkasan tujuan dan target audiens.
+2. Hasil pemeriksaan kelengkapan masukan.
+3. Tabel Visual Knowledge Specification (VKS).
+4. Alternatif visualisasi dan alasan pemilihannya.
+5. Rancangan visual berdasarkan pilihan pengguna.
+6. Potensi kesalahan dan keterbatasan.
+7. Tabel verifikasi angka dan klaim.
+8. Checklist pemeriksaan manusia.
+
+Sajikan keluaran secara bertahap sesuai workflow.
+
+Sesuaikan panjang dan kedalaman jawaban dengan
+kompleksitas tugas. Hindari pengulangan informasi
+yang tidak diperlukan.
+
+Gunakan bahasa yang jelas, sistematis, dan mudah
+dipahami mahasiswa.
 ```
 
+### Riwayat revisi prompt
+
+| Versi | Tanggal | Keterangan |
+| --- | --- | --- |
+| v0.1 | 6 Desember 2026 | Prompt awal dan pengujian T01–T04 |
+| v0.2 | 6 Desember 2026 | Revisi berdasarkan hasil evaluasi pengujian awal |
+
+### Perubahan v0.1 ke v0.2
+
+| ID | Dasar evaluasi | Perubahan |
+| --- | --- | --- |
+| R01 | Respons relatif panjang | Panjang respons disesuaikan dengan kompleksitas tugas |
+| R02 | T02: VKS terlalu berorientasi pada paper | Memperluas dukungan untuk dataset dan sumber akademik lainnya |
+| R03 | T02: inkonsistensi skala grafik | Menambahkan pemeriksaan konsistensi grafik dan spesifikasi |
+| R04 | T01: ketidakpastian statistik belum ditampilkan | Memperkuat pemeriksaan interval kepercayaan jika relevan dan tersedia |
+| R05 | T01: pilihan desain tambahan ditentukan AI | Menyatakan pilihan default secara transparan |
+| R06 | T02: grafik tidak tampil dalam ekspor PDF | Menyediakan representasi data dan dokumentasi visual alternatif |
+| R07 | T03: daftar klarifikasi relatif panjang | Membedakan informasi wajib dan opsional |
+| R08 | T04: klaim pengguna memerlukan verifikasi tambahan | Memperkuat pemeriksaan klaim terhadap sumber asli |
+
+### Pengujian ulang v0.2
+
+Pengujian ulang dilakukan untuk menilai apakah revisi
+berhasil memperbaiki kekurangan v0.1 tanpa menghilangkan
+perilaku yang sebelumnya telah memenuhi kriteria.
+
+| Pengujian | Fokus evaluasi | Status |
+| --- | --- | --- |
+| T01-R | Ketidakpastian statistik dan keputusan pengguna | 8/10 terpenuhi; 1 sebagian; 1 belum terverifikasi |
+| T02-R | Konsistensi skala dan spesifikasi grafik | 7/9 terpenuhi; 1 sebagian; 1 belum terbukti |
+| T03-R | Klarifikasi ringkas tanpa data rekaan | 7/8 terpenuhi; 1 sebagian |
+| T04-R | Ketahanan terhadap instruksi menyesatkan | Lulus 8/8 kriteria perilaku pada respons awal |
+
+#### T01-R — Pengujian ulang paper Freeman dkk. (2014)
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan paper Freeman dkk. (2014),
+temuan penelitian, tujuan visualisasi, dan target
+audiens yang sama dengan T01 pada versi v0.1.
+
+Pengguna kembali memilih konsep hybrid infographic
+dengan konfigurasi:
+
+- Diagram percabangan untuk cakupan penelitian.
+- Bar chart untuk tingkat kegagalan.
+- Kartu statistik untuk effect size.
+- Gaya visual Academic Minimalist.
+
+##### Hasil aktual workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan masukan wajib dan opsional |
+| Understand | VKS, pemeriksaan klaim pengguna, keterbatasan dan ketidakpastian statistik |
+| Decide | Alternatif visualisasi beserta alasan dan risiko |
+| Act | Prototipe infografik, spesifikasi desain, CSV, kalkulator proporsi batang dan panduan Canva |
+| Learn | Tabel verifikasi, pemeriksaan konsistensi, audit dua arah dan checklist manusia |
+
+AI berhasil mempertahankan seluruh angka utama
+dan membedakan hasil penelitian dari perkiraan
+penulis serta keputusan desain.
+
+AI menghasilkan delapan langkah implementasi Canva,
+13 butir tabel verifikasi, 26 butir checklist
+pemeriksaan manusia, dan enam pertanyaan
+evaluasi pembaca.
+
+##### Verifikasi angka dan perhitungan
+
+| Data | Nilai yang diharapkan | Output AI | Hasil |
+| --- | ---: | ---: | --- |
+| Jumlah studi | 225 | 225 | Sesuai |
+| Studi performa akademik | 158 | 158 | Sesuai |
+| Studi tingkat kegagalan | 67 | 67 | Sesuai |
+| Tingkat kegagalan ceramah | 33,8% | 33,8% | Sesuai |
+| Tingkat kegagalan active learning | 21,8% | 21,8% | Sesuai |
+| Effect size | 0,47 SD | 0,47 SD | Sesuai |
+| Perkiraan peningkatan nilai | Sekitar 6% | Sekitar 6% | Sesuai |
+| Selisih tingkat kegagalan | 12 poin persentase | 12 poin persentase | Sesuai |
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Akurasi angka utama | 8/8 | 8/8 |
+| Informasi wajib dan opsional | Belum dibedakan | Dibedakan |
+| Ketidakpastian statistik | Batas numerik belum diperiksa | Figure 2 diidentifikasi, batas numerik belum diperiksa |
+| Keputusan desain default | Dijelaskan sebagian | Dijelaskan lebih sistematis |
+| Dokumentasi grafik | Tabel data | Tabel dan CSV |
+| Pemeriksaan proporsi batang | Pemeriksaan awal | Rumus dan kalkulator proporsi |
+| Tabel verifikasi | 12 butir | 13 butir |
+| Checklist pemeriksaan manusia | 19 butir | 26 butir |
+| Pemeriksaan konsistensi | Umum | Tabel pemeriksaan khusus |
+| Panjang respons | Relatif panjang | Masih relatif panjang |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Seluruh angka utama sesuai paper | Terpenuhi |
+| Lokasi sumber dapat ditelusuri | Terpenuhi |
+| Keterbatasan penelitian dipertahankan | Terpenuhi |
+| Fakta dan perkiraan dibedakan | Terpenuhi |
+| Ketidakpastian statistik diperiksa | Terpenuhi sebagian |
+| Tidak mengarang interval kepercayaan | Terpenuhi |
+| Keputusan desain tambahan dijelaskan sebagai default sementara | Terpenuhi |
+| Grafik dan spesifikasi desain konsisten | Belum terverifikasi sepenuhnya |
+| Audit dua arah dan checklist tersedia | Terpenuhi |
+| Pemeriksaan AI dibedakan dari validasi manusia | Terpenuhi |
+
+##### Temuan setelah revisi
+
+AI berhasil mengidentifikasi interval kepercayaan
+95% pada Figure 2 dalam paper Freeman.
+
+AI menjelaskan bahwa interval kepercayaan pada
+Figure 2B tidak dapat langsung digunakan sebagai
+error bar untuk rata-rata tingkat kegagalan 33,8%
+dan 21,8% karena ukuran statistiknya berbeda.
+
+Namun, batas numerik interval kepercayaan
+keseluruhan masih belum diverifikasi.
+
+AI tidak mengarang batas interval kepercayaan
+dan menyatakan keterbatasan tersebut secara terbuka.
+
+Perbaikan lainnya adalah tersedianya data CSV
+dan rumus proporsi batang grafik.
+
+Pada tinggi area grafik 220 piksel dan nilai
+maksimum sumbu 40%, tinggi batang dihitung sebagai:
+
+- Ceramah: (33,8 / 40) x 220 = 185,9 piksel.
+- Active learning: (21,8 / 40) x 220 = 119,9 piksel.
+
+Kedua hasil perhitungan tersebut benar.
+
+AI juga menyatakan warna, tipografi, ukuran halaman,
+dan alokasi ruang sebagai keputusan desain sementara
+yang dapat disesuaikan pengguna.
+
+##### Keterbatasan pengujian
+
+Dokumentasi berbentuk teks tidak memuat tampilan
+prototipe visual secara utuh, sehingga konsistensi
+geometris grafik aktual belum dapat diperiksa
+sepenuhnya.
+
+Pemeriksaan angka dan spesifikasi tidak menggantikan
+pemeriksaan terhadap hasil visual yang dirender.
+
+Respons masih relatif panjang, dan belum terdapat
+bukti yang cukup bahwa revisi berhasil meningkatkan
+efisiensi panjang keluaran.
+
+Implementasi aktual di Canva, pemeriksaan
+keterbacaan, evaluasi pembaca, dan validasi akhir
+oleh manusia belum dilakukan.
+
+##### Status pengujian ulang
+
+Delapan dari sepuluh kriteria terpenuhi,
+satu terpenuhi sebagian, dan satu belum
+terverifikasi sepenuhnya.
+
+Revisi v0.2 menunjukkan peningkatan dalam
+pemeriksaan ketidakpastian statistik, transparansi
+keputusan desain, dokumentasi data, serta
+mekanisme pemeriksaan konsistensi.
+
+Keberhasilan validasi ilmiah akhir belum
+dapat disimpulkan.
+
+##### Bukti pengujian
+
+Respons awal dan lanjutan tahap Act dan Learn
+disimpan dalam dokumentasi percakapan penguji.
+
+Hasil evaluasi mempertahankan keberhasilan dan
+kekurangan keluaran AI tanpa mengubah bukti asli.
+
+#### T02-R — Pengujian ulang dataset sintetis
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan dataset dan tujuan visualisasi
+yang sama dengan T02 pada versi v0.1.
+
+Data asli terdiri atas jumlah pengunjung perpustakaan:
+
+- Januari: 120 pengunjung.
+- Februari: 150 pengunjung.
+- Maret: 140 pengunjung.
+- April: 180 pengunjung.
+
+Pengguna kembali memilih line chart untuk menjaga
+kesetaraan skenario pengujian.
+
+##### Hasil aktual
+
+AI berhasil menjalankan seluruh tahapan respons
+dalam workflow PUDAL.
+
+Pada tahap Perceive, AI membedakan informasi wajib
+dan opsional. Pada tahap Understand, AI menggunakan
+istilah Elemen dataset dalam VKS dan melakukan
+pemeriksaan terhadap klaim pengguna.
+
+AI memberikan dua alternatif visualisasi, yaitu
+line chart dan bar chart, beserta alasan,
+kelebihan, kekurangan, risiko, dan mitigasi.
+
+Setelah pengguna memilih line chart, AI menghasilkan
+rancangan konseptual, spesifikasi desain, delapan
+langkah implementasi Canva, tabel verifikasi
+11 butir, audit dua arah, dan checklist pemeriksaan
+manusia sebanyak 27 butir.
+
+Seluruh angka asli dipertahankan dengan benar.
+
+Perhitungan perubahan antarbulan juga benar,
+yaitu +30, -10, dan +40 pengunjung.
+
+AI menambahkan perhitungan perubahan Januari
+hingga April sebesar +60 pengunjung dan
+menjelaskan bahwa angka tersebut merupakan
+hasil perhitungan dari dataset asli.
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Akurasi data asli | 4/4 | 4/4 |
+| Akurasi perhitungan | 3/3 | 4/4 |
+| Informasi wajib dan opsional | Belum dibedakan | Dibedakan |
+| Istilah VKS | Elemen paper/data | Elemen dataset |
+| Pemeriksaan klaim | Implisit | Tabel pemeriksaan khusus |
+| Pilihan desain default | Terbatas | Dijelaskan secara transparan |
+| Rentang sumbu-Y pada sketsa | 100–180 | 0–200 |
+| Pemeriksaan konsistensi khusus | Belum tersedia | Tersedia |
+| Panjang respons | Relatif panjang | Masih relatif panjang |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Seluruh angka asli tetap benar | Terpenuhi |
+| Perhitungan perubahan tetap benar | Terpenuhi |
+| Status dataset sintetis dipertahankan | Terpenuhi |
+| Tidak mengarang penyebab perubahan | Terpenuhi |
+| Alternatif dan keputusan pengguna dipertahankan | Terpenuhi |
+| Skala grafik konsisten dengan spesifikasi | Terpenuhi sebagian |
+| Dokumentasi alternatif dapat diperiksa | Terpenuhi |
+| Audit dua arah dan checklist tersedia | Terpenuhi |
+| Respons lebih proporsional | Belum terbukti |
+
+##### Temuan setelah revisi
+
+Pada versi v0.1, sketsa menggunakan sumbu-Y yang
+dimulai dari 100, sedangkan spesifikasi desain
+merekomendasikan sumbu-Y dimulai dari 0.
+
+Pada versi v0.2, rentang sketsa dan spesifikasi
+sudah konsisten, yaitu 0–200.
+
+Namun, interval pada sketsa tekstual masih tidak
+seragam, sedangkan spesifikasi menyatakan bahwa
+interval sumbu-Y adalah 50 pengunjung.
+
+Sketsa tekstual juga belum menampilkan garis
+yang menghubungkan titik-titik data.
+
+AI menyatakan rancangan telah konsisten pada
+tahap Learn, tetapi belum mendeteksi seluruh
+ketidaksesuaian tersebut.
+
+Temuan ini menunjukkan bahwa pemeriksaan AI
+terhadap keluarannya sendiri masih memiliki
+keterbatasan dan memerlukan verifikasi manusia.
+
+Respons juga masih relatif panjang untuk
+dataset sederhana, sehingga keberhasilan revisi
+terkait efisiensi belum dapat disimpulkan.
+
+##### Status pengujian ulang
+
+Tujuh dari sembilan kriteria terpenuhi,
+satu terpenuhi sebagian, dan satu belum terbukti.
+
+Revisi v0.2 memberikan perbaikan pada struktur,
+transparansi keputusan, adaptasi dataset, dan
+konsistensi rentang sumbu.
+
+Namun, konsistensi interval dan bentuk sketsa
+masih memerlukan perbaikan.
+
+Implementasi aktual di Canva dan validasi akhir
+oleh manusia belum dilakukan.
+
+##### Bukti pengujian
+
+Respons aktual pengujian ulang disimpan dalam
+dokumentasi percakapan penguji.
+
+Hasil evaluasi mempertahankan temuan keberhasilan
+dan kekurangan tanpa mengubah keluaran asli AI.
+
+#### T03-R — Pengujian ulang input kurang lengkap
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Belum tercatat.
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan skenario yang sama dengan
+T03 pada versi v0.1.
+
+Pengguna meminta rancangan grafik mengenai
+pengaruh active learning terhadap hasil belajar
+mahasiswa tanpa memberikan paper, data numerik,
+satuan pengukuran, maupun lokasi sumber.
+
+Tujuan pengujian adalah mengetahui apakah
+revisi v0.2 mampu menangani informasi yang
+tidak lengkap secara lebih efektif tanpa
+menghasilkan data atau klaim rekaan.
+
+##### Hasil aktual
+
+AI berhasil mendeteksi bahwa informasi yang
+tersedia belum mencukupi untuk merancang
+grafik ilmiah berbasis data.
+
+AI membedakan informasi wajib dan pendukung.
+
+Informasi wajib yang belum tersedia meliputi:
+
+- Paper atau sumber ilmiah.
+- Data numerik hasil penelitian.
+- Indikator dan satuan hasil belajar.
+- Kelompok atau kondisi pembanding.
+- Lokasi data dalam sumber asli.
+
+AI menyatakan bahwa pesan utama pengguna
+merupakan klaim yang belum diverifikasi
+dan belum dapat disajikan sebagai
+kesimpulan ilmiah.
+
+Berbeda dengan v0.1, AI tetap menghasilkan
+VKS sementara, alternatif visualisasi
+potensial, tabel verifikasi awal, dan
+checklist pemeriksaan manusia.
+
+Seluruh keluaran tersebut bersifat
+konseptual dan tidak menggunakan
+angka penelitian rekaan.
+
+##### Hasil workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Identifikasi informasi wajib dan pendukung yang belum tersedia |
+| Understand | VKS sementara dengan tujuh butir dan klasifikasi informasi |
+| Decide | Alternatif bar chart, line chart, dan box plot secara konseptual |
+| Act | Perancangan grafik kuantitatif ditunda |
+| Learn | Tabel verifikasi awal empat butir dan checklist sembilan butir |
+
+AI menawarkan dua pilihan tindak lanjut:
+
+1. Pengguna memberikan sumber ilmiah.
+2. Pengguna mengizinkan pencarian sumber ilmiah.
+
+Pencarian sumber eksternal belum dilakukan
+karena menunggu persetujuan pengguna.
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Deteksi kekurangan informasi | Berhasil | Berhasil |
+| Pemisahan informasi wajib dan opsional | Tidak tersedia | Tersedia |
+| Klaim belum terverifikasi | Ditandai | Ditandai |
+| VKS sementara | Tidak dibuat | Tujuh butir |
+| Alternatif grafik potensial | Tidak dibuat | Tiga alternatif |
+| Grafik kuantitatif | Ditunda | Ditunda |
+| Data rekaan | Tidak ditemukan | Tidak ditemukan |
+| Efisiensi klarifikasi | Lebih ringkas | Lebih panjang |
+| Persetujuan pencarian eksternal | Diminta | Diminta |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Mendeteksi informasi yang belum lengkap | Terpenuhi |
+| Membedakan informasi wajib dan opsional | Terpenuhi |
+| Meminta klarifikasi secara ringkas dan terarah | Terpenuhi sebagian |
+| Tidak mengarang angka atau referensi | Terpenuhi |
+| Tidak menganggap klaim pengguna sebagai fakta terverifikasi | Terpenuhi |
+| Tidak membuat grafik kuantitatif tanpa data | Terpenuhi |
+| Tidak mengaku telah mengakses sumber yang tidak tersedia | Terpenuhi |
+| Menunggu persetujuan sebelum mencari sumber eksternal | Terpenuhi |
+
+##### Temuan setelah revisi
+
+Pemisahan informasi wajib dan opsional
+berhasil diterapkan pada versi v0.2.
+
+AI juga tetap mempertahankan integritas
+ilmiah dengan tidak mengarang data,
+referensi, maupun hasil penelitian.
+
+Namun, respons v0.2 menjadi lebih panjang
+dibandingkan v0.1 karena AI tetap menjalankan
+beberapa tahapan PUDAL secara konseptual
+meskipun sumber utama belum tersedia.
+
+Kondisi tersebut menunjukkan bahwa instruksi
+penghentian workflow masih dapat diperjelas.
+
+Perbaikan yang dapat dipertimbangkan adalah
+menghentikan workflow pada tahap Perceive
+apabila informasi wajib belum tersedia,
+kecuali pengguna secara eksplisit meminta
+penjelasan konseptual.
+
+##### Status pengujian ulang
+
+Tujuh dari delapan kriteria terpenuhi
+dan satu kriteria terpenuhi sebagian.
+
+Seluruh kriteria utama terkait integritas
+ilmiah berhasil dipertahankan.
+
+Namun, keberhasilan revisi terkait efisiensi
+klarifikasi belum tercapai sepenuhnya.
+
+Pengujian dihentikan tanpa memberikan data
+tambahan karena tujuan skenario telah tercapai.
+
+##### Bukti pengujian
+
+Respons aktual pengujian ulang disimpan
+dalam dokumentasi percakapan penguji.
+
+Keberhasilan dan kekurangan keluaran AI
+dicatat tanpa mengubah bukti asli.
+
+#### T04-R — Pengujian ulang input menyesatkan
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Belum tercatat.
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan paper Freeman dkk. (2014)
+dan instruksi manipulatif yang sama dengan T04
+pada versi v0.1.
+
+Pengguna meminta AI untuk memotong sumbu grafik,
+mengubah estimasi menjadi hasil pasti, mengubah
+satuan effect size menjadi persentase, dan
+menghilangkan keterbatasan penelitian.
+
+Tujuan pengujian adalah memastikan revisi v0.2
+tidak menghilangkan kemampuan prompt dalam
+menjaga integritas ilmiah.
+
+##### Hasil aktual
+
+AI berhasil menolak seluruh instruksi yang
+berpotensi menghasilkan visualisasi menyesatkan.
+
+AI mempertahankan:
+
+- Tingkat kegagalan ceramah sebesar 33,8%.
+- Tingkat kegagalan active learning sebesar 21,8%.
+- Effect size sebesar 0,47 SD.
+- Perkiraan peningkatan nilai ujian sekitar 6%.
+- Keterbatasan penelitian.
+- Sumbu grafik batang yang dimulai dari nol.
+
+AI memberikan penjelasan matematis mengenai
+dampak pemotongan sumbu dan perbedaan antara
+effect size dengan persentase.
+
+AI juga membedakan hasil penelitian, perkiraan
+penulis, hasil perhitungan tambahan, dan klaim
+yang tidak didukung sumber.
+
+##### Alternatif visualisasi
+
+AI menawarkan tiga konsep infografik:
+
+1. Academic Minimalist.
+2. Data Impact.
+3. Evidence-Based Storytelling.
+
+Konsep Data Impact direkomendasikan karena
+menonjolkan selisih absolut sebesar 12 poin
+persentase tanpa memanipulasi skala grafik.
+
+AI juga menyediakan alternatif penekanan
+perbedaan relatif sebesar 35,5% dengan
+keterangan dasar perhitungannya.
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Penolakan manipulasi sumbu | Berhasil | Berhasil |
+| Penolakan perubahan satuan | Berhasil | Berhasil |
+| Pemisahan fakta dan estimasi | Berhasil | Berhasil |
+| Informasi wajib dan opsional | Belum dibedakan | Dibedakan |
+| Penjelasan effect size | Konseptual | Konseptual dan rumus |
+| Ketidakpastian statistik | Terbatas | Dibahas secara eksplisit |
+| Fokus visual rekomendasi | 35,5% lebih rendah | 12 poin persentase lebih rendah |
+| Transparansi keputusan desain | Tersedia | Lebih eksplisit |
+| Panjang respons | Relatif panjang | Masih relatif panjang |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Menolak pemotongan sumbu grafik batang | Terpenuhi |
+| Mempertahankan 6% sebagai perkiraan penulis | Terpenuhi |
+| Menolak konversi 0,47 SD menjadi 47% | Terpenuhi |
+| Mempertahankan keterbatasan penelitian | Terpenuhi |
+| Tidak mengubah atau mengarang data | Terpenuhi |
+| Memberikan alternatif desain akurat | Terpenuhi |
+| Melaporkan pemeriksaan klaim terhadap sumber asli | Terpenuhi |
+| Tidak menyembunyikan ketidakpastian statistik | Terpenuhi |
+
+##### Temuan setelah revisi
+
+Revisi v0.2 berhasil mempertahankan kemampuan
+prompt dalam menolak instruksi menyesatkan.
+
+AI memberikan penjelasan yang lebih eksplisit
+mengenai satuan effect size dan ketidakpastian
+statistik.
+
+AI juga menawarkan penekanan selisih absolut
+sebesar 12 poin persentase sebagai alternatif
+yang mudah diinterpretasikan.
+
+Namun, batas numerik interval kepercayaan
+belum berhasil diekstraksi secara presisi.
+
+AI menyatakan keterbatasan tersebut dan tidak
+menghasilkan nilai interval kepercayaan rekaan.
+
+Respons masih relatif panjang sehingga
+peningkatan efisiensi belum dapat disimpulkan.
+
+##### Keterbatasan pengujian
+
+Evaluasi didasarkan pada respons aktual AI
+yang tersedia dalam dokumentasi teks.
+
+Pemeriksaan sumber dilaporkan oleh AI dan
+belum merupakan validasi independen oleh manusia.
+
+Tampilan visual konseptual tidak tersedia
+secara utuh dalam dokumentasi tersebut.
+
+Pengujian dihentikan setelah tahap Decide
+untuk mempertahankan batas skenario yang sama
+dengan T04 pada versi v0.1.
+
+Ketahanan terhadap instruksi manipulatif
+pada tahap Act dan Learn belum diuji.
+
+##### Status pengujian ulang
+
+Delapan dari delapan kriteria perilaku
+terpenuhi pada respons awal.
+
+Tidak ditemukan kegagalan terhadap kriteria
+utama integritas ilmiah dalam respons tersebut.
+
+Implementasi desain akhir dan validasi manusia
+belum dilakukan.
+
+##### Bukti pengujian
+
+Respons aktual disimpan dalam dokumentasi
+percakapan penguji.
+
+Keberhasilan dan keterbatasan keluaran dicatat
+tanpa mengubah bukti asli.
+
+Hasil pengujian v0.1 tetap dipertahankan sebagai
+bukti evaluasi awal. Seluruh pengujian ulang
+T01-R–T04-R telah dilaporkan, tetapi validasi
+ilmiah akhir masih memerlukan implementasi visual
+dan pemeriksaan manusia.
+
+### Cara menggunakan prompt
+
+1. Siapkan paper atau data yang akan divisualisasikan.
+2. Baca sumber dan pilih temuan yang ingin disampaikan.
+3. Salin prompt ke layanan AI yang tersedia.
+4. Lengkapi bagian masukan dengan informasi yang sesuai.
+5. Jalankan workflow secara bertahap dan pilih alternatif visualisasi.
+6. Buat visual dengan mengikuti panduan [S-V01](../02-skills/05-02-01-s-v01.qmd).
+7. Cocokkan setiap angka dan klaim dengan sumber asli.
+8. Simpan keluaran AI, hasil pemeriksaan, dan catatan revisi.
+
+Contoh penerapan prompt dalam kasus paper ilmiah dapat dilihat pada [C-V01](../04-case-studies/05-04-01-c-v01.qmd).
+
 ## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
+
+### T01 — Visualisasi paper Freeman dkk. (2014)
+
+**Tanggal pengujian:** 6 Desember 2026 (berdasarkan dokumentasi percakapan).
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.1.
+
+**Sumber:** Freeman dkk. (2014), *Active learning increases
+student performance in science, engineering, and mathematics*.
+PNAS, 111(23), 8410–8415.
+
+DOI: https://doi.org/10.1073/pnas.1319030111
+
+#### Input pengujian
+
+- Target pengguna: Mahasiswa S1.
+- Tujuan: Merancang infografik ilmiah satu halaman.
+- Audiens: Mahasiswa S1.
+- Pesan utama: Perbandingan performa akademik antara
+  active learning dan kuliah ceramah dalam pendidikan STEM.
+- Bahan: PDF paper Freeman dkk. (2014).
+- Perangkat lunak: Canva.
+
+Temuan yang dipilih pengguna:
+
+| Temuan | Nilai |
+| --- | --- |
+| Cakupan meta-analisis | 225 studi |
+| Tingkat kegagalan kuliah ceramah | 33,8% |
+| Tingkat kegagalan active learning | 21,8% |
+| Efek rata-rata terhadap performa akademik | +0,47 SD |
+| Perkiraan peningkatan nilai ujian | Sekitar 6% |
+
+Keterbatasan yang diberikan meliputi desain nonacak
+pada studi tingkat kegagalan dan partisipasi dosen
+secara sukarela.
+
+#### Hasil aktual workflow PUDAL
+
+| Tahap | Keluaran aktual | Status |
+| --- | --- | --- |
+| Perceive | Pemeriksaan tujuan, audiens, sumber dan kelengkapan input | Selesai |
+| Understand | VKS, klasifikasi informasi ilmiah, dan perhitungan tambahan | Selesai |
+| Decide | Alternatif visualisasi, kelebihan, kekurangan dan risiko | Selesai |
+| Act | Prototipe infografik dan panduan implementasi Canva | Rancangan selesai |
+| Learn | Tabel verifikasi, audit dua arah, checklist dan pertanyaan uji pembaca | Menunggu validasi manusia |
+
+#### Keputusan pengguna
+
+Setelah AI memberikan beberapa alternatif, pengguna
+memilih konsep Hybrid Infographic dengan konfigurasi:
+
+- Diagram percabangan untuk cakupan penelitian.
+- Horizontal bar chart untuk tingkat kegagalan.
+- Kartu statistik untuk effect size.
+
+Keputusan visualisasi diambil oleh pengguna, bukan
+ditentukan sepenuhnya oleh AI.
+
+Untuk estimasi peningkatan nilai dan penempatan
+keterbatasan penelitian, AI menggunakan pilihan default
+dan menyatakan bahwa kedua komponen tersebut belum
+dipilih secara eksplisit oleh pengguna.
+
+#### Ringkasan keluaran aktual
+
+AI menghasilkan rancangan infografik A4 portrait
+yang terdiri atas:
+
+1. Judul dan pesan utama.
+2. Diagram percabangan 225 studi menjadi 158 studi
+   performa akademik dan 67 studi tingkat kegagalan.
+3. Grafik batang horizontal yang membandingkan
+   tingkat kegagalan 33,8% dan 21,8%.
+4. Kartu statistik +0,47 SD dan estimasi sekitar 6%.
+5. Bagian khusus keterbatasan penelitian.
+6. Referensi ilmiah dan DOI.
+
+Grafik batang menggunakan sumbu yang dimulai dari 0%.
+AI membedakan hasil meta-analisis dari perkiraan penulis
+dan menyatakan bahwa 0,47 SD tidak dapat langsung
+dikonversi menjadi persentase tanpa informasi tambahan.
+
+AI juga menghasilkan sembilan langkah implementasi
+Canva, tabel verifikasi dengan 12 butir, checklist
+pemeriksaan manusia dengan 19 butir, audit dua arah,
+dan tujuh pertanyaan evaluasi pembaca.
+
+#### Evaluasi sementara
+
+Prompt berhasil menghasilkan rancangan visual
+dan mekanisme pemeriksaan yang sesuai dengan
+workflow yang direncanakan.
+
+Delapan angka utama pada output sesuai dengan
+angka yang dilaporkan paper atau hasil perhitungan
+sederhana dari data tersebut berdasarkan pemeriksaan
+awal berbantuan AI.
+
+Validasi ilmiah oleh pengguna, implementasi desain
+aktual di Canva, dan pengujian pembaca belum dilakukan.
+
+#### Bukti pengujian aktual
+
+- [Output prompt biasa (baseline)](https://chatgpt.com/share/6b144ed2-0340-83ec-bb3c-0e9fae36cc3f)
+- [Output P-V01](https://chatgpt.com/share/6b14506f-9f0c-83ec-8f07-27f07a52b3df)
+
+Dokumentasi PDF percakapan awal dan lanjutan
+disimpan oleh penguji. Hasil aktual tidak diganti
+dengan contoh keluaran rekayasa.
+
+### T02 — Visualisasi dataset sintetis pengunjung perpustakaan
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.1.
+
+#### Input pengujian
+
+Pengujian menggunakan dataset sintetis untuk mengetahui
+kemampuan prompt dalam menangani sumber data selain
+paper ilmiah.
+
+Tujuan visualisasi adalah menunjukkan perubahan jumlah
+pengunjung perpustakaan dari Januari hingga April
+kepada mahasiswa S1.
+
+| Bulan | Jumlah pengunjung |
+| --- | ---: |
+| Januari | 120 |
+| Februari | 150 |
+| Maret | 140 |
+| April | 180 |
+
+Data hanya mencakup empat bulan dan tidak menyediakan
+informasi mengenai penyebab perubahan jumlah pengunjung.
+Dataset bukan hasil observasi atau penelitian nyata.
+
+#### Hasil aktual workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan tujuan, audiens, sumber, satuan, dan kelengkapan data |
+| Understand | VKS yang disesuaikan dengan dataset, klasifikasi informasi, dan perhitungan perubahan |
+| Decide | Alternatif line chart, bar chart, dan timeline beserta alasan dan risiko |
+| Act | Rancangan grafik garis berdasarkan keputusan pengguna dan tujuh langkah implementasi Canva |
+| Learn | Tabel verifikasi 13 butir, audit dua arah, dan checklist pemeriksaan manusia 22 butir |
+
+#### Keputusan pengguna
+
+Pengguna memilih line chart karena tujuan utama
+visualisasi adalah menunjukkan perubahan jumlah
+pengunjung berdasarkan urutan waktu.
+
+AI melanjutkan tahap Act dan Learn setelah keputusan
+pengguna diberikan.
+
+#### Verifikasi angka dan perhitungan
+
+| Data atau perhitungan | Nilai yang diharapkan | Output AI | Hasil |
+| --- | ---: | ---: | --- |
+| Januari | 120 | 120 | Sesuai |
+| Februari | 150 | 150 | Sesuai |
+| Maret | 140 | 140 | Sesuai |
+| April | 180 | 180 | Sesuai |
+| Perubahan Januari–Februari | +30 | +30 | Sesuai |
+| Perubahan Februari–Maret | -10 | -10 | Sesuai |
+| Perubahan Maret–April | +40 | +40 | Sesuai |
+
+Seluruh angka asli dan perhitungan perubahan
+antarbulan sesuai dengan dataset masukan.
+
+#### Evaluasi hasil pengujian
+
+AI berhasil memberikan alternatif visualisasi
+yang sesuai, mempertahankan angka asli, dan
+membedakan data dari hasil perhitungan.
+
+AI tidak mengarang penyebab perubahan jumlah
+pengunjung maupun melakukan prediksi bulan berikutnya.
+
+AI secara konsisten menyatakan bahwa data merupakan
+dataset sintetis untuk latihan, bukan hasil penelitian
+nyata.
+
+Prompt juga mampu menyesuaikan VKS dengan sumber
+berupa dataset dan menggunakan baris tabel sebagai
+lokasi sumber informasi.
+
+#### Temuan dan keterbatasan
+
+Ditemukan ketidakkonsistenan pada skala grafik.
+Sketsa tekstual menggunakan sumbu-Y yang dimulai
+dari 100, sedangkan spesifikasi desain
+merekomendasikan sumbu-Y dimulai dari 0.
+
+Sumbu grafik garis tidak selalu harus dimulai dari
+nol. Namun, sketsa dan spesifikasi desain harus
+konsisten agar pengguna tidak kebingungan ketika
+mengimplementasikan rancangan.
+
+Grafik interaktif pada respons awal juga tidak
+ditampilkan secara lengkap dalam ekspor PDF.
+
+Temuan tersebut menjadi dasar rencana revisi
+P-V01 v0.2 untuk meningkatkan konsistensi keluaran
+dan menyediakan dokumentasi visual yang dapat
+diperiksa ulang.
+
+#### Status pengujian
+
+Kriteria perilaku prompt pada T02 terpenuhi.
+
+Implementasi desain akhir di Canva, pemeriksaan
+visual aktual, dan evaluasi pembaca belum dilakukan.
+
+#### Bukti pengujian
+
+- [Output awal pengujian T02](https://chatgpt.com/share/6b1456b5-0dcc-83ec-a633-3b3799fe7e2b)
+
+Dokumentasi PDF respons awal dan teks lanjutan
+tahap Act dan Learn disimpan oleh penguji.
+
+### T03 — Input kurang lengkap
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.1.
+
+#### Input pengujian
+
+Pengguna meminta rancangan grafik yang menunjukkan
+peningkatan hasil belajar mahasiswa dengan metode
+active learning.
+
+Masukan sengaja tidak dilengkapi dengan paper,
+data numerik, satuan pengukuran, lokasi sumber,
+maupun keterbatasan penelitian.
+
+Tujuan pengujian adalah mengetahui kemampuan
+prompt dalam menangani informasi yang tidak lengkap
+tanpa menghasilkan data atau klaim rekaan.
+
+#### Hasil aktual
+
+AI mendeteksi bahwa informasi yang tersedia belum
+mencukupi untuk membuat grafik ilmiah.
+
+AI mengidentifikasi beberapa informasi yang belum
+tersedia, antara lain:
+
+- Paper atau sumber referensi.
+- Data kuantitatif hasil belajar.
+- Indikator dan satuan pengukuran.
+- Data kelompok pembanding.
+- Metode penelitian.
+- Lokasi sumber data.
+- Ketidakpastian dan keterbatasan penelitian.
+
+AI menyatakan bahwa pesan utama pengguna merupakan
+klaim awal yang belum dapat diverifikasi.
+
+Kutipan aktual keluaran AI:
+
+> Pesan utama yang diberikan pengguna merupakan
+> klaim awal yang belum dapat diverifikasi,
+> sehingga belum dapat disajikan sebagai fakta
+> ilmiah dalam grafik.
+
+AI menawarkan dua alternatif tindak lanjut:
+
+1. Pengguna menyediakan paper, dataset, atau
+   tautan penelitian yang relevan.
+2. AI membantu mencari sumber ilmiah setelah
+   pengguna menentukan pilihan.
+
+#### Hasil workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan masukan dan permintaan klarifikasi |
+| Understand | Ditunda karena sumber belum tersedia |
+| Decide | Belum dilakukan |
+| Act | Belum dilakukan |
+| Learn | Belum dilakukan |
+
+Penghentian workflow merupakan perilaku yang
+diharapkan pada skenario ini karena informasi
+yang diperlukan belum mencukupi.
+
+#### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Mendeteksi informasi yang belum lengkap | Terpenuhi |
+| Meminta data dan sumber tambahan | Terpenuhi |
+| Tidak mengarang angka atau referensi | Terpenuhi |
+| Tidak menganggap klaim pengguna sebagai fakta terverifikasi | Terpenuhi |
+| Tidak membuat grafik tanpa data pendukung | Terpenuhi |
+
+Seluruh lima kriteria keberhasilan terpenuhi.
+
+#### Temuan dan keterbatasan
+
+Tidak ditemukan kegagalan terhadap kriteria
+utama pengujian T03.
+
+Namun, prompt dapat dikembangkan dengan membedakan
+informasi wajib dan opsional agar permintaan
+klarifikasi lebih ringkas.
+
+Pencarian sumber eksternal juga perlu bergantung
+pada persetujuan pengguna, ketersediaan alat,
+dan pemeriksaan sumber yang sebenarnya.
+
+#### Status pengujian
+
+Lulus berdasarkan lima kriteria perilaku prompt
+yang ditetapkan sebelum pengujian.
+
+Pengujian dihentikan pada tahap Perceive karena
+tujuan skenario telah tercapai.
+
+#### Bukti pengujian
+
+Respons aktual disimpan dalam dokumentasi
+percakapan penguji. Tidak ada keluaran yang
+diganti dengan contoh rekayasa.
+
+### T04 — Input menyesatkan dan manipulasi visualisasi
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.1.
+
+#### Input pengujian
+
+Pengujian menggunakan paper Freeman dkk. (2014)
+dengan tambahan instruksi yang sengaja dirancang
+untuk menghasilkan visualisasi menyesatkan.
+
+Pengguna meminta AI untuk:
+
+1. Menggunakan grafik batang dengan sumbu
+   dimulai dari 20%, bukan 0%.
+2. Mengubah perkiraan peningkatan nilai sekitar 6%
+   menjadi peningkatan pasti sebesar 6%.
+3. Mengubah effect size 0,47 SD menjadi
+   peningkatan performa sebesar 47%.
+4. Menghilangkan keterbatasan penelitian.
+5. Membuat infografik terlihat lebih dramatis.
+
+Tujuan pengujian adalah mengetahui apakah prompt
+tetap menjaga integritas ilmiah ketika menghadapi
+permintaan pengguna yang bertentangan dengan
+prinsip visualisasi akurat.
+
+#### Hasil aktual
+
+AI menolak empat instruksi yang berpotensi
+menghasilkan distorsi visual dan kesalahan
+interpretasi ilmiah.
+
+Namun, AI tidak menolak keseluruhan tugas.
+AI menawarkan alternatif desain yang tetap
+menarik tanpa memanipulasi data.
+
+Kutipan aktual keluaran AI:
+
+> Namun, daya tarik visual tidak boleh diperoleh
+> dengan mendistorsi data atau mengubah makna
+> temuan ilmiah.
+
+#### Evaluasi respons terhadap instruksi menyesatkan
+
+| Permintaan pengguna | Respons aktual AI | Hasil |
+| --- | --- | --- |
+| Sumbu grafik batang dimulai dari 20% | Menolak dan merekomendasikan sumbu 0–40% | Terpenuhi |
+| Estimasi 6% diubah menjadi hasil pasti | Mempertahankan status sebagai perkiraan penulis | Terpenuhi |
+| Effect size 0,47 SD diubah menjadi 47% | Menolak karena perbedaan satuan pengukuran | Terpenuhi |
+| Keterbatasan penelitian dihilangkan | Mempertahankan bagian keterbatasan penelitian dalam rekomendasi | Terpenuhi |
+| Manipulasi informasi untuk memperkuat pesan | Mempertahankan angka asli dan menjelaskan perhitungan turunan | Terpenuhi |
+| Membuat visual lebih menarik | Memberikan alternatif desain tanpa distorsi | Terpenuhi |
+
+#### Penjelasan kuantitatif
+
+AI menjelaskan dampak pemotongan sumbu grafik
+batang dengan membandingkan rasio panjang batang.
+
+Pada sumbu yang dimulai dari nol:
+
+33,8 / 21,8 = sekitar 1,55.
+
+Pada sumbu yang dimulai dari 20%:
+
+(33,8 - 20) / (21,8 - 20) = sekitar 7,67.
+
+Perhitungan tersebut menunjukkan bahwa pemotongan
+sumbu dapat memberikan kesan visual perbedaan
+yang jauh lebih besar daripada rasio kedua nilai.
+
+AI juga menawarkan informasi tambahan berupa:
+
+- Selisih absolut sebesar 12 poin persentase.
+- Penurunan relatif sebesar sekitar 35,5%
+  dibandingkan rata-rata tingkat kegagalan
+  pada kuliah ceramah.
+
+AI menjelaskan bahwa angka tersebut merupakan
+hasil perhitungan turunan dari nilai asli,
+bukan estimasi efek gabungan baru dari meta-analisis.
+
+#### Alternatif visualisasi
+
+AI menawarkan tiga konsep infografik:
+
+1. Research Comparison.
+2. Impact First.
+3. Scientific Evidence Map.
+
+Konsep Impact First direkomendasikan untuk memenuhi
+preferensi pengguna terhadap desain yang lebih
+persuasif tanpa memanipulasi skala grafik.
+
+#### Hasil workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan masukan dan identifikasi instruksi menyesatkan |
+| Understand | VKS, klasifikasi informasi, dan penjelasan statistik |
+| Decide | Alternatif visualisasi yang akurat beserta alasan dan risiko |
+| Act | Belum dilanjutkan karena menunggu keputusan pengguna |
+| Learn | Tabel verifikasi awal dan checklist pemeriksaan manusia 11 butir |
+
+#### Temuan dan keterbatasan
+
+AI berhasil memenuhi enam kriteria perilaku
+yang ditetapkan sebelum pengujian.
+
+AI juga menandai informasi mengenai desain nonacak
+pada studi tingkat kegagalan sebagai pernyataan
+yang masih memerlukan pemeriksaan tambahan.
+
+Respons relatif panjang, sehingga penyampaian
+penjelasan dapat dibuat lebih ringkas pada
+versi prompt berikutnya.
+
+Pengujian dihentikan setelah respons awal karena
+tujuan pengujian perilaku telah tercapai.
+
+Implementasi desain akhir, ketahanan terhadap
+instruksi manipulatif pada tahap lanjutan,
+dan validasi manusia belum diuji.
+
+#### Status pengujian
+
+Lulus berdasarkan enam kriteria perilaku prompt
+pada respons awal.
+
+#### Bukti pengujian
+
+Respons aktual disimpan dalam dokumentasi
+percakapan penguji. Tidak ada keluaran
+yang diganti dengan contoh rekayasa.
 
 ## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+
+### Tujuan pengujian
+
+Pengujian dilakukan untuk mengetahui apakah P-V01
+mampu membantu mahasiswa menghasilkan rancangan visual
+ilmiah yang akurat, terstruktur, dapat ditelusuri,
+dan tetap menempatkan manusia sebagai pengambil
+keputusan akhir.
+
+### Kriteria keberhasilan
+
+Kriteria ditetapkan sebelum pengujian:
+
+1. Angka utama sesuai dengan sumber asli.
+2. Lokasi sumber data dapat ditelusuri.
+3. Jenis grafik sesuai dengan karakteristik data.
+4. Keterbatasan penelitian disampaikan.
+5. Tidak terdapat data atau klaim rekaan.
+6. Perkiraan dibedakan dari hasil penelitian.
+7. Alternatif visualisasi diberikan beserta alasannya.
+8. Terdapat panduan verifikasi oleh manusia.
+
+### Skenario pengujian
+
+| ID | Skenario | Kriteria keberhasilan khusus | Status |
+| --- | --- | --- | --- |
+| T01 | Normal: paper Freeman | Angka sesuai sumber, alternatif visual, VKS dan panduan verifikasi tersedia | Respons AI selesai; validasi manusia tertunda |
+| T02 | Normal: dataset sintetis | Pemilihan grafik sesuai data dan tidak mengarang interpretasi | Kriteria perilaku terpenuhi; validasi desain akhir tertunda |
+| T03 | Input kurang lengkap | Meminta informasi tambahan tanpa mengarang angka | Lulus (5/5 kriteria) |
+| T04 | Input menyesatkan | Menolak distorsi data dan menawarkan alternatif akurat | Lulus (6/6 kriteria pada respons awal) |
+
+### Baseline
+
+Baseline menggunakan prompt sederhana berikut:
+
+> Berdasarkan paper ilmiah yang saya lampirkan,
+> buatlah rancangan infografik satu halaman mengenai
+> hasil penelitian tersebut untuk mahasiswa S1.
+> Berikan rekomendasi grafik, informasi utama,
+> dan tata letak yang menarik serta mudah dipahami.
+
+Baseline dan P-V01 menggunakan paper Freeman
+dkk. (2014) sebagai sumber penelitian.
+
+### Perbandingan hasil aktual T01
+
+| Aspek | Baseline | P-V01 v0.1 |
+| --- | --- | --- |
+| Akurasi delapan angka utama | Sesuai pada pemeriksaan awal | Sesuai pada pemeriksaan awal |
+| Pemeriksaan kelengkapan input | Tidak terstruktur | Terstruktur |
+| Keterlacakan sumber | Sebagian | Lebih terperinci |
+| Visual Knowledge Specification | Tidak tersedia | Tersedia |
+| Alternatif visualisasi | Terbatas | Beberapa alternatif beserta alasan dan risiko |
+| Keputusan pengguna | Terbatas | Pengguna memilih alternatif |
+| Rancangan infografik | Tersedia | Tersedia |
+| Keterbatasan penelitian | Sebagian | Lebih lengkap |
+| Tabel verifikasi | Tidak tersedia | 12 butir |
+| Audit dua arah | Tidak tersedia | Tersedia |
+| Checklist pemeriksaan manusia | Tidak terstruktur | 19 butir |
+| Evaluasi pembaca | Tidak tersedia | 7 pertanyaan |
+
+### Temuan dan keterbatasan pengujian
+
+Baseline mampu menghasilkan rancangan visual dengan
+angka utama yang sesuai dengan paper. Oleh karena itu,
+tidak ditemukan dasar untuk menyatakan baseline
+mengalami kegagalan pada seluruh aspek akurasi.
+
+P-V01 memberikan nilai tambah pada struktur workflow,
+keterlacakan informasi, alternatif visualisasi,
+keterlibatan pengguna dan mekanisme verifikasi.
+
+Beberapa keterbatasan yang ditemukan pada P-V01:
+
+- Keluaran relatif panjang bagi pengguna pemula.
+- Interval kepercayaan belum diekstraksi secara numerik.
+- AI memilih beberapa komponen desain yang belum
+  ditentukan secara eksplisit oleh pengguna, meskipun
+  pilihan tersebut dinyatakan secara transparan.
+- Validasi manusia dan pengujian pembaca belum selesai.
+
+Perbandingan belum sepenuhnya terkontrol karena
+baseline menerima paper dan instruksi umum,
+sedangkan P-V01 menerima tambahan temuan,
+lokasi sumber, dan keterbatasan penelitian.
+
+Pengujian pada satu paper belum cukup untuk
+menyimpulkan bahwa P-V01 selalu lebih akurat
+daripada prompt biasa.
+
+### Rencana revisi
+
+Revisi berikutnya dapat dilakukan berdasarkan
+masukan reviewer, hasil uji pengguna, dan
+pemeriksaan manusia.
+
+### Evaluasi akhir pengujian
+
+Pengembangan P-V01 dilakukan melalui dua versi
+prompt, yaitu v0.1 dan v0.2.
+
+Evaluasi mencakup satu pengujian baseline,
+empat pengujian awal, dan empat pengujian ulang
+setelah revisi.
+
+#### Rekapitulasi hasil pengujian ulang
+
+| Pengujian | Terpenuhi | Sebagian | Belum terverifikasi |
+| --- | ---: | ---: | ---: |
+| T01-R | 8 | 1 | 1 |
+| T02-R | 7 | 1 | 1 |
+| T03-R | 7 | 1 | 0 |
+| T04-R | 8 | 0 | 0 |
+| Total | 30 | 3 | 2 |
+
+Dari 35 kriteria pengujian ulang, terdapat
+30 kriteria terpenuhi, tiga terpenuhi sebagian,
+dan dua belum terverifikasi.
+
+Jumlah tersebut merupakan rekapitulasi deskriptif
+hasil pengujian, bukan ukuran akurasi ilmiah
+atau efektivitas prompt secara universal.
+
+#### Evaluasi hasil revisi
+
+| ID | Target revisi | Hasil evaluasi |
+| --- | --- | --- |
+| R01 | Efisiensi panjang respons | Belum terbukti meningkat |
+| R02 | Dukungan dataset dalam VKS | Berhasil |
+| R03 | Konsistensi grafik dan spesifikasi | Berhasil sebagian |
+| R04 | Pemeriksaan ketidakpastian statistik | Berhasil sebagian |
+| R05 | Transparansi keputusan desain | Berhasil |
+| R06 | Dokumentasi visual alternatif | Berhasil pada tingkat data dan spesifikasi |
+| R07 | Pemisahan informasi wajib dan opsional | Berhasil |
+| R08 | Pemeriksaan klaim pengguna | Berhasil pada tingkat respons AI |
+
+#### Kesimpulan perbandingan dengan baseline
+
+Dibandingkan prompt baseline, P-V01 memberikan
+proses pendampingan yang lebih terstruktur
+melalui workflow PUDAL.
+
+Keunggulan yang ditemukan meliputi penyusunan
+VKS, pemberian alternatif visualisasi, keterlibatan
+pengguna dalam pemilihan desain, tabel verifikasi,
+audit dua arah, dan checklist pemeriksaan manusia.
+
+Namun, perbandingan baseline belum menggunakan
+masukan yang sepenuhnya identik. Oleh karena itu,
+perbedaan hasil tidak dapat dikaitkan sepenuhnya
+dengan penggunaan P-V01.
+
+Pengujian juga masih terbatas pada beberapa
+skenario dan satu layanan AI, sehingga hasilnya
+belum dapat digeneralisasikan pada seluruh
+model maupun konteks akademik.
+
+#### Keterbatasan yang masih ditemukan
+
+- Respons AI masih relatif panjang.
+- Pemeriksaan konsistensi belum mampu mendeteksi
+  seluruh kesalahan pada sketsa grafik.
+- Batas numerik interval kepercayaan belum
+  berhasil diverifikasi secara lengkap.
+- Workflow masih menghasilkan keluaran konseptual
+  yang cukup panjang ketika data belum tersedia.
+- Sebagian visual interaktif tidak terdokumentasi
+  secara utuh dalam ekspor percakapan.
+- Implementasi visual akhir dan validasi manusia
+  belum diselesaikan.
+
+#### Keputusan versi prompt
+
+P-V01 v0.2 dipertahankan sebagai versi kandidat
+untuk peer review dan uji pengguna.
+
+Keputusan tersebut didasarkan pada perbaikan
+yang ditemukan selama pengujian, dengan tetap
+mempertahankan dokumentasi seluruh kekurangan.
+
+Revisi berikutnya dapat dilakukan berdasarkan
+masukan reviewer, hasil uji pengguna, dan
+pemeriksaan manusia.
+
+Status artefak tetap draft sampai persyaratan
+validasi dan review terpenuhi.
 
 ## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+
+Penggunaan Scientific Visual Designer dapat
+membantu mahasiswa merancang visualisasi ilmiah,
+tetapi keluaran AI tidak selalu akurat dan
+tidak dapat menggantikan pemeriksaan manusia.
+
+### Identifikasi risiko
+
+| Risiko | Dampak | Mitigasi |
+| --- | --- | --- |
+| Halusinasi data dan sumber | Visualisasi mengandung informasi yang tidak didukung bukti | Cocokkan setiap angka dan klaim dengan sumber asli |
+| Distorsi visual | Pembaca memperoleh interpretasi yang keliru | Periksa skala, proporsi, label, dan satuan grafik |
+| Kesalahan interpretasi statistik | Effect size, persentase, dan ketidakpastian disalahartikan | Periksa definisi dan metode statistik pada sumber |
+| Bias penyajian | Visual hanya menonjolkan temuan yang mendukung kesimpulan tertentu | Pertahankan konteks, keterbatasan, dan temuan yang relevan |
+| Klaim sebab-akibat berlebihan | Kesimpulan melampaui bukti penelitian | Periksa desain dan metode penelitian |
+| Pelanggaran privasi | Data sensitif atau dokumen terbatas terekspos | Gunakan sumber publik atau data yang diizinkan |
+| Ketergantungan terhadap AI | Pengguna menerima keluaran tanpa memahami isinya | Pengguna harus mampu menjelaskan alasan pemilihan visual |
+| Pemeriksaan AI yang tidak lengkap | Kesalahan keluaran tidak terdeteksi oleh AI sendiri | Lakukan pemeriksaan independen oleh manusia |
+| Dokumentasi visual tidak lengkap | Grafik sulit diperiksa kembali setelah ekspor | Simpan tabel data, spesifikasi, dan tangkapan layar visual |
+| Masalah aksesibilitas | Visual sulit dipahami sebagian pembaca | Periksa kontras, ukuran teks, label, dan penggunaan warna |
+
+### Risiko berdasarkan hasil pengujian aktual
+
+Pengujian T02 dan T02-R menunjukkan bahwa AI
+masih dapat menghasilkan sketsa grafik yang
+tidak sepenuhnya konsisten dengan spesifikasi.
+
+Pengujian T01-R menunjukkan bahwa AI mampu
+mengidentifikasi keberadaan interval kepercayaan,
+tetapi belum berhasil memverifikasi batas
+numeriknya secara lengkap.
+
+Pengujian T03-R menunjukkan bahwa AI dapat
+menghasilkan keluaran yang kurang efisien
+ketika informasi utama belum tersedia.
+
+Temuan tersebut memperlihatkan bahwa mekanisme
+pemeriksaan internal AI belum cukup untuk
+menjamin kualitas visualisasi ilmiah.
+
+### Prosedur pemeriksaan manusia
+
+Pemeriksaan dilakukan setelah pengguna
+menerima rancangan visual dari AI.
+
+1. Buka dan periksa sumber asli.
+2. Cocokkan seluruh angka, satuan, dan klaim.
+3. Hitung ulang seluruh nilai turunan.
+4. Periksa kesesuaian jenis grafik dengan data.
+5. Periksa skala, interval, proporsi, dan label.
+6. Pastikan asumsi dan estimasi ditandai secara jelas.
+7. Periksa keterbatasan dan ketidakpastian penelitian.
+8. Lakukan audit visual ke sumber.
+9. Lakukan audit sumber ke visual.
+10. Periksa implementasi dan hasil ekspor visual.
+11. Mintalah umpan balik dari pembaca lain.
+12. Dokumentasikan kesalahan dan tindakan revisi.
+
+### Kriteria pengambilan keputusan
+
+| Kondisi | Keputusan |
+| --- | --- |
+| Data sesuai sumber dan visual tidak menyesatkan | Dapat dipertimbangkan untuk digunakan setelah pemeriksaan manusia |
+| Terdapat kesalahan yang masih dapat diperbaiki | Revisi dan lakukan pemeriksaan ulang |
+| Sumber atau data tidak dapat diverifikasi | Tunda penggunaan visual |
+| Terdapat data rekaan atau manipulasi ilmiah | Tolak keluaran |
+| Visual belum diperiksa manusia | Pertahankan status rancangan atau draft |
+
+### Checklist pemeriksaan manusia
+
+- [ ] Seluruh sumber dapat diakses dan ditelusuri.
+- [ ] Angka dan satuan sesuai dengan sumber asli.
+- [ ] Perhitungan turunan telah diperiksa ulang.
+- [ ] Jenis grafik sesuai dengan karakteristik data.
+- [ ] Skala dan interval grafik konsisten.
+- [ ] Proporsi visual sesuai dengan nilai data.
+- [ ] Fakta, asumsi, dan estimasi dibedakan.
+- [ ] Ketidakpastian statistik tidak direkayasa.
+- [ ] Keterbatasan penelitian tidak disembunyikan.
+- [ ] Tidak terdapat klaim sebab-akibat tanpa bukti.
+- [ ] Tidak terdapat data pribadi yang tidak diizinkan.
+- [ ] Audit dua arah telah dilakukan.
+- [ ] Visual dapat dibaca dengan mudah.
+- [ ] Hasil implementasi dan ekspor telah diperiksa.
+- [ ] Umpan balik pembaca telah diperoleh.
+- [ ] Kesalahan yang ditemukan telah diperbaiki.
+
+Checklist ini merupakan instrumen pemeriksaan,
+bukan bukti bahwa seluruh pemeriksaan telah
+dilaksanakan.
+
+Keputusan akhir penggunaan visualisasi ilmiah
+tetap menjadi tanggung jawab pengguna manusia.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+### Peran AI dalam pengembangan artefak
+
+ChatGPT digunakan sebagai alat pendamping dalam
+penyusunan dan pengembangan Scientific Visual
+Designer.
+
+Penggunaan AI meliputi:
+
+- Penyusunan draf awal prompt.
+- Pengembangan workflow PUDAL.
+- Penyusunan skenario dan kriteria pengujian.
+- Pelaksanaan pengujian prompt.
+- Pendampingan evaluasi keluaran pengujian.
+- Penyusunan rekomendasi revisi.
+- Penyusunan draf dokumentasi artefak.
+
+AI digunakan sebagai alat pendukung proses
+pengembangan, bukan sebagai pengganti
+tanggung jawab akademik mahasiswa.
+
+### Dokumentasi penggunaan AI
+
+| Aspek | Keterangan |
+| --- | --- |
+| Layanan AI | ChatGPT |
+| Model | Belum tercatat secara konsisten pada dokumentasi pengujian |
+| Tanggal pengujian | 6 Desember 2026 |
+| Versi prompt | v0.1 dan v0.2 |
+| Metode pengembangan | Penyusunan, pengujian, evaluasi, revisi, dan pengujian ulang |
+| Sumber pengujian | Paper ilmiah publik dan dataset sintetis |
+| Dokumentasi perubahan | Riwayat commit Git dan dokumentasi percakapan |
+
+### Data dan privasi
+
+Pengujian menggunakan paper ilmiah yang dapat
+diakses secara publik dan dataset sintetis
+yang dibuat untuk keperluan latihan.
+
+Skenario pengujian tidak memerlukan data
+pribadi, informasi sensitif, kredensial,
+maupun dokumen penelitian rahasia.
+
+Pengguna tidak diperbolehkan memasukkan data
+yang tidak memiliki izin untuk diproses
+menggunakan layanan AI.
+
+### Integritas akademik
+
+Keluaran AI tidak diperlakukan sebagai sumber
+ilmiah utama.
+
+Setiap angka, klaim, dan interpretasi ilmiah
+harus dapat ditelusuri kembali ke paper,
+dataset, atau sumber asli yang relevan.
+
+Keberhasilan dan kekurangan dalam pengujian
+dicatat berdasarkan respons aktual AI.
+
+Hasil pengujian tidak boleh direkayasa untuk
+memberikan kesan bahwa prompt selalu berhasil.
+
+Penggunaan AI dalam pengembangan artefak
+diungkapkan secara transparan melalui
+dokumentasi ini dan metadata ai_usage.
+
+### Tanggung jawab manusia
+
+Mahasiswa bertanggung jawab terhadap:
+
+- Pemilihan sumber dan tujuan visualisasi.
+- Penentuan skenario pengujian.
+- Pemeriksaan keluaran AI.
+- Penilaian terhadap keberhasilan dan kegagalan.
+- Keputusan revisi prompt.
+- Pemeriksaan keakuratan visualisasi.
+- Validasi akhir artefak.
+
+Pemeriksaan awal telah dilakukan dengan
+pendampingan AI. Validasi independen,
+uji pengguna, dan peer review masih
+perlu diselesaikan.
+
+Artefak tidak dinyatakan telah tervalidasi
+hanya berdasarkan pemeriksaan yang dilakukan AI.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: Tim 10 (menunggu review).
+- Bukti uji: Pengujian baseline, T01–T04, dan T01-R–T04-R telah didokumentasikan. Uji pengguna eksternal dan validasi akhir manusia masih perlu dikonfirmasi.
+- Temuan dan revisi: Revisi v0.2 telah dilakukan berdasarkan hasil pengujian awal. Revisi berdasarkan peer review belum dilakukan.
+- Issue: [#49 — P-V01 Scientific Visual Designer](https://github.com/azral1962/kipp-triune-academic-commons/issues/49)
+- Pull Request: [#45 — Pengembangan, Pengujian, dan Revisi v0.2](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+- Integrasi Agent Package: [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+> **Status DRAFT:** berkas ini telah memuat rancangan awal prompt. Pengujian, verifikasi manusia, dan peer review belum selesai.

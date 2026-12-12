@@ -12,16 +12,18 @@ ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan
 
 ## Tim penyusun dan pembagian tugas
 
-Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) dari Tim 05 dan Tim 06. Bagian yang masih kosong ditandai **[TODO – nama]** sesuai penanggung jawabnya.
+Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) dari Tim 05 dan Tim 06.
 
 | Nama | Tim | Peran | Tugas di C-W01 | Status |
 | --- | --- | --- | --- | --- |
-| Grasella | 05 | L/C | Menyusun case study; menyediakan kasus (draf capstone v0.1 → v1.0); membuka PR dan merapikan revisi dari review | Selesai (draf) |
+| Grasella | 05 | L/C | Menyusun case study; menyediakan kasus (draf capstone v0.1 → v1.0); membuka PR dan merapikan revisi dari review | Selesai; direvisi setelah review rekan |
 | Grasella | 05 | L/C | **Cek sumber:** mengecek 6 paper yang tersisa ke teks lengkap atau abstrak resmi, mencatat 3 koreksi baru (no. 7–9 di tabel jejak) | Selesai |
-| Dimas Nurizki Falah | 05 | C | **Uji pengguna:** minta 1 mahasiswa dari tim lain mencoba 4 langkah di bagian TAIDA → Action pada tulisannya sendiri, lalu catat hasilnya di bagian Peer review | TODO |
-| Dimas Nurizki Falah | 05 | C | **Uji ulang dengan prompt:** setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn, lalu bandingkan dengan tabel jejak perbaikan | TODO (menunggu P-W01 dan P-W02) |
-| Rijal Kholis Al-Ausath | 06 | L/C | **Review independen** dari Tim 06: baca file ini, beri komentar di PR, isi nama reviewer dan temuan | TODO |
-| Grasella, Dimas, Rijal | 05+06 | L/C, C | **Refleksi tim** setelah review selesai | TODO |
+| Dimas Nurizki Falah + Rijal Kholis Al-Ausath | 05+06 | C, L/C | **Uji pengguna:** 2 mahasiswa dari tim tema lain (U01 dari Tim 10, U02 dari Tim 08) mencoba 4 langkah di bagian TAIDA → Action pada tulisannya sendiri; hasil di bagian Peer review | Selesai (5 Desember 2026) |
+| Dimas Nurizki Falah | 05 | C | **Uji ulang dengan prompt:** setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn, lalu bandingkan dengan tabel jejak perbaikan | Rencana tindak lanjut (menunggu P-W02 final) |
+| Rijal Kholis Al-Ausath | 06 | L/C | **Review rekan** dari Tim 06 (pasangan penyusun) | Selesai (1 Desember 2026) |
+| Grasella | 05 | L/C | **Reviewer eksternal:** meminta review dari Winda Naila Nur Aisyah (Tim 02, Tema 01) dan menerapkan masukannya | Selesai (6 Desember 2026) |
+| Kezia Caren Cahyadi | 06 | C | Tidak dapat dihubungi selama pengerjaan; tugasnya dialihkan ke Dimas dan Rijal | – |
+| Grasella, Dimas, Rijal | 05+06 | L/C, C | **Refleksi tim** | Selesai (6 Desember 2026) |
 
 Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
@@ -97,8 +99,21 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 | **P**erceive | Membaca draf v0.1 dengan K-W01: setiap klaim ditandai sebagai "ada bukti", "hanya dari abstrak", atau "hipotesis" | Sebagian besar klaim literatur berstatus "hanya dari abstrak"; argumen utama masih hipotesis |
 | **U**nderstand | Mengidentifikasi penyebab: draf disusun AI dari ringkasan sumber; belum ada data | Kebutuhan: data sendiri dan pengecekan teks lengkap |
 | **D**ecide | Memilih opsi C; menentukan urutan revisi (data dulu, lalu literatur, lalu pembahasan) | Rencana revisi 3 putaran |
-| **A**ct | v0.2: menambahkan hasil survei (25 responden). v1.0: memperbaiki analisis, mengecek 3 paper ke teks lengkap, menulis ulang pembahasan | Dua versi baru, masing-masing dengan catatan perubahan |
+| **A**ct | v0.2: menambahkan hasil survei (25 responden). v1.0: memperbaiki analisis; mengecek keaslian dan isi 9 sumber mengikuti prinsip **K-W02** (6 ke teks lengkap, 3 ke abstrak resmi); merapikan alur pembahasan mengikuti langkah **S-W02** (koherensi dan argumentasi) | Dua versi baru, masing-masing dengan catatan perubahan |
 | **L**earn | Membandingkan v0.1, v0.2, v1.0; mencatat setiap kesalahan, penyebab, dan cara menemukannya | Tabel jejak perbaikan di bawah |
+
+### Istilah statistik yang dipakai
+
+Beberapa istilah di tabel jejak perbaikan dan hasil data berasal dari analisis survei. Penjelasan singkatnya:
+
+| Istilah | Arti sederhana | Contoh di kasus ini |
+| --- | --- | --- |
+| **Korelasi** | Ukuran seberapa kuat dua hal cenderung naik-turun bersama. Korelasi **tidak** membuktikan sebab-akibat | Makin sering AI dipakai untuk menulis draf, makin rendah rasa percaya diri menulis tanpa AI |
+| **ρ (rho) Spearman** | Angka korelasi untuk data berbentuk peringkat atau skala 1–5. Nilainya antara −1 dan +1: mendekati +1 berarti searah, mendekati −1 berlawanan arah, mendekati 0 berarti hampir tidak berhubungan | ρ = −0,78 berarti hubungan berlawanan arah yang kuat |
+| **p** | Peluang hasil seperti ini muncul hanya karena kebetulan. Makin kecil makin meyakinkan; umumnya p < 0,05 dianggap bermakna | p < 0,001 berarti sangat kecil kemungkinan hasilnya kebetulan |
+| **n** | Jumlah responden yang dianalisis | n = 23 pengguna AI |
+| **H1, H2, H3** | Hipotesis, yaitu dugaan awal yang diuji dengan data. Dugaan boleh terbukti salah | H1: memakai AI untuk menulis draf berkaitan dengan PD menulis yang lebih rendah. **H2**: memakai AI sebagai pendamping berkaitan dengan merasa kemampuan lebih meningkat (ternyata **terbalik**). H3: kebiasaan mengecek AI berkaitan dengan PD menulis |
+| **Preprint** | Paper yang sudah dipublikasikan daring tetapi belum melewati *peer review* jurnal | Kosmyna et al. (2025) |
 
 ### Tabel jejak perbaikan
 
@@ -122,7 +137,7 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 
 ### Keterbatasan pengujian
 
-- Kasus ini satu draf dari satu penulis, jadi belum menunjukkan apakah proses yang sama berhasil untuk tulisan lain.
+- Kasus utama adalah satu draf dari satu penulis. Empat langkah Action sudah diuji pada dua tulisan lain (U01, U02), tetapi jumlah penguji masih kecil.
 - Revisi dilakukan dengan bantuan AI. Yang diuji adalah apakah **proses verifikasi** menangkap kesalahan, bukan kemampuan menulis tanpa AI.
 - Enam dari sembilan paper dicek ke teks lengkap. Tiga lainnya (Bastani et al.; Kosmyna et al.; Kim, Lee, et al.) dicocokkan dengan abstrak resmi karena teks lengkapnya tidak dapat diakses atau sangat panjang.
 
@@ -134,7 +149,7 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 | **Attention** | Draf AI yang terlihat selesai ternyata mengandung 9 kesalahan, termasuk satu yang mengubah hasil analisis |
 | **Interest** | Kesalahan paling penting ditemukan karena hasilnya terasa janggal, bukan karena dicari secara khusus. Bertanya "kenapa hasilnya begini?" adalah keterampilan yang bisa dilatih |
 | **Desire** | Hipotesis yang patah (H2) justru menjadi temuan paling menarik. Revisi membuat tulisan lebih kuat, bukan sekadar lebih benar |
-| **Action** | Setelah draf AI jadi: (1) tandai status bukti setiap klaim, (2) cek paper kunci ke teks lengkap, (3) jalankan ulang analisis dan curigai hasil yang ekstrem, (4) catat setiap perubahan di tabel jejak |
+| **Action** | Setelah draf AI jadi: (1) pilih **3–5 klaim kunci**, terutama yang memuat angka, persentase, atau hubungan sebab-akibat, dan anggap setiap kutipan yang dokumen aslinya belum dibuka berstatus "belum terverifikasi"; (2) cek sumber klaim kunci itu ke teks lengkap. Jika terkunci *paywall*, cari versi *open access* (preprint, repositori kampus), laporan resmi lembaga, atau ganti dengan sumber relevan yang teks lengkapnya bisa dibuka; (3) jalankan ulang analisis dan curigai hasil yang ekstrem atau klaim sebab-akibat dari studi korelasional; (4) catat setiap perubahan di tabel jejak |
 
 **Nilai bagi komunitas:** kasus ini menunjukkan alur kerja yang bisa ditiru mahasiswa lain. Tabel jejak perbaikan bisa dipakai sebagai templat.
 
@@ -151,10 +166,10 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 
 **Tindak lanjut:**
 
-1. **[TODO – Dimas]** Setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn dengan kedua prompt tersebut. Bandingkan kesalahan yang ditemukan prompt dengan tabel jejak di atas.
-2. **[TODO – Dimas]** Minta satu mahasiswa dari tim lain menerapkan empat langkah Action pada drafnya sendiri, lalu catat hasilnya.
+1. **Rencana (Dimas):** setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn dengan kedua prompt tersebut, lalu bandingkan kesalahan yang ditemukan prompt dengan tabel jejak di atas.
+2. ~~Uji empat langkah Action ke minimal 2 mahasiswa tim lain~~ – **selesai (Dimas + Rijal, 5 Desember 2026)**. Langkah 1 dan 2 direvisi berdasarkan hasil uji.
 3. ~~Cek teks lengkap enam paper yang belum dicek~~ – **selesai (Grasella)**, hasilnya koreksi no. 7–9 di tabel jejak.
-4. **[TODO – Grasella + Rijal]** Tambahkan tabel jejak perbaikan sebagai templat di Learning Path Tema Writing.
+4. ~~Tambahkan tabel jejak perbaikan sebagai templat di Learning Path Tema Writing~~ – **selesai (Grasella)**, tabel jejak dipakai sebagai format tugas integratif di Learning Path.
 
 ## Catatan penggunaan AI dan etika
 
@@ -165,10 +180,53 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** **[TODO – Rijal]** nama reviewer dari Tim 06
-- **Bukti uji:** tabel jejak perbaikan di atas; **[TODO – Dimas]** hasil uji pengguna (siapa yang mencoba, dari tim mana, langkah mana yang berhasil atau membingungkan)
+- **Reviewer rekan (Tim 06):** Rijal Kholis Al-Ausath, Ketua Tim 06
+- **Reviewer eksternal (tim tema lain):** Winda Naila Nur Aisyah, L/C Tim 02, Tema 01 – AI for Learning (review lewat chat, 6 Desember 2026; tangkapan layar disimpan oleh Grasella)
+- **Bukti uji:** tabel jejak perbaikan di atas, dan uji pengguna U01 dan U02 (rincian di bawah)
 - **Hasil cek sumber (Grasella):** 6 paper sisa dicek. Teks lengkap: Zhao et al., Kim, Yu, et al., Dewi. Abstrak resmi: Bastani et al., Kosmyna et al. (preprint, belum peer-review), Kim, Lee, et al. Hasilnya 3 koreksi baru (no. 7–9) dan tidak ada sitasi palsu
-- **Temuan dan revisi:** **[TODO – Rijal]** komentar review; **[TODO – Grasella]** revisi yang dilakukan
+- **Temuan dan revisi (review Rijal, 1 Desember 2026):**
+    1. *Isi rapi dan jelas; tabel 9 jejak perbaikan menunjukkan pengecekan sumber dan data secara nyata.* → Tidak perlu perubahan.
+    2. *Tambahkan Kezia Caren Cahyadi (Tim 06) ke tabel pembagian tugas.* → Ditambahkan dengan keterangan tidak dapat dihubungi selama pengerjaan; tugasnya dialihkan.
+    3. *Sebutkan K-W02 dan S-W02 secara eksplisit di langkah Act tabel PUDAL.* → Ditambahkan.
+    4. *Tulis nama AI bila perlu.* → Tetap ditulis "AI generatif" agar konsisten dengan artefak lain; perannya dirinci di bagian Catatan penggunaan AI dan etika.
+    5. *Review Tim 06 terhitung review rekan; perlu reviewer dari tema lain dan uji ke minimal 2 mahasiswa tim lain (U01, U02).* → Ditambahkan sebagai tugas di tabel pembagian tugas dan Evaluasi dan tindak lanjut.
+- **Temuan dan revisi (review eksternal Winda, 6 Desember 2026):**
+    1. *Masalah dan pengguna sudah jelas: mahasiswa yang memakai AI untuk menulis dan kesulitan memastikan kebenaran hasilnya.* → Tidak perlu perubahan.
+    2. *Siklus PUDAL runtut; setiap tahap punya proses dan hasil yang jelas.* → Tidak perlu perubahan.
+    3. *Tabel jejak perbaikan mudah dipahami dan bisa dicontoh mahasiswa lain.* → Tidak perlu perubahan.
+    4. *Istilah seperti korelasi, nilai ρ, dan H2 bisa membingungkan pembaca yang belum terbiasa dengan analisis data.* → Ditambahkan bagian **Istilah statistik yang dipakai** sebelum tabel jejak perbaikan.
 - **Tautan PR/Issue:** https://github.com/azral1962/kipp-triune-academic-commons/pull/2
 
-**Refleksi tim:** **[TODO – Grasella, Dimas, Rijal]** diisi bersama setelah review selesai
+### Catatan uji pengguna (5 Desember 2026)
+
+Penguji dari luar tim pembuat, dikoordinasikan oleh Rijal dan Dimas: **U01** (Tim 10) dan **U02** (Tim 08). Kedua penguji menyetujui hasil uji dan contoh revisi drafnya didokumentasikan secara anonim.
+
+**Tujuan:** menguji kejelasan dan efektivitas empat langkah TAIDA → Action saat diterapkan mahasiswa luar tim pada draf berbantuan AI milik mereka sendiri.
+
+| Penguji | Kondisi awal | Langkah yang berhasil | Sebelum | Sesudah |
+| --- | --- | --- | --- | --- |
+| U01 (Tim 10) | Draf analisis sampel APK berbantuan AI, memuat angka 92% dari ringkasan abstrak tanpa dicek ke teks lengkap | Langkah 2 dan 3 menangkap angka yang salah konteks akibat AI keliru menyimpulkan abstrak | "…92% di antaranya mampu melewati pemindaian sistem secara otomatis tanpa terdeteksi." | "…92% di antaranya meminta izin akses SMS dan Accessibility Service secara bersamaan." |
+| U02 (Tim 08) | Draf tinjauan literatur berbantuan AI yang menyimpulkan hubungan sebab-akibat dan risiko 80% dari studi korelasional | Langkah 2 mengoreksi *overclaim* | Penggunaan ponsel berat disebut "secara langsung menyebabkan" rabun jauh dengan risiko naik ±80% | Klaim diubah menjadi hubungan asosiasi (korelasi), bukan sebab-akibat langsung |
+
+**Yang membingungkan:**
+
+- **Langkah 1 terlalu luas.** U01 sulit membedakan klaim yang sumbernya jelas dari ringkasan AI, karena keduanya sama-sama memuat sitasi dan angka yang meyakinkan. U02 kewalahan jika harus menandai *setiap* klaim, karena hampir semua kalimat akademik berbentuk klaim.
+- **Langkah 2 terhambat *paywall*.** U01 tidak bisa membuka teks lengkap beberapa sumber yang dikutip AI.
+
+**Perubahan yang dilakukan pada C-W01:**
+
+1. Langkah 1 dipersempit: fokus pada 3–5 klaim kunci (angka, persentase, sebab-akibat), dan setiap kutipan yang dokumen aslinya belum dibuka otomatis dianggap "belum terverifikasi".
+2. Langkah 2 ditambah alternatif untuk sumber ber-*paywall*: versi *open access*, laporan resmi lembaga, atau sumber pengganti yang teks lengkapnya bisa dibuka.
+
+Kedua perubahan sudah diterapkan di tabel TAIDA → Action di atas.
+
+### Refleksi tim (6 Desember 2026)
+
+| Pertanyaan | Grasella (L/C Tim 05) | Dimas (C Tim 05) | Rijal (L/C Tim 06) |
+| --- | --- | --- | --- |
+| **Peran** | Menyusun case study dan menyediakan kasus (draf capstone v0.1 → v1.0); mengoordinasikan dua tim, membuka PR, mencari reviewer eksternal, dan memasukkan hasil uji serta review ke file | Mengoordinasikan uji pengguna U01–U02 bersama Rijal dan menjadi tester artefak Tim 05 | Memberi review rekan pada PR pertama dan menguji C-W01 ke U01 dan U02 |
+| **Yang paling dipelajari** | Draf yang rapi, apalagi yang dibantu AI, belum tentu benar. Kesalahan terpenting ditemukan karena hasil analisis terasa janggal, dan membuka teks lengkap paper ternyata mengubah beberapa detail | Uji pengguna hanya berguna bila pesertanya belum terlibat menyusun panduan, karena orang yang sudah paham isinya tidak bisa menunjukkan bagian yang membingungkan. Kondisi repo perlu dicek langsung, bukan hanya dari info di chat | Pemeriksaan langkah PUDAL di draf saat review belum cukup teliti; uji ke penguji luar justru menemukan langkah yang menyulitkan |
+| **Kendala dan cara mengatasi** | Beberapa anggota lambat merespons dan alur GitHub (fork, branch, PR) sempat membingungkan. Diatasi dengan pembagian tugas tertulis, panduan langkah demi langkah untuk tim, dan draf awal untuk artefak yang tertinggal | Pembagian tugas uji (siapa penguji, peserta dari tim mana) tidak tertulis jelas, dan revisi sempat tertinggal karena PR #2 di-merge sebelum revisi masuk. Diatasi dengan membaca isi repo dan mengonfirmasi ke Rijal dan Grasella | Banyak bahan yang harus dibaca. Diatasi dengan tetap memeriksa secara teliti, membaca manual bila ada waktu, dan sesekali dibantu AI |
+| **Jika diulang** | Menetapkan deadline per artefak sejak awal, mengecek progres di GitHub lebih rutin, dan mengecek data serta sumber lebih awal | Menyepakati aturan uji (penguji, peserta, format) sebelum mulai, dan melakukan *pull* repo lebih awal agar tidak bekerja dari versi lama | Membaca lebih teliti dan mengoordinasikan revisi draf dengan lebih baik |
+
+**Benang merah:** ketiga anggota sepakat bahwa pemeriksaan oleh orang luar dan pengecekan langsung ke sumber (paper, data, repo) menemukan masalah yang terlewat saat membaca draf sendiri. Koordinasi tertulis sejak awal menjadi perbaikan utama untuk proyek berikutnya.

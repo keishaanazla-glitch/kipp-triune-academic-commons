@@ -6,40 +6,219 @@ type: "skills"
 theme: "writing"
 owner: "Tim 05"
 priority: P1
-status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+status: reviewed
+ai_usage: "Generative AI dipakai untuk membantu merapikan struktur draft tutorial dan menyiapkan variasi pertanyaan latihan."
 ---
 
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **membuat outline dari pertanyaan penelitian**.]
+
+Saat mengerjakan makalah atau esai ilmiah, banyak mahasiswa langsung mengetik paragraf panjang begitu mendapat topik, atau langsung meminta AI membuatkan kerangka lalu menyalinnya begitu saja. Akibatnya, isi tulisan sering melebar dari pertanyaan awal, urutan antarbagian terasa meloncat, dan beberapa klaim tidak didukung bukti yang jelas.
+
+Praktikum ini disusun untuk Sesi 2 tahap Decide pada [Alur Belajar Tema 03](../../../learning-paths/03-academic-writing.qmd) dengan estimasi waktu 40 menit. Setelah menyelesaikan langkah praktikum ini, kamu diharapkan mampu:
+
+1. Mengubah pertanyaan penelitian yang masih terlalu umum menjadi pertanyaan yang spesifik dan dapat diperdebatkan.
+2. Menyusun **Outline v1 secara mandiri tanpa AI terlebih dahulu** untuk tulisan akademik pendek berukuran sekitar 800 sampai 1.500 kata.
+3. Memastikan outline memuat 1 tesis yang tegas, minimal 3 klaim pendukung, 1 argumen tandingan, serta rencana bukti yang dapat ditelusuri ke sumber nyata.
+4. Memeriksa kelogisan alur outline sendiri sebelum mengujinya lebih lanjut menggunakan prompt `P-W01`.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+**Prasyarat belajar:**
+
+- Sudah memahami dasar struktur karya ilmiah dan hubungan klaim, bukti, serta penalaran pada [K-W01: Struktur karya ilmiah dan argumentasi](../01-knowledge/03-01-01-k-w01.qmd).
+- Sudah membaca aturan sitasi dan batasan penggunaan AI pada [K-W02: Integritas akademik, sitasi, dan atribusi AI](../01-knowledge/03-01-02-k-w02.qmd).
+- Sudah memiliki 1 topik atau pertanyaan penelitian awal dari tugas kuliah, esai, atau kajian yang akan ditulis.
+
+**Alat gratis yang digunakan:**
+
+- Editor dokumen atau teks biasa seperti Google Docs, Notion, MS Word, atau VS Code untuk menulis tabel pemetaan dan kerangka.
+- Google Scholar atau portal perpustakaan kampus untuk mengecek ketersediaan sumber asli dari klaim yang direncanakan.
+- Chatbot generative AI versi gratis yang baru dipakai pada Langkah 6 setelah `Outline v1` selesai dibuat secara mandiri.
+
+**Aturan data aman:**
+
+- Gunakan topik, pertanyaan penelitian, dan catatan milik sendiri.
+- Jangan memasukkan draft riset rahasia, data pribadi responden wawancara, atau dokumen berhak cipta penuh ke layanan AI saat menguji outline.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+Ikuti aturan utama Tema 03, yaitu **kerjakan Langkah 1 sampai 5 tanpa bantuan AI terlebih dahulu**. Urutan ini menjaga agar posisi argumen dan alur berpikir tetap berasal dari penulis sendiri, bukan sekadar menempelkan kerangka buatan AI.
+
+1. **Periksa dan persempit pertanyaan penelitian (5 menit)**
+   Tulis pertanyaan penelitian awalmu, lalu cek apakah pertanyaan tersebut punya lebih dari satu sudut pandang yang masuk akal. Jika pertanyaan hanya menanyakan definisi atau daftar umum (misalnya "Apa itu AI?"), ubah menjadi pertanyaan yang menuntut penilaian, perbandingan, atau kriteria tertentu (misalnya "Kapan bantuan AI dapat dibenarkan dalam tugas latihan mahasiswa?").
+   *Tanda berhasil:* pertanyaan penelitian sudah memuat objek bahasan, konteks pengguna, dan persoalan yang dapat diperdebatkan dalam satu kalimat.
+
+2. **Tetapkan pembaca, batas bahasan, dan tesis sementara (8 menit)**
+   Catat siapa target pembaca tulisanmu (misalnya dosen pengampu atau sesama mahasiswa S1) dan tuliskan ruang lingkup yang tidak akan dibahas agar tulisan tidak melebar. Setelah itu, tulis **1 sampai 2 kalimat tesis sementara** sebagai jawaban awal atas pertanyaan penelitian. Hindari pernyataan netral seperti "AI memiliki dampak positif dan negatif" karena kalimat seperti itu belum menunjukkan posisi argumen.
+   *Tanda berhasil:* pembaca dapat langsung menangkap posisi utama tulisanmu hanya dari kalimat tesis tersebut.
+
+3. **Pecah tesis menjadi minimal 3 klaim pendukung dan 1 argumen tandingan (10 menit)**
+   Turunkan tesis menjadi minimal 3 alasan utama (klaim pendukung) yang menjelaskan mengapa posisimu masuk akal. Untuk setiap klaim, tulis secara singkat **penalaran penghubung** yang menjelaskan hubungan logis antara klaim tersebut dan tesis. Cukup tulis alasan logisnya dulu tanpa mencantumkan judul jurnal atau angka sumber, karena pencarian bukti dilakukan terpisah pada Langkah 4. Tambahkan juga minimal **1 argumen tandingan** berupa keberatan paling masuk akal dari pihak yang tidak setuju, lalu tulis rencana tanggapannya secara adil.
+   *Tanda berhasil:* tersedia minimal 3 klaim pendukung yang tidak saling tumpang tindih serta 1 keberatan nyata yang ditanggapi secara proporsional.
+
+4. **Petakan rencana bukti dan cek ketersediaan sumber (7 menit)**
+   Buat tabel sederhana yang memasangkan setiap klaim dengan jenis bukti yang dibutuhkan, misalnya artikel jurnal, data survei, atau pedoman resmi. Lakukan pencarian singkat di Google Scholar atau portal kampus untuk memastikan sumbernya benar-benar ada dan bisa diakses. Jangan menuliskan nama referensi dari ingatan atau tebakan.
+   *Tanda berhasil:* setiap klaim faktual atau empiris memiliki minimal satu rencana sumber nyata yang siap dibaca lebih lanjut saat menyusun draft.
+
+5. **Susun Outline v1 lengkap dengan kalimat inti tiap bagian (10 menit)**
+   Rangkai hasil langkah 1 sampai 4 menjadi kerangka berurutan yang terdiri dari Pendahuluan, Tesis, Argumen 1, Argumen 2, Argumen 3, Argumen Tandingan, serta Sintesis dan Kesimpulan. Pada setiap bagian, tuliskan 1 kalimat inti (*topic sentence*) dan poin bukti yang akan dipakai. Simpan hasil akhir tahap ini sebagai **`Outline v1`**.
+   *Tanda berhasil:* jika hanya daftar kalimat intinya yang dibaca dari atas ke bawah, alur argumen sudah mengalir dari masalah sampai kesimpulan tanpa lompatan logika.
+
+6. **Uji kritik Outline v1 untuk menghasilkan Outline v2 (langkah lanjut ke P-W01)**
+   Setelah `Outline v1` selesai, buka [P-W01: Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd). Gunakan AI sebagai pelatih yang mengajukan pertanyaan kritis dan menandai bagian yang masih lemah, bukan menyuruhnya menulis ulang esaimu. Evaluasi setiap masukan AI, catat saran yang diterima dan ditolak beserta alasannya, lalu simpan perbaikannya sebagai **`Outline v2`** untuk dilanjutkan ke tahap penulisan dan revisi paragraf di [S-W02](03-02-02-s-w02.qmd).
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+Contoh berikut mempraktikkan Langkah 1 sampai 6 pada satu topik esai pendek sekitar 1.000 kata yang selaras dengan konteks Tema 03 dan studi kasus [C-W01](../04-case-studies/03-04-01-c-w01.qmd).
+
+### 1. Masukan awal dan perbaikan pertanyaan (Langkah 1)
+
+- **Pertanyaan mentah (terlalu luas):** "Bagaimana dampak penggunaan generative AI bagi mahasiswa di kampus?"
+- **Pertanyaan hasil perbaikan:** "Kapan penggunaan generative AI dapat dibenarkan dalam tugas akademik mahasiswa S1 yang bertujuan melatih kemampuan bernalar?"
+
+### 2. Pembaca, batas bahasan, dan tesis sementara (Langkah 2)
+
+- **Target pembaca:** mahasiswa S1 dan dosen pengampu mata kuliah berbasis tugas tulisan.
+- **Batas bahasan:** fokus pada tugas esai dan makalah perkuliahan S1, tidak membahas penulisan artikel jurnal pascasarjana.
+- **Tesis sementara:** Penggunaan generative AI dalam tugas akademik mahasiswa S1 perlu dibedakan menurut tujuan tugasnya. Pada tugas latihan penalaran, AI sebaiknya dibatasi sebagai pendamping yang memberi pertanyaan balik agar kemampuan menulis mandiri tetap terlatih, sedangkan pada tugas teknis atau administratif, bantuan AI dapat lebih luas selama hasilnya tetap diverifikasi oleh manusia.
+
+### 3. Pemetaan klaim, penalaran, dan rencana bukti (Langkah 3 dan 4)
+
+| Bagian | Klaim atau kalimat inti | Penalaran penghubung | Rencana bukti yang dicek |
+| --- | --- | --- | --- |
+| Pendahuluan | Generative AI makin sering dipakai mahasiswa, tetapi batas pemakaiannya di kelas masih belum seragam. | Tanpa kriteria berbasis tujuan belajar, aturan mudah menjadi terlalu longgar atau terlalu kaku. | Pedoman kebijakan pendidikan AI (Miao dan Holmes, UNESCO 2023) |
+| Argumen 1 | Jawaban instan dari AI berisiko mengurangi latihan mengingat dan bernalar pada tugas pembelajaran. | Penguasaan konsep butuh upaya aktif mahasiswa untuk mengambil kembali dan menyusun gagasannya sendiri. | Riset *retrieval practice* (Roediger dan Karpicke, 2006) |
+| Argumen 2 | Efisiensi produksi draft dengan AI tidak otomatis menunjukkan peningkatan kemampuan menulis mandiri. | Draft yang terlihat rapi bisa menyembunyikan kekeliruan sumber atau analisis jika mahasiswa berhenti di keluaran pertama. | Temuan jejak revisi dan survei pada studi kasus `C-W01` |
+| Argumen 3 | Pembagian peran AI yang proporsional membantu pekerjaan teknis tanpa mengambil alih tanggung jawab intelektual. | Jika AI dipakai sebagai pengkritik struktur dan pemeriksa format, kendali argumen tetap berada di tangan mahasiswa. | Kerangka batas tugas dan atribusi AI (`K-W02` dan panduan UNESCO 2023) |
+| Argumen Tandingan | Sebagian pihak menilai pembatasan AI menyulitkan mahasiswa yang kesulitan memulai tulisan atau terkendala bahasa. | Keberatan ini masuk akal, sehingga solusinya bukan larangan total, melainkan bantuan bertahap (*scaffolding*) dengan uji pemahaman mandiri. | Pembahasan pendekatan berpusat pada manusia (Miao dan Holmes, 2023) |
+| Sintesis | Aturan penggunaan AI di perkuliahan sebaiknya mengikat jenis bantuan pada tujuan belajar dan mewajibkan verifikasi manusia. | Kembali menjawab pertanyaan penelitian secara proporsional berdasarkan seluruh bukti yang dibahas. | Ringkasan integrasi Argumen 1 sampai 3 dan tanggapan argumen tandingan |
+
+### 4. Contoh hasil Outline v1 (Langkah 5)
+
+> **Judul esai:** Batas Proporsional Penggunaan Generative AI dalam Tugas Menulis Mahasiswa S1
+>
+> **1. Pendahuluan**
+> - Konteks: meningkatnya pemakaian chatbot AI dalam tugas esai dan makalah mahasiswa S1.
+> - Masalah: mahasiswa sering bingung membedakan bantuan belajar yang etis dengan ketergantungan.
+> - Pertanyaan penelitian dan kalimat tesis sementara.
+>
+> **2. Argumen 1: Tugas latihan penalaran tetap membutuhkan usaha kognitif mahasiswa**
+> - Kalimat inti: Meminta AI langsung menghasilkan draft penuh memotong proses latihan berpikir yang menjadi tujuan utama tugas.
+> - Rencana bukti: prinsip *retrieval practice* (Roediger dan Karpicke, 2006).
+>
+> **3. Argumen 2: Kualitas draft instan berbeda dengan kemampuan menulis mandiri**
+> - Kalimat inti: Draft buatan AI sering tampak meyakinkan di permukaan, padahal masih dapat menyimpan kesalahan sumber dan analisis data.
+> - Rencana bukti: contoh 9 kesalahan yang ditemukan lewat verifikasi draft pada kasus `C-W01`.
+>
+> **4. Argumen 3: Bantuan AI perlu disesuaikan dengan jenis pekerjaan akademik**
+> - Kalimat inti: AI lebih aman dipakai sebagai pelatih yang bertanya balik pada tahap outline dan revisi, sementara pemeriksaan sumber tetap dikerjakan mahasiswa.
+> - Rencana bukti: prinsip transparansi dan akuntabilitas dalam panduan UNESCO (Miao dan Holmes, 2023).
+>
+> **5. Argumen Tandingan dan Tanggapan**
+> - Keberatan: pembatasan terlalu ketat berpotensi menghambat mahasiswa yang butuh dukungan awal untuk menyusun ide atau merapikan bahasa.
+> - Tanggapan: AI tetap boleh dipakai sebagai pendamping awal untuk brainstorming dan umpan balik, asalkan mahasiswa menyusun tesis sendiri dan mampu menjelaskan tulisannya tanpa AI.
+>
+> **6. Sintesis dan Kesimpulan**
+> - Penegasan ulang tesis sesuai batas konteks tugas kuliah S1.
+> - Rekomendasi praktis: bedakan tugas latihan dan tugas teknis, wajibkan jejak revisi, dan nyatakan penggunaan AI secara terbuka.
+
+### 5. Catatan keputusan revisi menuju Outline v2 (Langkah 6)
+
+Setelah `Outline v1` diuji ulang dengan pendekatan pelatih outline, berikut contoh catatan keputusan yang perlu disimpan oleh penulis:
+
+| Masukan yang muncul saat uji outline | Keputusan | Alasan manusia |
+| --- | --- | --- |
+| Bagian Argumen 1 dan Argumen 2 berisiko terasa mirip jika keduanya sama-sama menyoroti dampak ketergantungan AI. | **Diterima** | Pada `Outline v2`, fokus keduanya dipisahkan tegas. Argumen 1 khusus membahas proses belajar (latihan mengingat dan bernalar), sedangkan Argumen 2 khusus membahas mutu hasil tulisan (kesalahan tersembunyi pada draft AI). |
+| Usulan menambahkan subbab "Sejarah perkembangan AI sejak tahun 1950 sampai model bahasa modern" di bagian Pendahuluan. | **Ditolak** | Subbab sejarah tidak menjawab pertanyaan penelitian dan hanya memakan jatah kata untuk esai pendek 1.000 kata. |
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+**Checklist kondisi berhasil sebelum lanjut menulis draft:**
+
+- [ ] Pertanyaan penelitian sudah spesifik dan dapat diperdebatkan.
+- [ ] Terdapat 1 kalimat tesis yang tegas dan langsung menjawab pertanyaan penelitian.
+- [ ] Terdapat minimal 3 klaim pendukung yang masing-masing memiliki kalimat inti berbeda.
+- [ ] Terdapat minimal 1 argumen tandingan beserta rencana tanggapan yang adil.
+- [ ] Setiap klaim faktual atau empiris memiliki rencana sumber nyata yang sudah dicek keberadaannya.
+- [ ] `Outline v1` disusun secara mandiri sebelum meminta masukan dari `P-W01`.
+
+**Kesalahan umum dan cara memperbaikinya:**
+
+| Kesalahan yang sering terjadi | Gejalanya di outline | Cara memperbaiki |
+| --- | --- | --- |
+| Pertanyaan penelitian terlalu luas | Outline melebar ke banyak subbab yang tidak saling berkaitan. | Tambahkan batasan konteks seperti kelompok pengguna, jenis tugas, atau kriteria penilaian tertentu. |
+| Outline hanya berisi daftar topik | Isinya cuma kata benda seperti "Pengertian AI", "Manfaat AI", atau "Kerugian AI" tanpa arah argumen. | Ubah setiap judul bagian menjadi 1 kalimat lengkap yang menyatakan klaim (*topic sentence*). |
+| Klaim terlalu kuat melebihi bukti | Menggunakan kata mutlak seperti "semua mahasiswa menjadi malas" padahal sumber hanya meneliti sebagian konteks. | Perhalus klaim sesuai lingkup bukti yang ada, misalnya "berisiko mengurangi latihan mandiri pada tugas tertentu". |
+| Melewatkan argumen tandingan | Seluruh poin hanya mendukung tesis sehingga tulisan terasa berat sebelah. | Tanyakan pada diri sendiri: "Jika dosen atau teman tidak setuju dengan tesisku, alasan terkuat apa yang akan mereka ajukan?" lalu bahas dalam satu bagian khusus. |
+| Menyalin mentah outline dan sitasi dari AI | Muncul judul paper atau angka statistik yang belum pernah dibuka teks aslinya. | Hapus semua rujukan yang belum diverifikasi. Cek langsung judul, penulis, tahun, dan isinya melalui Google Scholar atau DOI. |
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+Gunakan tugas dan rubrik berikut untuk melatih pembuatan `Outline v1` secara mandiri sebelum melanjutkan ke tahap pengujian bersama `P-W01`.
+
+### Tugas praktik
+
+Pilih **salah satu** pertanyaan mentah berikut (atau gunakan pertanyaan penelitian dari tugas kuliahmu sendiri), lalu jalankan Langkah 1 sampai 5 untuk menyusun **`Outline v1` tanpa bantuan AI** dalam waktu 30 sampai 40 menit:
+
+1. **Opsi A:** "Apakah kuliah daring lebih efektif dibandingkan kuliah tatap muka?"
+2. **Opsi B:** "Bagaimana cara meningkatkan partisipasi aktif mahasiswa dalam diskusi kelompok di kelas?"
+
+Keluaran yang perlu dihasilkan:
+
+1. Pertanyaan penelitian yang sudah dipersempit.
+2. Kalimat tesis sementara beserta target pembaca dan batas bahasan.
+3. Tabel pemetaan minimal 3 klaim pendukung, 1 argumen tandingan, dan rencana sumber nyata yang sudah dicek keberadaannya.
+4. Kerangka `Outline v1` lengkap dengan kalimat inti di setiap bagian.
+
+### Rubrik evaluasi mandiri
+
+Nilai `Outline v1` buatanmu sendiri atau tukar dengan 1 rekan sekelas memakai rubrik berikut yang selaras dengan [Alur Belajar Tema 03](../../../learning-paths/03-academic-writing.qmd):
+
+| Kriteria | 4 (Sangat baik) | 3 (Baik) | 2 (Cukup) | 1 (Perlu perbaikan) |
+| --- | --- | --- | --- | --- |
+| **Fokus pertanyaan dan tesis** | Pertanyaan spesifik dan dapat diperdebatkan, tesis tegas menjawab pertanyaan. | Pertanyaan cukup jelas, tesis ada tetapi batas lingkupnya masih agak luas. | Pertanyaan masih terlalu umum, tesis cenderung hanya pernyataan topik. | Belum ada tesis yang jelas atau tidak nyambung dengan pertanyaan. |
+| **Struktur klaim dan penalaran** | Minimal 3 klaim berbeda, tiap bagian punya kalimat inti, alur runtut. | Ada 3 klaim pendukung, tetapi satu bagian masih agak tumpang tindih. | Klaim kurang dari 3 atau masih berupa daftar topik tanpa kalimat inti. | Urutan kerangka acak dan alur argumen melompat. |
+| **Kelayakan rencana bukti** | Setiap klaim empiris punya rencana sumber nyata yang sudah dicek keberadaannya. | Sebagian besar klaim punya rencana bukti yang relevan. | Rencana bukti masih umum, misalnya hanya menulis "cari di internet". | Klaim ditulis tanpa rencana bukti atau memakai sitasi tebakan. |
+| **Argumen tandingan dan kemandirian** | Ada keberatan yang masuk akal beserta tanggapannya, seluruh `Outline v1` disusun mandiri. | Ada argumen tandingan, tetapi tanggapannya masih terlalu singkat. | Argumen tandingan hanya tempelan lemah agar mudah dibantah. | Tidak ada argumen tandingan atau outline disalin mentah dari AI. |
+
+*Target kelulusan latihan:* total skor minimal 12 dari 16 dan tidak ada kriteria yang bernilai 1.
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+Referensi yang dipakai sebagai acuan kerangka argumentasi dan contoh dalam praktikum ini:
+
+1. Purdue Online Writing Lab. (t.t.). *Toulmin Argument*. Diakses dari https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html (acuan unsur klaim, bukti, penalaran penghubung, pembatas, dan sanggahan).
+2. Miao, Fengchun, dan Wayne Holmes. (2023). *Guidance for Generative AI in Education and Research*. UNESCO. https://doi.org/10.54675/EWZM9535 (acuan rujukan normatif penggunaan AI berpusat pada manusia dalam contoh outline).
+3. Roediger, Henry L., dan Jeffrey D. Karpicke. (2006). "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention." *Psychological Science*, 17(3), 249-255. https://doi.org/10.1111/j.1467-9280.2006.01693.x (acuan bukti *retrieval practice* dalam contoh outline).
+4. Materi internal repositori: [Alur Belajar Tema 03](../../../learning-paths/03-academic-writing.qmd) dan [C-W01: Revisi draf dengan jejak perbaikan](../04-case-studies/03-04-01-c-w01.qmd).
+
+**Izin penggunaan:** contoh pertanyaan penelitian, tabel pemetaan argumen, soal latihan mandiri, dan `Outline v1` di halaman ini disusun sendiri oleh penulis sehingga aman dipakai dan diadaptasi untuk belajar di KIPP Triune Academic Commons.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Tujuan dan alat:** Generative AI dipakai sebagai asisten untuk membantu merapikan struktur draft tutorial, menyusun variasi pertanyaan latihan, serta memeriksa keterbacaan tabel.
+- **Pemeriksaan dan koreksi manusia:** Saya menyelaraskan seluruh langkah praktikum dengan aturan pembuatan `Outline v1` tanpa AI di [Alur Belajar Tema 03](../../../learning-paths/03-academic-writing.qmd), menghubungkan contoh dengan [C-W01](../04-case-studies/03-04-01-c-w01.qmd), serta menyunting gaya bahasa agar ringkas dan praktis.
+- **Data yang tidak dibagikan:** tidak ada data pribadi sensitif mahasiswa seperti NIM, kontak, atau isi percakapan pribadi, data mentah wawancara, maupun naskah rahasia yang dimasukkan ke layanan AI atau dipublikasikan. Pencantuman nama reviewer pada halaman ini dilakukan sebatas atribusi peran kelas, sedangkan identitas penguji disamarkan menggunakan kode U01.
+- **Keterbatasan yang tersisa:** contoh praktikum saat ini baru diuji pada satu skenario esai pendek berukuran sekitar 1.000 kata. Untuk karya panjang seperti laporan penelitian atau skripsi, langkah pemetaan klaim dan outline perlu diulang per bab.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Omerio Orlando Manalu (Tim 06). Review pertama diberikan pada 6 Desember 2026 (Request changes), lalu hasil revisi telah dicek ulang dan Approved pada PR #44.
+- **Bukti uji internal:** penulis menjalankan langsung Langkah 1 sampai 6 pada satu topik esai pendek sekitar 1.000 kata (hasil lengkap ditampilkan pada bagian Contoh masukan dan hasil).
+- **Bukti uji pengguna eksternal (6 Desember 2026):**
+  - **Penguji:** U01 (Tim 03)
+  - **Kondisi awal:** penguji terbiasa membaca dan meringkas literatur, tetapi saat menyusun makalah biasanya langsung membuat daftar subbab umum tanpa merumuskan tesis tegas dan argumen tandingan terlebih dahulu.
+  - **Tugas yang diuji:** mengikuti Langkah 1 sampai 5 pada Latihan mandiri Opsi A ("Apakah kuliah daring lebih efektif dibandingkan kuliah tatap muka?") secara mandiri tanpa AI selama sekitar 35 menit.
+  - **Ringkasan hasil outline penguji:**
+    1. *Pertanyaan hasil perbaikan:* "Pada mata kuliah apa saja pembelajaran daring dapat menggantikan kuliah tatap muka secara efektif bagi mahasiswa S1 tanpa menurunkan pemahaman materi?"
+    2. *Tesis sementara:* Kuliah daring efektif untuk mata kuliah berbasis teori yang menekankan penyampaian konsep, tetapi kurang efektif untuk mata kuliah praktikum dan diskusi intensif sehingga model campuran lebih tepat diterapkan pada jenjang S1.
+    3. *Kerangka argumen:* Argumen 1 membahas fleksibilitas rekaman materi untuk pemahaman teori (rencana bukti: studi efektivitas video pembelajaran), Argumen 2 membahas keterbatasan interaksi dan praktikum laboratorium lewat layar (rencana bukti: survei keterlibatan kelas praktikum), Argumen 3 membahas pembagian waktu teori mandiri dan diskusi kasus tatap muka (rencana bukti: literatur *blended learning*), dan Argumen Tandingan membahas penghematan biaya serta waktu transportasi pada kuliah daring penuh yang tetap tidak boleh mengorbankan capaian praktik.
+    4. *Skor rubrik mandiri:* total 15 dari 16 (Fokus pertanyaan dan tesis 4, Struktur klaim dan penalaran 4, Kelayakan rencana bukti 3 karena satu sumber masih perlu dicek teks lengkapnya, Argumen tandingan dan kemandirian 4).
+  - **Bagian yang sempat membingungkan:** pada awal Langkah 3, penguji sempat bingung membedakan kolom "penalaran penghubung" dengan kolom "rencana bukti" di Langkah 4 sehingga hampir memasukkan nama jurnal di kedua bagian sekaligus.
+- **Temuan dan revisi:**
+  - Dari uji internal, fokus Argumen 1 (proses belajar) dan Argumen 2 (mutu draft) dipisahkan agar tidak tumpang tindih.
+  - Dari uji pengguna bersama U01 (Tim 03), ditambahkan penegasan pada Langkah 3 agar pengguna menuliskan alasan logis terlebih dahulu tanpa mencantumkan judul jurnal sebelum masuk ke pencarian sumber pada Langkah 4.
+  - Dari review Omerio (Tim 06) di PR #44, seluruh masukan sudah ditindaklanjuti pada branch yang sama, yaitu menganonimkan identitas penguji eksternal menjadi U01 (Tim 03), menyeragamkan penyebutan nama reviewer menjadi Omerio, dan mencantumkan tautan PR #44.
+- **Tautan PR/Issue:** diajukan melalui branch `tim-05/S-W01-outline-penelitian` ke repositori `azral1962/kipp-triune-academic-commons` (https://github.com/azral1962/kipp-triune-academic-commons/pull/44).
+
+> **Status REVIEWED:** praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema (U01, Tim 03) serta melewati peer review dan revisi bersama Tim 06 pada PR #44. Status `reviewed` menunjukkan kelulusan prosedur internal pilot.

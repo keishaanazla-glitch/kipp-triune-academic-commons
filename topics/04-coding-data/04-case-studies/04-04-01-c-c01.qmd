@@ -1,43 +1,208 @@
 ---
 title: "Analisis dataset akademik dengan verifikasi"
+subtitle: "C-C01 · Studi Kasus Integratif Tema 04 (Tim 07 & Ruang Integrasi Tim 08)"
 id: "C-C01"
 index_code: "04.04.01"
 type: "cases"
 theme: "coding-data"
 owner: "Tim 07+08"
+author: "Fakhri Athallah Dwi Andeo (18225029) & Azka Fathiyya Haryadi (18225041) — Tim 07 (dengan ruang integrasi Tim 08: Eka Suci Ramadhani & Muhammad Faisal Ramadhan)"
 priority: P2
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan dalam simulasi Putaran 1 untuk menguji risiko kode pembersihan naif serta membantu penyusunan draf analisis Putaran 2; seluruh angka, uji assert, korelasi, dan grafik dihasilkan dari eksekusi nyata notebook Python dan diverifikasi penuh oleh penulis Tim 07."
 ---
 
+> **Kontributor Bagian Tim 07 (Fondasi Data, Cleaning, Validasi, & Kasus Putaran 1–2):**  
+> - **Fakhri Athallah Dwi Andeo (`18225029`)** — *Team Leader / Coordinator (`L/C`)* Tim 07  
+> - **Azka Fathiyya Haryadi (`18225041`)** — *Contributor (`C`)* Tim 07  
+>
+> **Kontributor Integrasi Tim 08 (Bagian Khusus Terpisah di Bawah agar Bebas Konflik):**  
+> - **Eka Suci Ramadhani** — *Team Leader / Coordinator (`L/C`)* Tim 08  
+> - **Muhammad Faisal Ramadhan** — *Contributor (`C`)* Tim 08
+
 ## Masalah nyata dan siapa pengguna
-[ISI: **Analisis dataset akademik dengan verifikasi**, konteks, persetujuan pengguna, dan observasi.]
+
+### Profil Masalah
+Mahasiswa dan tim asisten akademik sering diminta mengolah data survei belajar mahasiswa (misalnya hubungan jam belajar, kehadiran, dan nilai tugas terhadap IPK) dalam tenggat waktu singkat. Ketika dibantu oleh asisten AI generatif untuk menulis skrip Python/Pandas secara instan, muncul fenomena berbahaya: **kode berjalan lancar tanpa *syntax error*, tetapi kesimpulannya salah** karena data mentah mengandung duplikat `NIM`, pemisah desimal koma lokal (`,`), nilai kosong (`NaN`), dan anomali mustahil secara domain seperti `IPK = 4.45` serta `Kehadiran_Persen = 115`.
+
+### Sasaran Pengguna & Kerangka TAIDA
+Studi kasus ini ditujukan bagi mahasiswa sarjana lintas program studi yang mulai memadukan Python/Notebook dengan bantuan AI untuk analisis data akademik. Perjalanan nilai pengguna dirumuskan dengan kerangka **TAIDA**:
+
+| Tahap TAIDA | Implementasi dalam Studi Kasus Tim 07 |
+|---|---|
+| **Target** | Pengguna mampu mengaudit, membersihkan, dan memverifikasi dataset akademik kotor (`150` baris) hingga lulus 100% aturan domain (`0` duplikat `NIM`, `0` `NaN`, `0.00 <= IPK <= 4.00`, `0 <= Kehadiran <= 100`) serta menghasilkan analisis korelasi yang dapat direproduksi. |
+| **Attention** | Ditunjukkan bukti nyata dari Putaran 1: satu skrip Pandas "standar" buatan AI menghapus **44 mahasiswa unik secara keliru** namun tetap meloloskan `IPK = 4.45`, `4.78`, `-0.45`, dan `Kehadiran = 115%`! |
+| **Interest** | Masalah tersebut identik dengan kondisi nyata file CSV hasil gabungan formulir daring dan ekspor *spreadsheet* lokal di lingkungan kampus, sehingga pembaca langsung merasakan relevansinya pada tugas praktikum dan riset. |
+| **Desire** | Dengan mengikuti alur terverifikasi (Knowledge `04.01.01` + Skill `04.02.01` + Prompt `04.03.01`), pengguna memperoleh *pipeline* kode dengan 6 `assert` otomatis yang menyelamatkan seluruh 142 data mahasiswa unik dan menghasilkan grafik siap presentasi. |
+| **Action** | Pengguna menjalankan ulang `notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`, membandingkan Putaran 1 vs Putaran 2, lalu menguji prompt revisi `v0.2` pada kasus jebakan dan mencatat hasil refleksinya. |
 
 ## Target dan ukuran keberhasilan
-[ISI: kondisi awal, target hasil, kriteria nyata.]
+
+| Indikator Keberhasilan | Kondisi Awal (`datasets/04_akademik_survei_kotor.csv`) | Kondisi Putaran 1 (Naif) | Target & Realisasi Putaran 2 (Terverifikasi) |
+|---|---|---|---|
+| Retensi entitas mahasiswa unik (`NIM`) | 142 unik dalam 150 baris | 98 unik (hilang 44 / 31%) | **142 / 142 (100% terjaga)** |
+| Duplikat berbasis `NIM` | 8 baris (5 *exact*, 3 *near*) | 0 (terbuang tak terkendali) | **0 (terkendali via `subset=["NIM"]`)** |
+| Total nilai kosong (`NaN`) | 26 sel | 0 (via `dropna()` destruktif) | **0 (via imputasi median terdokumentasi)** |
+| Anomali `IPK` di luar `[0.00, 4.00]` | 4 baris (`4.45`, `4.32`, `4.78`, `-0.45`) | 4 baris lolos! | **0 baris (terkunci `assert`)** |
+| Anomali `Kehadiran` di luar `[0, 100]` | 4 baris (`115.0`, `108.5`, `122.0`, `-12.0`) | 4 baris lolos! | **0 baris (terkunci `assert`)** |
+| Reproduksibilitas eksekusi | Belum ada *pipeline* | Distorsi `std IPK = 0.573` | **Lulus 6 `assert`, `std IPK = 0.374`, 2 grafik tersimpan** |
 
 ## Artefak yang digunakan
-[ISI: tautan ke knowledge, skill, prompt, visual, notebook, dan forum.]
+
+Studi kasus ini mengintegrasikan seluruh rangkaian aset Tim 07 dan menyediakan titik sambung untuk Tim 08:
+
+- **Knowledge (Tim 07):** [`04.01.01 (K-C01) — Struktur, validasi, dan pembersihan dataset`](../01-knowledge/04-01-01-k-c01.qmd)
+- **Skill (Tim 07):** [`04.02.01 (S-C01) — Eksplorasi dan analisis data di Python/Notebook`](../02-skills/04-02-01-s-c01.qmd)
+- **AI Prompt (Tim 07):** [`04.03.01 (P-C01) — Code & Data Analysis Assistant`](../03-ai-prompts/04-03-01-p-c01.qmd)
+- **Dataset Sintetis:** [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv)
+- **Notebook Eksekusi Nyata:** [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb)
+- **Visualisasi Terverifikasi:** [`visuals/04_02_01_validasi_ipk.png`](../../../visuals/04_02_01_validasi_ipk.png) dan [`visuals/04_04_01_korelasi_akademik.png`](../../../visuals/04_04_01_korelasi_akademik.png)
+- **Alur Belajar Tema 04:** [`learning-paths/04-coding-data.qmd`](../../../learning-paths/04-coding-data.qmd)
+- **Artefak Mitra Tim 08 (terintegrasi):** [`04.01.02 (K-C02)`](../01-knowledge/04-01-02-k-c02.qmd), [`04.02.02 (S-C02)`](../02-skills/04-02-02-s-c02.qmd), dan [`04.03.02 (P-C02)`](../03-ai-prompts/04-03-02-p-c02.qmd).
 
 ## Alternatif dan keputusan
-[ISI: opsi, risiko, biaya/manfaat, alasan pilihan.]
 
-## Proses pengujian dan data
-[ISI: percobaan yang dapat direproduksi dan keterbatasan.]
+Sebelum menetapkan alur Putaran 2, Tim 07 mengevaluasi tiga alternatif strategi penanganan data kotor:
+
+| Opsi Strategi | Kelebihan | Risiko / Biaya | Keputusan |
+|---|---|---|---|
+| **Opsi A:** Pembersihan cepat (`to_numeric` + `drop_duplicates()` + `dropna()`) | Kode sangat pendek (3 baris), cepat ditulis | Kehilangan 44 mahasiswa unik (21 karena koma `,`) dan meloloskan 8 anomali batas domain | **Ditolak** (terbukti gagal di Putaran 1) |
+| **Opsi B:** Standardisasi koma + deduplikasi `NIM` + buang seluruh baris yang punya `NaN`/anomali | Tidak memerlukan imputasi | Membuang ~30 baris mahasiswa unik yang sebagian besar kolomnya valid, mengurangi daya uji per prodi | **Ditolak** untuk dataset survei berukuran sedang (`n=142`) |
+| **Opsi C:** Standardisasi koma + deduplikasi `NIM` + karantina anomali domain ke `NaN` + **imputasi median terdokumentasi** + **6 `assert` ketat** | Menjaga 100% dari 142 mahasiswa unik, tahan terhadap pencilan, *fail-fast* jika ada pelanggaran domain | Sedikit memperkecil variansi pada kolom terimputasi (wajib dilaporkan transparan) | **Dipilih** untuk Putaran 2 |
+
+## Proses pengujian dan data: Siklus PUDAL (Putaran 1 & Putaran 2)
+
+Seluruh eksekusi berikut dijalankan langsung pada [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb) menggunakan dataset [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv).
+
+### Putaran 1 — Dokumentasi Kegagalan Pembersihan Naif Berbantuan AI
+1. **Perceive:** Dataset mentah terdiri dari `150` baris × `7` kolom (`IPK` terbaca sebagai `str`). Pada Putaran 1, pengguna meminta bantuan AI dengan prompt singkat `v0.1` tanpa merinci format koma lokal dan aturan domain.
+2. **Understand:** AI mengasumsikan semua angka sudah bertitik desimal dan menyarankan pembersihan generik (`to_numeric(..., errors="coerce")`, `drop_duplicates()`, `dropna()`).
+3. **Decide:** Pengguna langsung menyalin kode saran AI tanpa menulis pemeriksaan batas nilai.
+4. **Act:** Kode dijalankan di notebook (Sel 4). Tidak muncul error Python, tetapi audit pasca-eksekusi mengungkap kerusakan serius:
+   - **21 baris `IPK` berkoma valid** (`"3,07"`, `"2,71"`, dst.) diam-diam berubah menjadi `NaN` lalu terhapus oleh `dropna()`.
+   - Total baris anjlok dari `150` (142 unik) menjadi hanya **`98` baris** (`65.3%` dari mentah; **44 mahasiswa unik hilang**).
+   - **4 anomali `IPK`** (`4.45` [`18229008`], `4.32` [`18229035`], `4.78` [`18229079`], `-0.45` [`18229113`]) dan **4 anomali `Kehadiran_Persen`** (`115.0`, `108.5`, `122.0`, `-12.0`) **lolos penuh** ke statistik (`mean IPK = 3.199`, `std = 0.573`, `max = 4.78`).
+5. **Learn:** Ketiadaan *syntax error* dan `NaN = 0` **bukan** bukti data bersih. Prompt AI wajib diperkaya dengan aturan domain eksplisit (*Constraints* & *Verification Criteria*) dan diverifikasi dengan `assert`.
+
+### Putaran 2 — Perbaikan Sistematis & Validasi Ketat
+1. **Perceive:** Menjalankan *data profiling* penuh (Sel 2–3): terdeteksi `26` sel kosong asli, `5` duplikat penuh, `8` duplikat berbasis `NIM`, `21` baris `IPK` berkoma, `4` anomali `IPK`, dan `4` anomali `Kehadiran_Persen`.
+2. **Understand:** Menyusun urutan transformasi yang tidak saling merusak (*non-destructive ordering*): standardisasi string harus mendahului konversi numerik, deduplikasi wajib memakai kunci `NIM`, dan karantina anomali wajib dilakukan sebelum menghitung median imputasi.
+3. **Decide:** Menggunakan template prompt revisi `v0.2` (`04.03.01`) untuk menyusun *pipeline* Putaran 2 dengan 6 blok `assert`.
+4. **Act:** Menjalankan Sel 5–8 notebook:
+   - Standardisasi `,` -> `.` menyelamatkan 21 baris `IPK` valid.
+   - Deduplikasi `subset=["NIM"]` menghapus 8 duplikat, mempertahankan tepat **`142` mahasiswa unik**.
+   - Karantina 4 anomali `IPK` dan 4 anomali `Kehadiran_Persen` -> `NaN`, diikuti imputasi median: `Jam_Belajar_Per_Minggu` (7 sel -> `15.0`), `Kehadiran_Persen` (10 sel -> `82.6`), `Nilai_Tugas` (8 sel -> `77.1`), dan `IPK` (9 sel -> `3.19`).
+   - **Seluruh 6 `assert` lulus 100%** (`[PASS]`).
+5. **Learn:** Pemisahan peran antara manusia (pemegang kontrak domain & auditor) dan AI (akselerator penulisan kode dengan kendala ketat) menurunkan simpangan baku semu `IPK` dari `0.573` ke `0.374` dan menaikkan retensi sampel dari `98` ke `142` mahasiswa unik.
+
+## Ringkasan hasil statistik terverifikasi (Notebook Putaran 2)
+
+### Statistik Deskriptif Akhir (`n = 142` Mahasiswa Unik)
+
+| Variabel | Count | Mean | Std | Min | Q1 (25%) | Median (50%) | Q3 (75%) | Max |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `Jam_Belajar_Per_Minggu` | 142 | 15.121 | 4.926 | 4.00 | 11.800 | 15.00 | 18.400 | 28.80 |
+| `Kehadiran_Persen` | 142 | 82.096 | 9.009 | 63.80 | 75.225 | 82.60 | 88.700 | 100.00 |
+| `Nilai_Tugas` | 142 | 77.820 | 10.724 | 54.60 | 70.425 | 77.10 | 83.875 | 100.00 |
+| `IPK` | 142 | **3.170** | **0.374** | **2.09** | 2.930 | **3.19** | 3.438 | **3.98** |
+
+### Ringkasan per Program Studi (`n = 142`)
+
+| Program Studi | Jumlah (`n`) | Mean Jam Belajar | Mean Kehadiran (%) | Mean Nilai Tugas | Mean IPK | Median IPK |
+|---|---:|---:|---:|---:|---:|---:|
+| Sistem dan Teknologi Informasi | 36 | 14.83 | 81.62 | 78.33 | 3.09 | 3.09 |
+| Teknik Biomedis | 35 | 16.46 | 83.56 | 79.28 | 3.24 | 3.20 |
+| Teknik Elektro | 35 | 14.12 | 81.41 | 76.95 | 3.16 | 3.19 |
+| Teknik Informatika | 36 | 15.08 | 81.81 | 76.74 | 3.20 | 3.20 |
+
+### Matriks Korelasi Pearson Terverifikasi (`n = 142`)
+
+| Variabel | Jam Belajar | Kehadiran (%) | Nilai Tugas | IPK |
+|---|---:|---:|---:|---:|
+| **Jam Belajar per Minggu** | `1.000` | `0.696` | `0.679` | **`0.727`** |
+| **Kehadiran (%)** | `0.696` | `1.000` | `0.710` | **`0.670`** |
+| **Nilai Tugas** | `0.679` | `0.710` | `1.000` | **`0.708`** |
+| **IPK** | **`0.727`** | **`0.670`** | **`0.708`** | `1.000` |
+
+Temuan utama (pada data simulasi): `Jam_Belajar_Per_Minggu` memiliki korelasi positif terkuat dengan `IPK` (`r = 0.727`, persamaan regresi linear `IPK = 0.055 × Jam_Belajar + 2.34`), diikuti oleh `Nilai_Tugas` (`r = 0.708`) dan `Kehadiran_Persen` (`r = 0.670`).
+
+![Validasi Distribusi IPK Putaran 1 vs Putaran 2](../../../visuals/04_02_01_validasi_ipk.png)
+
+![Analisis Korelasi Akademik Putaran 2](../../../visuals/04_04_01_korelasi_akademik.png)
 
 ## TAIDA, nilai, dan dampak
-[ISI: perubahan kesadaran hingga tindakan, plus kualitas relasi.]
+
+- **Perubahan Kesadaran ke Tindakan:** Studi kasus ini menggeser kebiasaan mahasiswa dari *"salin kode AI selama tidak error"* menjadi *"audit data mentah -> definisikan batas domain -> kunci dengan `assert` -> baru tarik kesimpulan"*.
+- **Nilai Praktis & Kualitas Relasi Kolaborasi:** Dengan memisahkan secara transparan jejak kegagalan Putaran 1 dan perbaikan Putaran 2, artefak ini membangun budaya saling periksa (*constructive peer review*) antara Tim 07 dan Tim 08 tanpa saling menyalahkan, karena setiap klaim statistik tertaut langsung ke sel notebook yang dapat dijalankan ulang siapa saja.
+
+---
+
+## Ruang Integrasi Kontribusi Tim 08 (Terpisah untuk Mencegah Konflik Merge)
+
+> **Kontributor Bagian Ini:** **Eka Suci Ramadhani (`18225063`)** — *Team Leader / Coordinator (`L/C`)* Tim 08 dan **Muhammad Faisal Ramadhan (`18225085`)** — *Contributor (`C`)* Tim 08. Mitra *peer review* bagian ini: **Tim 09** (sesuai `governance/team-roster.csv`).
+>
+> **Dasar angka:** seluruh angka di bawah memakai dataset bersama dan *pipeline* Putaran 2 Tim 07 (`150` baris → `142` mahasiswa unik, median imputasi `15.0` / `82.6` / `77.1` / `3.19`), sehingga `r = 0.727` dan statistik per Program Studi **identik** dengan bagian Tim 07. Angka telah dicocokkan lewat implementasi ulang independen; eksekusi notebook Tim 08 di Jupyter/Colab dicatat pada bagian *Peer review* artefak masing-masing.
+
+### 1. Integrasi Validasi & Reproduksibilitas (`K-C02` — Tim 08)
+
+Ringkasan audit pada [`04.01.02 (K-C02)`](../01-knowledge/04-01-02-k-c02.qmd):
+
+- **Reproduksibilitas lingkungan:** notebook Tim 08 mencatat versi Python, `pandas`, `numpy`, `matplotlib`, `seed = 42`, jumlah baris input (`150`), dan *checksum* SHA-256 berkas CSV (dihitung setelah menghapus karakter `\r` agar sama di Windows dan Linux/Colab: `6270a9d9…e66ffbf`). Notebook gagal (`assert`) bila dataset berubah.
+- **Uji sensitivitas penanganan data kosong** (hubungan Jam Belajar → IPK):
+
+| Skenario | `n` | Pearson `r` | Spearman ρ | Kemiringan regresi |
+|---|---:|---:|---:|---:|
+| A. Imputasi median (skenario resmi Tim 07) | 142 | 0.727 | 0.728 | 0.0552 |
+| B. Eksklusi baris Jam Belajar/IPK kosong | 126 | 0.792 | 0.788 | 0.0604 |
+| C. *Complete-case* 4 variabel | 108 | 0.801 | 0.809 | 0.0593 |
+
+- **Temuan:** arah dan kekuatan hubungan stabil di ketiga skenario (`r` antara 0.727 dan 0.801), tetapi besar `r` **bergantung pada penanganan data kosong**: imputasi median melemahkan korelasi sekitar 0.065 dibanding eksklusi. Karena itu `r = 0.727` perlu dilaporkan bersama pilihan imputasinya. Spearman ≈ Pearson menandakan hubungan monotonik yang tidak didorong pencilan tunggal.
+
+### 2. Analisis Visual & Eksplorasi Lanjutan Pandas/Matplotlib (`S-C02` — Tim 08)
+
+Notebook: [`notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb`](../../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) · Skill: [`04.02.02 (S-C02)`](../02-skills/04-02-02-s-c02.qmd).
+
+- **Segmentasi Program Studi** (`n = 142`): rata-rata `IPK` tertinggi pada Teknik Biomedis (`3.237`, SD `0.327`, IQR `0.390`) dan terendah pada Sistem dan Teknologi Informasi (`3.086`, SD `0.401`, IQR `0.598`). Selisih rata-rata antarprodi (maksimum `0.151` poin) lebih kecil daripada SD dalam setiap prodi, sehingga perbedaan antarprodi tidak boleh dibaca sebagai peringkat kualitas.
+- **Korelasi Jam Belajar → IPK per prodi** bervariasi: Teknik Informatika `0.796`, Sistem dan Teknologi Informasi `0.780`, Teknik Biomedis `0.647`, Teknik Elektro `0.642`.
+- **Pencilan perilaku:** `Kehadiran < 75` dengan `IPK ≥ 3.50` = 0 baris (hasil nol dilaporkan); pada ambang 3.30 ada 2 baris (`18229065`, `18229100`). Dari 5 baris "jam belajar ≥ 15 tetapi IPK ≤ 2.80", **4 di antaranya adalah artefak imputasi** (jam belajar kosong terisi median `15.0`); hanya `18229141` yang nyata.
+- **Residu regresi:** simpangan baku residu `0.257`; 6 baris berada di luar ±2 SD, semuanya residu negatif (IPK lebih rendah dari prediksi).
+- **Grafik Tim 08:**
+
+![Boxplot dan titik sebaran IPK dan jam belajar per Program Studi dengan anotasi median; titik hasil imputasi ditandai lingkaran kosong.](../../../visuals/04_02_02_distribusi_prodi.png)
+
+![Perbandingan korelasi Pearson dan Spearman, regresi Jam Belajar terhadap IPK, dan residual plot dengan batas dua simpangan baku.](../../../visuals/04_02_02_verifikasi_residu_korelasi.png)
+
+### 3. Audit Verifikasi Hasil Berbantuan Prompt (`P-C02` — Tim 08)
+
+Prompt [`04.03.02 (P-C02)`](../03-ai-prompts/04-03-02-p-c02.qmd) dipakai untuk mengaudit kalimat kesimpulan *"Jam belajar pasti menyebabkan IPK naik (`r = 0.727`)"*.
+
+- **Hasil audit:** klaim kausal **ditolak**. Alasan yang harus muncul pada jawaban AI dan dicek manusia: (1) data berupa simulasi observasional, bukan eksperimen; (2) regresi berganda menurunkan koefisien Jam Belajar dari `0.0552` menjadi `0.0296` (−46%) ketika `Kehadiran_Persen` dan `Nilai_Tugas` dikendalikan, dengan `R²` naik dari `0.529` menjadi `0.626`, tanda bahwa prediktor saling tumpang-tindih (`r = 0.696` dan `0.679` dengan Jam Belajar); (3) `r` berubah menjadi `0.792` bila baris kosong dieksklusi; (4) arah sebab-akibat tidak dapat ditentukan dari korelasi.
+- **Rumusan yang diizinkan:** *"Pada data simulasi ini, mahasiswa dengan jam belajar lebih tinggi cenderung memiliki IPK lebih tinggi (`r = 0.727`, Spearman `0.728`); hubungan ini adalah asosiasi dan belum membuktikan sebab-akibat."*
+- **Batas kewenangan AI:** AI hanya memeriksa penalaran dan menyarankan pengecekan; angka tetap diverifikasi manusia dari keluaran notebook. Log uji 3 skenario dan revisi prompt `v0.1` → `v0.2` tercatat di artefak `P-C02`.
+
+---
 
 ## Evaluasi dan tindak lanjut
-[ISI: bukti hasil, umpan balik, revisi berikutnya.]
+
+1. **Evaluasi Internal Tim 07:** Seluruh target kualitas data pada Putaran 2 tercapai (`142` mahasiswa unik terjaga, `0` duplikat, `0` `NaN`, `0` anomali domain, 2 grafik tersimpan dan terinspeksi visual).
+2. **Tindak Lanjut Berikutnya:**
+   - Mengintegrasikan bagian khusus Tim 08 (`Eka Suci Ramadhani` & `Muhammad Faisal Ramadhan`) pada PR kolaboratif Tema 04.
+   - Melakukan uji coba oleh pengguna di luar Tim 07–08 untuk memverifikasi kejelasan alur PUDAL dan kelayakan waktu belajar.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Pernyataan Transparansi AI:** AI generatif dimanfaatkan pada dua tahap yang dibedakan secara jelas: (1) mensimulasikan skenario kode pembersihan naif (`Putaran 1`) untuk mendokumentasikan kegagalan nyata tanpa kendala domain, dan (2) membantu menyusun draf narasi kerangka TAIDA/PUDAL serta kode visualisasi pada `Putaran 2`.
+- **Verifikasi Manusia:** Seluruh kode dijalankan nyata pada kernel Python lokal; setiap metrik kualitas data, nilai median imputasi, statistik per Program Studi, koefisien korelasi Pearson, dan keterbacaan kedua grafik diverifikasi langsung oleh Fakhri Athallah Dwi Andeo (`18225029`) dan Azka Fathiyya Haryadi (`18225041`).
+- **Etika & Privasi:** Dataset `04_akademik_survei_kotor.csv` sepenuhnya sintetis (`seed=42`, NIM fiktif `18229001`–`18229142`). Tidak ada data mahasiswa nyata, informasi sensitif, atau API key yang dibagikan maupun diunggah. Selain itu, korelasi `r = 0.727` dilaporkan secara jujur sebagai **asosiasi pada data simulasi**, bukan bukti kausalitas empiris.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** **Ariya Nanda Harimawan (`18225089`, `@SG22Ariya`)** dan **Tio Christian Doly Silitonga (`18225057`, `@YooFromLV`)** — **Tim 08** (tanggal `2026-12-06`, keputusan keduanya: **Approve**).
+- **Bukti uji:** Seluruh angka dan grafik telah terverifikasi terhadap eksekusi aktual [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb), serta divalidasi silang dengan hasil hitung ulang independen Tim 08 (`r = 0.727`, SHA-256 `6270a9d9…e66ffbf`). Catatan uji pengguna eksternal di luar Tim 07–08 akan dilengkapi pada tahap *user test*.
+- **Temuan dan revisi:**
+  1. Pemisahan bagian Tim 07 dan "Ruang Integrasi Kontribusi Tim 08" mencegah *merge conflict* saat kolaborasi di Git.
+  2. Menindaklanjuti saran **Ariya Nanda Harimawan (`18225089`)**, estimasi durasi pada `learning-paths/04-coding-data.qmd` diselaraskan menjadi total `±4–4,5 jam` (`2,5–3 jam` Jalur Tim 07 + `±1,5 jam` Jalur Lanjutan Tim 08).
+  3. Menindaklanjuti saran **Tio Christian Doly Silitonga (`18225057`)**, seluruh tautan relatif ke artefak Tim 08 termasuk [`../03-ai-prompts/04-03-02-p-c02.qmd`](../03-ai-prompts/04-03-02-p-c02.qmd) pada bagian *Artefak yang digunakan* dan *Ruang Integrasi Tim 08* telah diverifikasi valid menuju berkas resmi pada `ARTIFACT_REGISTER.csv`.
+- **Tautan PR/Issue:** [Pull Request `#16`](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)
+
+> **Status DRAFT:** Bagian kolaboratif Tim 07 dan Tim 08 telah lengkap, direview (Approve) oleh Tim 08, dan revisinya ditindaklanjuti; status akan dinaikkan ke `reviewed` bersama pembaruan `ARTIFACT_REGISTER.csv` setelah uji pengguna eksternal dan persetujuan koordinator.

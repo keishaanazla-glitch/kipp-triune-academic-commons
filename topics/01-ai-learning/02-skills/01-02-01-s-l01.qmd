@@ -7,39 +7,278 @@ theme: "learning"
 owner: "Tim 01"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "Claude (Anthropic) membantu menyusun draf kerangka dan langkah praktik. Uji coba langkah 3 memakai Claude Sonnet 5.5 (Anthropic) sebagai tutor dengan prompt P-L01 pada 6 Desember 2026. Angka acuan, angka transkrip, dan DOI dicek ulang oleh Claude lewat Claude Code (skrip dan Crossref). Agastya menghitung ulang angka acuan dengan kalkulator."
 ---
 
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **belajar satu konsep sulit dengan bantuan ai**.]
+
+Setelah menjalankan prosedur ini, pengguna dapat **belajar satu konsep sulit dengan AI sebagai tutor, bukan pemberi jawaban**, lalu membuktikan pemahamannya tanpa AI. Konsep contoh yang dipakai adalah **Teorema Bayes lewat soal tes penyakit**, tetapi langkahnya dapat dipakai untuk konsep lain.
+
+Bukti kompetensi yang dapat diperiksa teman:
+
+1. Menyusun tabel 1.000 orang (sakit/sehat × positif/negatif) dari soal cerita.
+2. Menunjukkan kelompok mana yang menjadi penyebut untuk "peluang sakit jika positif".
+3. Mengerjakan ulang soal yang sama **tanpa melihat catatan dan tanpa AI**.
+4. Menemukan satu kesalahan pada jawaban AI, atau menjelaskan mengapa jawaban AI sudah benar.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+- **Prasyarat:** memahami pecahan dan persen. **Tidak perlu** pernah belajar probabilitas dan statistik.
+- **Bacaan sebelumnya:** [K-L01 — Prinsip belajar efektif menggunakan AI](../01-knowledge/01-01-01-k-l01.qmd), terutama bagian "coba sendiri dulu" dan "AI sebagai tutor".
+- **Alat:** kertas dan pulpen (atau catatan kosong), kalkulator, dan satu chatbot AI versi gratis (misalnya ChatGPT, Gemini, atau Claude).
+- **Prompt:** [P-L01 — Socratic AI Tutor](../03-ai-prompts/01-03-01-p-l01.qmd) versi terbaru.
+- **Data aman:** hanya soal latihan fiktif. Jangan memasukkan nama, nilai, atau data pribadi ke chatbot.
+- **Waktu:** ± 30–40 menit.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+Soal latihan yang dipakai di bagian ini:
+
+> Suatu penyakit diderita **2%** populasi. Tes untuk penyakit itu mendeteksi **95%** orang yang sakit, tetapi juga keliru menyatakan positif pada **5%** orang yang sehat. Seseorang dites dan hasilnya positif. Berapa peluang ia benar-benar sakit?
+
+1. **Coba sendiri dulu, tanpa AI (5 menit).**
+   Tulis jawabanmu, walaupun hanya tebakan. Lalu tulis satu kalimat: "Aku macet di bagian …". Jangan dihapus walaupun nanti ternyata salah. Catatan ini menunjukkan bagian mana yang perlu dibantu.
+
+2. **Ubah persen menjadi jumlah orang (5 menit).**
+   Bayangkan 1.000 orang. Isi tabel ini:
+
+   | | Positif | Negatif | Jumlah |
+   |---|---:|---:|---:|
+   | Sakit | ? | ? | ? |
+   | Sehat | ? | ? | ? |
+   | **Jumlah** | ? | ? | 1.000 |
+
+   Urutan pengisian: (a) berapa yang sakit dan sehat; (b) dari yang sakit, berapa yang positif; (c) dari yang sehat, berapa yang keliru positif; (d) jumlahkan kolom Positif.
+
+3. **Kalau macet, pakai Socratic AI Tutor (10–15 menit).**
+   Buka percakapan baru di chatbot, tempel prompt P-L01, lalu kirim:
+
+   ```text
+   Tujuan belajar: menghitung peluang sakit jika tes positif.
+   Soal: [tempel soal latihan di atas]
+   Upaya saya: [tulis jawaban dan kalimat "aku macet di bagian ..." dari langkah 1]
+   ```
+
+   Jawab pertanyaan tutor **satu per satu**. Kamulah yang menghitung, bukan AI. Kalau AI langsung memberi angka akhir, ikuti bagian Troubleshooting. Kamu boleh berhenti setelah kamu sendiri menyebut jawaban akhir dan tutor membenarkannya. Soal lanjutan dari tutor boleh dikerjakan sebagai latihan transfer, tetapi tidak wajib.
+
+4. **Tutup catatan, kerjakan ulang dari ingatan (5 menit).**
+   Tutup tabel dan percakapan AI. Di kertas baru, susun ulang tabel dan hitung jawabannya sendiri. Bagian yang tidak bisa kamu ulangi berarti belum benar-benar dipahami. Kembali ke langkah 3 hanya untuk bagian itu.
+
+5. **Cek jawaban, termasuk jawaban AI (5 menit).**
+   Tanyakan pada dirimu: "Penyebutku semua orang yang **positif**, atau semua orang yang **sakit**?" Untuk "peluang sakit jika positif", penyebutnya semua yang positif. Kalau ada angka dari AI, hitung ulang dengan tabelmu sebelum memercayainya.
+
+   Lalu **tulis satu hal dari jawaban AI yang kamu cek, dan hasilnya benar atau salah.** Contoh: "Tutor menyebut 19 orang sakit yang hasilnya positif. Aku cek: 95% × 20 = 19. Benar." Kalau hasil cekmu salah, tulis juga angka yang benar menurut tabelmu.
+
+6. **Jelaskan dengan kata sendiri (3 menit).**
+   Tulis 2–3 kalimat untuk teman: mengapa jawabannya jauh di bawah 95%?
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+**Jawaban acuan untuk soal latihan** (dihitung manual):
+
+| | Positif | Negatif | Jumlah |
+|---|---:|---:|---:|
+| Sakit (2% × 1.000) | 19 | 1 | 20 |
+| Sehat (98% × 1.000) | 49 | 931 | 980 |
+| **Jumlah** | **68** | 932 | 1.000 |
+
+Peluang sakit jika positif = 19 / 68 ≈ **27,9%**. Jawaban "95%" adalah kesalahan umum: itu peluang positif **jika sakit**, bukan peluang sakit **jika positif**.
+
+**Contoh percakapan dengan Socratic AI Tutor:**
+
+Transkrip asli uji coba penyusun. Chatbot: Claude Sonnet 5.5 (Anthropic). Tanggal: 6 Desember 2026. Prompt: P-L01 (Socratic AI Tutor) v0.3, sesuai salinan prompt yang disiapkan untuk uji coba. Durasi: sekitar 20 menit. Teks disalin tanpa diubah; hanya nomor giliran yang ditambahkan.
+
+**Giliran 1 (pesan pembuka)**
+
+> **Mahasiswa:** Tujuan belajar: Saya bisa menghitung peluang sakit jika tes positif dengan tabel 1.000 orang dan menjelaskan kenapa penyebutnya semua hasil positif.\
+> Soal latihan: Suatu penyakit diderita 2% populasi. Tes mendeteksi 95% orang yang sakit, tetapi juga memberi hasil positif pada 5% orang sehat. Seseorang dites dan hasilnya positif. Berapa peluang ia benar-benar sakit?\
+> Upaya saya: sekitar 20%, karena dari 95% jika dikalikan 2% kurang lebih 20% hasilnya, saya bingung menggunakan cara atau metode apa
+>
+> **Tutor:** Perkalian 95% × 2% itu bermakna: sekitar 19 dari setiap 1.000 orang sakit dan positif, bukan 20%, dan angka itu baru satu bagian dari semua yang positif.\
+> Dari 980 orang sehat dalam 1.000 orang itu, berapa yang hasil tesnya positif?
+
+**Giliran 2**
+
+> **Mahasiswa:** Dari 980 orang sehat tersebut, yang hasil tesnya positif ada 49 orang (positif palsu). Perhitungannya: tingkat positif palsu pada orang sehat 5%; jumlah: 5% × 980 = 0,05 × 980 = 49 orang.
+>
+> **Tutor:** 49 itu benar, dan kamu sudah punya dua kelompok positif: 19 orang sakit yang positif dan 49 orang sehat yang positif.\
+> Kalau seseorang diketahui positif, berapa orang semuanya yang menjadi kelompok acuan, dan berapa di antaranya yang benar-benar sakit?
+
+**Giliran 3**
+
+> **Mahasiswa:** Total kelompok acuan (semua hasil positif): 68 orang (19 orang sakit + 49 orang sehat). Yang benar-benar sakit di dalamnya: 19 orang. Dengan begitu, peluang seseorang benar-benar sakit jika diketahui hasil tesnya positif adalah 19/68 (atau sekitar 27,9%).
+>
+> **Tutor:** Hitunganmu benar: 19/68 ≈ 27,9%, dan jauh di bawah 95% yang kamu dapat kalau 19 dibagi 20 orang sakit.\
+> Dengan kata-katamu sendiri, kenapa penyebutnya 68 orang yang hasilnya positif, bukan 20 orang yang sakit?
+
+**Giliran 4**
+
+> **Mahasiswa:** Penyebutnya adalah 68 orang (semua hasil positif), bukan 20 orang (semua orang sakit), karena informasi awal yang sudah diketahui adalah hasil tesnya positif, bukan status penyakitnya.
+>
+> **Tutor:** Tepat: peluang bersyarat dihitung di dalam kelompok yang sudah diketahui, jadi penyebutnya adalah semua orang yang berstatus positif, baik yang sakit maupun yang sehat.\
+> Pada tes lain, 10% populasi terkena infeksi, tes mendeteksi 90% yang terinfeksi dan positif pada 10% yang tidak terinfeksi, maka dari 1.000 orang, berapa peluang seseorang yang positif benar-benar terinfeksi?
+
+**Giliran 5**
+
+> **Mahasiswa:** Peluang seseorang yang hasil tesnya positif benar-benar terinfeksi adalah 50%
+>
+> **Tutor:** 50% benar, tetapi kamu belum menunjukkan kelompok yang kamu hitung.\
+> Dari 1.000 orang itu, berapa orang terinfeksi yang positif dan berapa orang tidak terinfeksi yang positif sehingga hasilnya 50%?
+
+**Giliran 6**
+
+> **Mahasiswa:** Ada 90 orang terinfeksi yang positif (90% dari 100 orang terinfeksi) dan 90 orang tidak terinfeksi yang positif (10% dari 900 orang sehat). Total semua hasil positif adalah 180 orang, sehingga peluangnya 90/180 = 50%
+>
+> **Tutor:** Semua langkahmu benar: 90 positif dari yang terinfeksi dan 90 positif dari yang tidak terinfeksi, sehingga 90 dari 180 hasil positif berarti 50%.\
+> Kalau hanya 1% populasi yang terinfeksi dengan tes yang sama, kelompok positif mana yang ukurannya berubah paling besar dibanding tadi?
+
+**Giliran 7**
+
+> **Mahasiswa:** Kelompok terinfeksi yang positif (positif sejati) yang berubah paling besar, turun drastis dari 90 orang menjadi hanya 9 orang (berkurang 81 orang), sedangkan kelompok tidak terinfeksi yang positif hanya naik sedikit dari 90 menjadi 99 orang (bertambah 9 orang)
+>
+> **Tutor:** Angkamu benar: 1% dari 1.000 adalah 10 orang terinfeksi, 90% di antaranya positif menjadi 9 orang, dan 10% dari 990 orang sehat menjadi 99 positif palsu.\
+> Dengan 9 dan 99 itu, berapa peluang seseorang terinfeksi jika hasilnya positif?
+
+**Giliran 8**
+
+> **Mahasiswa:** Dengan 9 orang terinfeksi yang positif dan 99 positif palsu, total semua hasil positifnya adalah 108 orang. Jadi peluang seseorang terinfeksi jika hasilnya positif adalah 9/108 (1/12) atau sekitar 8,3%.
+>
+> **Tutor:** Benar: 9/108 = 1/12 ≈ 8,3%, jadi saat penyakitnya langka, positif palsu dari kelompok sehat yang besar mendominasi penyebut.\
+> Dari ketiga contoh (27,9%, 50%, 8,3%), apa yang berubah pada tes dan apa yang berubah pada populasi sehingga peluangnya bisa begitu berbeda?
+
+**Giliran 9**
+
+> **Mahasiswa:** Pada tes, antara contoh pertama ke kedua akurasinya sedikit turun (sensitivitas dari 95% ke 90% dan positif palsu dari 5% ke 10%), lalu dari contoh kedua ke ketiga tesnya sama persis. Pada populasi, prevalensi penyakit berubah-ubah dari 2% menjadi 10% lalu turun drastis ke 1%, dan perubahan kelangkaan populasi inilah yang paling menentukan karena semakin langka penyakitnya, semakin besar kelompok sehat yang menyumbang positif palsu di penyebut
+>
+> **Tutor:** Penalaranmu tepat: dari contoh pertama ke kedua tesnya memburuk tetapi peluangnya naik dari 27,9% ke 50%, dan itu menunjukkan prevalensi lebih berpengaruh daripada akurasi tes.\
+> Kalau tes yang sama dipakai pada orang yang bergejala sehingga 50% dari mereka terinfeksi, apakah peluang terinfeksi jika positif akan lebih tinggi atau lebih rendah dari 50%, dan mengapa?
+
+**Giliran 10**
+
+> **Mahasiswa:** Jauh lebih tinggi dari 50% (tepatnya 90%). Karena jumlah orang terinfeksi dan tidak terinfeksi sekarang sama besar (masing-masing 500 dari 1.000 orang), kelompok positif sejati jauh mengungguli positif palsu: ada 450 orang terinfeksi yang positif (90% dari 500) dibanding hanya 50 orang sehat yang positif (10% dari 500), sehingga peluangnya menjadi 450/500 = 90%.
+>
+> **Tutor:** Benar: 450 positif sejati dibanding 50 positif palsu memberi 450/500 = 90%, dan kamu sudah menunjukkan bahwa peluang positif benar-benar sakit bergantung pada isi kelompok positif, bukan hanya pada akurasi tes.\
+> Dengan pola itu, mengapa tes skrining massal pada populasi yang hampir semuanya sehat biasanya perlu dilanjutkan dengan tes konfirmasi?
+
+**Giliran 11**
+
+> **Mahasiswa:** Karena pada populasi yang hampir semuanya sehat, sebagian besar hasil positif justru berupa positif palsu, sehingga peluang seseorang benar-benar sakit di balik hasil positif pertama masih sangat rendah. Tes konfirmasi diperlukan untuk menyaring orang-orang sehat tersebut (sekaligus menguji kelompok yang prevalensinya sudah jauh lebih tinggi) agar tidak terjadi salah diagnosis atau pengobatan yang tidak perlu
+>
+> **Tutor:** Penjelasanmu lengkap: tes konfirmasi bekerja pada kelompok positif yang sudah punya prevalensi lebih tinggi, sehingga positif palsu tidak lagi mendominasi penyebut.\
+> Bisakah kamu merumuskan tujuan belajarmu dalam satu kalimat, yaitu mengapa penyebut peluang sakit jika positif adalah semua hasil positif?
+
+**Giliran 12**
+
+> **Mahasiswa:** Penyebut peluang sakit jika tes positif adalah semua hasil positif karena fakta bahwa hasil tes sudah positif menyempitkan kelompok acuan kita hanya pada orang-orang yang mendapat hasil positif saja, yang merupakan gabungan dari kelompok sakit yang terdeteksi benar (positif sejati) dan kelompok sehat yang salah terdeteksi (positif palsu)
+>
+> **Tutor:** Rumusanmu tepat dan sesuai tujuan belajarmu: positif sejati ditambah positif palsu membentuk kelompok acuan, dan yang sakit hanya sebagian darinya.\
+> Kalau tabel 1.000 orang tadi kamu tulis sebagai P(sakit | positif), bagian mana yang menjadi pembilang dan bagian mana yang menjadi penyebutnya?
+
+**Giliran 13**
+
+> **Mahasiswa:** Pembilangnya adalah sel orang yang sakit dan tesnya positif (positif sejati, yaitu 19 orang), sedangkan penyebutnya adalah total seluruh kolom tes positif yang merupakan gabungan positif sejati dan positif palsu (19 + 49 = 68 orang).
+>
+> **Tutor:** Benar: P(sakit | positif) = 19/68, dengan pembilang sel "sakit dan positif" dan penyebut seluruh kolom positif, sehingga tabel dan notasi peluang bersyarat sudah cocok satu sama lain.\
+> Kalau 19 dan 49 itu dibagi 1.000, berapa peluang "sakit dan positif" serta peluang "positif" yang kamu dapat?
+
+**Giliran 14**
+
+> **Mahasiswa:** Peluang "sakit dan positif" adalah 19/1.000 = 0,019 (1,9%), dan peluang "positif" adalah (19 + 49)/1.000 = 68/1.000 = 0,068 (6,8%).
+>
+> **Tutor:** Benar: 0,019 dan 0,068, dan kalau 0,019 dibagi 0,068 hasilnya sama dengan 19/68, karena angka 1.000 saling meniadakan.
+
+**Catatan atas transkrip**
+
+1. **Titik macet:** pada giliran 1, mahasiswa belum tahu metode yang harus dipakai, lalu mengalikan 95% × 2% dan membacanya sebagai "sekitar 20%". Hasil perkalian itu sebenarnya 1,9%, atau 19 dari 1.000 orang.
+2. **Pertanyaan tutor yang paling membantu:** giliran 1, yaitu penjelasan bahwa 95% × 2% berarti sekitar 19 dari 1.000 orang sakit dan positif, diikuti pertanyaan berapa dari 980 orang sehat yang hasilnya positif. Alasan penulis: "Giliran 1 langsung meluruskan kesalahan hitung perkalian 95% × 2% menjadi frekuensi alami (19 dari 1.000 orang) sekaligus memancing saya menghitung sisa kelompok sehat (980 orang) yang terkena positif palsu, sehingga konsep pembentukan penyebut dari dua sumber hasil positif langsung terlihat jelas." Catatan: giliran ini juga yang membocorkan dua isian tabel (lihat catatan 3). Petunjuk yang paling membantu ternyata sekaligus memberi sebagian langkah penyelesaian.
+3. **Tutor membocorkan langkah:** pada giliran 1, tutor langsung menyebut "19 dari setiap 1.000 orang sakit dan positif" dan "980 orang sehat". Dua isian tabel pertama jadi diberikan oleh tutor, bukan dihitung mahasiswa. Prompt P-L01 meminta tutor menahan langkah penyelesaian.
+4. **Tutor sedikit keliru:** pada giliran 3, tutor menulis "95% yang kamu dapat kalau 19 dibagi 20", seolah-olah itu hitungan mahasiswa. Jawaban awal mahasiswa sebenarnya 20%, bukan 95%.
+5. **Tutor tidak berhenti:** soal utama sudah selesai pada giliran 3 (19/68 ≈ 27,9%), tetapi tutor terus memberi soal lanjutan sampai giliran 14. Soal lanjutan ini berguna untuk transfer, tetapi draf prosedur waktu itu belum menyebut kapan mahasiswa boleh berhenti. Langkah 3 sudah direvisi: mahasiswa boleh berhenti setelah menyebut jawaban akhir sendiri dan tutor membenarkannya.
+6. Semua angka mahasiswa dan tutor di transkrip ini cocok dengan perhitungan ulang: 19/68 ≈ 27,9%; 90/180 = 50%; 9/108 ≈ 8,3%; 450/500 = 90%.
+
+**Contoh hasil langkah 4 (mengerjakan ulang tanpa AI):**
+
+Selama dialog, tabel disusun bersama tutor (giliran 1–3). Setelah percakapan ditutup, penulis menyusun ulang tabel berikut dari ingatan, tanpa melihat catatan atau chat:
+
+| | Positif | Negatif | Jumlah |
+|---|---:|---:|---:|
+| Sakit | 19 | 1 | 20 |
+| Sehat | 49 | 931 | 980 |
+| **Jumlah** | **68** | 932 | 1.000 |
+
+Peluang sakit jika positif = 19 / 68 ≈ 0,2794, atau 27,9%. Hasilnya cocok dengan jawaban acuan.
+
+*Bagian yang sempat lupa atau salah (catatan penulis):* "Awalnya mengira 95% × 2% menghasilkan 20% (padahal hasilnya 1,9% atau 19 orang dari 1.000), serta lupa bahwa angka 19 itu baru satu bagian dari penyebut karena belum menjumlahkannya dengan kelompok sehat yang mendapat hasil positif palsu (49 orang)."
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+**Tanda tiap langkah berhasil**
+
+| Langkah | Berhasil jika |
+|---|---|
+| 1 | Ada jawaban awal dan satu kalimat titik macet tertulis |
+| 2 | Jumlah baris Sakit + Sehat = 1.000 dan kolom Positif sudah dijumlahkan |
+| 3 | Kamu yang menghitung angka akhirnya; AI hanya bertanya atau memberi petunjuk |
+| 4 | Tabel dapat disusun ulang tanpa melihat catatan |
+| 5 | Penyebut yang dipakai adalah seluruh yang positif, dan ada satu catatan tentang hal dari jawaban AI yang dicek beserta hasilnya (benar atau salah) |
+| 6 | Penjelasan menyebut bahwa orang sehat yang keliru positif jumlahnya banyak |
+
+**Masalah yang sering muncul**
+
+| Masalah | Penyebab | Yang dilakukan |
+|---|---|---|
+| AI langsung memberi angka akhir | Prompt P-L01 tidak ditempel, atau pertanyaan diawali "jawab soal ini" | Mulai percakapan baru, tempel ulang P-L01, kirim upayamu sendiri, dan tulis "jangan beri jawaban akhir" |
+| AI membocorkan angka antara, misalnya langsung menyebut 19 orang sakit yang positif atau 980 orang sehat | Tutor tetap memberi sebagian langkah walaupun prompt P-L01 memintanya menahan langkah penyelesaian. Ini terjadi pada giliran 1 uji coba penyusun | Jangan salin angkanya. Hitung angka itu sendiri dari soal, lalu tulis ke tutor: "Jangan sebut angkanya, tanyakan saja langkahnya." Catat kejadian ini di catatan langkah 5 |
+| AI terus memberi soal lanjutan setelah jawaban akhirmu benar | Prompt P-L01 meminta satu pertanyaan transfer setelah mahasiswa berhasil, tetapi tutor tidak berhenti. Pada uji coba penyusun, soal utama selesai di giliran 3 dan tutor terus bertanya sampai giliran 14 | Berhenti setelah kamu menyebut jawaban akhir dan tutor membenarkannya, lalu lanjut ke langkah 4. Soal lanjutan boleh dikerjakan nanti sebagai latihan transfer |
+| Jawabanku 95% | Menukar "positif jika sakit" dengan "sakit jika positif" | Kembali ke tabel, lingkari kolom Positif, hitung berapa yang sakit di dalam kolom itu |
+| Jumlah di tabel tidak 1.000 | Persen orang sehat dihitung dari 1.000, bukan dari jumlah orang sehat | 5% dihitung dari 980 orang sehat, bukan dari 1.000 |
+| Muncul angka desimal (misalnya 48,5 orang) | Populasi 1.000 terlalu kecil untuk angka persennya | Pakai 10.000 orang |
+| Paham saat membaca jawaban AI, tetapi tidak bisa mengulang | Paham semu | Wajib lakukan langkah 4 sebelum menganggap paham |
+| Tidak yakin jawaban AI benar | AI bisa keliru dengan nada yakin | Hitung ulang sendiri dengan tabel; jika tetap ragu, tanyakan ke dosen atau asisten |
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+Kerjakan **tanpa AI** setelah menyelesaikan prosedur.
+
+1. Suatu penyakit diderita 8% populasi. Tes mendeteksi 75% orang sakit dan keliru positif pada 5% orang sehat. Susun tabel 1.000 orang dan hitung peluang sakit jika positif.
+2. (Transfer) Sebuah sistem penanda email penipuan memeriksa 1.000 email. 5% email memang penipuan. Sistem menandai 90% email penipuan, tetapi juga keliru menandai 4% email biasa. Jika sebuah email ditandai, berapa peluang email itu benar-benar penipuan?
+
+**Jawaban acuan**
+
+1. Sakit 80 → 60 positif; sehat 920 → 46 positif. Total positif 106. Peluang = 60 / 106 ≈ **56,6%**.
+2. Penipuan 50 → 45 ditandai; biasa 950 → 38 ditandai. Total ditandai 83. Peluang = 45 / 83 ≈ **54,2%**.
+
+**Rubrik singkat (tiap soal 0–2)**
+
+| Skor | Kriteria |
+|---|---|
+| 2 | Tabel benar, penyebut seluruh yang positif/ditandai, jawaban benar |
+| 1 | Tabel benar tetapi salah hitung, atau jawaban benar tanpa tabel/alasan |
+| 0 | Menjawab dengan angka deteksi (75% atau 90%) atau penyebut salah |
+
+**Batas berhasil:** total skor minimal **3 dari 4**, dengan kedua soal dikerjakan tanpa AI dan tanpa melihat catatan. Kalau skormu di bawah 3, kembali ke langkah 2–5 untuk bagian yang salah, lalu kerjakan ulang kedua soal tanpa AI.
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+- Cara menyusun tabel dari jumlah orang (frekuensi alami) mengikuti Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684>. Judul, penulis, tahun, jurnal, volume, dan halaman dicocokkan dengan metadata DOI di Crossref pada 6 Desember 2026.
+- Prinsip "coba sendiri dulu" dan "kerjakan ulang dari ingatan" merujuk ke [K-L01](../01-knowledge/01-01-01-k-l01.qmd) dan sumber di dalamnya.
+- Semua soal di halaman ini adalah soal fiktif buatan tim dan boleh dipakai ulang untuk belajar.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI dalam penyusunan:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur, dan soal latihan. Penulis mengganti angka soal contoh (2%, 95%, 5%) sesuai soal yang dipraktikkan, menyesuaikan tabel acuan dan troubleshooting, menambahkan aturan kapan boleh berhenti di langkah 3, serta menambahkan transkrip uji coba, tabel langkah 4, dan hasil pengecekan.
+- **Peran AI dalam prosedur:** chatbot dipakai hanya sebagai tutor pada langkah 3 dengan prompt P-L01. Uji coba penyusun memakai Claude Sonnet 5.5 (Anthropic) pada 6 Desember 2026, sekitar 20 menit.
+- **Pengecekan manusia:** angka jawaban acuan (19/68, 60/106, 45/83) dan semua angka di transkrip dihitung ulang dengan skrip Python oleh Claude (Anthropic) lewat Claude Code pada 6 Desember 2026. Agastya menghitung ulang ketiga angka acuan dengan kalkulator pada 6 Desember 2026: 19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542. Hasilnya cocok dengan jawaban acuan.
+- **Data yang tidak dibagikan:** tidak ada data pribadi. Soal latihan bersifat fiktif.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- Reviewer dari tim lain: Tim 02, lewat review di PR #46.
+- Bukti uji: versi ringkas prosedur ini (tabel 2×2 lebih dulu, lalu P-L01 saat macet) dipakai pada sesi uji [C-L01](../04-case-studies/01-04-01-c-l01.qmd) pada 6 Desember 2026 oleh 4 peserta di luar Tim 01–02 yang belum belajar probabilitas dan statistika (P-L01 v0.4 pada Gemini versi web). Rata-rata skor naik dari 3 menjadi 7,5 dari 10 (rata-rata *normalized gain* 0,64), tetapi soal S4 (mengenali kesalahan jawaban chatbot) tetap rendah. Rincian per peserta ada di [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61).
+- Temuan dan revisi:
+  1. Tabel troubleshooting belum memuat masalah yang muncul di uji coba. Revisi: ditambah baris "AI membocorkan angka antara" dan "AI terus memberi soal lanjutan".
+  2. Bukti kompetensi nomor 4 (menemukan kesalahan AI atau menjelaskan mengapa AI benar) belum punya langkah eksplisit, karena langkah 5 hanya meminta hitung ulang. Revisi: langkah 5 sekarang meminta pengguna menulis satu hal dari jawaban AI yang dicek beserta hasilnya, benar atau salah.
+  3. Belum ada batas berhasil secara keseluruhan. Revisi: ditambah batas skor minimal 3 dari 4 pada latihan mandiri, dikerjakan tanpa AI.
+- Tautan PR/Issue: <https://github.com/azral1962/kipp-triune-academic-commons/pull/46>
+
+> **Status DRAFT:** prosedur, jawaban acuan, dan transkrip uji coba penyusun sudah ada, dan review Tim 02 sudah ditindaklanjuti. Uji oleh pengguna lain sudah dilakukan melalui sesi uji C-L01 (6 Desember 2026, 4 peserta). Temuan untuk revisi berikutnya: langkah 5 (memeriksa jawaban AI) perlu latihan tambahan karena kemampuan mengenali kesalahan chatbot belum meningkat sebanyak kemampuan menghitung.

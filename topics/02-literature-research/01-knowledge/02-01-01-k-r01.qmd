@@ -7,37 +7,141 @@ theme: "research"
 owner: "Tim 03"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan untuk menyusun kerangka penjelasan struktur paper, matriks perbandingan metode, glosarium statistik ringkas, dan draf soal latihan; seluruh data sampel, angka statistik, DOI referensi primer, serta ringkasan wawancara dan uji pengguna diverifikasi manual oleh penulis."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **struktur paper dan pembacaan kritis** dan memeriksa contoh.]
+Setelah mempelajari modul ini, peserta mampu:
+1. Menjelaskan fungsi dan keterkaitan empat bagian inti paper riset empiris (**Abstrak, Metode, Hasil, dan Diskusi**).
+2. Menerapkan strategi pembacaan terarah (*Three-Pass Approach*) untuk mengekstrak bukti empiris tanpa terjebak pada judul atau kesimpulan umum semata.
+3. Mengidentifikasi tanda bahaya (*red flags*) pada klaim ilmiah dengan membedakan korelasi vs. kausalitas, indikator neurofisiologis/performa vs. persepsi diri (*self-report*), serta memeriksa ukuran dan keterwakilan sampel.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+Banyak mahasiswa sudah terbiasa memindai bagian Abstrak dan Kesimpulan untuk menangkap gambaran besar penelitian secara cepat. Namun, pembacaan sering terhenti atau kehilangan ketelitian saat memasuki bagian inti pembuktian ilmiah, sehingga pembaca berisiko mengutip klaim secara berlebihan tanpa memeriksa bagaimana data tersebut dikumpulkan.
+
+Berdasarkan pemetaan kebutuhan pembaca mahasiswa sarjana, terdapat tiga hambatan utama saat berhadapan dengan literatur ilmiah:
+- **Kesulitan menavigasi *Methods* dan *Discussion*:** Pembaca cenderung melewati atau kesulitan mencerna bagian *Methods* (karena istilah teknis, prosedur eksperimen, dan uji statistik) serta *Discussion* (karena kompleksitas menghubungkan temuan dengan teori terdahulu tanpa bolak-balik ke bagian *Results*).
+- **Ketergantungan pada ringkasan AI:** AI sering dipakai untuk gambaran awal atau menyederhanakan istilah sulit, tetapi AI kerap menyederhanakan makna atau menggeser konteks angka sehingga tetap wajib diperiksa ulang ke PDF asli.
+- **Kebutuhan contoh konkret (*strong vs. weak claims*):** Pembaca membutuhkan panduan praktis berbasis cuplikan paper asli yang menunjukkan tanda bahaya (*red flags*)—seperti ukuran sampel kecil, kesimpulan yang melebih-lebihkan data, dan keterbatasan studi yang kurang disorot—bukan sekadar teori abstrak.
+
+Memahami anatomi struktur paper dan cara mengaudit klaim menjaga mahasiswa tetap memegang kendali verifikasi manusia saat memanfaatkan AI untuk tinjauan pustaka maupun tugas kuliah.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Anatomi Empat Bagian Inti Paper Empiris
+Paper riset empiris disusun sebagai rangkaian pembuktian argumen yang terstandar:
+
+| Bagian | Fungsi Utama | Fokus Pemeriksaan Pembaca |
+|---|---|---|
+| **Abstrak (*Abstract*)** | Ringkasan padat yang memuat konteks masalah, tujuan, metode, temuan utama, dan simpulan. | Jenis desain studi (survei potong lintang vs. eksperimen lab) dan ruang lingkup klaim utama. |
+| **Metode (*Methods*)** | Prosedur penelitian yang merinci partisipan, alat ukur, dan analisis agar studi dapat direplikasi. | Ukuran dan karakteristik sampel ($N$), definisi variabel, serta jenis instrumen (tes objektif/EEG vs. kuesioner *self-report*). |
+| **Hasil (*Results*)** | Penyajian temuan data olahan secara objektif tanpa dicampuri spekulasi penulis. | Hasil mana yang benar-benar signifikan vs. tidak signifikan ($p > 0,05$), arah hubungan ($r$ atau $\beta$), serta interval kepercayaan (95% CI). |
+| **Diskusi (*Discussion*)** | Interpretasi makna temuan, perbandingan dengan literatur terdahulu, dan pengakuan keterbatasan studi. | Kesesuaian interpretasi dengan data di bagian Hasil serta paragraf *Limitations* di akhir paper. |
+
+### 2. Strategi Tiga Tahap (*Three-Pass Approach*)
+Agar pembacaan efisien sekaligus kritis, lakukan tiga putaran berikut:
+1. **Pass 1 — Pemindaian Struktur (5–10 menit):** Baca Judul, **Abstrak**, seluruh subjudul bagian, dan paragraf penutup **Diskusi** untuk menangkap klaim utama serta jenis penelitiannya.
+2. **Pass 2 — Pemeriksaan Bukti (*Methods* & *Results*):** Periksa siapa partisipannya ($N$), alat ukur apa yang dipakai, dan cocokkan klaim di Abstrak dengan angka pada tabel utama di bagian **Hasil**.
+3. **Pass 3 — Audit Kritis (*Discussion* & *Limitations*):** Cek apakah penulis menarik kesimpulan sebab-akibat dari data korelasional, lalu baca bagian **Keterbatasan (*Limitations*)** untuk melihat kelemahan yang diakui sendiri oleh peneliti.
+
+### 3. Daftar Periksa Tanda Bahaya (*Critical Reading Red Flags*)
+- **Red Flag 1 — Judul Kausal pada Desain *Cross-Sectional*:** Kata *"effect"* atau *"impacts"* pada judul sering kali berasal dari survei satu waktu (*cross-sectional*) yang sebenarnya hanya membuktikan korelasi statistik, bukan hubungan sebab-akibat.
+- **Red Flag 2 — Menyamakan Persepsi (*Self-Report*) dengan Kapasitas Biologis:** Skor kuesioner mengukur apa yang *dirasakan* responden tentang fokusnya, sedangkan rekaman gelombang otak (EEG) atau tes reaksi kognitif mengukur fungsi saraf/performa aktual.
+- **Red Flag 3 — Mengabaikan Temuan Non-Signifikan:** Sebuah studi bisa menunjukkan perbedaan pada sinyal otak, tetapi tidak menunjukkan perbedaan pada performa perilaku nyata—pembaca harus memeriksa keduanya di bagian *Results*.
+- **Red Flag 4 — Generalisasi Sampel Terbatas:** Sampel yang hanya berasal dari satu kelompok demografis/negara tertentu atau berukuran kecil memiliki batas generalisasi ke populasi lain.
+
+### 4. Batasan dan Miskonsepsi Umum
+- **Batasan modul:** Panduan ini berfokus pada artikel riset empiris kuantitatif. Artikel tinjauan sistematis (*systematic review*) atau studi kualitatif murni memiliki struktur evaluasi yang berbeda.
+- **Miskonsepsi 1 — *"Kalau judulnya menyebut 'negatively impacts', pasti seluruh tes dalam paper membuktikan penurunan performa."***
+  - **Fakta:** Judul sering merangkum satu temuan paling menonjol; bagian *Results* dapat memuat indikator lain yang ternyata tidak signifikan secara statistik.
+- **Miskonsepsi 2 — *"AI sudah cukup meringkas paper tanpa perlu membuka PDF aslinya."***
+  - **Fakta:** AI cenderung meratakan nuansa antara hasil yang signifikan dan non-signifikan serta melewatkan keterbatasan sampel yang tertulis di bagian akhir paper.
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│              ALUR PEMBACAAN KRITIS PAPER EMPIRIS (3-PASS)            │
+└──────────────────────────────────────────────────────────────────────┘
+                                   │
+        ┌──────────────────────────┼──────────────────────────┐
+        ▼                          ▼                          ▼
+┌───────────────┐          ┌───────────────┐          ┌───────────────┐
+│    PASS 1     │          │    PASS 2     │          │    PASS 3     │
+│  Pemindaian   │ ───────► │  Pemeriksaan  │ ───────► │ Audit Kritis  │
+│   Struktur    │          │     Bukti     │          │  & Red Flags  │
+└───────────────┘          └───────────────┘          └───────────────┘
+ • Judul & Abstrak          • Methods: Sampel N,       • Judul kausal vs.
+ • Subjudul bagian            alat ukur (EEG vs.         desain survei
+ • Kesimpulan akhir           kuesioner)               • Hasil signifikan vs.
+                            • Results: r, beta, p        non-signifikan
+```
+
+*Gambar 1. Peta alur pembacaan kritis tiga tahap untuk memverifikasi klaim judul dan abstrak terhadap data di bagian Methods, Results, dan Limitations.*
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Sebagai penerapan konkret, berikut langkah membedah lima rujukan pada topik **konsumsi video pendek (*short-form video*) dan rentang perhatian (*attention span*)** dengan memisahkan studi yang telah diverifikasi teks lengkapnya (3 PDF terbuka) dan studi yang hanya diverifikasi metadata publiknya (2 artikel berbayar):
+
+### Langkah 1 & 2 (Pass 1–2): Membandingkan Metode dan Bukti Empiris
+| Tahun | Penulis & Fokus Studi | Desain & Sampel Terverifikasi | Temuan Utama & Catatan Kritis (*Results* & *Methods*) |
+|---|---|---|---|
+| 2023 | Xie et al. (Adiksi video pendek & prokrastinasi akademik) | Survei daring *cross-sectional*; $N = 1.047$ mahasiswa dari 7 universitas di Tiongkok (usia $17\text{--}25$, $M = 20,08$). | Adiksi video pendek berkorelasi negatif dengan kontrol atensi ($r = -0,23, p < 0,001$) dan positif dengan prokrastinasi akademik ($r = 0,17, p < 0,001$). Menggunakan kuesioner *self-report* (SFVAS, ACS, APS); tidak membuktikan kausalitas. |
+| 2024 | Yan et al. (Penggunaan video pendek & fungsi atensi — Studi EEG) | Eksperimen lab *cross-sectional* (EEG 64-kanal + *Attention Network Test*); $N = 48$ direkrut, $N = 45$ dianalisis (35 perempuan, 13 laki-laki; usia $18\text{--}33$). | **Nuansa kritis:** Performa perilaku tes atensi (waktu reaksi ANT) dan EEG *resting-state* **tidak berkorelasi signifikan** ($p > 0,05$). Korelasi negatif hanya muncul pada daya gelombang *theta* frontal saat konflik kognitif ($r = -0,395, p = 0,007$). |
+| 2025 | Zhai et al. (*The sacrifice of alerting in active short video users*) | *Akses teks lengkap berbayar (paywalled); metadata terverifikasi via ScienceDirect.* | Mengkaji fungsi jaringan *alerting*, kontrol eksekutif, dan konektivitas fungsional *default mode network*. Detail sampel dan angka tidak diekstrapolasi karena PDF tidak terbuka. |
+| 2026 | Wang et al. (Model regulasi diri & *perceived attention control*) | Survei daring *cross-sectional*; $N = 512$ mahasiswa sarjana Tiongkok (usia rata-rata $20,5$, $SD = 1,4$). | Kecanduan video pendek berkorelasi negatif dengan *perceived attention control* ($r = -0,450, p < 0,001$) dengan mediasi berantai melalui efikasi diri dan prokrastinasi (efek tidak langsung $= -0,021$, 95% CI $[-0,054, -0,002]$). Penulis menegaskan ACS mengukur *persepsi* fokus, bukan performa tes kognitif. |
+| 2026 | Reshma et al. (*Cognitive distraction in the digital age...*) | *Akses teks lengkap berbayar (paywalled); metadata terverifikasi via Taylor & Francis.* | Mengkaji efek distraksi kognitif video pendek terhadap perhatian akademik mahasiswa. Detail sampel dan angka tidak diekstrapolasi karena PDF tidak terbuka. |
+
+> **Panduan Singkat Membaca Istilah & Statistik Tabel:**
+> - **Koefisien korelasi ($r$):** Menunjukkan arah dan kekuatan hubungan antarvariabel (rentang $-1$ sampai $+1$). Tanda minus ($r = -0,450$) berarti hubungan berlawanan arah (semakin tinggi adiksi video pendek, semakin rendah persepsi kontrol perhatian).
+> - **Interval kepercayaan (*95% Confidence Interval* / 95% CI):** Rentang estimasi nilai efek yang sebenarnya. Jika rentang angka tidak melewati nol (misalnya $[-0,054, -0,002]$ keduanya negatif), maka efek tidak langsung tersebut dianggap bermakna secara statistik.
+> - **Mediasi berantai (*serial mediation*):** Jalur pengaruh tidak langsung yang melewati dua perantara secara berurutan (misalnya: adiksi video pendek $\rightarrow$ menurunkan efikasi diri $\rightarrow$ meningkatkan prokrastinasi $\rightarrow$ menurunkan persepsi kontrol atensi).
+> - **EEG *resting-state* vs. gelombang *theta* frontal saat konflik kognitif:** *Resting-state* adalah rekaman aktivitas listrik otak saat peserta diam beristirahat tanpa tugas, sedangkan gelombang *theta* frontal saat konflik kognitif merekam pengerahan kendali otak bagian depan ketika peserta harus memilih jawaban benar di tengah pengecoh (*distractor*).
+
+### Langkah 3 (Pass 3): Contoh Audit Kritis (*Strong Claim vs. Weak Claim*)
+- **Klaim Lemah (Terlalu Menyamaratakan):** *"Penelitian Yan et al. (2024) membuktikan bahwa menonton video pendek secara langsung membuat mahasiswa gagal merespons tes perhatian di laboratorium."*
+  - **Audit Kritis:** Klaim ini keliru karena bagian *Results* (Subbab 3.2.2) pada Yan et al. (2024) secara eksplisit melaporkan **tidak ada korelasi signifikan** antara kecanduan video pendek dan skor waktu reaksi perilaku pada *Attention Network Test* ($p > 0,05$). Perubahan yang teramati hanya terjadi pada sinyal saraf *theta* frontal selama kondisi konflik kognitif, dengan desain potong lintang ($N = 45$) yang tidak membuktikan sebab-akibat jangka panjang.
+- **Klaim Kuat (Sesuai Bukti & Batas Studi):** *"Pada sampel mahasiswa sarjana Tiongkok ($N = 512$), skor adiksi video pendek yang lebih tinggi berkaitan dengan rendahnya persepsi kontrol atensi ($r = -0,450, p < 0,001$), terutama pada dimensi mempertahankan fokus dibandingkan mengalihkan perhatian (Wang et al., 2026)."*
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+### Pertanyaan 1 (Audit Perbedaan Judul vs. Bagian *Results*)
+Dalam studi EEG oleh Yan et al. (2024) berjudul *"Mobile phone short video use negatively impacts attention functions: an EEG study"*, peneliti mengukur performa perilaku menggunakan *Attention Network Test* (ANT) sekaligus merekam sinyal EEG pada $N = 45$ partisipan. Mengapa pembaca kritis tidak boleh langsung menyimpulkan bahwa konsumsi video pendek menurunkan kecepatan reaksi perilaku peserta hanya berdasarkan judul paper tersebut?
+
+- **Kunci / Indikator Jawaban Benar:**
+  1. Karena di bagian **Results** (Subbab 3.2.2), korelasi antara skor kecanduan video pendek (MPSVATQ) dan efisiensi waktu reaksi perilaku pada tiga sub-jaringan ANT ternyata **tidak signifikan secara statistik ($p > 0,05$)**.
+  2. Korelasi negatif yang signifikan ($r = -0,395, p = 0,007$) hanya ditemukan pada indikator neurofisiologis (daya gelombang *theta* frontal saat kondisi target inkongruen dikurangi netral), sehingga menyamakan perubahan sinyal otak dengan penurunan performa perilaku adalah kesalahan interpretasi.
+
+### Pertanyaan 2 (Evaluasi Desain, Alat Ukur, dan *Red Flags*)
+Perhatikan pernyataan berikut yang menggabungkan hasil dari dua studi survei terpisah (Xie et al., 2023 dengan $N = 1.047$; Wang et al., 2026 dengan $N = 512$):
+> *"Karena dua survei di Tiongkok (dengan total gabungan 1.559 responden mahasiswa) sama-sama menunjukkan korelasi negatif antara kecanduan video pendek dan kontrol atensi, maka terbukti secara kausal bahwa menonton TikTok merusak kemampuan kognitif seluruh mahasiswa di dunia."*
+
+Identifikasi **tiga *red flags* pembacaan kritis** dalam pernyataan tersebut!
+
+- **Kunci / Indikator Jawaban Benar:**
+  1. **Klaim kausalitas dari desain *cross-sectional*:** Baik Xie et al. (2023, $N = 1.047$) maupun Wang et al. (2026, $N = 512$) menggunakan desain survei satu waktu (*cross-sectional*), sehingga hanya menunjukkan hubungan korelasional/prediktif, bukan bukti sebab-akibat (*"terbukti secara kausal"*).
+  2. **Kesalahan jenis instrumen (*self-report* vs. tes kognitif):** Kedua studi menggunakan kuesioner laporan diri (*Attentional Control Scale*), yang oleh Wang et al. (2026) secara eksplisit dinyatakan mengukur *perceived attention control* (persepsi subjektif kemampuan fokus), bukan pengujian kapasitas kognitif objektif di laboratorium.
+  3. **Generalisasi sampel berlebihan:** Seluruh partisipan dalam kedua studi adalah mahasiswa sarjana di Tiongkok, sehingga temuan tidak dapat langsung digeneralisasikan ke seluruh mahasiswa di dunia tanpa mempertimbangkan perbedaan konteks budaya dan akademik.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+1. **Xie, J., Xu, X., Zhang, Y., Tan, Y., Wu, D., Shi, M., & Huang, H. (2023).** The effect of short-form video addiction on undergraduates' academic procrastination: a moderated mediation model. *Frontiers in Psychology*, 14, 1298361. <https://doi.org/10.3389/fpsyg.2023.1298361> *(Terverifikasi teks lengkap PDF: Bagian Methods hal. 3–4 untuk sampel $N = 1.047$ dan instrumen SFVAS/ACS/APS; Bagian Results hal. 5 untuk nilai korelasi $r = -0,23$ dan $r = 0,17$; Bagian Limitations hal. 8).*
+2. **Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024).** Mobile phone short video use negatively impacts attention functions: an EEG study. *Frontiers in Human Neuroscience*, 18, 1383913. <https://doi.org/10.3389/fnhum.2024.1383913> *(Terverifikasi teks lengkap PDF: Bagian Methodology hal. 2–5 untuk sampel $N = 48$ direkrut / $N = 45$ analisis EEG dan tugas ANT; Bagian Results hal. 6–7 untuk temuan non-signifikan pada perilaku ANT serta korelasi theta frontal $r = -0,395, p = 0,007$).*
+3. **Zhai, G., Feng, Y., Ling, X., Su, J., Liu, Y., Li, Y., Jiang, Y., & Wu, X. (2025).** The sacrifice of alerting in active short video users: Evidence from executive control and default mode network functional connectivity. *Neuropsychologia*, 219, 109291. <https://doi.org/10.1016/j.neuropsychologia.2025.109291> *(Terverifikasi metadata publik halaman jurnal ScienceDirect; teks lengkap berbayar tidak diakses sehingga tidak ada klaim statistik yang dikutip).*
+4. **Wang, Z., Wang, M., & Song, X. (2026).** A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates. *Discover Psychology*, 6, 328. <https://doi.org/10.1007/s44202-026-00867-5> *(Terverifikasi teks lengkap PDF: Bagian Materials and methods hal. 4–5 untuk sampel $N = 512$ dan batasan instrumen self-report ACS; Bagian Results hal. 6–7 untuk korelasi $r = -0,450$ dan efek mediasi berantai $-0,021$; Bagian Limitations hal. 12).*
+5. **Reshma, B., Sapra, J., & Soujanya, A. N. (2026).** Cognitive distraction in the digital age: effects of short-form video on students' academic attention. *Taylor & Francis Online*. <https://doi.org/10.1080/20590776.2026.2696356> *(Terverifikasi metadata publik halaman jurnal; teks lengkap berbayar tidak diakses sehingga tidak ada klaim statistik yang dikutip).*
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+- **Peran AI:** AI digunakan untuk membantu merancang kerangka pedagogis *Three-Pass Approach*, menyusun matriks perbandingan metode antar-paper, merumuskan glosarium statistik ringkas, serta menyusun draf soal latihan dan indikator penilaian.
+- **Pemeriksaan manusia (II & CI):** Seluruh angka sampel ($N$), nilai statistik ($r$, $\beta$, $p$, 95% CI), nama instrumen, serta DOI diperiksa secara manual oleh penulis (II) langsung dari tiga berkas PDF *open-access* dan dua halaman publikasi resmi. Untuk dua artikel yang memiliki pembatasan akses berbayar (*paywall*), penulis menolak mengisi detail temuan yang tidak terverifikasi dan mencantumkan batasan akses tersebut secara eksplisit.
+- **Data yang tidak dibagikan:** Tidak ada nama asli, NIM, kontak responden wawancara awal (3 mahasiswa sarjana) maupun peserta uji pengguna (Penguji 1 dan Penguji 2), kredensial akun, serta salinan PDF berhak cipta yang diunggah ke repositori publik ini.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- **Discovery awal:** Pemetaan masalah disusun dari wawancara anonim terhadap 3 mahasiswa sarjana di luar Tim 03 mengenai kendala membaca *Methods*/*Discussion* dan risiko ringkasan AI.
+- **Reviewer dari tim lain:** Grasella (Tim 05 — Tema 03 *Academic Writing*). Masukan substantif: (1) melengkapi bagian peer review dan uji pengguna, (2) memperjelas redaksi Pertanyaan 2 agar angka gabungan 1.559 responden terbaca berasal dari dua survei terpisah (Xie et al., 2023 dan Wang et al., 2026), (3) memastikan tautan DOI artikel berbayar dapat diakses, serta (4) menghapus placeholder `Closes #XX` pada deskripsi PR.
+- **Bukti uji:** Modul `K-R01` diujicobakan secara mandiri kepada **2 mahasiswa sarjana di luar Tim 03 (Penguji 1 dan Penguji 2, anonim)** tanpa kunci jawaban. Kedua penguji membutuhkan waktu baca sekitar 7 menit, berhasil menjawab Pertanyaan 1 dan Pertanyaan 2 dengan tepat (identifikasi hasil non-signifikan pada tes perilaku ANT serta 3 *red flags* kausalitas, *self-report*, dan generalisasi sampel), dan menilai tabel perbandingan serta contoh *Strong Claim vs. Weak Claim* paling membantu. Kedua penguji juga mencatat istilah neurofisiologi/statistik (*resting-state EEG*, gelombang *theta* frontal, *serial mediation*, nilai $r$, dan 95% CI) perlu penjelasan singkat, serta Penguji 2 menyarankan agar bagian *Masalah dan relevansi* ditulis mengalir sebagai bahan ajar tanpa istilah laporan internal.
+- **Temuan dan revisi:** (1) Menambahkan blok panduan singkat pembacaan istilah neurofisiologi dan statistik di bawah tabel contoh; (2) menyunting bagian *Masalah dan relevansi* agar terbaca murni sebagai bahan ajar; (3) memperjelas redaksi Pertanyaan 2 ($N = 1.047 + 512 = 1.559$); (4) memformat seluruh tautan DOI dengan `<...>` agar aktif diklik; dan (5) menghapus placeholder `Closes #XX` pada deskripsi PR.
+- **Tautan PR/Issue:**
+  - Issue: <https://github.com/azral1962/kipp-triune-academic-commons/issues/43>
+  - Pull Request: <https://github.com/azral1962/kipp-triune-academic-commons/pull/40>
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+> **Status DRAFT:** berkas telah melalui *peer review* lintas tim (Tim 05), uji dua pengguna eksternal, dan telah ter-merge ke `main` melalui PR #40; status tetap `draft` menunggu penetapan status `reviewed` oleh koordinator.

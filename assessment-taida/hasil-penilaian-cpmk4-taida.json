@@ -1,0 +1,2628 @@
+{
+  "metode": "Aspek TAIDA artefak; lima tahap 20% masing-masing; bukan rubrik UAS lengkap",
+  "summary": {
+    "peserta": 65,
+    "dinilai": 50,
+    "BT": 15,
+    "dua_artefak": 48,
+    "tercapai_aspek": 45,
+    "rata_rata_nilai_aspek": 89.4
+  },
+  "peserta": [
+    {
+      "NIM": "18222009",
+      "Nama": "Daffa Ramadhan Elengi",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225001",
+      "Nama": "Kezia Josephine Manik",
+      "paper_skor_4": 3.4,
+      "paper_nilai_100": 85.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.4,
+      "CPMK4_TAIDA_nilai_100": 85.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/bukti/paper-taida-kezia.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Target mahasiswa publikasi; protokol lima langkah dan batas 15 menit dinyatakan perkiraan; CTA cek satu jurnal.",
+          "sha256_teks": "ea875320c0ce4b8b1f11beba77cd0626534c96797710ca3f9790d002d6790633"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/bukti/slide-taida-kezia.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Lima slide dari risiko jurnal ke protokol, batas uji dan ajakan berbagi waktu aktual.",
+          "sha256_teks": "24c5e335ae9e02a1e5e7a086c97768c372c762788410796f2724e72968082de3"
+        }
+      ]
+    },
+    {
+      "NIM": "18225003",
+      "Nama": "Erin Cherryl Angela",
+      "paper_skor_4": 2.6,
+      "paper_nilai_100": 65.0,
+      "slide_skor_4": 2.6,
+      "slide_nilai_100": 65.0,
+      "CPMK4_TAIDA_skor_4": 2.6,
+      "CPMK4_TAIDA_nilai_100": 65.0,
+      "status_aspek_TAIDA": "Belum tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/05-paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "Audiens kampus dan data survei jelas; memakai kepanjangan TAIDA Audience–Intent–Design; manfaat masih potensi, aksi program belum langkah awal pembaca.",
+          "sha256_teks": "89ef16ddfc5b2622a4025cfc6d4434afdec38f91bf40971cadc50fc17e3e439d"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/06-slide.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "Alur pemilahan dan survei; Audience–Intent–Design menggantikan tahap persuasi; aksi persiapan/uji coba masih umum.",
+          "sha256_teks": "a47f6c8f48478a9caaa3954680d175aad2dc033b24cace33b8182ebb3083cd27"
+        }
+      ]
+    },
+    {
+      "NIM": "18225007",
+      "Nama": "Ammar Zharif Fakhrudin",
+      "paper_skor_4": 3.2,
+      "paper_nilai_100": 80.0,
+      "slide_skor_4": 3.0,
+      "slide_nilai_100": 75.0,
+      "CPMK4_TAIDA_skor_4": 3.1,
+      "CPMK4_TAIDA_nilai_100": 77.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.2,
+          "nilai_100": 80.0,
+          "alasan": "Audit Sci-Surf empat ketidaksesuaian konkret; alur tujuh langkah; uji pengguna masih skenario; ajakan audit satu paper.",
+          "sha256_teks": "97af3c6c1ae668f39758f25dacc89d2cda3d022a43632136af540179a828d1ff"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.0,
+          "nilai_100": 75.0,
+          "alasan": "Lima bagian memuat target, audit klaim dan batas skenario; jargon padat dan belum mengembangkan nilai pengguna secara ringkas.",
+          "sha256_teks": "bbe1f024056817850e025fc42ef5fd3e1f6bcd389433be08633a9542ac3e24c2"
+        }
+      ]
+    },
+    {
+      "NIM": "18225011",
+      "Nama": "Azka Atha'Us Salam",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.9,
+      "CPMK4_TAIDA_nilai_100": 97.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target semua angka tertelusur dan 4/5 jawaban; contoh koreksi persen/poin; uji dan batas; aksi 25 menit serta Issue50.",
+          "sha256_teks": "eec5834812156a868c98f6701307c342e455599f18acd45e27660f5638bc28ff"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/slide-5-menit.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 3,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target dan kriteria jelas; koreksi konkret dan batas presentasi belum diuji; CTA tiga angka dan kanal umpan balik.",
+          "sha256_teks": "315ca34d126deb1453ca11ceb0533975fcdeee13302e5b963eb86921f58cabfb"
+        }
+      ]
+    },
+    {
+      "NIM": "18225013",
+      "Nama": "Ahmad Ibrahim Alhakim",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.5,
+      "CPMK4_TAIDA_nilai_100": 87.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Kontras judul EEG dan hasil ANT, Three-Pass, dua pengguna dan batas kuantitatif; akses modul dan audit PDF.",
+          "sha256_teks": "a8cc32d3333fdb1bd757e9d69c56256ac3b2ea8eaac7727ed082496ad1a4a820"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Enam bagian jelas, contoh koreksi nyata; manfaat diuji dua pengguna, batas metode kurang terlihat pada slide.",
+          "sha256_teks": "90726bcfa3aeccae91800336f60a701caf8c58b3cc6f99b3cb352a7244361517"
+        }
+      ]
+    },
+    {
+      "NIM": "18225015",
+      "Nama": "Nathanael Louis Cahyono",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target outline mandiri terukur; uji15/16 dan revisi alasan/sumber; ajakan15–30 menit menjumlah30 menit dan proses penuh40 menit.",
+          "sha256_teks": "a3559058906c103b27355941ae36d9a7aa96cd089d8c38719756baf1e2a9e82d"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target40 menit, bukti revisi dan batas satu penguji; CTA15 menit hanya dua langkah tetapi langsung target rubrik lengkap.",
+          "sha256_teks": "735b7c11e910dab1d26dc7fed6a4ead9f6df3002f9fb8f2b71454318f34f5c3e"
+        }
+      ]
+    },
+    {
+      "NIM": "18225017",
+      "Nama": "Muhammad Aquilla Arizqy",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.5,
+      "CPMK4_TAIDA_nilai_100": 87.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Tiga janji setia/TAIDA/pas waktu; T1–T3 serta keterbatasan dan revisi; menolak minimal satu saran AI belum dikondisikan pada kekeliruan.",
+          "sha256_teks": "ee878e9c12648b4e8b028bb41c3546ea79ddfc0c6661c3ec085800f337b1f11f"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Struktur coach, tiga skenario; ajakan praktik; status revisi belum diuji pada slide berbeda dengan paper, perlu sinkronisasi.",
+          "sha256_teks": "f5c68eeda0c0b7ee79a1d21953c02750ea7052df49330b5eea03e326280a9cd1"
+        }
+      ]
+    },
+    {
+      "NIM": "18225021",
+      "Nama": "Ihsan Fadhlih Akbar",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.6,
+      "CPMK4_TAIDA_nilai_100": 90.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/05-paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Tenggat38 jam, akar penyebab dan dua putaran; CTA45 menit rinci; kronologi catatan dua minggu sejak3Des perlu verifikasi pada commit awalDes.",
+          "sha256_teks": "24faaf6a52dc4eaa005f82df042602f862ba631c0c2f9dfda038153877d2ee2e"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/06-slide-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Hook38 jam, Pareto dan matriks, kegagalan putaran1; aksi spreadsheet45 menit; kronologi bukti perlu moderasi.",
+          "sha256_teks": "25fc1f95eb5cad5051be31507d2265217299cd570a241d4f5ea647587feaf87b"
+        }
+      ]
+    },
+    {
+      "NIM": "18225025",
+      "Nama": "Rulyansyah Fajar Ramadhan",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225029",
+      "Nama": "Fakhri Athallah Dwi Andeo",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Peta status ASK, pesan operasional, antisipasi keberatan, audit150→142 dan batas nonkausal; CTA tiga pemeriksaan.",
+          "sha256_teks": "e649ce0671d3040f73607de98d69abe9baa5b770b4548dcc9ee604f2a0b7f344"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/slide-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "TAIDA eksplisit, sanity check dan P-C02; audiens jelas; klaim tanpa memperlambat belum diukur dan tindak lanjut tanpa durasi.",
+          "sha256_teks": "1cf05cc5fc9829553eb7d7828d03c73715d60cd91d7e0dd6fdd3ce290b79fe74"
+        }
+      ]
+    },
+    {
+      "NIM": "18225033",
+      "Nama": "Faiq Fadhlul Bahri",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225035",
+      "Nama": "Akmal Nararya Hasan",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.7,
+      "CPMK4_TAIDA_nilai_100": 92.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/05-paper-taida-k-p02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target3 alternatif45 menit; sensitivitas10variasi; ilustrasi dan satu penguji dibedakan; CTA tanpa waktu/kanal respons.",
+          "sha256_teks": "83d076d8b0d7ba2cd8b8e5c584f317ac0c2bda4214f64f36d782709c5d0706f4"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/06-slide-k-p02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Matriks dan contoh normalisasi jelas; hasil ilustrasi diberi label, batas uji satu penguji; CTA belum waktu/kanal.",
+          "sha256_teks": "9d2488cf6442e3c44a0614ea929ec519d1e695844f45b089c4eb6f776d2efaa3"
+        }
+      ]
+    },
+    {
+      "NIM": "18225039",
+      "Nama": "Obert Chandra",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Contoh semua disiplin, VKS12angka dan audit dua arah; kesimpulan checklist, belum menetapkan waktu aksi awal.",
+          "sha256_teks": "bdfd5065cbb48eef7b967264bc0e579cf7e89dc8b167f266fd2651f104f11fa6"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Kontras klaim dan label hasil ukur/turunan; checklist5langkah; banyak bagian melebihi rencana tujuh slide.",
+          "sha256_teks": "119616ece13acb1f3dd46dfbfbdc6d4e0193660c6c72fdd2d8416603370630d9"
+        }
+      ]
+    },
+    {
+      "NIM": "18225041",
+      "Nama": "Azka Fathiyya Haryadi",
+      "paper_skor_4": 2.4,
+      "paper_nilai_100": 60.0,
+      "slide_skor_4": 2.4,
+      "slide_nilai_100": 60.0,
+      "CPMK4_TAIDA_skor_4": 2.4,
+      "CPMK4_TAIDA_nilai_100": 60.0,
+      "status_aspek_TAIDA": "Belum tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/paper-UAS.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 2,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.4,
+          "nilai_100": 60.0,
+          "alasan": "Kajian echo chamber dan tabel TAIDA sebagai contoh; belum konsisten menjadi pesan persuasif spesifik; placeholder metode masih ada.",
+          "sha256_teks": "3d3a94d0dbd4c652f6f51a5f0d1b79d8fbd92e687848d694dfb83ff7c6298036"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/slide-UAS.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 2,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.4,
+          "nilai_100": 60.0,
+          "alasan": "Konsep/PASK dan TAIDA dijelaskan; ajakan cek klaim umum, belum tindakan awal terukur dan manfaat teruji.",
+          "sha256_teks": "8e7d3f353043587bd3a5ee2e7bec6e31616cfad297ef693ecd959dc1d0fc7237"
+        }
+      ]
+    },
+    {
+      "NIM": "18225043",
+      "Nama": "Muhammad Daffa Aprilianto",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.9,
+      "CPMK4_TAIDA_nilai_100": 97.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target empat kemampuan; uji sensitivitas dan kegagalan prompt; CTA15–30 menit dengan kanal Issue/PR.",
+          "sha256_teks": "2f3166df2ffb675227be91fc7c477fd815e02db4e3409da7991f64a3935e8f2d"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/slide-5-menit.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Hook pilihkan saja, mekanisme dan batas satu kasus; judul15 menit berbeda notes15–30 menit.",
+          "sha256_teks": "67210433cbc5bd8b8d4cd1545b3cc3b088e5f9652bb2f29f4c1bf7249650db59"
+        }
+      ]
+    },
+    {
+      "NIM": "18225047",
+      "Nama": "Rijal Kholis Al-Ausath",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 4.0,
+      "slide_nilai_100": 100.0,
+      "CPMK4_TAIDA_skor_4": 4.0,
+      "CPMK4_TAIDA_nilai_100": 100.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target tulisan800–1500 kata; sembilan kesalahan; uji19/20 dan18/20 dibatasi walkthrough; CTA satu paragraf dan PR57.",
+          "sha256_teks": "9e401b04dbbb7d9418bfa34db3aa9b55697a856a5fb537f136faa618f4fc764a"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Lima bagian memisahkan mekanisme dan bukti terbatas; langkah konkret satu paragraf dan satu sitasi.",
+          "sha256_teks": "3232e51ce7db0e56f7d1db382564060957e6be236af67555e6e263e764557a2f"
+        }
+      ]
+    },
+    {
+      "NIM": "18225049",
+      "Nama": "Cecilia Maura Ciptami P",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.2,
+      "slide_nilai_100": 80.0,
+      "CPMK4_TAIDA_skor_4": 3.4000000000000004,
+      "CPMK4_TAIDA_nilai_100": 85.00000000000001,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Paradoks Bayes90%→15,4%, siklus paralel dan batas belum empiris; pretest/posttest jeda2hari serta umpan balik.",
+          "sha256_teks": "ea6b8bc3738064d736f2cbe4bb888326894563db90fc7cbde6399096f879a141"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Slide.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.2,
+          "nilai_100": 80.0,
+          "alasan": "Hook Bayes dan siklus formatif; CTA akses/praktik/evaluasi kurang rinci dibanding paper.",
+          "sha256_teks": "1cbb99974d0143f16fc7b4b32a6bd10796babf560907457f5755eec723626c8b"
+        }
+      ]
+    },
+    {
+      "NIM": "18225051",
+      "Nama": "Jevon Cleverivello Aritonang",
+      "paper_skor_4": 2.8,
+      "paper_nilai_100": 70.0,
+      "slide_skor_4": 2.6,
+      "slide_nilai_100": 65.0,
+      "CPMK4_TAIDA_skor_4": 2.7,
+      "CPMK4_TAIDA_nilai_100": 67.5,
+      "status_aspek_TAIDA": "Belum tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/bukti/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 3
+          },
+          "skor_4": 2.8,
+          "nilai_100": 70.0,
+          "alasan": "TAIDA eksplisit untuk mahasiswaInformatika; active recall dan jadwal; Desire berupa daftar manfaat belum bukti spesifik.",
+          "sha256_teks": "c97c5b165ae28999d385b3867ac41b84ab755027bc1c55e64659a0e1703168d1"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/bukti/PPT.qmd",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "Ditemukan di bukti/PPT.qmd; TAIDA dan enam saran jelas tetapi daftar manfaat umum dan aksi tanpa waktu/output spesifik.",
+          "sha256_teks": "6cb27a5c6453e4f212ebe33a2221e4e9d133c6b925dae16384682098df14cf2c"
+        }
+      ]
+    },
+    {
+      "NIM": "18225053",
+      "Nama": "Muhammad Razka Adhitya",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225055",
+      "Nama": "Dimas Nurizki Falah",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.6,
+      "CPMK4_TAIDA_nilai_100": 90.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/dimasrizkk/kipp-students/blob/25335e6e8699a1760389b2e9da4bc38a69d1e30c/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Versi paralel LP03 dengan CTA dan batas sama; tidak dihitung sebagai bukti ganda.",
+          "sha256_teks": "8eb01aad0544ac26ea8802c4f7989267e16be094d32237fb73899f4731ef4b1a"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/dimasrizkk/kipp-students/blob/25335e6e8699a1760389b2e9da4bc38a69d1e30c/portfolio/UAS/slide-uas.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "LP03 memperbarui U02=18/20; tetap membatasi sampel dan reliabilitas; CTA perlu durasi realistis.",
+          "sha256_teks": "950526184690745ec6ce7136164c15f8372e9ccd07d0d290b853d2bbe29cad4b"
+        }
+      ]
+    },
+    {
+      "NIM": "18225057",
+      "Nama": "Tio Christian Doly Silitonga",
+      "paper_skor_4": 2.6,
+      "paper_nilai_100": 65.0,
+      "slide_skor_4": 2.6,
+      "slide_nilai_100": 65.0,
+      "CPMK4_TAIDA_skor_4": 2.6,
+      "CPMK4_TAIDA_nilai_100": 65.0,
+      "status_aspek_TAIDA": "Belum tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/bukti/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "TAIDA tentang kendali nalar; Desire normatif martabat, Action komitmen umum belum langkah awal dengan waktu/indikator.",
+          "sha256_teks": "4ea1f79fddd25caec265d36d4cbdbd164f9966f8dd4777c5655e2af485ff6c98"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/bukti/PPT.qmd",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "Ditemukan di bukti/PPT.qmd; konsep kontrolAI dan komitmen umum, Desire normatif dan Action belum indikator/waktu.",
+          "sha256_teks": "41882c80677612d880bdd926a15849e8d4cf25ade0c259e8689966476047c280"
+        }
+      ]
+    },
+    {
+      "NIM": "18225059",
+      "Nama": "Keisha Nazla Ananta Putri",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target penunda tugas, hook23.00→08.00, mekanisme emosi dan jika–maka dengan batas; latihan3+3+4+5menit.",
+          "sha256_teks": "4ed57dbe6c5508dc96fc4ed18f7a7a974e95c24b5c66e4c013436a7eebbe3d1a"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Skenario dekat audiens, solusi3langkah, batas bukan obat ajaib dan CTA15menit spesifik.",
+          "sha256_teks": "f410f9aa320ccb7d96acf96bb9433c27d1bd3bfb9551eb82727f1aeeacd30898"
+        }
+      ]
+    },
+    {
+      "NIM": "18225061",
+      "Nama": "Olsen Danilson Sitohang",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.7,
+      "CPMK4_TAIDA_nilai_100": 92.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target angka/durasi jelas, jebakan interpretasi dan skenarioT1–T3; batas ilustrasi; panduan30menit.",
+          "sha256_teks": "834b459d36104cad6a976daeae77bc248de48cbaf5d6b2431bec5e3565e7edc8"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Hook risiko angka, target100%; hasil04:42 dilaporkan, bukan bukti pembicara ini; CTA15menit berbeda paper30menit.",
+          "sha256_teks": "08f69731e178c10775a1a7fdb924a2ecef0c7fc833afaec177da90289880ea36"
+        }
+      ]
+    },
+    {
+      "NIM": "18225063",
+      "Nama": "Eka Suci Ramadhani",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.5,
+      "CPMK4_TAIDA_nilai_100": 87.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/Paper_TAIDA_Eka%20Suci%20Ramadhani.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Tiga langkah sitasi, data model2023 berbatas; manfaat realistis belum uji; latihan5referensi dan catat lolos.",
+          "sha256_teks": "c187a01fcaaf313a7cdfef31d7f8d7851b2b02a05801921a279291effeba6e5e"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/Slide_TAIDA_Eka%20Suci%20Ramadhani.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Tiga langkah dan5referensi; label636sitasi per model berpotensi mengaburkan total gabungan studi; batas2023 dinyatakan.",
+          "sha256_teks": "094e1b08580d78ec73a8b68562e2f8879a34fa780ed2b21290cdd6afd46f947b"
+        }
+      ]
+    },
+    {
+      "NIM": "18225065",
+      "Nama": "Sarah Christine R. Tambunan",
+      "paper_skor_4": 3.4,
+      "paper_nilai_100": 85.0,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": 3.4,
+      "CPMK4_TAIDA_nilai_100": 85.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "1/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Paradoks efisiensi vs belajar, bukti risiko/manfaat seimbang; THINK konseptual belum diuji; coba tugas berikutnya tanpa waktu/kanal.",
+          "sha256_teks": "b2345dd51f063cdcbd1340c273b0ee54dfc6041e832f17a99aad2f227fc34d83"
+        }
+      ]
+    },
+    {
+      "NIM": "18225067",
+      "Nama": "Davin Manuel Halim",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/paper-taida-davin.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Tiga artefak berurutan, kegagalan akar3 dan revisi; contoh ilustrasi diberi batas; aksi20menit rinci.",
+          "sha256_teks": "f7c9db78934c285d949b1b55c268f5ad0762dc1b8336805728319af420fcfcef"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/slide-taida-davin.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Hook janganAIpilih, mekanisme kriteria, kegagalan/hasil dan batas; aksi20menit serta PR.",
+          "sha256_teks": "6bd923270a56fb9084538cf07e4583af03827004c72ddbf147ea19c51d646e7e"
+        }
+      ]
+    },
+    {
+      "NIM": "18225069",
+      "Nama": "Winda Naila Nur Aisyah",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.6,
+      "CPMK4_TAIDA_nilai_100": 90.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Target sumber belajar reusable; Bayes dan pre3→7,5, gain0,64; CTA coba/perbaiki belum seoperasional langkah berwaktu.",
+          "sha256_teks": "6c1abb34501e1a9e0474baad1699d07ea4c350a5d2a37fc2ac4a97b5662f56f1"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "AlurTAIDA dan hasil/batas jelas, notes ajak soal tanpaAI; langkah awal belum waktu/output sejelas target.",
+          "sha256_teks": "55d5e6df127bc75c421c81d95af62b2ae6bac5b571f5e3a1507ce40935ea01d7"
+        }
+      ]
+    },
+    {
+      "NIM": "18225071",
+      "Nama": "Michelle Nataneilla",
+      "paper_skor_4": 3.2,
+      "paper_nilai_100": 80.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.4000000000000004,
+      "CPMK4_TAIDA_nilai_100": 85.00000000000001,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/paper_topic3.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.2,
+          "nilai_100": 80.0,
+          "alasan": "PW01/CW01 dan9temuan; panduan15–30menit, cakupan seluruh draf luas; target pembaca belum spesifik.",
+          "sha256_teks": "a8f6cde3030486fe374e8443d59b61bd4facb929e7437f7c758fe083d032698e"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/slide_topic3.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "PDF tambahan: target800–1500kata, contoh102→50 dan9kesalahan; batas uji luarbelum; quickstart15menit cakupan luas.",
+          "sha256_teks": "55a5705269aba07289e96e58ffa5714cd5b6333cf6472a6985a7633f2a0e7505"
+        }
+      ]
+    },
+    {
+      "NIM": "18225075",
+      "Nama": "Davindra Rasya Nugroho",
+      "paper_skor_4": 3.4,
+      "paper_nilai_100": 85.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.4,
+      "CPMK4_TAIDA_nilai_100": 85.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "paper",
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "PDF tambahanPW02:24→7 pertanyaan, batas bukan efektivitas menulis; labelAudience/Intent/Design tetapi fungsi pesan jelas; CTA tanpa waktu.",
+          "sha256_teks": "49e5cee06d62eb3c7e3739be1eee4c70fcfbff33a4dd82d7732ffdb6631c4df5"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "11slide, hasil24→7 dan rubrik draft bukan prompt dijelaskan; aksi4langkah PR37 tanpa durasi.",
+          "sha256_teks": "49026b0f9b15c28dea96b1e610ccecba468076e2e25ddcd93083c40460431348"
+        }
+      ]
+    },
+    {
+      "NIM": "18225077",
+      "Nama": "Aqila Zahra Athaya",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.9,
+      "CPMK4_TAIDA_nilai_100": 97.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/paper-taida-p-p02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target≥3alternatif, batasAI, uji lintasmodel dan revisi; CTAmulai satu akar, skor sendiri dan Issue51.",
+          "sha256_teks": "537628895c8bf97a4781b173905452b54a5543fc006bdd64199901018b46f26f"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/slide-p-p02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target30menit, bukti40/40 dibatasi; judul15menit dengan notes15–30 perlu konsisten.",
+          "sha256_teks": "930205d10da39aae03d6578c8aac154dd66c6512d6c0510e53e476b9bc08f69b"
+        }
+      ]
+    },
+    {
+      "NIM": "18225081",
+      "Nama": "Owen Reyhan Martua Pasaribu",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.9,
+      "CPMK4_TAIDA_nilai_100": 97.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/paper-taida-s-p02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Targetmatriks/sensitivitas60menit, ajakan subset15–30menit; temuan0,06 dan pengguna sasaran belum diuji dinyatakan.",
+          "sha256_teks": "4f53da53b1117acad558ace5968af4f5be0d312fd47506799922cc68f23f4cf3"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/slide-s-p02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target hasil dan matriks jelas, batasU06; judul15menit kurang selaras cakupan perhitungan dan paper15–30.",
+          "sha256_teks": "7462822de8769c3d5c0b604d3134471aa5591f42f4e350315391b84821c0f787"
+        }
+      ]
+    },
+    {
+      "NIM": "18225085",
+      "Nama": "Muhammad Faisal Ramadhan",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225087",
+      "Nama": "Muhammad Nabil Aizar Ramadhan",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/paper-p-c01.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Prompt6komponen dan98→142; batas dataset/stoprule; aksi adopsi perlu memperjelas langkah awal dan waktu.",
+          "sha256_teks": "2922e4f29f43ea28c03d0aae09b498aaae9b8b6f3ee5f83962499641b876d62e"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/slides-p-c01.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target, kegagalan senyap, snippet dan batas; tiga langkah adopsi konkret tanpa durasi/balikhasil.",
+          "sha256_teks": "53a4b1e12bc9465d3eac30f3254273bffe0863b8ec37e9b47bd304a7158c78ce"
+        }
+      ]
+    },
+    {
+      "NIM": "18225091",
+      "Nama": "Muhammad Orkhan",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "1/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/paper-k-l02.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "KL02 sasaran diagnosis penyebut; contoh8/26, batas belum uji khusus; aksi15menit.",
+          "sha256_teks": "554a79839c0f9cb8cad7cefa2e0f10ff3d265a0b4f9ee8182b7f83bdd4c6a386"
+        }
+      ]
+    },
+    {
+      "NIM": "18225093",
+      "Nama": "Agastya Tristan Dhaniswara",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.7,
+      "CPMK4_TAIDA_nilai_100": 92.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "T digantiTrust tetapi target mahasiswa dan kompetensi tetap hadir; tabel1000orang, kelemahan tutor, latihan berjejak.",
+          "sha256_teks": "f6f6653f696e69036137acaabafee46b2970db69f2ae0d98aacb19f457d1654d"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/slides-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Trust bukanTarget namun mahasiswa tujuan jelas;18slide≈14menit tidak sesuai lima menit, Action harus dipadatkan.",
+          "sha256_teks": "36dc8a2157a38b52765da7a4adfa0a4ffc2241f7eea8c21ba3163258a1bd8922"
+        }
+      ]
+    },
+    {
+      "NIM": "18225095",
+      "Nama": "Tirta Wening Putri Harsono",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225097",
+      "Nama": "Fayza Kamilia",
+      "paper_skor_4": 2.4,
+      "paper_nilai_100": 60.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.0999999999999996,
+      "CPMK4_TAIDA_nilai_100": 77.49999999999999,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/paper-taida-murni.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 2,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 2,
+            "Action": 2
+          },
+          "skor_4": 2.4,
+          "nilai_100": 60.0,
+          "alasan": "Paper menguraikan teori TAIDA dan contoh rekaan, bukan konsisten pesan profesional ke sasaran tertentu; nilai pedagogis lebih dekatCPMK3.",
+          "sha256_teks": "17281c04cd2656a1d49879a89074f22996a71e4a3c4cbd2d9d3535314610fd20"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/slides-ai-belajar.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Targetubah satu kebiasaan seminggu, bukti SMA/preprint diberi batas; ajakan kerjakan sendiri dulu.",
+          "sha256_teks": "e7c94944164aa161462bb8ae9871e6177062a0b06202d2c2db36c2cad1208e84"
+        }
+      ]
+    },
+    {
+      "NIM": "18225099",
+      "Nama": "Lana Dzakira Cahyadi",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225101",
+      "Nama": "Natasha Aurellia",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.9,
+      "CPMK4_TAIDA_nilai_100": 97.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/paper-taida-kv01_1.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Sumbu77 dan3,6%, tujuh prinsip, bukti pengguna dan batas; aksi satu grafik sebelumkumpul serta PR25.",
+          "sha256_teks": "184374d2e1653ffb18df0c5cdffa1d37208f2de79125bf38848ca2424e012b03"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/slide-taida-kv01_2.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Audience–Intent–Design sebagai label; fungsiTAIDA tetap jelas melalui kontras grafis, uji luar dan CTA satu grafik.",
+          "sha256_teks": "7e124dda10e712f709540a0bad4a26a32788017514191edb5af85e6b2ceb9d0a"
+        }
+      ]
+    },
+    {
+      "NIM": "18225103",
+      "Nama": "Muhammad Rizqi Azhar",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 4.0,
+      "slide_nilai_100": 100.0,
+      "CPMK4_TAIDA_skor_4": 4.0,
+      "CPMK4_TAIDA_nilai_100": 100.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target tiga kemampuan45menit; ada/akurat/cocok, ujiU04 dan batas satu orang; CTAmodul/teman.",
+          "sha256_teks": "7cbc8ad4fbc42a2a37212b9b48e00ba3f15fca5adf7e824ffa1eb92d450d3ad2"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "DOIterbuka belumcocok; target dan alur protokol, bukti/batas serta aksi45menit berkanal.",
+          "sha256_teks": "f4bf792f7d06cdd509f5de1d32d56b03cc4e59390939224112a53debe4985647"
+        }
+      ]
+    },
+    {
+      "NIM": "18225107",
+      "Nama": "Muhammad Kafka Ghaisan Yusuf",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.6,
+      "CPMK4_TAIDA_nilai_100": 90.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "paper",
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/paper-taida-kafka.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "PV01 targetakurasi danVKS,30/35 berbatas danv03belum diuji; CTA satu paper danIssue49 belum waktu.",
+          "sha256_teks": "2cd40bbba34f794c88d6bd20f4e0668a4e5fddb697785b8c38dbd9c550a4daa3"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/slide-taida-5-menit-kafka.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 3,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Lima slide, Audience/Intent/Design namun masalah–mekanisme–bukti–aksi berfungsi; batasv03 jelas.",
+          "sha256_teks": "3a006a68201f6b3f21d636b0e3ad4f82837fd36c85af35de8c87dfd9b15b74af"
+        }
+      ]
+    },
+    {
+      "NIM": "18225113",
+      "Nama": "Naufal Rasya",
+      "paper_skor_4": 2.6,
+      "paper_nilai_100": 65.0,
+      "slide_skor_4": 2.6,
+      "slide_nilai_100": 65.0,
+      "CPMK4_TAIDA_skor_4": 2.6,
+      "CPMK4_TAIDA_nilai_100": 65.0,
+      "status_aspek_TAIDA": "Belum tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "paper",
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Paper.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 2,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "Laporan deskriptif literatur, enam uji dan batas; sasaran perubahan belum tegas, rekomendasi belum quickstart; sumber/tautan masih diminta dilengkapi.",
+          "sha256_teks": "e5ae986e475987d82c0f1cb107db66fbac3299d196b69497bab66e14e5f4c525"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Slide%20Deck%20KIPP",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 2,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 2
+          },
+          "skor_4": 2.6,
+          "nilai_100": 65.0,
+          "alasan": "10slide deskriptif Tim04; alur5langkah danbukti, CTA berhenti rekomendasi tanpa langkah spesifik berwaktu/kanal.",
+          "sha256_teks": "e6d5756b617fada25231873ad74deb7a56d157f83a568053afe22c98bef35e24"
+        }
+      ]
+    },
+    {
+      "NIM": "18225117",
+      "Nama": "Omerio Orlando Manalu",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/florycasta/kipp-students/blob/a9adda79d708881ce079c559a89c47ed8fe238b5/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target revisiparagraf15–30menit, tujuhlangkah; buktiLP bukan uji mandiriSW02 dibatasi; aksi satu paragraf dan PR42.",
+          "sha256_teks": "d09fceb29e5ce99dadd800aa1afd39f62e06dff28ab9ca4e1260869dad076ff7"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/florycasta/kipp-students/blob/a9adda79d708881ce079c559a89c47ed8fe238b5/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Lima slide, mekanisme/temuanreview, jujur uji mandiri belum; CTA satu paragraf dan catatanrevisi.",
+          "sha256_teks": "057b22610b7d2c753380b73246cebedf0a50e1edb783a4f01b1ddd90cdd6dc43"
+        }
+      ]
+    },
+    {
+      "NIM": "07381119",
+      "Nama": "Ali Baba",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "73811190",
+      "Nama": "Armein Z. R. Langi",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18222041",
+      "Nama": "Kezia Caren Cahyadi",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18223103",
+      "Nama": "Muhammad Dhafin Faidhulhaq",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225005",
+      "Nama": "Virdhi Yastana Buma",
+      "paper_skor_4": 3.4,
+      "paper_nilai_100": 85.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.4,
+      "CPMK4_TAIDA_nilai_100": 85.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/05-paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Paradoks90%→22%, C-L01 dan kriteria; hasil pengguna aktual belum ditampilkan rinci; CTA30menit takpisah posttest jeda.",
+          "sha256_teks": "5af7cdf43f006d1779cbd561a7546773580d9b9094f54d2b43f0bd3cde8594eb"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/06-slide-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "Hook kuat, mekanisme PUDAL, indikator bukan hasil; CTA FormA–FormB30menit perlu batasi latihan awal.",
+          "sha256_teks": "b302d0c5d8eaf1584c6baa7d14ce025fa2ea8d1fd81147c7a596c6f798e52065"
+        }
+      ]
+    },
+    {
+      "NIM": "18225019",
+      "Nama": "Fathir Mulya Gibran",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 4.0,
+      "slide_nilai_100": 100.0,
+      "CPMK4_TAIDA_skor_4": 4.0,
+      "CPMK4_TAIDA_nilai_100": 100.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/fathirmulbran-wq/kipp-students/blob/7ddfccb1014495570153cf487501bf448e6f6039/portfolio/UAS/paper-taida-s-r02-revisi.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "SR02 matriks6langkah dan manfaat takoverpromise; uji teknis/fiktif dipisah; CTAdua baris15menit.",
+          "sha256_teks": "6026d918c2df08c100610c178b6f73acd1bc0039319d1e1f9e3cc08a9528477c"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/fathirmulbran-wq/kipp-students/blob/7ddfccb1014495570153cf487501bf448e6f6039/portfolio/UAS/slides-s-r02-revisi.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Versirevisi: kandidatvoid bukan otomatisgap, cek manual fokus berulang; CTAdua baris dan DOI.",
+          "sha256_teks": "851693bc1980e32cf80f27fde2d18862446827c466836fc3f97652a3cc6bc290"
+        }
+      ]
+    },
+    {
+      "NIM": "18225023",
+      "Nama": "Maximillian Jose Andreas A",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 4.0,
+      "slide_nilai_100": 100.0,
+      "CPMK4_TAIDA_skor_4": 4.0,
+      "CPMK4_TAIDA_nilai_100": 100.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target20menit dan2assert, hook44hilang, bukti98→142 dan batas sintetis; CTArestart/rerun/data sendiri.",
+          "sha256_teks": "9490ad16c6531ea4d895adbd7adf8e71800f2e4a8d6ea4f2da99111ea2a53c31"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Target, masalah, lima langkah, bukti dan batas; aksi20menit langsung notebook dan Issue.",
+          "sha256_teks": "0a3b67172b1a3c328802162f1faf394a5dbdd510fe23a8514eb225bee4be8d56"
+        }
+      ]
+    },
+    {
+      "NIM": "18225027",
+      "Nama": "Pelangi Putri Sanyoto",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.9,
+      "CPMK4_TAIDA_nilai_100": 97.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "PUDAL untuktahun1–2, tiga kebutuhanbeda, bukti2/3 tidak digeneralisasi; orientasi15–30menit eksplisit.",
+          "sha256_teks": "cfd7761113fa1536c6f6a799072f5d6eb73470ffbf8ed10eb63477bd5c00f2af"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/slide.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Pesan lima bagian dan tiga kebutuhan; batas2/3 serta CTA15menit dengan audit F/A/H dan kritik rekan.",
+          "sha256_teks": "410d1cacd30c8b73e3f7bfc1558ad925e703e0b28d2706671231af4795b29114"
+        }
+      ]
+    },
+    {
+      "NIM": "18225037",
+      "Nama": "Ragawa Bhramastya Aquila S",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 4.0,
+      "slide_nilai_100": 100.0,
+      "CPMK4_TAIDA_skor_4": 4.0,
+      "CPMK4_TAIDA_nilai_100": 100.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/paper-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "TAIDA peta kesiapan, hook31%hilang dan3titikperiksa; manfaat/batas dan aksi menyambung workflow.",
+          "sha256_teks": "b9a27f5e5d666c609eaa9dedf027a78f06797798a8b127b502be30ebec6f4526"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/bukti/slide-taida.pdf",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "PDFtambahan: kondisi sasaran/risiko,31%datahilang,3titikperiksa danharga median; aksi2assert serta catatbaris, keberatan/batas eksplisit.",
+          "sha256_teks": "5b7d9221011aa1911531d4e2e4c1599a2efdfe85dce72e469d7ce50a4adfe87a"
+        }
+      ]
+    },
+    {
+      "NIM": "18225045",
+      "Nama": "Tristan Anthony Wijaya",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.0,
+      "slide_nilai_100": 75.0,
+      "CPMK4_TAIDA_skor_4": 3.3,
+      "CPMK4_TAIDA_nilai_100": 82.5,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/bukti/paper/paper-pesan-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Perancangan pesan akademik, teori lalu kasus sintesis/atensi; bukti terbatas dinyatakan dan CTA kecil yang dapat diperiksa.",
+          "sha256_teks": "3b6bce8566cbcc2e3be3917654a58dab3519160a01792f54055fa12904273250"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/bukti/slide/slide-pesan-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 3,
+            "Interest": 3,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.0,
+          "nilai_100": 75.0,
+          "alasan": "Deck pesan menguraikan tiga problem dan teoriTAIDA sebelum kasus; pesan inti kurang ringkas untuk5menit.",
+          "sha256_teks": "e342d57fbe63a1e7d3f29870878ff3798e62cca6a0a6b78e21bff1f3fc5a9127"
+        }
+      ]
+    },
+    {
+      "NIM": "18225073",
+      "Nama": "Sabrina Aurelyn Sibarani",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/05-paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target2–3hipotesis, tiga keluhan nyata,5Whys/Ishikawa/Pareto; batas efektivitas; catat2minggu20catatan.",
+          "sha256_teks": "18abfad5dac71e6ec40d2c74e8215e1d1b83171a43604f19b90af227a55f889c"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/06-slide.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 4
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Lima slide dan metafora navigator menjaga peran; CTAwaktu/pencatatan danPR31.",
+          "sha256_teks": "6d6272bce643c525428e491d2c84b0a87557bf54d21ea8ebd2d547a90e9db9cc"
+        }
+      ]
+    },
+    {
+      "NIM": "18225079",
+      "Nama": "Grasella",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UAS/paper-taida-kontribusi.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target asesor/LCberikut, empat risiko dan keputusan konkret, hasil serta revisi; aksi perlu menajamkan satu keluaran pembaca.",
+          "sha256_teks": "42ca7883a97a050b277015110b9256b5d7a74dea82a0e5f84bff046a5856e645"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UAS/slides-taida-kontribusi.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Koordinasi dua tim, data dan kritik yangubah karya, batas bukti; aksi tiga pelajaran perlu prioritas.",
+          "sha256_teks": "c99bf7a8e1076dec901fca365d6d9b33e62df8b3cea8c6d8652fe1a5dec9e3b1"
+        }
+      ]
+    },
+    {
+      "NIM": "18225083",
+      "Nama": "Rosianna Maria Aviv Silalahi",
+      "paper_skor_4": 4.0,
+      "paper_nilai_100": 100.0,
+      "slide_skor_4": 4.0,
+      "slide_nilai_100": 100.0,
+      "CPMK4_TAIDA_skor_4": 4.0,
+      "CPMK4_TAIDA_nilai_100": 100.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "Person/character/situation, Bayes22%, hasil S4takcapai jujur; hambatanwaktu/usaha/risiko dijawab aksi15menit.",
+          "sha256_teks": "06cfb102c0c761268170e97455aed7e3bfa6586014f9d24e410552bb6e9085ba"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 4
+          },
+          "skor_4": 4.0,
+          "nilai_100": 100.0,
+          "alasan": "TAIDA fungsional, hasil vs targetterpisah danbatas4peserta; tiga langkah berhambatan/output.",
+          "sha256_teks": "ab2d6dcda743a108e2e421210109de3c3b4a01daf2eb3f96605d47b6ab322046"
+        }
+      ]
+    },
+    {
+      "NIM": "18225089",
+      "Nama": "Ariya Nanda Harimawan",
+      "paper_skor_4": 3.4,
+      "paper_nilai_100": 85.0,
+      "slide_skor_4": 3.4,
+      "slide_nilai_100": 85.0,
+      "CPMK4_TAIDA_skor_4": 3.4,
+      "CPMK4_TAIDA_nilai_100": 85.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "paper",
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/paper-taida-reproducibilitas-colab.docx",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "MemakaiTAIDA foresight Tracking–Analysing–Imaging–Deciding–Acting; fungsi pesan masalahCSV dan solusi jelas; paket belum diimplementasi, aksi ditujukan pemilik.",
+          "sha256_teks": "0540a56223bd70563ce5d92fa5e113e59507ae28b04661a2a174c891b4745d2d"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 3,
+            "Action": 3
+          },
+          "skor_4": 3.4,
+          "nilai_100": 85.0,
+          "alasan": "11slide foresight bukanTAIDAkelas; hookRunall dan bukti2penguji gagal jelas; rencana pemilik dengan indikator, belum quickstart audiens.",
+          "sha256_teks": "d45a9795cbd499d079f0f3b74f7bf74d560ff19decb14ca6c1755eb984279516"
+        }
+      ]
+    },
+    {
+      "NIM": "18225105",
+      "Nama": "Athaillah Akmalu Ramadhan",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225109",
+      "Nama": "Banu Agil Triyanto",
+      "paper_skor_4": 3.6,
+      "paper_nilai_100": 90.0,
+      "slide_skor_4": 3.6,
+      "slide_nilai_100": 90.0,
+      "CPMK4_TAIDA_skor_4": 3.6,
+      "CPMK4_TAIDA_nilai_100": 90.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Contohpeluang80% dan tutor,4/4vs0/4 dengan batas satu giliran; cara coba dan tindaklanjut tanpa waktu.",
+          "sha256_teks": "f9522d8bb0a4a8436b09fe18a4b62ac85b1cc6cc1054e26331753a71436a9c4a"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/slides.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 3,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.6,
+          "nilai_100": 90.0,
+          "alasan": "Audiens diajak menentukanpenyebut,80/260 dan bukti4skenario; aksi v06 perlu waktu/hasil awal lebih terukur.",
+          "sha256_teks": "f64db7579125e80c918e465c93e10f8fbeb2431c616256281fde06fbf54e1c6e"
+        }
+      ]
+    },
+    {
+      "NIM": "18225115",
+      "Nama": "Muhammad Rafi Fadillah",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/paper.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Target notebook/verifikasi, hook4dari5imputasi, five stages dan batas; instal+rerun10menit bergantung kesiapan.",
+          "sha256_teks": "840c947fa69c47620ffe7dce353ebd53e6edec1c1a24d439af30c95012b045b1"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/slide-taida.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Hookresidu/imputasi danmekanismeassert jelas; aksi10menit termasukinstal perlu prasyarat eksplisit.",
+          "sha256_teks": "d242047c16c0b10f3a3f8b348b630849adfb273585b9d19a1436b898a3fe8f32"
+        }
+      ]
+    },
+    {
+      "NIM": "18225119",
+      "Nama": "Mouristio R. A. K. L. Praing",
+      "paper_skor_4": 3.8,
+      "paper_nilai_100": 95.0,
+      "slide_skor_4": 3.8,
+      "slide_nilai_100": 95.0,
+      "CPMK4_TAIDA_skor_4": 3.8,
+      "CPMK4_TAIDA_nilai_100": 95.0,
+      "status_aspek_TAIDA": "Tercapai pada aspek TAIDA",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "2/2 jenis artefak",
+      "sumber_tambahan_repo": [
+        "slide"
+      ],
+      "artefak": [
+        {
+          "jenis": "paper",
+          "sumber": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/paper-k-p01.qmd",
+          "tambahan_repo": false,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Targetproblemstatement5kriteria,3keluhan, uji3pengguna dengan kelemahan Soal2/3; aksi7langkah15–30menit perlu prioritas.",
+          "sha256_teks": "a305f5cf6527051024275e0097a0275037018866e535273de4a79cd20e9d8d89"
+        },
+        {
+          "jenis": "slide",
+          "sumber": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/showcase-k-p01.qmd",
+          "tambahan_repo": true,
+          "skor_tahap": {
+            "Target": 4,
+            "Attention": 4,
+            "Interest": 4,
+            "Desire": 4,
+            "Action": 3
+          },
+          "skor_4": 3.8,
+          "nilai_100": 95.0,
+          "alasan": "Ditemukan showcase-k-p01.qmd; target5kriteria, uji3orang dengan kegagalan dicatat, aksi15–30menit perlu prioritas.",
+          "sha256_teks": "aff602193db3502c139677a02fd6c16c03cab1b7849ae7321c1c62b2e81699c9"
+        }
+      ]
+    },
+    {
+      "NIM": "18225123",
+      "Nama": "Leroy Keane Muhammad Del Oro A",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225121",
+      "Nama": "Farrel Garuda Haryono",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    },
+    {
+      "NIM": "18225111",
+      "Nama": "Putu Nasya Adfarizka Winarta",
+      "paper_skor_4": null,
+      "paper_nilai_100": null,
+      "slide_skor_4": null,
+      "slide_nilai_100": null,
+      "CPMK4_TAIDA_skor_4": null,
+      "CPMK4_TAIDA_nilai_100": null,
+      "status_aspek_TAIDA": "BT",
+      "CPMK4_rubrik_UAS_lengkap": "BT: penyampaian dan dialog aktual belum dinilai",
+      "kelengkapan": "0/2 jenis artefak",
+      "sumber_tambahan_repo": [],
+      "artefak": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "source_rows_reconciled": 65,
+  "NIM_join_verified": true,
+  "existing7sheets_preserved": true,
+  "CPMK4_unchanged": true,
+  "CPMK1": {
+    "numeric": 58,
+    "BT": [
+      "18222041",
+      "18223103",
+      "18225005",
+      "18225105",
+      "18225123"
+    ],
+    "mean": 86.06321839080461
+  },
+  "CPMK3": {
+    "numeric": 57,
+    "BT": [
+      "18225099",
+      "18222041",
+      "18223103",
+      "18225005",
+      "18225105",
+      "18225123"
+    ],
+    "mean": 79.48795600111391
+  },
+  "pending_conditional_mapping": [
+    "A01",
+    "A14",
+    "A15"
+  ],
+  "formula_errors": 0,
+  "tests": "BT excludes task from mean; zero remains numeric; output/cakupan recalculate; independent student and CPMK4 unchanged"
+}

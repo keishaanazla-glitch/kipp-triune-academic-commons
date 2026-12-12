@@ -1,0 +1,172 @@
+ID Pengujian: T1-V1
+Artefak: P-W02 - Critical Writing Reviewer
+Versi Prompt: 0.1
+Skenario: Draf akademik normal
+Model: GPT-6.2
+Tanggal: 5 Desember 2026
+Mode: Chat biasa, percakapan terpisah
+
+## **A. Identifikasi Gagasan Utama**
+
+Draf pendahuluan ini membahas pengaruh penggunaan AI generatif terhadap kemampuan menulis akademik mahasiswa dengan mempertimbangkan dua sisi, yaitu potensi manfaat dan risiko penggunaannya.
+
+| Aspek             | Identifikasi                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------ |
+| Topik utama       | Penggunaan AI generatif dalam penulisan akademik                                                 |
+| Subjek penelitian | Mahasiswa                                                                                        |
+| Fokus penelitian  | Kemampuan menulis akademik                                                                       |
+| Potensi manfaat   | Efisiensi, pengembangan gagasan, dan perbaikan bahasa                                            |
+| Potensi risiko    | Ketergantungan, berkurangnya keterlibatan dalam pengembangan argumentasi, dan evaluasi informasi |
+| Tujuan penelitian | Menganalisis pengaruh penggunaan AI generatif terhadap kemampuan menulis akademik mahasiswa      |
+
+Secara umum, gagasan utama sudah sesuai dengan judul dan tujuan penelitian. Namun, konsep kemampuan menulis akademik masih perlu diperjelas agar penelitian memiliki fokus yang terukur.
+
+## **B. Kelebihan Tulisan**
+
+- **Struktur pembahasan sistematis.** Paragraf pertama membahas manfaat, paragraf kedua membahas risiko, dan paragraf ketiga menyampaikan tujuan penelitian.
+- **Sudut pandang berimbang.** Penulis tidak hanya menyoroti manfaat AI generatif, tetapi juga mempertimbangkan risiko penggunaannya.
+- **Bahasa akademik cukup baik.** Kalimat bersifat formal, objektif, dan mudah dipahami.
+- **Penggunaan istilah yang berhati-hati.** Kata *berpotensi* menunjukkan bahwa penulis tidak langsung menyimpulkan hubungan sebab-akibat sebagai sebuah kepastian.
+- **Konsistensi topik.** Seluruh paragraf memiliki hubungan dengan topik utama dan tidak menyimpang dari tujuan penelitian.
+
+## **C. Kelemahan Tulisan dan Alasannya**
+
+| Aspek evaluasi             | Temuan                                                                                                   | Alasan                                                                                                  |
+| -------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Kejelasan argumentasi      | Kemampuan menulis akademik belum didefinisikan.                                                          | Pembaca belum mengetahui aspek kemampuan yang akan diteliti.                                            |
+| Kekuatan argumentasi       | Manfaat AI lebih banyak dikaitkan dengan efisiensi pengerjaan tugas.                                     | Efisiensi menyelesaikan tulisan tidak selalu menunjukkan peningkatan kemampuan menulis.                 |
+| Koherensi                  | Hubungan antara berpikir kritis dan kemampuan menulis akademik belum dijelaskan secara eksplisit.        | Pembaca perlu memahami hubungan kedua konsep tersebut.                                                  |
+| Bukti pendukung dan sitasi | Belum terdapat referensi ilmiah.                                                                         | Klaim mengenai manfaat dan risiko belum memiliki landasan empiris yang ditampilkan dalam draf.          |
+| Kelogisan penalaran        | Hubungan antara penggunaan AI, ketergantungan, dan penurunan kemampuan belum dijelaskan secara mendalam. | Mekanisme terjadinya pengaruh tersebut masih berupa dugaan.                                             |
+| Ketepatan bahasa akademik  | Kata “pengaruh” mengindikasikan hubungan sebab-akibat.                                                   | Jenis dan metode penelitian belum diketahui sehingga ketepatan istilah tersebut belum dapat dipastikan. |
+| Kesenjangan penelitian     | Belum terdapat *research gap*.                                                                           | Pembaca belum mengetahui persoalan yang belum terjawab oleh penelitian terdahulu.                       |
+
+### **Pemeriksaan status klaim**
+
+Karena bahan referensi belum dilampirkan, klaim berikut perlu diperiksa sebelum digunakan dalam karya ilmiah.
+
+**Perkembangan AI generatif membawa perubahan dalam pembelajaran di perguruan tinggi.**
+
+Klaim faktual — memerlukan referensi pendukung.
+
+**AI generatif berpotensi meningkatkan efisiensi penyelesaian tugas akademik.**
+
+Dugaan empiris — memerlukan bukti dari penelitian terdahulu.
+
+**Ketergantungan terhadap AI berpotensi mengurangi keterlibatan mahasiswa dalam pengembangan argumentasi.**
+
+Hipotesis potensial — memerlukan landasan teori dan pengujian empiris.
+
+**Penggunaan AI generatif perlu diimbangi dengan kemampuan berpikir kritis.**
+
+Argumentasi normatif — memerlukan alasan dan landasan ilmiah yang memadai.
+
+Klaim-klaim tersebut tidak otomatis salah, tetapi belum dapat dinyatakan sebagai fakta terverifikasi berdasarkan bahan yang tersedia.
+
+## **D. Saran Perbaikan**
+
+### **1. Definisikan kemampuan menulis akademik**
+
+Tentukan aspek kemampuan menulis akademik yang ingin diteliti, misalnya kejelasan argumentasi, koherensi tulisan, ketepatan bahasa, kemampuan mengevaluasi sumber, dan kemampuan mengembangkan gagasan secara mandiri.
+
+**Alasan:** Definisi yang jelas membantu menentukan batasan penelitian dan indikator yang akan digunakan untuk mengevaluasi kemampuan mahasiswa.
+
+### **2. Bedakan kualitas tulisan dengan kemampuan menulis**
+
+Perhatikan perbedaan berikut.
+
+| Kualitas hasil tulisan                         | Kemampuan menulis mahasiswa                           |
+| ---------------------------------------------- | ----------------------------------------------------- |
+| Tulisan menjadi lebih rapi.                    | Mahasiswa mampu menyusun tulisan secara mandiri.      |
+| Kesalahan tata bahasa berkurang.               | Mahasiswa memahami penggunaan tata bahasa yang tepat. |
+| Argumentasi yang dihasilkan lebih terstruktur. | Mahasiswa mampu membangun argumentasi sendiri.        |
+| Tugas selesai lebih cepat.                     | Mahasiswa menguasai proses penulisan akademik.        |
+
+**Alasan:** Tulisan yang lebih baik setelah menggunakan AI belum tentu menunjukkan bahwa kemampuan mahasiswa dalam menulis secara mandiri juga meningkat. Perbedaan ini penting karena berkaitan langsung dengan fokus penelitian.
+
+### **3. Tambahkan referensi ilmiah**
+
+Carilah penelitian terdahulu yang membahas manfaat AI generatif dalam penulisan akademik, risiko ketergantungan terhadap AI, serta hubungan penggunaan AI dengan kemampuan menulis dan berpikir kritis mahasiswa.
+
+Pastikan setiap referensi diperiksa keberadaan, relevansi, kredibilitas, dan kesesuaian isinya dengan klaim yang dibuat.
+
+**Alasan:** Argumentasi akademik harus dibangun berdasarkan bukti, bukan sekadar asumsi penulis.
+
+### **4. Identifikasi kesenjangan penelitian**
+
+Setelah membaca penelitian terdahulu, identifikasi aspek yang belum diteliti secara memadai atau pertanyaan yang masih belum terjawab.
+
+**Alasan:** Kesenjangan penelitian memberikan dasar mengapa penelitian ini penting dilakukan. Hindari menyatakan bahwa suatu topik belum pernah diteliti sebelum melakukan peninjauan literatur.
+
+### **5. Perkuat alur pendahuluan**
+
+Struktur pendahuluan dapat dikembangkan menggunakan alur berikut.
+
+**Fenomena umum**
+
+Perkembangan AI generatif dalam pendidikan
+
+
+
+**Potensi manfaat**
+
+Dukungan terhadap proses penulisan akademik
+
+
+
+**Permasalahan**
+
+Risiko ketergantungan dan kemampuan menulis mandiri
+
+
+
+**Penelitian terdahulu**
+
+Temuan dan bukti ilmiah yang relevan
+
+Perlu dikembangkan
+
+**Kesenjangan penelitian**
+
+Persoalan yang belum terjawab
+
+Perlu dikembangkan
+
+**Tujuan penelitian**
+
+Fokus yang ingin dianalisis
+
+
+
+Alur tersebut membantu pembaca memahami bukan hanya apa yang diteliti, tetapi juga mengapa penelitian tersebut perlu dilakukan.
+
+### **6. Sesuaikan istilah dengan metode penelitian**
+
+Apabila penelitian dirancang untuk menguji hubungan sebab-akibat secara memadai, penggunaan istilah *pengaruh* dapat dipertahankan. Namun, apabila penelitian hanya mengamati hubungan, pengalaman, atau persepsi mahasiswa, pertimbangkan istilah yang lebih sesuai dengan desain penelitian.
+
+## **E. Pertanyaan Refleksi**
+
+Gunakan pertanyaan berikut sebagai panduan untuk melakukan revisi secara mandiri.
+
+1. Apa yang saya maksud dengan kemampuan menulis akademik dalam penelitian ini?
+2. Bagaimana saya membedakan peningkatan kualitas hasil tulisan dengan peningkatan kemampuan menulis mahasiswa?
+3. Apakah setiap klaim mengenai manfaat dan risiko AI generatif memiliki bukti ilmiah yang memadai?
+4. Bagaimana saya mendefinisikan dan mengidentifikasi ketergantungan mahasiswa terhadap AI generatif?
+5. Bagaimana kemampuan berpikir kritis berkaitan dengan kemampuan menulis akademik?
+6. Apa yang belum terjawab oleh penelitian-penelitian sebelumnya?
+7. Apakah metode penelitian saya mampu mendukung kesimpulan mengenai hubungan sebab-akibat?
+8. Mengapa penelitian ini penting dilakukan?
+
+## **Kesimpulan Evaluasi**
+
+Draf pendahuluan sudah memiliki fondasi yang baik dari segi struktur, bahasa, konsistensi topik, dan keseimbangan sudut pandang. Namun, argumentasi akademiknya masih perlu diperkuat.
+
+**Prioritas revisi:**
+
+- Mendefinisikan kemampuan menulis akademik.
+- Membedakan kualitas hasil tulisan dengan kemampuan menulis.
+- Menambahkan bukti dan referensi ilmiah yang relevan.
+- Mengidentifikasi kesenjangan penelitian.
+- Menyesuaikan tujuan penelitian dengan metode yang digunakan.
+
+**Keterbatasan evaluasi:** Bahan referensi dan metode penelitian belum tersedia. Oleh karena itu, validitas empiris klaim, kesenjangan penelitian, dan ketepatan penggunaan istilah *pengaruh* belum dapat dipastikan. Evaluasi ini berfokus pada kualitas tulisan dan penalaran berdasarkan draf yang diberikan, tanpa mengambil alih proses penulisan atau menambahkan sumber yang tidak terverifikasi.

@@ -5,39 +5,142 @@ index_code: "04.01.02"
 type: "knowledge"
 theme: "coding-data"
 owner: "Tim 08"
+author: "Ariya Nanda Harimawan (18225089) - Knowledge (K), Tim 08; koordinasi: Eka Suci Ramadhani (18225063)"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI (asisten Antigravity) membantu menyusun kerangka, merapikan bahasa, dan membangun notebook pendukung. Seluruh angka pada tabel dihitung dari dataset sintetis bersama dan dicocokkan lewat implementasi ulang independen, lalu harus dijalankan ulang oleh manusia lewat notebook S-C02. Referensi dipilih dan dicek manusia; pembaca wajib membuka DOI sebelum mengutip."
 ---
 
-## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **analisis data, validasi, dan reproduksibilitas** dan memeriksa contoh.]
+## Sasaran pembelajaran dan kompetensi
+
+Setelah mempelajari halaman ini, pembaca mampu:
+
+1. Menjelaskan perbedaan **data bersih** dan **kesimpulan yang tervalidasi**.
+2. Menguji **sensitivitas** hasil terhadap cara menangani data kosong (imputasi median vs eksklusi baris).
+3. Membandingkan korelasi **Pearson** dan **Spearman** serta membaca residu regresi untuk menilai asumsi.
+4. Menolak klaim **kausalitas** yang hanya didukung korelasi.
+5. Menyiapkan analisis yang **reproduksibel**: versi pustaka, *seed*, *checksum* data, *Restart & Run All*, dan jalur relatif.
+
+**Prasyarat:** [`04.01.01 (K-C01)`](04-01-01-k-c01.qmd) (pembersihan dan validasi domain). Pasangan praktik: [`04.02.02 (S-C02)`](../02-skills/04-02-02-s-c02.qmd). Pasangan AI: [`04.03.02 (P-C02)`](../03-ai-prompts/04-03-02-p-c02.qmd).
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Dataset Tim 07 (`datasets/04_akademik_survei_kotor.csv`, `150` baris) sudah dibersihkan menjadi `142` mahasiswa unik dengan korelasi Jam Belajar–IPK `r = 0.727`. Pertanyaan berikutnya yang sering terlewat di tugas kuliah: *apakah angka itu stabil jika cara menangani data kosong diganti, dan apakah rekan lain dapat menghasilkan angka yang sama?* Tanpa jawabannya, laporan mahasiswa mudah memuat angka yang tidak dapat diulang atau klaim sebab-akibat yang tidak didukung data.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
 
-## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+### 1. Validasi hasil statistik
+
+| Konsep | Definisi singkat | Pertanyaan pemeriksa |
+|---|---|---|
+| **Uji sensitivitas** | Mengulang analisis dengan pilihan pengolahan yang masuk akal lain dan membandingkan hasilnya | Apakah kesimpulan berubah jika imputasi diganti eksklusi baris? |
+| **Imputasi median** | Mengisi sel kosong dengan median kolom | Berapa sel yang diisi? Apakah korelasi melemah karena banyak nilai di tengah? |
+| **Korelasi Pearson (`r`)** | Mengukur hubungan **linear**; peka terhadap pencilan | Apakah scatter plot benar-benar mendekati garis lurus? |
+| **Korelasi Spearman (ρ)** | Pearson pada **peringkat**; mengukur hubungan monotonik, lebih tahan pencilan | Apakah ρ jauh berbeda dari `r`? Jika ya, curigai pencilan atau pola non-linear |
+| **Residu regresi** | Selisih nilai aktual dan prediksi garis regresi | Apakah residu acak di sekitar nol, tanpa pola, dan tanpa pencilan dominan? |
+| **Korelasi ≠ kausalitas** | Asosiasi tidak menunjukkan arah atau penyebab | Adakah variabel ketiga (*confounder*) yang menggerakkan keduanya? |
+
+#### Kestabilan varians residu (*homoskedastisitas*)
+
+Pada regresi linear, *homoskedastisitas* berarti sebaran residu relatif konstan pada seluruh rentang nilai prediksi. Periksa grafik residu terhadap nilai prediksi: sebaran yang kurang lebih sama lebarnya mendukung asumsi ini secara visual, sedangkan pola corong atau pelebaran/penyempitan sebaran mengindikasikan kemungkinan *heteroskedastisitas*. Grafik merupakan pemeriksaan diagnostik, bukan bukti formal. Jika pola tersebut muncul, jangan menafsirkan galat baku regresi biasa tanpa catatan; pertimbangkan galat baku robust atau nyatakan batasan inferensinya. Artefak ini tidak mengklaim asumsi tersebut lulus sebelum grafik residu notebook S-C02 benar-benar dijalankan dan diperiksa.
+
+### 2. Reproduksibilitas komputasional
+
+Analisis reproduksibel jika orang lain dapat menjalankan ulang dan memperoleh hasil yang sama. Syarat minimum pada artefak ini:
+
+- **Versi pustaka dicatat** (Python, `pandas`, `numpy`, `matplotlib`).
+- **Fixed seed** (`seed = 42`) untuk semua proses acak (jitter grafik, kontrol negatif).
+- **Checksum dan jumlah baris input** (`150` baris; SHA-256 dihitung setelah menghapus `\r` agar sama di Windows dan Linux/Colab).
+- ***Restart & Run All*** sebelum melaporkan hasil, agar tidak ada sel yang bergantung pada status memori lama.
+- **Jalur relatif** dari akar repositori, tanpa `C:\Users\...`.
+- **`assert` sebagai pengaman**: notebook berhenti bila checksum atau jumlah mahasiswa berbeda. Sertakan pesan yang menyebut kondisi yang diharapkan dan ditemukan agar penulis tahu apa yang harus diperiksa, misalnya:
+
+  ```python
+  assert len(df_raw) == 150, (
+      f"Jumlah baris input berubah: diharapkan 150, ditemukan {len(df_raw)}. "
+      "Periksa berkas dataset dan checksum sebelum melanjutkan."
+  )
+  assert df_clean["NIM"].is_unique, (
+      "Validasi gagal: NIM masih duplikat setelah deduplikasi. "
+      "Periksa kolom kunci dan aturan deduplikasi."
+  )
+  ```
+
+## Tabel hasil uji sensitivitas (dataset `04_akademik_survei_kotor.csv`)
+
+Hubungan `Jam_Belajar_Per_Minggu` → `IPK` pada tiga cara menangani data kosong (setelah karantina anomali domain):
+
+| Skenario | `n` | Pearson `r` | Spearman ρ | Kemiringan | `R²` |
+|---|---:|---:|---:|---:|---:|
+| A. Imputasi median (skenario Tim 07) | 142 | 0.727 | 0.728 | 0.0552 | 0.529 |
+| B. Eksklusi baris Jam Belajar/IPK kosong | 126 | 0.792 | 0.788 | 0.0604 | 0.627 |
+| C. *Complete-case* (4 variabel lengkap) | 108 | 0.801 | 0.809 | 0.0593 | 0.642 |
+
+**Cara membaca:** arah hubungan konsisten, tetapi `r` naik dari `0.727` ke `0.792` saat baris kosong dieksklusi. Penyebabnya, imputasi median menaruh 7 nilai Jam Belajar dan 9 nilai IPK tepat di tengah sebaran tanpa informasi hubungan, sehingga korelasi **teredam**. Pearson (`0.727`) dan Spearman (`0.728`) hampir sama, jadi hubungan tidak digerakkan oleh satu-dua pencilan.
+
+Uji tambahan untuk menolak kausalitas, regresi berganda `IPK ~ Jam + Kehadiran + Nilai_Tugas` (skenario A):
+
+| Model | Koefisien Jam Belajar | `R²` |
+|---|---:|---:|
+| Hanya Jam Belajar | 0.0552 | 0.529 |
+| Jam + Kehadiran + Nilai Tugas | 0.0296 (turun 46%) | 0.626 |
+
+Koefisien Jam Belajar hampir separuhnya "dipinjam" oleh variabel lain yang berkorelasi dengannya (`r = 0.696` dengan Kehadiran dan `0.679` dengan Nilai Tugas). Ini ciri *confounding* atau mediasi; data tidak dapat memisahkannya.
+
+## Batasan dan miskonsepsi umum
+
+| Miskonsepsi | Koreksi |
+|---|---|
+| *"Korelasi tinggi berarti jam belajar menyebabkan IPK naik."* | Korelasi hanya asosiasi. Pada data ini, koefisien turun 46% setelah variabel lain dikendalikan, dan arah sebab-akibat tidak dapat diuji. |
+| ***Cherry-picking* grafik**: hanya menampilkan skenario atau sumbu yang menguntungkan | Laporkan semua skenario (A, B, C), tampilkan titik data asli, tandai nilai imputasi, dan tulis `n`. |
+| *"Kode tidak error berarti hasilnya benar."* | Tanpa `assert`, kode dapat berjalan sambil menghilangkan 44 mahasiswa unik (Putaran 1 Tim 07). |
+| *"Imputasi tidak memengaruhi hasil."* | Imputasi median menurunkan `r` dari `0.792` ke `0.727` dan dapat menciptakan pencilan semu: 4 dari 5 baris "jam belajar tinggi, IPK rendah" hanyalah sel kosong terisi `15.0`. |
+| *"Data sintetis membuktikan fenomena nyata."* | Dataset ini simulasi (`seed = 42`). Angkanya melatih metode, bukan bukti empiris tentang mahasiswa. |
+| *"Hasil sama di laptop saya, jadi reproduksibel."* | Reproduksibel berarti orang lain, di mesin lain, mendapat hasil yang sama dari berkas dan versi yang tercatat. |
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Kalimat laporan awal: *"Jam belajar menyebabkan kenaikan IPK (`r = 0.727`)."* Revisi setelah audit:
+
+> Pada data simulasi `n = 142`, jam belajar yang lebih tinggi berasosiasi dengan IPK yang lebih tinggi (Pearson `0.727`, Spearman `0.728`). Pada eksklusi baris kosong `r = 0.792` (`n = 126`). Koefisien jam belajar turun 46% ketika kehadiran dan nilai tugas dikendalikan, sehingga hubungan ini belum menunjukkan efek kausal.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+1. **Sensitivitas.** Mengapa `r` pada skenario B (`0.792`) lebih tinggi daripada skenario A (`0.727`)? Apa implikasinya bagi cara melaporkan `0.727`?
+2. **Pearson vs Spearman.** Pearson `0.727` dan Spearman `0.728`. Apa yang dapat dan tidak dapat Anda simpulkan?
+3. **Kausalitas.** Seorang teman menulis *"Menambah 5 jam belajar pasti menaikkan IPK sebesar 0.28."* (`5 × 0.0552`). Berikan dua alasan klaim tersebut tidak sah.
+
+**Kunci jawaban / indikator benar:**
+
+1. Imputasi median menaruh 7 nilai Jam Belajar dan 9 nilai IPK di tengah sebaran tanpa informasi hubungan sehingga menekan korelasi (atenuasi). Pelaporan yang benar menyebut metode imputasi dan menampilkan skenario eksklusi sebagai pembanding (`0.727` vs `0.792`).
+2. Dapat: hubungan monotonik positif yang kuat dan tidak didorong pencilan. Tidak dapat: hubungan sebab-akibat, ukuran efek kausal, atau berlakunya hasil pada mahasiswa nyata.
+3. (a) Data observasional/simulasi, bukan eksperimen terkontrol. (b) Koefisien turun menjadi `0.0296` (−46%) setelah kehadiran dan nilai tugas dikendalikan, sehingga `0.0552` bukan efek murni jam belajar. (Alasan sah lain: arah sebab-akibat terbalik; kata "pasti" tidak sesuai dengan sebaran residu SD `0.257`.)
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+Semua sumber di bawah adalah publikasi nyata; buka tautan DOI untuk memeriksa bagian yang mendukung.
+
+1. Sandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E. (2013). Ten Simple Rules for Reproducible Computational Research. *PLoS Computational Biology, 9*(10), e1003285. <https://doi.org/10.1371/journal.pcbi.1003285> — mendukung bagian reproduksibilitas (versi, *seed*, skrip, data).
+2. Anscombe, F. J. (1973). Graphs in Statistical Analysis. *The American Statistician, 27*(1), 17–21. <https://doi.org/10.1080/00031305.1973.10478966> — mendukung pentingnya melihat grafik dan residu, bukan hanya angka ringkasan.
+3. Spearman, C. (1904). The Proof and Measurement of Association between Two Things. *The American Journal of Psychology, 15*(1), 72–101. <https://doi.org/10.2307/1412159> — sumber asli korelasi peringkat.
+4. Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011). False-Positive Psychology. *Psychological Science, 22*(11), 1359–1366. <https://doi.org/10.1177/0956797611417632> — mendukung bahaya pilihan analisis yang selektif.
+5. McKinney, W. (2010). Data Structures for Statistical Computing in Python. *Proceedings of the 9th Python in Science Conference*, 56–61. <https://doi.org/10.25080/Majora-92bf1922-00a> — dasar `pandas`.
+6. Dokumentasi resmi `pandas.DataFrame.corr` (metode `pearson`, `spearman`, `kendall`): <https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html>.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI membantu membuat kerangka awal, merapikan bahasa, dan menyarankan draf sel notebook analisis/visualisasi. AI tidak dipakai sebagai sumber fakta atau referensi.
+- **Bagian yang ditinjau atau diubah manusia:** penulis menghitung ulang secara independen angka pada skenario A/B/C dan regresi berganda (`n`, `r`, ρ, kemiringan, `R²`, dan koefisien), mencocokkannya dengan CSV sintetis, memeriksa tautan DOI dan kecocokan referensi dengan klaim, serta merevisi kalimat kausal menjadi interpretasi asosiasi. Contoh kode validasi di bagian reproduksibilitas diberi pesan kegagalan yang menjelaskan nilai yang diharapkan dan langkah pemeriksaan.
+- **Batas bukti untuk kode notebook:** notebook S-C02 berada pada PR terpisah (#29), bukan pada perubahan PR K-C02 ini. Karena itu, catatan ini tidak mengklaim bahwa sel notebook telah dijalankan ulang oleh anggota lain; catat nomor sel dan perubahan manual pada notebook setelah pemeriksaan tersebut benar-benar dilakukan.
+- **Pengecekan manusia:** angka pada tabel (`n`, `r`, ρ, kemiringan, `R²`, koefisien regresi berganda) diverifikasi dengan implementasi ulang independen atas CSV yang sama dan cocok dengan angka Tim 07 (`142`, `r = 0.727`, regresi `IPK = 0.055 × Jam + 2.34`). Anggota Tim 08 perlu menjalankan ulang notebook [`S-C02`](../../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) dan memastikan angka sama.
+- **Data:** hanya dataset sintetis (NIM fiktif). Tidak ada data pribadi, kredensial, atau API key.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Peer review:** Natasha Aurellia (Tim 09) meninjau K-C02 pada 6 Desember 2026 dan meminta perubahan. Catatannya meminta penjelasan homoskedastisitas, pesan `assert` yang informatif, rincian bagian yang ditinjau manusia dari keluaran AI, eksekusi ulang notebook oleh anggota lain, dan uji pengguna di luar Tim 07–08.
+- **Tindak lanjut review:** penjelasan homoskedastisitas, contoh pesan `assert`, serta rincian pemeriksaan dan batas bukti penggunaan AI ditambahkan pada revisi ini. Eksekusi notebook oleh anggota lain dan uji pengguna eksternal masih menunggu bukti nyata; keduanya tidak dianggap lulus hanya berdasarkan klaim penulis.
+- **Bukti reproduksibilitas:** angka tabel telah dicocokkan lewat implementasi ulang independen. Eksekusi ulang penuh notebook S-C02 dan hasil uji pengguna belum dicatat.
+- **Uji pengguna (rencana dan status):** peserta yang diminta adalah satu mahasiswa di luar Tim 07–08. Minta peserta menemukan perubahan nilai `r` antara skenario A dan B, menilai apakah contoh laporan menyatakan kausalitas, lalu menjelaskan langkah untuk menjalankan ulang analisis. Catat tanggal, peran peserta tanpa data pribadi, tugas yang selesai/tidak selesai, bagian yang membingungkan, dan saran peserta. **Status: menunggu pelaksanaan; hasil belum tersedia.**
+- **Tautan PR/Issue:** PR artefak ini: [#32](https://github.com/azral1962/kipp-triune-academic-commons/pull/32). PR integrasi studi kasus terkait: [#16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16). Notebook praktik S-C02 diajukan terpisah pada [PR #29](https://github.com/azral1962/kipp-triune-academic-commons/pull/29).
+
+> **Status DRAFT:** tindak lanjut tekstual atas review Tim 09 sudah dicatat. Status artefak tetap draft sampai notebook S-C02 berhasil dijalankan ulang dan uji pengguna di luar Tim 07–08 benar-benar dilakukan serta hasilnya dicatat.

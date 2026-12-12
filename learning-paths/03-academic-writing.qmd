@@ -4,7 +4,7 @@ title: "Alur Belajar — AI for Academic Writing"
 
 # AI for Academic Writing
 
-**Durasi:** ± 6–8 jam (3 sesi @ 2–3 jam) · **Tingkat:** Dasar–menengah (mahasiswa S1 tahun 1–3) · **Status:** DRAFT
+**Durasi:** ± 6–8 jam (3 sesi @ 2–3 jam) · **Tingkat:** Dasar–menengah (mahasiswa S1 tahun 1–3) · **Status:** REVIEWED
 
 Alur belajar ini membantu mahasiswa menulis karya akademik dengan AI sebagai **pendamping**, bukan pengganti. Peserta belajar menyusun argumen dan outline sendiri, memakai AI untuk bertanya dan meminta kritik, lalu merevisi draf dengan jejak perbaikan yang bisa diperiksa orang lain. Alurnya mengikuti siklus PUDAL: **Perceive → Understand → Decide → Act → Learn**.
 
@@ -67,10 +67,10 @@ flowchart LR
 | 1 | **Understand** | K-W01 | Mempelajari struktur karya ilmiah dan pola klaim–bukti–penalaran; mengerjakan latihan pemahaman | Jawaban latihan K-W01 | 45 menit |
 | 1 | **Understand** | K-W02 | Mempelajari aturan sitasi, integritas, dan cara menyatakan penggunaan AI | Jawaban latihan K-W02 | 45 menit |
 | 2 | **Decide** | S-W01 | Mengubah pertanyaan penelitian sendiri menjadi tesis dan outline mengikuti langkah S-W01 **tanpa AI dulu** | Outline v1 | 40 menit |
-| 2 | **Decide** | P-W01 | Memakai Academic Outline Coach untuk menguji outline v1. AI bertanya dan memberi masukan, peserta yang memutuskan | Outline v2 + catatan masukan yang diterima/ditolak | 30 menit |
+| 2 | **Decide** | P-W01 | Memakai Academic Outline Coach (`P-W01`) untuk menguji outline v1. AI bertanya dan memberi masukan, peserta yang memutuskan | Outline v2 + catatan masukan yang diterima/ditolak | 30 menit |
 | 2–3 | **Act** | S-W02 | Menulis draf dari outline v2, lalu merevisi paragraf untuk koherensi dan kekuatan argumen | Draf v1 | 90 menit |
-| 3 | **Act** | P-W02 | Meminta Critical Writing Reviewer menandai klaim tanpa bukti, lompatan logika, dan bagian yang tidak koheren; memverifikasi setiap saran | Draf v2 | 40 menit |
-| 3 | **Learn** | C-W01 (Tabel jejak perbaikan sebagai templat), K-W02 | Mengisi tabel jejak perbaikan, mengecek setiap sitasi, menulis pernyataan penggunaan AI, lalu meminta review teman | Paket tugas integratif | 45 menit |
+| 3 | **Act** | P-W02 | Meminta Critical Writing Reviewer (`P-W02`) menandai klaim tanpa bukti, lompatan logika, dan bagian yang tidak koheren; memverifikasi setiap saran | Draf v2 | 40 menit |
+| 3 | **Learn** | C-W01 (Tabel jejak perbaikan sebagai templat), K-W02 | Mengisi tabel jejak perbaikan, mengecek sitasi kunci ke sumber asli (atau versi *open access* jika terkunci *paywall*), menulis pernyataan penggunaan AI, lalu meminta review teman | Paket tugas integratif | 45 menit |
 
 **Aturan jalan:** urutan K → S → P disengaja. Peserta selalu mencoba sendiri dulu (S) sebelum meminta bantuan AI (P). Urutan ini menjaga agar AI berperan sebagai pendamping, bukan pengganti.
 
@@ -91,7 +91,7 @@ Peserta mengumpulkan satu paket berisi:
 | Kriteria | 4 – Sangat baik | 3 – Baik | 2 – Cukup | 1 – Perlu perbaikan |
 | --- | --- | --- | --- | --- |
 | **Struktur dan argumen** (K-W01, S-W01) | Tesis jelas; semua klaim punya bukti dan penalaran; alur antarbagian runtut | Tesis jelas; sebagian besar klaim didukung bukti | Tesis ada, tetapi beberapa klaim tidak didukung | Tesis tidak jelas; klaim tanpa bukti |
-| **Integritas sumber** (K-W02) | Semua sitasi bisa dibuka dan cocok dengan klaim | Satu sitasi kurang tepat | Beberapa sitasi tidak dicek | Ada sitasi yang tidak ada atau tidak cocok |
+| **Integritas sumber** (K-W02) | Semua sitasi terverifikasi (DOI/laman resmi dapat dibuka) dan isinya cocok dengan klaim | Semua sitasi nyata dan sesuai, tetapi ada 1 kekurangan minor pada format atau kelengkapan tautan | Sebagian sumber valid, tetapi masih ada sitasi yang **belum diverifikasi** ke dokumen aslinya | Terdapat sitasi fiktif (tidak ditemukan di basis data/DOI) atau klaim salah yang bertentangan dengan sumber asli |
 | **Proses revisi** (S-W02, P-W02, C-W01) | ≥ 3 perubahan bermakna tercatat lengkap, termasuk saran AI yang ditolak beserta alasannya | 3 perubahan tercatat | Perubahan tercatat tetapi dangkal (ejaan/gaya saja) | Tidak ada jejak perbaikan |
 | **Penggunaan AI** (P-W01, P-W02, K-W02) | AI dipakai sebagai pendamping; outline v1 ditulis sendiri; pernyataan AI akurat dan spesifik | AI sebagai pendamping; pernyataan AI umum | Sebagian tulisan disalin dari AI tanpa diolah | AI menulis sebagian besar isi; pernyataan tidak sesuai |
 | **Kepemilikan tulisan** | Peserta dapat menjelaskan ulang isi dan alasan setiap revisi tanpa melihat teks | Dapat menjelaskan sebagian besar | Kesulitan menjelaskan beberapa bagian | Tidak dapat menjelaskan isi tulisannya |
@@ -108,22 +108,39 @@ Peserta mengumpulkan satu paket berisi:
 
 | Bukti | Status | Tautan |
 | --- | --- | --- |
-| Case study C-W01: satu draf direvisi tiga kali (v0.1 → v0.2 → v1.0) dengan 9 perbaikan tercatat | Ada; menunggu review Tim 06 | [PR #2](https://github.com/azral1962/kipp-triune-academic-commons/pull/2) |
-| Uji alur oleh pengguna dari tim lain (minimal 1 orang menjalankan Sesi 1–3 atau bagian Action) | **[TODO – Rijal + Dimas]** | – |
-| Hasil review rubrik terhadap paket tugas penguji | **[TODO – Rijal + Dimas]** | – |
-| Revisi alur berdasarkan masukan penguji | **[TODO – Grasella + Rijal]** | – |
+| Case study C-W01: satu draf direvisi tiga kali (v0.1 → v0.2 → v1.0) dengan 9 perbaikan tercatat | Selesai uji lintas-subtim (disusun Tim 05, ditinjau Tim 06) & diperbarui | [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39) |
+| Simulasi uji alur (*walkthrough*) ringkas oleh pengguna luar (`U01` mencakup Sesi 1–3 beserta `P-W01` dan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji `U01` di bawah |
+| Hasil review rubrik terhadap paket tugas penguji `U01` | Skor `U01`: **19/20** — dinilai oleh tim penyusun (Tim 06) (Struktur 4, Integritas 4, Revisi 3, Penggunaan AI 4, Kepemilikan 4) | Memenuhi batas lulus (≥ 14) |
+| Simulasi uji alur ringkas oleh pengguna luar (`U02`, Tim 04; Sesi 3 dengan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji `U02` di bawah |
+| Hasil review rubrik terhadap paket tugas penguji `U02` | Skor `U02`: **18/20** — dinilai oleh tim penyusun (Tim 06) (Struktur 4, Integritas 3, Revisi 3, Penggunaan AI 4, Kepemilikan 4) | Memenuhi batas lulus (≥ 14) |
+| Peer review independen oleh tim berbeda (Tim 10) | Selesai (6 Desember 2026) & disetujui (**Approve**) | PR #57 |
+| Revisi alur berdasarkan masukan penguji (`U01`, `U02`) dan evaluasi pratinjau | Ditindaklanjuti (penyelarasan klaim simulasi, penilai rubrik, pemisahan indikator sitasi, & label prompt) | Diterapkan pada alur ini & `P-W02` |
 
-**Format catatan uji (diisi penguji):** nama/tim penguji · sesi yang dijalankan · berapa lama · bagian yang membingungkan · skor rubrik · saran perbaikan.
+**Format catatan uji:** kode anonim penguji (luar Tim 05 & 06) · sesi yang dijalankan · berapa lama · bagian yang membingungkan · skor rubrik · saran perbaikan.
+
+**Catatan uji pengguna (`U01` — penguji di luar Tim 05 & 06):**
+
+- **Sesi & durasi:** Menjalankan **simulasi uji alur (*walkthrough*) ringkas** mencakup Sesi 1–3 (menyusun 1 kerangka Outline v1–v2 dengan `S-W01` dan `P-W01`, merevisi 1 paragraf utama dengan `S-W02` dan `P-W02`, serta memverifikasi DOI sumber asli dengan `K-W02`) selama **±35–45 menit** pada topik keamanan aplikasi Android (APK) yang sudah dimiliki penguji (bukan penulisan makalah utuh dari nol berdurasi 6–8 jam).
+- **Hasil praktik & uji pemahaman:** Berhasil mempertajam transisi argumen dan batas teknis Android 13+ pada argumen tandingan, mengubah klaim mutlak (*"selalu berhasil"*) menjadi argumen proporsional, mencocokkan kutipan Felt et al. (2012) ke isi studi asli melalui DOI (`10.1145/2335356.2335360`), serta mampu menjelaskan ulang argumen utama dan alasan revisinya tanpa melihat teks draf.
+- **Skor rubrik:** **19/20**, dinilai oleh **tim penyusun (Tim 06)** menggunakan rubrik asesmen terhadap keluaran praktik `U01` (Struktur dan argumen: 4, Integritas sumber: 4, Proses revisi: 3, Penggunaan AI: 4, Kepemilikan tulisan: 4).
+- **Bagian yang membingungkan & perbaikan:** (1) Perbedaan penamaan antara rujukan di panduan dan label urutan prompt saat dibagikan terpisah; diperbaiki dengan mencantumkan kode `P-W01` dan `P-W02` secara konsisten di tabel PUDAL. (2) Banyaknya kolom pada `INPUT PENGGUNA` di `P-W02` (Judul, Jenis tulisan, Tujuan, Draf, Bahan referensi, Ketentuan) berpotensi memicu skor `N/A` jika pengguna hanya menguji potongan paragraf singkat; ditindaklanjuti dengan menambahkan keterangan kolom wajib (`Draf`) vs opsional pada petunjuk penggunaan `P-W02`.
+
+**Catatan uji pengguna (`U02` — penguji di luar Tim 05 & 06, Tim 04):**
+
+- **Sesi & durasi:** Menjalankan Sesi 3 saja (merevisi 1 paragraf dengan `P-W02`, Critical Writing Reviewer) selama **±15 menit** pada topik dampak *scrolling* TikTok yang ditulis sendiri oleh penguji. Sesi 1, Sesi 2, dan pemeriksaan sitasi tidak dijalankan.
+- **Hasil praktik & uji pemahaman:** Setelah dievaluasi AI, penguji memperbaiki alur sebab-akibat, memperjelas contoh, dan membuat batasan argumen lebih spesifik (durasi, tujuan penggunaan, dan pengendalian diri). Penguji mampu menyebut argumen utama dan alasan revisinya.
+- **Skor rubrik:** **18/20**, dinilai oleh **tim penyusun (Tim 06)** menggunakan rubrik yang sama seperti `U01` (Struktur dan argumen: 4, Integritas sumber: 3 — pemeriksaan sitasi belum dikerjakan karena paragraf awal tidak memakai sumber ilmiah, Proses revisi: 3, Penggunaan AI: 4, Kepemilikan tulisan: 4).
+- **Bagian yang membingungkan:** Pembedaan bukti dan penjelasan; penguji belum tahu kapan memakai pengalaman pribadi dan kapan memakai sumber penelitian.
+- **Saran perbaikan dari penguji (dicatat untuk iterasi berikutnya):** Penambahan contoh perbedaan klaim, bukti, penjelasan, dan batasan; contoh paragraf sebelum dan sesudah revisi; panduan singkat memeriksa sumber dan sitasi; serta penegasan bahwa hasil evaluasi AI tetap perlu diperiksa sendiri.
 
 ### Keterbatasan
 
-- Durasi dan urutan sesi masih berupa estimasi dan perlu dikonfirmasi lewat uji pengguna.
-- Saat alur ini disusun, artefak K, S, dan P masih berstatus draf. Langkah di tabel PUDAL perlu disesuaikan lagi dengan isi final tiap artefak.
-- Rubrik belum diuji keandalannya (misalnya, apakah dua reviewer memberi skor yang sama untuk satu paket).
+- Durasi penuh 6–8 jam pada tabel sesi merupakan estimasi untuk penulisan naskah utuh (±800–1.500 kata) dari awal, sedangkan uji pengguna `U01` baru mencakup **1 penguji eksternal** dalam format **simulasi uji alur ringkas** satu kerangka dan satu paragraf utama (±35–45 menit); penguji kedua (`U02`, Tim 04) hanya menjalankan Sesi 3 (±15 menit) dengan `P-W02` dan belum mencoba Sesi 1–2 maupun pemeriksaan sitasi.
+- Rubrik belum diuji keandalannya antar-penilai (misalnya, apakah dua reviewer memberi skor yang sama untuk satu paket).
 - Alur ini dirancang untuk tulisan pendek. Untuk tugas akhir atau skripsi, langkah S-W01 dan S-W02 perlu diulang per bab.
 
 ## Tim penyusun
 
 Disusun oleh **Grasella** (Leader Tim 05) dan **Rijal Kholis Al-Ausath** (Leader Tim 06), berdasarkan artefak Tim 05 (Faiq, Nathanael, Michelle, Dimas) dan Tim 06 (Rizqi, Omerio, Davindra).
 
-**Catatan penggunaan AI:** AI generatif dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik. Isi telah disesuaikan dengan register artefak dan case study C-W01.
+**Catatan penggunaan AI:** AI generatif (ChatGPT/Gemini) dipakai untuk membantu menyusun kerangka alur, tabel PUDAL, rubrik, dan merangkum catatan uji pengguna. Seluruh urutan artefak, tautan berkas, kriteria rubrik, serta tindak lanjut hasil uji `U01`, `U02`, dan *peer review* Tim 10 diperiksa dan disunting langsung oleh manusia agar selaras dengan `ARTIFACT_REGISTER.csv` dan `C-W01`.

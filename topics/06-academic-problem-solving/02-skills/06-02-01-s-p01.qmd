@@ -7,39 +7,302 @@ theme: "problem-solving"
 owner: "Tim 11"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan menyusun tabel perhitungan Pareto; setiap revisi dan verifikasi sumber dicatat di tabel temuan dan revisi. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+> **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
+>
+> **Penanggung jawab peran Skill Tim 11:** Sabrina Aurelyn Sibarani. Disusun dan diperiksa oleh Sabrina Aurelyn Sibarani (Tim 11).
+
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **analisis masalah berbantuan ai**.]
+
+Setelah praktik ini, pengguna dapat **menganalisis satu masalah akademik menjadi 2–3 hipotesis akar penyebab yang didukung data**, memakai problem statement, 5 Whys, diagram Ishikawa, dan diagram Pareto, dengan AI sebagai penanya dan pemeriksa, bukan penentu jawaban.
+
+Bukti kompetensi: satu problem statement, satu rantai 5 Whys dengan bukti di setiap tingkat, satu diagram Ishikawa, satu tabel Pareto, dan satu paragraf simpulan akar penyebab.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+**Prasyarat**
+
+- Sudah membaca [K-P01 Problem framing dan identifikasi kebutuhan](../01-knowledge/06-01-01-k-p01.qmd), terutama beda gejala, masalah, akar penyebab, dan kendala.
+- Bisa membuka spreadsheet dan memakai rumus dasar (`COUNTIF`, `SUM`).
+
+**Alat (semua gratis)**
+
+| Alat | Untuk apa | Catatan |
+|---|---|---|
+| Spreadsheet (Google Sheets, LibreOffice Calc, atau Excel) | Mencatat kendala dan menghitung Pareto | Cukup untuk seluruh prosedur |
+| Chatbot AI umum (mis. Claude, ChatGPT, Gemini) dengan prompt [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd) | Mengajukan pertanyaan 5 Whys dan memeriksa diagram Ishikawa | Jangan masukkan data pribadi |
+| Editor Mermaid (opsional, mis. mermaid.live) | Menggambar Ishikawa sebagai teks | Bisa diganti kertas dan pena |
+
+**Masukan yang dibutuhkan**
+
+1. Keluhan awal dalam satu kalimat.
+2. Catatan kendala minimal dua minggu, minimal 20 catatan (atau jalur data kecil di bawah untuk percobaan pertama). Satu catatan berisi satu kejadian: "tanggal, apa yang terjadi, tugas apa".
+3. Untuk masalah waktu: daftar tugas dengan jam perkiraan dan jam nyata.
+
+**Jalur data kecil (percobaan pertama).** Belum punya catatan dua minggu? Mulai dari 8–10 kendala yang Anda ingat, satu kejadian per baris, dan beri tanda "dari ingatan". Tabel Pareto dari data ini hanya melatih bentuk dan urutan langkah, belum menjadi bukti. Analisis yang sebenarnya tetap memakai minimal 20 catatan yang ditulis saat kejadian.
+
+**Data aman:** tulis kejadian, bukan identitas. "Pengampu belum menjawab pertanyaan" boleh. Nama dosen, nilai, atau kondisi kesehatan rinci tidak perlu dicatat.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Contoh hasil tiap langkah ada di bagian **Contoh masukan dan hasil** di bawah; bukalah sambil mengerjakan. Datanya adalah data R01–R03 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) (wawancara lewat chat pada 3 Desember 2026, catatan kendala harian, dan pengukuran putaran 1–2) untuk mendemonstrasikan siklus PUDAL.
+
+1. **Kumpulkan data kendala.** Selama dua minggu, catat setiap kejadian yang membuat pekerjaan tertunda atau menumpuk, satu baris per kejadian.
+   *Hasil yang diharapkan:* tabel minimal 20 baris (atau 8–10 baris bertanda "dari ingatan" pada jalur data kecil). Pada contoh: 40 catatan (R01 = 14, R02 = 13, R03 = 13).
+
+2. **Tulis problem statement** dengan pola K-P01 (siapa, apa, kapan, dampak, bukti) tanpa menyebut solusi dan tanpa menebak penyebab: kata "karena" belum dipakai di langkah ini, sebab penyebab baru dicari di langkah 3–5. Isi bagian bukti dengan angka dari catatan Anda (jumlah kejadian, jam, jumlah tugas); pada jalur data kecil, tandai angkanya "dari ingatan".
+   *Hasil yang diharapkan:* satu kalimat yang lolos lima kriteria K-P01.
+   *Contoh:* "Mahasiswa tingkat 1–2 dengan 3–4 tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata enam hari sebelum tenggat, sehingga sekitar 38 jam kerja menumpuk di satu minggu dan mereka tidur kurang dari 6 jam selama rata-rata lima malam (data R01–R03 di C-P01)."
+
+3. **Jalankan 5 Whys dengan AI sebagai penanya.** Tempel problem statement ke chatbot bersama prompt [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd). Jawab pertanyaan "mengapa" satu per satu dengan data **Anda**, bukan dengan tebakan AI. Tulis buktinya di setiap tingkat.
+   *Hasil yang diharapkan:* rantai sampai tingkat yang bisa ditindaklanjuti, biasanya 4–5 tingkat. Setiap "karena" punya bukti atau ditandai "belum ada bukti".
+
+4. **Gambar diagram Ishikawa.** Kelompokkan semua kemungkinan penyebab ke 4–5 kategori yang cocok dengan konteks akademik. Minta AI mengusulkan penyebab yang mungkin terlewat, lalu **hapus** usulan yang tidak muncul di data Anda atau tandai sebagai "belum diuji".
+   *Hasil yang diharapkan:* diagram dengan minimal dua penyebab per kategori dan tanda mana yang didukung data.
+
+5. **Kodekan catatan kendala lalu buat Pareto.** Beri setiap catatan dari langkah 1 satu kode penyebab dari diagram Ishikawa. Hitung frekuensi, urutkan, lalu hitung persentase kumulatif.
+   *Hasil yang diharapkan:* tabel Pareto (frekuensi, persen, dan persen kumulatif). Pada contoh, tiga penyebab teratas mencakup 67,5% catatan.
+
+6. **Uji hipotesis kunci dengan data kedua.** Ambil penyebab teratas dan periksa dengan data lain yang tidak dipakai untuk pengodean. Pada contoh, hipotesis "perkiraan waktu terlalu optimis" diuji dengan rasio jam nyata ÷ jam perkiraan.
+   *Hasil yang diharapkan:* satu angka yang mendukung atau melemahkan hipotesis. Pada contoh, rasionya 1,64 dan 11 dari 11 tugas lebih lama dari perkiraan, jadi hipotesis didukung.
+
+7. **Tulis simpulan akar penyebab dan need statement.** Pilih 2–3 akar penyebab yang (a) didukung data, (b) berada di wilayah kendali pengguna, dan (c) bila ditangani akan mengurangi masalah. Tulis need statement untuk masing-masing.
+   *Hasil yang diharapkan:* paragraf simpulan yang menjadi masukan tahap Decide ([K-P02](../01-knowledge/06-01-02-k-p02.qmd), [S-P02](06-02-02-s-p02.qmd), dan [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) milik Tim 12).
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+### Langkah 1 dan 5 — Format catatan dan pengodean
+
+Templat spreadsheet siap pakai: [unduh templat](../../../assets/s-p01/06-02-01-s-p01-templat.xlsx). Isinya sheet catatan, kode penyebab, dan Pareto yang terhitung otomatis.
+
+Satu kejadian per baris. Kolom terakhir diisi setelah diagram Ishikawa selesai (langkah 4), dengan satu kode utama per catatan. Tiga baris berikut hanya kalimat contoh untuk memperlihatkan format; bukan data R01–R03.
+
+| Tanggal | Apa yang terjadi | Tugas | Kode penyebab |
+|---|---|---|---|
+| (tanggal kejadian) | Mengira selesai 2 jam, ternyata 4 jam | Tugas A | K1 (perkiraan waktu) |
+| (tanggal kejadian) | Instruksi baru ditanyakan sehari sebelum tenggat | Tugas B | K2 (informasi) |
+| (tanggal kejadian) | Rapat organisasi bentrok dengan jam mengerjakan | Tugas A | K3 (jadwal bentrok) |
+
+**Tulis kejadian, bukan kategori atau dugaan penyebab.** Tabel berikut juga kalimat contoh, bukan data penelitian.
+
+| Terlalu umum (kategori atau dugaan) | Cukup spesifik (kejadian) |
+|---|---|
+| Koordinasi kelompok kurang baik | Tugas kelompok baru selesai H-1 karena menunggu bagian anggota lain |
+| Kurang bisa mengatur waktu | Mengira selesai 2 jam, ternyata 4 jam |
+| Instruksi tidak jelas | Baru bertanya soal format laporan sehari sebelum tenggat |
+
+**Cara memilih satu kode.** Kalau satu catatan terasa punya dua sebab, tanyakan: "Kalau sebab ini hilang, apakah kejadiannya tidak akan terjadi?" Pilih sebab yang jawabannya "ya", lalu tulis alasan singkat di kolom tambahan.
+
+| Catatan | Dua kandidat | Kode dipilih | Alasan |
+|---|---|---|---|
+| Tugas kelompok baru selesai H-1 karena menunggu anggota lain, dan jadwal organisasi bentrok | K3 (koordinasi), K4 (jadwal bentrok) | K3 | Kejadian tetap terlambat walau jadwal organisasi kosong, selama bagian anggota lain belum masuk |
+
+Aturan pengodean: setiap catatan hanya satu kode utama, dengan alasan singkat di kolom tambahan. Setelah semua baris berkode, hitung frekuensi tiap kode dengan `COUNTIF` (pakai titik koma sebagai pemisah jika spreadsheet berbahasa Indonesia), lalu lanjutkan seperti di Langkah 5–6.
+
+### Langkah 3 — 5 Whys
+
+| Tingkat | Pertanyaan | Jawaban | Bukti |
+|---|---|---|---|
+| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena 3–4 tugas besar dikerjakan di tujuh hari terakhir sebelum tenggat. | Rata-rata mulai H-6 (data R01–R03 di C-P01) |
+| 2 | Mengapa baru dikerjakan di tujuh hari terakhir? | Karena tenggatnya baru terasa dekat sekitar seminggu sebelumnya. | Wawancara R01: baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya |
+| 3 | Mengapa baru terasa dekat seminggu sebelumnya? | Karena tenggat tidak pernah dilihat bersama-sama; masing-masing ada di kanal berbeda. | 9 dari 40 catatan: tenggat tersebar di banyak kanal |
+| 4 | Mengapa tidak dilihat bersama dan direncanakan lebih awal? | Karena yang dicatat hanya tanggal, tanpa perkiraan jam kerja, sehingga beban tiap minggu tidak terlihat. | R02 hanya mencatat tanggal tenggat, tanpa perkiraan lama pengerjaan |
+| 5 | Mengapa beban tidak terlihat walaupun ada catatan? | Karena perkiraan jam, kalau dibuat, terlalu optimis sehingga tugas terasa "masih cukup waktu". | 11 dari 40 catatan; rasio jam nyata ÷ perkiraan 1,64 |
+
+**Simpulan 5 Whys:** hipotesis akar penyebab = *tidak ada perencanaan beban kerja berbasis perkiraan jam sejak awal, dan perkiraan jam yang dibuat terlalu optimis.*
+
+**Batas 5 Whys:** metode ini menghasilkan satu rantai lurus, sehingga penyebab lain yang berjalan sejajar mudah terlewat. Card (2017) mengkritik penggunaan 5 Whys sebagai satu-satunya alat analisis akar penyebab karena alasan ini. Penyebab kelompok (R03) tidak muncul di rantai di atas, dan karena itu langkah 4 memakai Ishikawa.
+
+### Langkah 4 — Diagram Ishikawa
+
+```{mermaid}
+%%| fig-cap: "Diagram Ishikawa (versi alur) untuk masalah tumpukan tenggat. Tanda ✔ = didukung catatan kendala; ? = usulan AI yang belum diuji. Dibuat oleh Tim 11."
+flowchart LR
+  subgraph K1["Kebiasaan & estimasi"]
+    a1["✔ Perkiraan waktu terlalu optimis"]
+    a2["? Mulai dari tugas paling mudah"]
+  end
+  subgraph K2["Informasi & alat"]
+    b1["✔ Tenggat tersebar di banyak kanal"]
+    b2["? Instruksi baru ditanyakan dekat tenggat"]
+  end
+  subgraph K3["Koordinasi kelompok"]
+    c1["✔ Tidak ada tenggat internal"]
+    c2["? Pembagian kerja tidak tertulis"]
+  end
+  subgraph K4["Lingkungan & beban"]
+    d1["✔ Materi tertinggal atau kurang dipahami"]
+    d2["✔ Rapat kepanitiaan atau organisasi bentrok jadwal"]
+    d3["✔ Fokus turun setelah begadang"]
+  end
+  subgraph K5["Metode kerja"]
+    e1["? Tugas besar tidak dipecah menjadi langkah"]
+    e2["? Tidak ada pemeriksaan mingguan"]
+  end
+  K1 --> M["MASALAH: ~38 jam kerja menumpuk<br/>di satu minggu (mulai rata-rata H-6)"]
+  K2 --> M
+  K3 --> M
+  K4 --> M
+  K5 --> M
+```
+
+*Alt text:* Lima kategori penyebab (kebiasaan dan estimasi, informasi dan alat, koordinasi kelompok, lingkungan dan beban, metode kerja), masing-masing dengan dua atau tiga penyebab, mengarah ke kotak masalah. Enam penyebab ditandai didukung data, lima ditandai belum diuji.
+
+Mermaid belum punya bentuk tulang ikan bawaan, jadi diagram digambar sebagai alur kategori menuju masalah. Isinya sama dengan diagram tulang ikan Ishikawa (1986).
+
+Tanda "?" pada "Pembagian kerja tidak tertulis", "Mulai dari tugas paling mudah", dan "Instruksi baru ditanyakan dekat tenggat" dipakai karena ketiganya hanya disebut di lembar wawancara (R01 dan R03) dan tidak muncul sebagai kode di 40 catatan kendala; ketiganya perlu diuji dengan data lanjutan.
+
+### Langkah 5–6 — Tabel Pareto dan rasio estimasi
+
+Perhitungan berikut dibuat di spreadsheet dari 40 catatan kendala harian R01–R03 di [C-P01](../04-case-studies/06-04-01-c-p01.qmd). Cara menghitungnya:
+
+1. Satu baris per catatan, dengan kolom `responden` dan `penyebab` (satu kode utama per catatan).
+2. Hitung frekuensi tiap penyebab dengan `COUNTIF`, lalu urutkan dari yang terbesar.
+3. Persen = frekuensi ÷ total catatan × 100.
+4. Persen kumulatif = jumlah persen dari baris pertama sampai baris tersebut.
+
+**Tabel frekuensi Pareto (40 catatan)**
+
+| No | Penyebab | R01 | R02 | R03 | Jumlah | Persen | Kumulatif |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | Perkiraan waktu terlalu optimis | 5 | 2 | 4 | 11 | 27,5% | 27,5% |
+| 2 | Tenggat tersebar di banyak kanal | 3 | 5 | 1 | 9 | 22,5% | 50,0% |
+| 3 | Tidak ada tenggat internal kelompok | 1 | 0 | 6 | 7 | 17,5% | 67,5% |
+| 4 | Materi tertinggal atau kurang dipahami | 3 | 3 | 0 | 6 | 15,0% | 82,5% |
+| 5 | Rapat kepanitiaan atau organisasi bentrok jadwal | 0 | 2 | 1 | 3 | 7,5% | 90,0% |
+| 6 | Fokus turun setelah begadang | 1 | 1 | 0 | 2 | 5,0% | 95,0% |
+| 7 | Lain-lain | 1 | 0 | 1 | 2 | 5,0% | 100,0% |
+| | **Total** | **14** | **13** | **13** | **40** | **100%** | |
+
+Tiga penyebab teratas mencakup 27 dari 40 catatan (67,5%). Penanganan sebaiknya difokuskan ke sana lebih dulu (prinsip Pareto). Angka 80% hanya panduan, bukan aturan pasti.
+
+**Ringkasan per kategori Ishikawa**
+
+| Kategori | Penyebab yang masuk | Jumlah | Persen |
+|---|---|---:|---:|
+| Kebiasaan & estimasi | No 1 | 11 | 27,5% |
+| Informasi & alat | No 2 | 9 | 22,5% |
+| Koordinasi kelompok | No 3 | 7 | 17,5% |
+| Lingkungan & beban | No 4, 5, dan 6 | 11 | 27,5% |
+| Tidak dikelompokkan | No 7 (Lain-lain) | 2 | 5,0% |
+
+**Uji hipotesis "perkiraan waktu terlalu optimis" dengan data kedua (11 tugas besar)**
+
+| Responden | Tugas | Jam perkiraan | Jam nyata | Rasio |
+|---|---|---:|---:|---:|
+| R01 | Laporan praktikum | 5 | 9 | 1,80 |
+| R01 | Proyek pemrograman | 8 | 14 | 1,75 |
+| R01 | Makalah kelompok | 6 | 11 | 1,83 |
+| R01 | Presentasi | 6 | 11 | 1,83 |
+| R02 | Laporan praktikum | 6 | 9 | 1,50 |
+| R02 | Esai | 8 | 12 | 1,50 |
+| R02 | Proyek kelompok | 6 | 9 | 1,50 |
+| R03 | Proyek kelompok A | 6 | 10 | 1,67 |
+| R03 | Proyek kelompok B | 10 | 16 | 1,60 |
+| R03 | Laporan praktikum | 5 | 8 | 1,60 |
+| R03 | Presentasi | 4 | 6 | 1,50 |
+| | **Total** | **70** | **115** | **1,64** |
+
+Rasio per responden: R01 = 45 ÷ 25 = 1,8; R02 = 30 ÷ 20 = 1,5; R03 = 40 ÷ 25 = 1,6. Ke-11 tugas berjalan lebih lama dari perkiraan, jadi hipotesis didukung data ini.
+
+### Langkah 7 — Simpulan
+
+> Tiga akar penyebab yang didukung data dan berada di wilayah kendali mahasiswa: (1) perkiraan jam kerja terlalu optimis, dengan rasio 1,64; (2) tenggat tidak pernah dilihat bersama dalam satu tempat; (3) tugas kelompok tidak punya tenggat internal. Ketiganya mencakup 67,5% catatan kendala. Tanggal tenggat dari pengampu dicatat sebagai **kendala**, bukan akar penyebab.
+>
+> *Need statement:* mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok, agar pekerjaan tersebar ke beberapa minggu.
+
+Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+**Tanda berhasil**
+
+- [ ] Problem statement lolos lima kriteria K-P01.
+- [ ] Setiap tingkat 5 Whys punya bukti atau label "belum ada bukti".
+- [ ] Setiap kategori Ishikawa punya minimal dua penyebab, dan usulan AI yang belum diuji diberi tanda.
+- [ ] Jumlah catatan di tabel Pareto sama dengan jumlah catatan mentah. Pada contoh: 40 = 14 + 13 + 13.
+- [ ] Minimal satu hipotesis diuji dengan data kedua.
+- [ ] Tidak ada akar penyebab yang berada di luar kendali pengguna.
+
+**Kesalahan umum dan cara memperbaikinya**
+
+| Gejala | Penyebab | Perbaikan |
+|---|---|---|
+| Rantai 5 Whys berakhir di "karena saya malas" atau "karena dosen" | Berhenti di label atau di kendala | Tanyakan "apa perilaku yang bisa diamati?" atau "bagian mana yang bisa saya ubah?" |
+| Jawaban 5 Whys ditulis oleh AI, bukan oleh pengguna | AI diminta "menganalisis", bukan "bertanya" | Pakai P-P01, yang mengharuskan AI bertanya satu per satu dan menandai asumsi |
+| Diagram Ishikawa penuh penyebab generik dari AI | Usulan AI diterima tanpa dicocokkan dengan data | Coret atau tandai "?" setiap penyebab yang tidak muncul di catatan kendala |
+| Satu catatan masuk dua penyebab, sehingga total Pareto melebihi jumlah catatan | Kode penyebab tumpang tindih | Tetapkan satu kode utama per catatan, lalu tulis aturan pengodean |
+| Kategori "Lainnya" menjadi yang terbesar | Kategori terlalu sempit | Pecah "Lainnya" menjadi penyebab baru di diagram Ishikawa |
+| Tidak tahu kapan berhenti bertanya "mengapa", atau jawabannya bercabang | Satu masalah punya beberapa penyebab sejajar | Berhenti saat jawaban berupa perilaku atau kondisi yang bisa Anda ubah dan ada buktinya. Bila bercabang, tulis tiap cabang di baris sendiri, lalu bawa semuanya ke Ishikawa (langkah 4) |
+| Ragu apakah "capek" atau "instruksi kurang jelas" termasuk penyebab | Yang tertulis baru keluhan, belum ditelusuri | Tulis di catatan, lalu telusuri satu tingkat: apa yang bisa diamati sebelum itu (jam tidur, jam mulai mengerjakan, jumlah tugas hari itu)? Masukkan ke Ishikawa hanya jika catatan mendukungnya |
+| Satu penyebab terasa cocok di dua kategori Ishikawa | Penyebab dirumuskan terlalu luas | Tulis di kategori yang paling dekat dengan sumbernya dan catat alasannya. Pada langkah 5, satu catatan tetap hanya diberi satu kode |
+| Problem statement memuat "karena ..." dan tidak ada angka | Penyebab ditebak sebelum ada data | Hapus bagian "karena", ganti dengan angka dari catatan |
+| Frekuensi Pareto tidak bisa diisi | Kejadian hanya ditulis sekali dari ingatan, tanpa catatan per kejadian | Pakai jalur data kecil untuk berlatih, lalu mulai mencatat dua minggu untuk analisis sebenarnya |
+| Persen kumulatif baris terakhir bukan 100% | Ada catatan yang belum diberi kode, atau total dihitung dari kolom yang salah | Pastikan setiap catatan punya tepat satu kode, lalu bagi dengan jumlah baris catatan |
+
+**Cara memeriksa hasil AI:** bandingkan setiap klaim AI dengan catatan kendala Anda. Jika AI menyebut penyebab yang tidak ada di data, misalnya "kurang motivasi", perlakukan sebagai hipotesis baru yang perlu dicatat dan diuji, bukan sebagai temuan.
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+**Tugas:** pilih satu masalah akademik Anda sendiri (misalnya sering terlambat masuk kelas pagi, atau nilai kuis turun di satu mata kuliah). Kumpulkan minimal 20 catatan selama dua minggu, lalu kerjakan langkah 1–7. AI boleh dipakai di langkah 3–4 dengan P-P01.
+
+**Rubrik (skor 1–4 per kriteria)**
+
+| Kriteria | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Problem statement | Berisi solusi atau keluhan | Ada pengguna dan kondisi, tanpa bukti | Lolos 4 dari 5 kriteria K-P01 | Lolos 5 kriteria |
+| 5 Whys | Kurang dari 3 tingkat atau tanpa bukti | 3–5 tingkat, sebagian bukti | Semua tingkat berbukti atau berlabel | Berbukti dan berakhir di wilayah kendali |
+| Ishikawa | Satu kategori | ≥3 kategori, penyebab generik | ≥4 kategori, ditandai ✔/? | Seperti 3, dan usulan AI dipilah dengan alasan |
+| Pareto dan uji hipotesis | Tidak ada | Frekuensi saja | Frekuensi, persen, dan kumulatif benar | Ditambah uji dengan data kedua |
+| Simpulan dan etika AI | Menyalin simpulan AI | Simpulan tanpa batasan | Simpulan dengan batasan | Ditambah catatan apa yang diubah dari saran AI |
+
+**Jawaban acuan:** gunakan contoh pada bagian *Contoh masukan dan hasil* sebagai model skor 4.
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+1. Card, A. J. (2017). The problem with "5 whys". *BMJ Quality & Safety, 26*(8), 671–677. https://doi.org/10.1136/bmjqs-2016-005849 — keterbatasan 5 Whys sebagai satu-satunya alat analisis akar penyebab.
+2. Ishikawa, K. (1986). *Guide to quality control* (2nd rev. ed.). Asian Productivity Organization. ISBN 92-833-1036-5 — diagram sebab-akibat (tulang ikan) dan diagram Pareto sebagai alat pengendalian mutu.
+3. Ohno, T. (1988). *Toyota production system: Beyond large-scale production*. Productivity Press. ISBN 0-915299-14-3 — asal praktik bertanya "mengapa" lima kali.
+4. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366 — dasar hipotesis perkiraan waktu yang optimis (langkah 6).
+5. Kasneci, E., et al. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274. https://doi.org/10.1016/j.lindif.2023.102274 — peluang dan risiko model bahasa besar dalam pendidikan, termasuk keluaran yang meyakinkan tetapi keliru.
+
+**Izin:** tabel dan diagram dibuat Tim 11 dari data R01–R03 di kasus C-P01, tanpa materi berhak cipta pihak lain. Metadata DOI dicek lewat Crossref. Edisi dan ISBN buku Ishikawa dicek di katalog CiNii, dan buku Ohno di Open Library, pada 4 Desember 2026.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** membantu menyusun draf prosedur, mencari literatur, menyusun tabel perhitungan Pareto dan rasio, serta tabel troubleshooting.
+- **Pengecekan manusia:** setiap angka di tabel Pareto dan tabel rasio dihitung ulang (jumlah, persen, kumulatif, rasio); jumlah catatan (40) dicocokkan dengan C-P01; referensi dibuka dan dicocokkan; usulan penyebab yang tidak didukung data diberi tanda "?" oleh tim.
+- **Data yang tidak dibagikan:** contoh memakai data wawancara dengan kode R01–R03; tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Batasan:** pengodean catatan kendala ke penyebab dilakukan satu kali tanpa pembanding; pada data lapangan sebaiknya dua orang mengodekan secara terpisah lalu membandingkan hasilnya.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Owen (Tim 12), review di [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) pada 6 Desember 2026.
+- **Bukti uji:** 2 uji pengguna di luar tim sudah dilakukan lewat Zoom (uji 1 dan uji 2 pada 7 Desember 2026). Penguji A mahasiswa teknik tingkat 2 dan penguji B mahasiswa manajemen tingkat 2, keduanya dari jurusan lain dan tanpa nama. Masing-masing menjalankan langkah 1, 2, dan 5 dengan masalahnya sendiri (tugas yang dikerjakan mepet tenggat) dan data kecil dari ingatan, sementara penulis hanya mengamati tanpa membantu. Penguji A memakai versi sebelum revisi, penguji B memakai versi sesudah revisi dari temuan penguji A. Catatan sesi berupa ringkasan yang dirapikan dengan bantuan AI dari percakapan Zoom, bukan transkrip kata demi kata.
+  - **Penguji A (versi lama):** langkah 1 memakai 8 kendala dari ingatan karena tidak punya 20 catatan; langkah 2 menghasilkan problem statement yang memuat dugaan penyebab dan kurang bukti; langkah 5 tidak selesai karena tidak punya catatan per kejadian dan belum tahu cara mengubahnya menjadi kode. Langkah 3 dan 4 hanya dibaca, dan P-P01 tidak dipakai.
+  - **Penguji B (versi revisi):** menemukan dan memakai jalur data kecil; menahan diri menulis "karena kurang bisa mengatur waktu" setelah membaca aturan langkah 2; mengerjakan 5 Whys dan Ishikawa sendiri tanpa P-P01, tidak memaksakan satu jawaban saat rantai 5 Whys bercabang, dan memahami bahwa "belum ada bukti" boleh ditulis; menemukan format tabel pengodean. Hal yang masih membingungkan: menulis kejadian dengan spesifik (sempat menulis kategori), memilih satu kode untuk catatan yang punya dua sebab, dan ia ingin templat spreadsheet siap pakai. Langkah 5 tidak selesai karena kodenya ragu dan datanya dari ingatan, sehingga ia belum merasa bisa menarik kesimpulan.
+  - **Penilaian:** keduanya menilai alurnya berguna dan akan memakainya lagi jika ada catatan yang lebih lengkap dan contoh yang lebih bertahap. Tiga perbaikan dari uji A terlihat terpakai pada uji B, tetapi tidak ada penguji yang menyelesaikan tabel Pareto.
+  - **Batas uji:** dua orang, satu masalah masing-masing, dua jurusan, bukan bukti efektivitas umum. Perbaikan dari uji B belum diuji ulang pada orang lain, dan P-P01 belum diuji oleh pengguna luar tim.
+- **Temuan dan revisi:**
+
+| Temuan | Tanggapan | Revisi |
+|---|---|---|
+| Alasan tanda "?" pada "Pembagian kerja tidak tertulis" belum jelas | Diperbaiki | Penjelasan ditambahkan di bawah diagram Ishikawa |
+| Usulan label "kasus ilustrasi" pada data R01–R03 | Perlu penjelasan | Label tidak ditambahkan karena R01–R03 adalah data wawancara 3 Desember 2026 lewat chat; label ilustratif yang lama dihapus dari berkas ini |
+| Sisa kode U01–U02 di catatan etika | Diperbaiki | Kode dihapus; yang tersisa hanya R01–R03 |
+| "Keempat tugas" tidak sesuai data (rata-rata 3,7 tugas) | Diperbaiki | Diubah menjadi "3–4 tugas besar"; kalimat yang terpotong dilengkapi |
+| Penguji A bingung antara "minimal 20 catatan" dan data kecil yang dipakai saat uji, serta tidak punya catatan kejadian | Diterima | Ditambahkan "Jalur data kecil" di bagian Masukan, dengan syarat penandaan "dari ingatan" dan peringatan bahwa hasilnya belum bukti |
+| Problem statement penguji memuat dugaan penyebab dan kurang bukti | Diterima | Langkah 2 melarang menebak penyebab dan meminta angka dari catatan; baris baru di troubleshooting |
+| Tidak tahu kapan berhenti di 5 Whys saat jawaban bercabang | Diterima | Baris baru di troubleshooting: aturan berhenti dan cara menulis cabang |
+| Sulit membedakan penyebab dari keluhan ("capek") di Ishikawa | Diterima | Baris baru di troubleshooting: telusuri satu tingkat, masukkan hanya jika ada catatan |
+| Langkah 5 tidak selesai; penguji ingin contoh dari catatan mentah dan templat | Diterima | Subbagian "Langkah 1 dan 5 — Format catatan dan pengodean" dan kalimat penunjuk ke contoh di awal prosedur |
+| Penguji B sempat menulis kategori ("koordinasi kurang baik") sebagai kejadian | Diterima | Tabel "terlalu umum / cukup spesifik" di subbagian Format catatan dan pengodean |
+| Penguji B ragu memilih satu kode untuk catatan yang punya dua sebab; ingin contoh pemilihan kode yang bertahap | Diterima | Aturan "kalau sebab ini hilang..." dan tabel contoh pemilihan kode beserta alasannya |
+| Penguji B bertanya apakah satu penyebab boleh masuk dua kategori Ishikawa | Diterima | Baris baru di troubleshooting |
+| Penguji A dan B sama-sama ingin templat spreadsheet siap pakai | Diterima | Dibuat templat spreadsheet (catatan, kode penyebab, dan Pareto otomatis), ditautkan di subbagian Format catatan dan pengodean |
+| Uji pengguna dari luar tim | Selesai 2 dari 2 | Lihat Bukti uji; perbaikan dari uji B belum diuji ulang, dan P-P01 belum diuji oleh pengguna luar tim |
+
+- **Refleksi:** Review Owen mengingatkan bahwa data contoh harus konsisten di seluruh berkas. Uji pengguna menunjukkan tutorial terlalu bergantung pada catatan dua minggu yang belum dimiliki pengguna baru, sehingga ditambahkan jalur data kecil dan templat spreadsheet. Belum diuji: pengguna dengan catatan lengkap, dan P-P01 di langkah 3–4.
+- **Tautan PR/Issue:** [PR #75](https://github.com/azral1962/kipp-triune-academic-commons/pull/75).

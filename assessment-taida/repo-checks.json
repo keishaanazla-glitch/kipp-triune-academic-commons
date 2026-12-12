@@ -1,0 +1,2649 @@
+[
+  {
+    "nim": "18222009",
+    "url": "https://api.github.com/repos/daffaelengi/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "message": "Moved Permanently",
+      "url": "https://api.github.com/repositories/1358760965/contents/portfolio/UAS",
+      "documentation_url": "https://docs.github.com/rest/guides/best-practices-for-using-the-rest-api#follow-redirects"
+    }
+  },
+  {
+    "nim": "18225025",
+    "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "size": 569,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "download_url": "https://raw.githubusercontent.com/Rulyansyahfr/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "size": 653,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "download_url": "https://raw.githubusercontent.com/Rulyansyahfr/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "size": 420,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "download_url": "https://raw.githubusercontent.com/Rulyansyahfr/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "size": 635,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "download_url": "https://raw.githubusercontent.com/Rulyansyahfr/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/Rulyansyahfr/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "21ad625ac9d061be101048df1d838a4992b5b620",
+        "size": 1046,
+        "url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/21ad625ac9d061be101048df1d838a4992b5b620",
+        "download_url": "https://raw.githubusercontent.com/Rulyansyahfr/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Rulyansyahfr/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/Rulyansyahfr/kipp-students/git/blobs/21ad625ac9d061be101048df1d838a4992b5b620",
+          "html": "https://github.com/Rulyansyahfr/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225033",
+    "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "5ca15927f3668aceabc382eb5695ffa040cff711",
+        "size": 2899,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/5ca15927f3668aceabc382eb5695ffa040cff711",
+        "download_url": "https://raw.githubusercontent.com/Gunther25/kipp-Students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/5ca15927f3668aceabc382eb5695ffa040cff711",
+          "html": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "56053100883c2a317396e9b519c45d9a04ffe83c",
+        "size": 3118,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/56053100883c2a317396e9b519c45d9a04ffe83c",
+        "download_url": "https://raw.githubusercontent.com/Gunther25/kipp-Students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/56053100883c2a317396e9b519c45d9a04ffe83c",
+          "html": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "9327ec90c1267b3e00af977d415f6efebc32e32c",
+        "size": 1971,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/9327ec90c1267b3e00af977d415f6efebc32e32c",
+        "download_url": "https://raw.githubusercontent.com/Gunther25/kipp-Students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/9327ec90c1267b3e00af977d415f6efebc32e32c",
+          "html": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "e72d9616ec1bd25363c834413cec56eb419d5ade",
+        "size": 2614,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/e72d9616ec1bd25363c834413cec56eb419d5ade",
+        "download_url": "https://raw.githubusercontent.com/Gunther25/kipp-Students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/e72d9616ec1bd25363c834413cec56eb419d5ade",
+          "html": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/Gunther25/kipp-Students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/Gunther25/kipp-Students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "8cc578d4f80cfe1b36a8ae3a80e322127ec4b517",
+        "size": 1642,
+        "url": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/8cc578d4f80cfe1b36a8ae3a80e322127ec4b517",
+        "download_url": "https://raw.githubusercontent.com/Gunther25/kipp-Students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Gunther25/kipp-Students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/Gunther25/kipp-Students/git/blobs/8cc578d4f80cfe1b36a8ae3a80e322127ec4b517",
+          "html": "https://github.com/Gunther25/kipp-Students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225051",
+    "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "207196bfc89781939bcdf85bb11e64ca3b3ddbd2",
+        "size": 1785,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/207196bfc89781939bcdf85bb11e64ca3b3ddbd2",
+        "download_url": "https://raw.githubusercontent.com/jevoncleverr/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/207196bfc89781939bcdf85bb11e64ca3b3ddbd2",
+          "html": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "9e1063c3e974134b188028791429bee4360159f6",
+        "size": 4502,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/9e1063c3e974134b188028791429bee4360159f6",
+        "download_url": "https://raw.githubusercontent.com/jevoncleverr/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/9e1063c3e974134b188028791429bee4360159f6",
+          "html": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "1594da6c2fc10b0744c4d2a047a2e06634622572",
+        "size": 8794,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/1594da6c2fc10b0744c4d2a047a2e06634622572",
+        "download_url": "https://raw.githubusercontent.com/jevoncleverr/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/1594da6c2fc10b0744c4d2a047a2e06634622572",
+          "html": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "084c47e5c84e5bd0675882620eece9cda12d067b",
+        "size": 4348,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/084c47e5c84e5bd0675882620eece9cda12d067b",
+        "download_url": "https://raw.githubusercontent.com/jevoncleverr/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/084c47e5c84e5bd0675882620eece9cda12d067b",
+          "html": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/jevoncleverr/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "73d803e31c57b92cec54bbf37db412f110a30108",
+        "size": 0,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/trees/73d803e31c57b92cec54bbf37db412f110a30108",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/trees/73d803e31c57b92cec54bbf37db412f110a30108",
+          "html": "https://github.com/jevoncleverr/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "7cfe96dd354e021f94a02dc13ac7329244b5f998",
+        "size": 1555,
+        "url": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/7cfe96dd354e021f94a02dc13ac7329244b5f998",
+        "download_url": "https://raw.githubusercontent.com/jevoncleverr/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/jevoncleverr/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/jevoncleverr/kipp-students/git/blobs/7cfe96dd354e021f94a02dc13ac7329244b5f998",
+          "html": "https://github.com/jevoncleverr/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225053",
+    "url": "https://api.github.com/repos/razkuts/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225057",
+    "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "788a99a4ab90710f48ae9bba600a0df71f5dffec",
+        "size": 1955,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/788a99a4ab90710f48ae9bba600a0df71f5dffec",
+        "download_url": "https://raw.githubusercontent.com/YooFromLV/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/788a99a4ab90710f48ae9bba600a0df71f5dffec",
+          "html": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "2af9a362e8578c5e5266ce9fe4c44511e7daa62f",
+        "size": 3865,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/2af9a362e8578c5e5266ce9fe4c44511e7daa62f",
+        "download_url": "https://raw.githubusercontent.com/YooFromLV/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/2af9a362e8578c5e5266ce9fe4c44511e7daa62f",
+          "html": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "9fc82a5d7dfb8a8ba14e6ad34642501cb6f2deee",
+        "size": 3353,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/9fc82a5d7dfb8a8ba14e6ad34642501cb6f2deee",
+        "download_url": "https://raw.githubusercontent.com/YooFromLV/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/9fc82a5d7dfb8a8ba14e6ad34642501cb6f2deee",
+          "html": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "bbcc575a2bb92c89135b3666eec29d47df9c670f",
+        "size": 2284,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/bbcc575a2bb92c89135b3666eec29d47df9c670f",
+        "download_url": "https://raw.githubusercontent.com/YooFromLV/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/bbcc575a2bb92c89135b3666eec29d47df9c670f",
+          "html": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+        "size": 65,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+        "download_url": "https://raw.githubusercontent.com/YooFromLV/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+          "html": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "84afdaacb7608a5dbfb18c284e75b06eb6eb1966",
+        "size": 0,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/trees/84afdaacb7608a5dbfb18c284e75b06eb6eb1966",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/trees/84afdaacb7608a5dbfb18c284e75b06eb6eb1966",
+          "html": "https://github.com/YooFromLV/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "0eca2b9b0ed2e1a646d9a8b3afb3b4b13112d414",
+        "size": 1400,
+        "url": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/0eca2b9b0ed2e1a646d9a8b3afb3b4b13112d414",
+        "download_url": "https://raw.githubusercontent.com/YooFromLV/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/YooFromLV/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/YooFromLV/kipp-students/git/blobs/0eca2b9b0ed2e1a646d9a8b3afb3b4b13112d414",
+          "html": "https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225065",
+    "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "size": 569,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "size": 653,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "size": 420,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "size": 635,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/sarah-chreta/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "deck.qmd",
+        "path": "portfolio/UAS/deck.qmd",
+        "sha": "ff0d19d59b3ac904d4ef34608fcd25b339f67a00",
+        "size": 6204,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/deck.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/deck.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/ff0d19d59b3ac904d4ef34608fcd25b339f67a00",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/deck.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/deck.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/ff0d19d59b3ac904d4ef34608fcd25b339f67a00",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/deck.qmd"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "1b8f204b1005e11033792f546faa8cd963db9b6c",
+        "size": 1153,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/1b8f204b1005e11033792f546faa8cd963db9b6c",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/1b8f204b1005e11033792f546faa8cd963db9b6c",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      },
+      {
+        "name": "paper.qmd",
+        "path": "portfolio/UAS/paper.qmd",
+        "sha": "d43b2240f90ea735b8b81d1e908085aae1d0e3bb",
+        "size": 16113,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/paper.qmd?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/paper.qmd",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/d43b2240f90ea735b8b81d1e908085aae1d0e3bb",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/paper.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/paper.qmd?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/d43b2240f90ea735b8b81d1e908085aae1d0e3bb",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/paper.qmd"
+        }
+      },
+      {
+        "name": "theme.scss",
+        "path": "portfolio/UAS/theme.scss",
+        "sha": "0c8464868e981072d878d9752554be0a1d2ecefd",
+        "size": 4874,
+        "url": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/theme.scss?ref=main",
+        "html_url": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/theme.scss",
+        "git_url": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/0c8464868e981072d878d9752554be0a1d2ecefd",
+        "download_url": "https://raw.githubusercontent.com/sarah-chreta/kipp-students/main/portfolio/UAS/theme.scss",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/sarah-chreta/kipp-students/contents/portfolio/UAS/theme.scss?ref=main",
+          "git": "https://api.github.com/repos/sarah-chreta/kipp-students/git/blobs/0c8464868e981072d878d9752554be0a1d2ecefd",
+          "html": "https://github.com/sarah-chreta/kipp-students/blob/main/portfolio/UAS/theme.scss"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225071",
+    "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "size": 569,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "size": 653,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "size": 420,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "size": 635,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+        "size": 65,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/minei114/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "e3cc03f4010e3c8b782a344f8cebecc6303e7d1a",
+        "size": 1182,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/e3cc03f4010e3c8b782a344f8cebecc6303e7d1a",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/e3cc03f4010e3c8b782a344f8cebecc6303e7d1a",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      },
+      {
+        "name": "paper_topic3.qmd",
+        "path": "portfolio/UAS/paper_topic3.qmd",
+        "sha": "d3407de0b999ec1730e70c5ae7ab00f1b4b20ae0",
+        "size": 17956,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/paper_topic3.qmd?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/paper_topic3.qmd",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/d3407de0b999ec1730e70c5ae7ab00f1b4b20ae0",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/paper_topic3.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/paper_topic3.qmd?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/d3407de0b999ec1730e70c5ae7ab00f1b4b20ae0",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/paper_topic3.qmd"
+        }
+      },
+      {
+        "name": "slide_topic3.pdf",
+        "path": "portfolio/UAS/slide_topic3.pdf",
+        "sha": "b945e4760cab999ec781c2f9cac0537c004cc2d6",
+        "size": 60430,
+        "url": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/slide_topic3.pdf?ref=main",
+        "html_url": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/slide_topic3.pdf",
+        "git_url": "https://api.github.com/repos/minei114/kipp-students/git/blobs/b945e4760cab999ec781c2f9cac0537c004cc2d6",
+        "download_url": "https://raw.githubusercontent.com/minei114/kipp-students/main/portfolio/UAS/slide_topic3.pdf",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/minei114/kipp-students/contents/portfolio/UAS/slide_topic3.pdf?ref=main",
+          "git": "https://api.github.com/repos/minei114/kipp-students/git/blobs/b945e4760cab999ec781c2f9cac0537c004cc2d6",
+          "html": "https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/slide_topic3.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225075",
+    "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "e32b09d535b6e6a16b3efa5b6bfd52f48e568350",
+        "size": 4150,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/e32b09d535b6e6a16b3efa5b6bfd52f48e568350",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/e32b09d535b6e6a16b3efa5b6bfd52f48e568350",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "2ad97a5887b818c99c83ce7d1192b82920654b6e",
+        "size": 7303,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/2ad97a5887b818c99c83ce7d1192b82920654b6e",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/2ad97a5887b818c99c83ce7d1192b82920654b6e",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "aaf1b0d2bdcb665e1874862922aa9a628098d3b7",
+        "size": 6359,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/aaf1b0d2bdcb665e1874862922aa9a628098d3b7",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/aaf1b0d2bdcb665e1874862922aa9a628098d3b7",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "74e14fb5b16de232ea55da6ba5788d70b29f710d",
+        "size": 3683,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/74e14fb5b16de232ea55da6ba5788d70b29f710d",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/74e14fb5b16de232ea55da6ba5788d70b29f710d",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "Paper_TAIDA_P-W02_Davindra.pdf",
+        "path": "portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf",
+        "sha": "342c1655ddc261a665c8c7b571367e8cb3985d62",
+        "size": 104857,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/342c1655ddc261a665c8c7b571367e8cb3985d62",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/342c1655ddc261a665c8c7b571367e8cb3985d62",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf"
+        }
+      },
+      {
+        "name": "Slide_Deck_TAIDA_P-W02_Canva.pdf",
+        "path": "portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf",
+        "sha": "adc9ba15e45a22c3e3678b5882bdb2f124aefbba",
+        "size": 757163,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/adc9ba15e45a22c3e3678b5882bdb2f124aefbba",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/adc9ba15e45a22c3e3678b5882bdb2f124aefbba",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e5b0783ace2e4199b6c8f5a72feaa54f161efdba",
+        "size": 0,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/trees/e5b0783ace2e4199b6c8f5a72feaa54f161efdba",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/trees/e5b0783ace2e4199b6c8f5a72feaa54f161efdba",
+          "html": "https://github.com/davindrarn-commits/repo/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "5b9de25d28325bf246d43d0617c99fed598a46ee",
+        "size": 1175,
+        "url": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/5b9de25d28325bf246d43d0617c99fed598a46ee",
+        "download_url": "https://raw.githubusercontent.com/davindrarn-commits/repo/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/davindrarn-commits/repo/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/davindrarn-commits/repo/git/blobs/5b9de25d28325bf246d43d0617c99fed598a46ee",
+          "html": "https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225085",
+    "url": "https://api.github.com/repos/blackcrowcrowd/repo/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225091",
+    "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "bc71ff01dd468e380bf7e38d493a9f08a77b02ac",
+        "size": 7044,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/bc71ff01dd468e380bf7e38d493a9f08a77b02ac",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/bc71ff01dd468e380bf7e38d493a9f08a77b02ac",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "89551419658f8ab5a4bf3a91fc3b3a65edf3f0e6",
+        "size": 5886,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/89551419658f8ab5a4bf3a91fc3b3a65edf3f0e6",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/89551419658f8ab5a4bf3a91fc3b3a65edf3f0e6",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "aec6ba5832ede0cfcd0672733fc1beee0a61d15b",
+        "size": 4526,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/aec6ba5832ede0cfcd0672733fc1beee0a61d15b",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/aec6ba5832ede0cfcd0672733fc1beee0a61d15b",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "15541fa6c3736ffba746bbc1583bff54f950587a",
+        "size": 4591,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/15541fa6c3736ffba746bbc1583bff54f950587a",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/15541fa6c3736ffba746bbc1583bff54f950587a",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/vescentongit/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "deck-k-l02.qmd",
+        "path": "portfolio/UAS/deck-k-l02.qmd",
+        "sha": "94509e50cf53a493ecaeedaca2deebd9c5d22cc6",
+        "size": 6656,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/deck-k-l02.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/deck-k-l02.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/94509e50cf53a493ecaeedaca2deebd9c5d22cc6",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/deck-k-l02.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/deck-k-l02.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/94509e50cf53a493ecaeedaca2deebd9c5d22cc6",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/deck-k-l02.qmd"
+        }
+      },
+      {
+        "name": "deck-p-l02.qmd",
+        "path": "portfolio/UAS/deck-p-l02.qmd",
+        "sha": "762ca33b0eb85956b20a95cfa7f3a7432f2b34f7",
+        "size": 6676,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/deck-p-l02.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/deck-p-l02.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/762ca33b0eb85956b20a95cfa7f3a7432f2b34f7",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/deck-p-l02.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/deck-p-l02.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/762ca33b0eb85956b20a95cfa7f3a7432f2b34f7",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/deck-p-l02.qmd"
+        }
+      },
+      {
+        "name": "deck-s-l02.qmd",
+        "path": "portfolio/UAS/deck-s-l02.qmd",
+        "sha": "b9e38a1a918b003104a1d866080f00894c0cf3d6",
+        "size": 6657,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/deck-s-l02.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/deck-s-l02.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/b9e38a1a918b003104a1d866080f00894c0cf3d6",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/deck-s-l02.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/deck-s-l02.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/b9e38a1a918b003104a1d866080f00894c0cf3d6",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/deck-s-l02.qmd"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "95c02f637120f2ae7e76330f301f37c67adda5e0",
+        "size": 3814,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/95c02f637120f2ae7e76330f301f37c67adda5e0",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/95c02f637120f2ae7e76330f301f37c67adda5e0",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      },
+      {
+        "name": "paper-k-l02.qmd",
+        "path": "portfolio/UAS/paper-k-l02.qmd",
+        "sha": "550143b4425b4da75a32159475d7f93fcfcd628d",
+        "size": 5958,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/paper-k-l02.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/paper-k-l02.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/550143b4425b4da75a32159475d7f93fcfcd628d",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/paper-k-l02.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/paper-k-l02.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/550143b4425b4da75a32159475d7f93fcfcd628d",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/paper-k-l02.qmd"
+        }
+      },
+      {
+        "name": "paper-p-l02.qmd",
+        "path": "portfolio/UAS/paper-p-l02.qmd",
+        "sha": "6c7ea60bc841a40e6568db5a5d6b61456e45e33e",
+        "size": 5580,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/paper-p-l02.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/paper-p-l02.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/6c7ea60bc841a40e6568db5a5d6b61456e45e33e",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/paper-p-l02.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/paper-p-l02.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/6c7ea60bc841a40e6568db5a5d6b61456e45e33e",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/paper-p-l02.qmd"
+        }
+      },
+      {
+        "name": "paper-s-l02.qmd",
+        "path": "portfolio/UAS/paper-s-l02.qmd",
+        "sha": "55462380c218124488ac06adf9d063b8270f2165",
+        "size": 5747,
+        "url": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/paper-s-l02.qmd?ref=main",
+        "html_url": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/paper-s-l02.qmd",
+        "git_url": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/55462380c218124488ac06adf9d063b8270f2165",
+        "download_url": "https://raw.githubusercontent.com/vescentongit/kipp-students/main/portfolio/UAS/paper-s-l02.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/vescentongit/kipp-students/contents/portfolio/UAS/paper-s-l02.qmd?ref=main",
+          "git": "https://api.github.com/repos/vescentongit/kipp-students/git/blobs/55462380c218124488ac06adf9d063b8270f2165",
+          "html": "https://github.com/vescentongit/kipp-students/blob/main/portfolio/UAS/paper-s-l02.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225095",
+    "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "size": 569,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "download_url": "https://raw.githubusercontent.com/1py1h9fg8/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+          "html": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "size": 653,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "download_url": "https://raw.githubusercontent.com/1py1h9fg8/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+          "html": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "size": 420,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "download_url": "https://raw.githubusercontent.com/1py1h9fg8/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+          "html": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "size": 635,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "download_url": "https://raw.githubusercontent.com/1py1h9fg8/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+          "html": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/1py1h9fg8/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/1py1h9fg8/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "21ad625ac9d061be101048df1d838a4992b5b620",
+        "size": 1046,
+        "url": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/21ad625ac9d061be101048df1d838a4992b5b620",
+        "download_url": "https://raw.githubusercontent.com/1py1h9fg8/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/1py1h9fg8/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/1py1h9fg8/kipp-students/git/blobs/21ad625ac9d061be101048df1d838a4992b5b620",
+          "html": "https://github.com/1py1h9fg8/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225099",
+    "url": "https://api.github.com/repos/cinnamonerd/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225107",
+    "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "15047fff322744505ddea8e8c78b22dd0a67cd7f",
+        "size": 3915,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/15047fff322744505ddea8e8c78b22dd0a67cd7f",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/15047fff322744505ddea8e8c78b22dd0a67cd7f",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "c7fa607399dc4d0fe09212bb8bf2fe08599e71bc",
+        "size": 5432,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/c7fa607399dc4d0fe09212bb8bf2fe08599e71bc",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/c7fa607399dc4d0fe09212bb8bf2fe08599e71bc",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "7ee26400e904fbc4f2ba97580269fe2d1bfc8bb6",
+        "size": 4164,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/7ee26400e904fbc4f2ba97580269fe2d1bfc8bb6",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/7ee26400e904fbc4f2ba97580269fe2d1bfc8bb6",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "c9836da514a9e8f22342f033ab06dbca3ab490a2",
+        "size": 4289,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/c9836da514a9e8f22342f033ab06dbca3ab490a2",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/c9836da514a9e8f22342f033ab06dbca3ab490a2",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/Mkafkaa/repo/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "9aa6a601fbb8c0c436010e4addeed51ae08e120c",
+        "size": 2772,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/9aa6a601fbb8c0c436010e4addeed51ae08e120c",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/9aa6a601fbb8c0c436010e4addeed51ae08e120c",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/index.qmd"
+        }
+      },
+      {
+        "name": "paper-taida-kafka.pdf",
+        "path": "portfolio/UAS/paper-taida-kafka.pdf",
+        "sha": "c989c9e12aba964bd0ae3bc68bec4e5fc41aa6df",
+        "size": 95262,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/paper-taida-kafka.pdf?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/paper-taida-kafka.pdf",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/c989c9e12aba964bd0ae3bc68bec4e5fc41aa6df",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/paper-taida-kafka.pdf",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/paper-taida-kafka.pdf?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/c989c9e12aba964bd0ae3bc68bec4e5fc41aa6df",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/paper-taida-kafka.pdf"
+        }
+      },
+      {
+        "name": "slide-taida-5-menit-kafka.pdf",
+        "path": "portfolio/UAS/slide-taida-5-menit-kafka.pdf",
+        "sha": "f7151141372127b280de3819713afc88a44839de",
+        "size": 70198,
+        "url": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/slide-taida-5-menit-kafka.pdf?ref=main",
+        "html_url": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/slide-taida-5-menit-kafka.pdf",
+        "git_url": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/f7151141372127b280de3819713afc88a44839de",
+        "download_url": "https://raw.githubusercontent.com/Mkafkaa/repo/main/portfolio/UAS/slide-taida-5-menit-kafka.pdf",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Mkafkaa/repo/contents/portfolio/UAS/slide-taida-5-menit-kafka.pdf?ref=main",
+          "git": "https://api.github.com/repos/Mkafkaa/repo/git/blobs/f7151141372127b280de3819713afc88a44839de",
+          "html": "https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/slide-taida-5-menit-kafka.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225113",
+    "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "1fd20a349d7d1fb001dba2df2966e4e46a3b45f3",
+        "size": 3903,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/1fd20a349d7d1fb001dba2df2966e4e46a3b45f3",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/1fd20a349d7d1fb001dba2df2966e4e46a3b45f3",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "ac57b0d92a1d2b4e69a138b6d0f646c18665c56f",
+        "size": 5037,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/ac57b0d92a1d2b4e69a138b6d0f646c18665c56f",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/ac57b0d92a1d2b4e69a138b6d0f646c18665c56f",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "dd8bb9328b179e0b1afc4a9ccbf08eaa64929721",
+        "size": 4584,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/dd8bb9328b179e0b1afc4a9ccbf08eaa64929721",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/dd8bb9328b179e0b1afc4a9ccbf08eaa64929721",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "8bf6002446a7068b0891d53b743218c9bbc8c1f7",
+        "size": 2612,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/8bf6002446a7068b0891d53b743218c9bbc8c1f7",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/8bf6002446a7068b0891d53b743218c9bbc8c1f7",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "Paper.pdf",
+        "path": "portfolio/UAS/Paper.pdf",
+        "sha": "8b0a410f8cbf25a2c6ba23e76d34cf5c5f139107",
+        "size": 85489,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/Paper.pdf?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Paper.pdf",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/8b0a410f8cbf25a2c6ba23e76d34cf5c5f139107",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/Paper.pdf",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/Paper.pdf?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/8b0a410f8cbf25a2c6ba23e76d34cf5c5f139107",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Paper.pdf"
+        }
+      },
+      {
+        "name": "README.md",
+        "path": "portfolio/UAS/README.md",
+        "sha": "8849bffb372cb47b2b410c4b61d94f5734d71e16",
+        "size": 255,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/README.md?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/README.md",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/8849bffb372cb47b2b410c4b61d94f5734d71e16",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/README.md",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/README.md?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/8849bffb372cb47b2b410c4b61d94f5734d71e16",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/README.md"
+        }
+      },
+      {
+        "name": "Slide Deck KIPP",
+        "path": "portfolio/UAS/Slide Deck KIPP",
+        "sha": "34a9701ca1636d92961a87d7cb120771415ad4cf",
+        "size": 79862,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/Slide%20Deck%20KIPP?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Slide%20Deck%20KIPP",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/34a9701ca1636d92961a87d7cb120771415ad4cf",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/Slide%20Deck%20KIPP",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/Slide%20Deck%20KIPP?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/34a9701ca1636d92961a87d7cb120771415ad4cf",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Slide%20Deck%20KIPP"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "74962dd9174057be3518472ae73b99f22b4f956e",
+        "size": 2256,
+        "url": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/74962dd9174057be3518472ae73b99f22b4f956e",
+        "download_url": "https://raw.githubusercontent.com/NaufalRasya/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/NaufalRasya/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/NaufalRasya/kipp-students/git/blobs/74962dd9174057be3518472ae73b99f22b4f956e",
+          "html": "https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "07381119",
+    "url": "https://api.github.com/repos/azral1962/kipp-alibaba/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "73811190",
+    "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "size": 569,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+        "download_url": "https://raw.githubusercontent.com/azral1962/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/acaa7473872d7e7c83e31ca74d8c3234eeee03d6",
+          "html": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "size": 653,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+        "download_url": "https://raw.githubusercontent.com/azral1962/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/e43f3761bd0e482e4f3ec5f24849b7a156595ac4",
+          "html": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "size": 420,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+        "download_url": "https://raw.githubusercontent.com/azral1962/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/2098efd1cafca0e6a249f45aca736cb7f3f6ca0c",
+          "html": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "size": 635,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+        "download_url": "https://raw.githubusercontent.com/azral1962/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/10b24f21343e54844ba7fbaf3071b03b3973b85f",
+          "html": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/azral1962/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/azral1962/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "21ad625ac9d061be101048df1d838a4992b5b620",
+        "size": 1046,
+        "url": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/21ad625ac9d061be101048df1d838a4992b5b620",
+        "download_url": "https://raw.githubusercontent.com/azral1962/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/azral1962/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/azral1962/kipp-students/git/blobs/21ad625ac9d061be101048df1d838a4992b5b620",
+          "html": "https://github.com/azral1962/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18222041",
+    "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-sosok-kompetensi.qmd",
+        "path": "portfolio/UAS/01-sosok-kompetensi.qmd",
+        "sha": "826a0664b33b285fd191d2da4f424358c2110e10",
+        "size": 1439,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/01-sosok-kompetensi.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/01-sosok-kompetensi.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/826a0664b33b285fd191d2da4f424358c2110e10",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/01-sosok-kompetensi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/01-sosok-kompetensi.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/826a0664b33b285fd191d2da4f424358c2110e10",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/01-sosok-kompetensi.qmd"
+        }
+      },
+      {
+        "name": "02-intraself.qmd",
+        "path": "portfolio/UAS/02-intraself.qmd",
+        "sha": "52fd5dce3e6663c3ff2c77d4279e61443963b5d3",
+        "size": 1297,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/02-intraself.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/02-intraself.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/52fd5dce3e6663c3ff2c77d4279e61443963b5d3",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/02-intraself.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/02-intraself.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/52fd5dce3e6663c3ff2c77d4279e61443963b5d3",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/02-intraself.qmd"
+        }
+      },
+      {
+        "name": "03-brief-proyek.qmd",
+        "path": "portfolio/UAS/03-brief-proyek.qmd",
+        "sha": "65cfdc98234c67d10628c66cf75888752003fa5b",
+        "size": 1951,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/03-brief-proyek.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/03-brief-proyek.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/65cfdc98234c67d10628c66cf75888752003fa5b",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/03-brief-proyek.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/03-brief-proyek.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/65cfdc98234c67d10628c66cf75888752003fa5b",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/03-brief-proyek.qmd"
+        }
+      },
+      {
+        "name": "04-stakeholder.qmd",
+        "path": "portfolio/UAS/04-stakeholder.qmd",
+        "sha": "cf493cb66c34f25926ceb822bd24fbef26a78d8e",
+        "size": 1528,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/04-stakeholder.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/04-stakeholder.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/cf493cb66c34f25926ceb822bd24fbef26a78d8e",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/04-stakeholder.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/04-stakeholder.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/cf493cb66c34f25926ceb822bd24fbef26a78d8e",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/04-stakeholder.qmd"
+        }
+      },
+      {
+        "name": "05-tim.qmd",
+        "path": "portfolio/UAS/05-tim.qmd",
+        "sha": "2a7acc34333d7a8ac157a8337751f60b5f7ffffc",
+        "size": 938,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/05-tim.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/05-tim.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/2a7acc34333d7a8ac157a8337751f60b5f7ffffc",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/05-tim.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/05-tim.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/2a7acc34333d7a8ac157a8337751f60b5f7ffffc",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/05-tim.qmd"
+        }
+      },
+      {
+        "name": "06-pendanaan.qmd",
+        "path": "portfolio/UAS/06-pendanaan.qmd",
+        "sha": "5a31ea092d63f91fa9a35a5b617e29879438e2dd",
+        "size": 2197,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/06-pendanaan.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/06-pendanaan.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/5a31ea092d63f91fa9a35a5b617e29879438e2dd",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/06-pendanaan.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/06-pendanaan.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/5a31ea092d63f91fa9a35a5b617e29879438e2dd",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/06-pendanaan.qmd"
+        }
+      },
+      {
+        "name": "07-prototipe-pilot.qmd",
+        "path": "portfolio/UAS/07-prototipe-pilot.qmd",
+        "sha": "88c556ec277129027fc8a3bf52780a82f47fe861",
+        "size": 1927,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/07-prototipe-pilot.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/07-prototipe-pilot.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/88c556ec277129027fc8a3bf52780a82f47fe861",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/07-prototipe-pilot.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/07-prototipe-pilot.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/88c556ec277129027fc8a3bf52780a82f47fe861",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/07-prototipe-pilot.qmd"
+        }
+      },
+      {
+        "name": "08-pelanggan.qmd",
+        "path": "portfolio/UAS/08-pelanggan.qmd",
+        "sha": "c86f3b5c4e4a975715a2b76ade3491421c58bbb7",
+        "size": 1632,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/08-pelanggan.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/08-pelanggan.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/c86f3b5c4e4a975715a2b76ade3491421c58bbb7",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/08-pelanggan.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/08-pelanggan.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/c86f3b5c4e4a975715a2b76ade3491421c58bbb7",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/08-pelanggan.qmd"
+        }
+      },
+      {
+        "name": "09-stakeholder-lain.qmd",
+        "path": "portfolio/UAS/09-stakeholder-lain.qmd",
+        "sha": "379dd10af1a59daa168fb462f36828d4d4c528ca",
+        "size": 1227,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/09-stakeholder-lain.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/09-stakeholder-lain.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/379dd10af1a59daa168fb462f36828d4d4c528ca",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/09-stakeholder-lain.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/09-stakeholder-lain.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/379dd10af1a59daa168fb462f36828d4d4c528ca",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/09-stakeholder-lain.qmd"
+        }
+      },
+      {
+        "name": "10-komunitas.qmd",
+        "path": "portfolio/UAS/10-komunitas.qmd",
+        "sha": "4ff6185655d2a9a57f7042811b8206356f8fe1ab",
+        "size": 1081,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/10-komunitas.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/10-komunitas.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/4ff6185655d2a9a57f7042811b8206356f8fe1ab",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/10-komunitas.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/10-komunitas.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/4ff6185655d2a9a57f7042811b8206356f8fe1ab",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/10-komunitas.qmd"
+        }
+      },
+      {
+        "name": "11-publik.qmd",
+        "path": "portfolio/UAS/11-publik.qmd",
+        "sha": "1dd48d2239cad2d7e0dca9c5569c77e94001152d",
+        "size": 1626,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/11-publik.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/11-publik.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/1dd48d2239cad2d7e0dca9c5569c77e94001152d",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/11-publik.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/11-publik.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/1dd48d2239cad2d7e0dca9c5569c77e94001152d",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/11-publik.qmd"
+        }
+      },
+      {
+        "name": "12-pertumbuhan.qmd",
+        "path": "portfolio/UAS/12-pertumbuhan.qmd",
+        "sha": "445cc97339629a16f28e44187ddeb71a4b5a10f0",
+        "size": 2137,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/12-pertumbuhan.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/12-pertumbuhan.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/445cc97339629a16f28e44187ddeb71a4b5a10f0",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/12-pertumbuhan.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/12-pertumbuhan.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/445cc97339629a16f28e44187ddeb71a4b5a10f0",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/12-pertumbuhan.qmd"
+        }
+      },
+      {
+        "name": "13-refleksi-individual.qmd",
+        "path": "portfolio/UAS/13-refleksi-individual.qmd",
+        "sha": "104e8a5f815ed9fd274f0d54a8f068ecf1a9910c",
+        "size": 3966,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/13-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/13-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/104e8a5f815ed9fd274f0d54a8f068ecf1a9910c",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/13-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/13-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/104e8a5f815ed9fd274f0d54a8f068ecf1a9910c",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/13-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "14-bukti-ai.qmd",
+        "path": "portfolio/UAS/14-bukti-ai.qmd",
+        "sha": "ff748000d7c70bc1b41bc5660b7776ee6fd9865b",
+        "size": 2354,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/14-bukti-ai.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/14-bukti-ai.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/ff748000d7c70bc1b41bc5660b7776ee6fd9865b",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/14-bukti-ai.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/14-bukti-ai.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/ff748000d7c70bc1b41bc5660b7776ee6fd9865b",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/14-bukti-ai.qmd"
+        }
+      },
+      {
+        "name": "_laporan-komunikasi.md",
+        "path": "portfolio/UAS/_laporan-komunikasi.md",
+        "sha": "1133e04ac8a5e592725ba68578ad07a2e13cb609",
+        "size": 1813,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/_laporan-komunikasi.md?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/_laporan-komunikasi.md",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/1133e04ac8a5e592725ba68578ad07a2e13cb609",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/_laporan-komunikasi.md",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/_laporan-komunikasi.md?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/1133e04ac8a5e592725ba68578ad07a2e13cb609",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/_laporan-komunikasi.md"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "38892d7cadc11701a8ce818f6307bd9c02a2fe40",
+        "size": 0,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/trees/38892d7cadc11701a8ce818f6307bd9c02a2fe40",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/trees/38892d7cadc11701a8ce818f6307bd9c02a2fe40",
+          "html": "https://github.com/keziachyd/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "b9a46e98233eeb48257761bb41851aacb8477a37",
+        "size": 5713,
+        "url": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/b9a46e98233eeb48257761bb41851aacb8477a37",
+        "download_url": "https://raw.githubusercontent.com/keziachyd/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/keziachyd/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/keziachyd/kipp-students/git/blobs/b9a46e98233eeb48257761bb41851aacb8477a37",
+          "html": "https://github.com/keziachyd/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18223103",
+    "url": "https://api.github.com/repos/dhafin0/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225037",
+    "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "b07c8903a57f37ac64c5d3b43debd8ae020884ec",
+        "size": 3386,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/b07c8903a57f37ac64c5d3b43debd8ae020884ec",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/b07c8903a57f37ac64c5d3b43debd8ae020884ec",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "76b6d4307dd6dd38b7ca2427f9081d1c08b2802d",
+        "size": 4020,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/76b6d4307dd6dd38b7ca2427f9081d1c08b2802d",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/76b6d4307dd6dd38b7ca2427f9081d1c08b2802d",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "1d4786eba8e0a837986c8633918a34d762fecf44",
+        "size": 3716,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/1d4786eba8e0a837986c8633918a34d762fecf44",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/1d4786eba8e0a837986c8633918a34d762fecf44",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "7ceae5327aefa042fe9bca45da8844b9e9351431",
+        "size": 2002,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/7ceae5327aefa042fe9bca45da8844b9e9351431",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/7ceae5327aefa042fe9bca45da8844b9e9351431",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "ae46149d788525f6f57394274bffe73025ad74ae",
+        "size": 66,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/ae46149d788525f6f57394274bffe73025ad74ae",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "096f960d64fe31e166d6fbfd40571cbed55b02dd",
+        "size": 0,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/trees/096f960d64fe31e166d6fbfd40571cbed55b02dd",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/trees/096f960d64fe31e166d6fbfd40571cbed55b02dd",
+          "html": "https://github.com/aduadu17/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "a1ceda6baf5da6616d92818e4c0ffc6c023938cf",
+        "size": 2662,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/a1ceda6baf5da6616d92818e4c0ffc6c023938cf",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/a1ceda6baf5da6616d92818e4c0ffc6c023938cf",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      },
+      {
+        "name": "paper-taida.qmd",
+        "path": "portfolio/UAS/paper-taida.qmd",
+        "sha": "0f016476e73a181df29e0f0dfc13de2ed9d00f31",
+        "size": 15967,
+        "url": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/paper-taida.qmd?ref=main",
+        "html_url": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/paper-taida.qmd",
+        "git_url": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/0f016476e73a181df29e0f0dfc13de2ed9d00f31",
+        "download_url": "https://raw.githubusercontent.com/aduadu17/kipp-students/main/portfolio/UAS/paper-taida.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/aduadu17/kipp-students/contents/portfolio/UAS/paper-taida.qmd?ref=main",
+          "git": "https://api.github.com/repos/aduadu17/kipp-students/git/blobs/0f016476e73a181df29e0f0dfc13de2ed9d00f31",
+          "html": "https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/paper-taida.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225089",
+    "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.html",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.html",
+        "sha": "130bf4f245c60b24769e398ac4761133f67e6c72",
+        "size": 32161,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.html?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.html",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/130bf4f245c60b24769e398ac4761133f67e6c72",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.html",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.html?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/130bf4f245c60b24769e398ac4761133f67e6c72",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.html"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.html",
+        "path": "portfolio/UAS/02-review-dan-uji.html",
+        "sha": "965d3f80551a0cc138f1bdc690a06be450ddfaac",
+        "size": 32893,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/02-review-dan-uji.html?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.html",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/965d3f80551a0cc138f1bdc690a06be450ddfaac",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/02-review-dan-uji.html",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/02-review-dan-uji.html?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/965d3f80551a0cc138f1bdc690a06be450ddfaac",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.html"
+        }
+      },
+      {
+        "name": "03-showcase.html",
+        "path": "portfolio/UAS/03-showcase.html",
+        "sha": "668fe3895773c5c58574c23b53c86b2a50150c83",
+        "size": 32665,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/03-showcase.html?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/03-showcase.html",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/668fe3895773c5c58574c23b53c86b2a50150c83",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/03-showcase.html",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/03-showcase.html?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/668fe3895773c5c58574c23b53c86b2a50150c83",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/03-showcase.html"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.html",
+        "path": "portfolio/UAS/04-refleksi-individual.html",
+        "sha": "ed682f7b0c5944526f63520abbf28211b7e53c77",
+        "size": 31664,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/04-refleksi-individual.html?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.html",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/ed682f7b0c5944526f63520abbf28211b7e53c77",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/04-refleksi-individual.html",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/04-refleksi-individual.html?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/ed682f7b0c5944526f63520abbf28211b7e53c77",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.html"
+        }
+      },
+      {
+        "name": "README.md",
+        "path": "portfolio/UAS/README.md",
+        "sha": "8849bffb372cb47b2b410c4b61d94f5734d71e16",
+        "size": 255,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/README.md?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/README.md",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/8849bffb372cb47b2b410c4b61d94f5734d71e16",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/README.md",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/README.md?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/8849bffb372cb47b2b410c4b61d94f5734d71e16",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/README.md"
+        }
+      },
+      {
+        "name": "index.html",
+        "path": "portfolio/UAS/index.html",
+        "sha": "2bd824f7b93f7a1987ee794cf7f2ca0984171855",
+        "size": 32196,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/index.html?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/index.html",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/2bd824f7b93f7a1987ee794cf7f2ca0984171855",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/index.html",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/index.html?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/2bd824f7b93f7a1987ee794cf7f2ca0984171855",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/index.html"
+        }
+      },
+      {
+        "name": "paper-taida-reproducibilitas-colab.docx",
+        "path": "portfolio/UAS/paper-taida-reproducibilitas-colab.docx",
+        "sha": "6ca10b4131ff8c007403f2b7ea3a9cea5778da3b",
+        "size": 25817,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/paper-taida-reproducibilitas-colab.docx?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/paper-taida-reproducibilitas-colab.docx",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/6ca10b4131ff8c007403f2b7ea3a9cea5778da3b",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/paper-taida-reproducibilitas-colab.docx",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/paper-taida-reproducibilitas-colab.docx?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/6ca10b4131ff8c007403f2b7ea3a9cea5778da3b",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/paper-taida-reproducibilitas-colab.docx"
+        }
+      },
+      {
+        "name": "slide-deck-taida-reproducibilitas-colab-scrapbook.pptx",
+        "path": "portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx",
+        "sha": "448e1d51670de4df90b48d74dba8b46aafff4ce0",
+        "size": 80158,
+        "url": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx?ref=main",
+        "html_url": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx",
+        "git_url": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/448e1d51670de4df90b48d74dba8b46aafff4ce0",
+        "download_url": "https://raw.githubusercontent.com/SG22Ariya/kipp-students/main/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/SG22Ariya/kipp-students/contents/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx?ref=main",
+          "git": "https://api.github.com/repos/SG22Ariya/kipp-students/git/blobs/448e1d51670de4df90b48d74dba8b46aafff4ce0",
+          "html": "https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225105",
+    "url": "https://api.github.com/repos/Penddragon/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225119",
+    "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "a719c7e06d5a0663ad73f3d2242f0792eb42e9c5",
+        "size": 2714,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/a719c7e06d5a0663ad73f3d2242f0792eb42e9c5",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/a719c7e06d5a0663ad73f3d2242f0792eb42e9c5",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "3b1213973ff2bbd1faf8975dc040f62450ed62df",
+        "size": 5621,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/3b1213973ff2bbd1faf8975dc040f62450ed62df",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/3b1213973ff2bbd1faf8975dc040f62450ed62df",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "b0d324adb048fa0fc57ba9c4cf9ae4176c402ea9",
+        "size": 2630,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/b0d324adb048fa0fc57ba9c4cf9ae4176c402ea9",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/b0d324adb048fa0fc57ba9c4cf9ae4176c402ea9",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "1453562c351468b183148f4562a5bf0281db4836",
+        "size": 2582,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/1453562c351468b183148f4562a5bf0281db4836",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/1453562c351468b183148f4562a5bf0281db4836",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "Showcase-k-p01_files",
+        "path": "portfolio/UAS/Showcase-k-p01_files",
+        "sha": "2503d64e14744fe4bf91df885b3d3969da011b06",
+        "size": 0,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/Showcase-k-p01_files?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/tree/main/portfolio/UAS/Showcase-k-p01_files",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/trees/2503d64e14744fe4bf91df885b3d3969da011b06",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/Showcase-k-p01_files?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/trees/2503d64e14744fe4bf91df885b3d3969da011b06",
+          "html": "https://github.com/csd-hub/kipp-students/tree/main/portfolio/UAS/Showcase-k-p01_files"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "31de27e247169ea60ec50aa1d329141c93ec4d18",
+        "size": 94,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/31de27e247169ea60ec50aa1d329141c93ec4d18",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/31de27e247169ea60ec50aa1d329141c93ec4d18",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "size": 0,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/trees/e03c29df792a1e481ab67addcc45cd3f1e6599ff",
+          "html": "https://github.com/csd-hub/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "6d744313511cbafe342d5b9e51c34069f239c48a",
+        "size": 1283,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/6d744313511cbafe342d5b9e51c34069f239c48a",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/6d744313511cbafe342d5b9e51c34069f239c48a",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      },
+      {
+        "name": "paper-k-p01.qmd",
+        "path": "portfolio/UAS/paper-k-p01.qmd",
+        "sha": "58cdf5353eed369c225b8f73b63cca8c7759a695",
+        "size": 8114,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/paper-k-p01.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/paper-k-p01.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/58cdf5353eed369c225b8f73b63cca8c7759a695",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/paper-k-p01.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/paper-k-p01.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/58cdf5353eed369c225b8f73b63cca8c7759a695",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/paper-k-p01.qmd"
+        }
+      },
+      {
+        "name": "showcase-k-p01.qmd",
+        "path": "portfolio/UAS/showcase-k-p01.qmd",
+        "sha": "214260f16a77b96b611d394f1c9dd10f592d9436",
+        "size": 10586,
+        "url": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/showcase-k-p01.qmd?ref=main",
+        "html_url": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/showcase-k-p01.qmd",
+        "git_url": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/214260f16a77b96b611d394f1c9dd10f592d9436",
+        "download_url": "https://raw.githubusercontent.com/csd-hub/kipp-students/main/portfolio/UAS/showcase-k-p01.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/csd-hub/kipp-students/contents/portfolio/UAS/showcase-k-p01.qmd?ref=main",
+          "git": "https://api.github.com/repos/csd-hub/kipp-students/git/blobs/214260f16a77b96b611d394f1c9dd10f592d9436",
+          "html": "https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/showcase-k-p01.qmd"
+        }
+      }
+    ]
+  },
+  {
+    "nim": "18225123",
+    "url": "https://api.github.com/repos/leroyykeanee/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225121",
+    "url": "https://api.github.com/repos/Fargudd/kipp-students/contents/portfolio/UAS",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    }
+  },
+  {
+    "nim": "18225111",
+    "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS",
+    "result": [
+      {
+        "name": "01-penugasan-kontribusi.qmd",
+        "path": "portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "sha": "44f3c4cc39d7d297b12c7a35a8c636199c0fc0b6",
+        "size": 6338,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/44f3c4cc39d7d297b12c7a35a8c636199c0fc0b6",
+        "download_url": "https://raw.githubusercontent.com/Archilune/kipp-students/main/portfolio/UAS/01-penugasan-kontribusi.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/01-penugasan-kontribusi.qmd?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/44f3c4cc39d7d297b12c7a35a8c636199c0fc0b6",
+          "html": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/01-penugasan-kontribusi.qmd"
+        }
+      },
+      {
+        "name": "02-review-dan-uji.qmd",
+        "path": "portfolio/UAS/02-review-dan-uji.qmd",
+        "sha": "c8b289e59d1cc04c1883850d4be7a43cc64a5970",
+        "size": 6450,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/c8b289e59d1cc04c1883850d4be7a43cc64a5970",
+        "download_url": "https://raw.githubusercontent.com/Archilune/kipp-students/main/portfolio/UAS/02-review-dan-uji.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/02-review-dan-uji.qmd?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/c8b289e59d1cc04c1883850d4be7a43cc64a5970",
+          "html": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/02-review-dan-uji.qmd"
+        }
+      },
+      {
+        "name": "03-showcase.qmd",
+        "path": "portfolio/UAS/03-showcase.qmd",
+        "sha": "a983223f3da2767b937ecb6ecfd9350f2a920950",
+        "size": 7637,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/a983223f3da2767b937ecb6ecfd9350f2a920950",
+        "download_url": "https://raw.githubusercontent.com/Archilune/kipp-students/main/portfolio/UAS/03-showcase.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/03-showcase.qmd?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/a983223f3da2767b937ecb6ecfd9350f2a920950",
+          "html": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/03-showcase.qmd"
+        }
+      },
+      {
+        "name": "04-refleksi-individual.qmd",
+        "path": "portfolio/UAS/04-refleksi-individual.qmd",
+        "sha": "d9466381d762a975172325876e12506e9fc18d29",
+        "size": 9684,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/d9466381d762a975172325876e12506e9fc18d29",
+        "download_url": "https://raw.githubusercontent.com/Archilune/kipp-students/main/portfolio/UAS/04-refleksi-individual.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/04-refleksi-individual.qmd?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/d9466381d762a975172325876e12506e9fc18d29",
+          "html": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/04-refleksi-individual.qmd"
+        }
+      },
+      {
+        "name": "_metadata.yml",
+        "path": "portfolio/UAS/_metadata.yml",
+        "sha": "8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+        "size": 65,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/_metadata.yml",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+        "download_url": "https://raw.githubusercontent.com/Archilune/kipp-students/main/portfolio/UAS/_metadata.yml",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/_metadata.yml?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/8afd345a666f9a3ed61609d9b674c3b79dd246cd",
+          "html": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/_metadata.yml"
+        }
+      },
+      {
+        "name": "bukti",
+        "path": "portfolio/UAS/bukti",
+        "sha": "8a03a0f319eced9d67a21a91a395a18dbbe72b4f",
+        "size": 0,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/tree/main/portfolio/UAS/bukti",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/trees/8a03a0f319eced9d67a21a91a395a18dbbe72b4f",
+        "download_url": null,
+        "type": "dir",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/bukti?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/trees/8a03a0f319eced9d67a21a91a395a18dbbe72b4f",
+          "html": "https://github.com/Archilune/kipp-students/tree/main/portfolio/UAS/bukti"
+        }
+      },
+      {
+        "name": "index.qmd",
+        "path": "portfolio/UAS/index.qmd",
+        "sha": "4bffe015a03058b9f5a0ba9b0ec4c0310b3595fe",
+        "size": 3070,
+        "url": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+        "html_url": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/index.qmd",
+        "git_url": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/4bffe015a03058b9f5a0ba9b0ec4c0310b3595fe",
+        "download_url": "https://raw.githubusercontent.com/Archilune/kipp-students/main/portfolio/UAS/index.qmd",
+        "type": "file",
+        "_links": {
+          "self": "https://api.github.com/repos/Archilune/kipp-students/contents/portfolio/UAS/index.qmd?ref=main",
+          "git": "https://api.github.com/repos/Archilune/kipp-students/git/blobs/4bffe015a03058b9f5a0ba9b0ec4c0310b3595fe",
+          "html": "https://github.com/Archilune/kipp-students/blob/main/portfolio/UAS/index.qmd"
+        }
+      }
+    ]
+  }
+]

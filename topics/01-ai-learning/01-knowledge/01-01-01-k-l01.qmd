@@ -7,37 +7,157 @@ theme: "learning"
 owner: "Tim 01"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "Claude (Anthropic, model Sonnet 5.5, 5 Des 2026) membantu menyusun kerangka dan draf teks. Penulis memeriksa semua sumber ke halaman aslinya dan menghitung ulang angka contoh Bayes secara manual. Tidak ada data pribadi yang dibagikan ke AI."
 ---
 
+## Target pembaca
+Mahasiswa S1 tingkat 1–2 yang memakai chatbot AI untuk belajar mandiri, termasuk yang belum pernah belajar probabilitas dan statistika. Tidak dibutuhkan kemampuan pemrograman; cukup memahami pecahan dan persentase untuk contoh Bayes.
+
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **prinsip belajar efektif menggunakan ai** dan memeriksa contoh.]
+Setelah mempelajari halaman ini, peserta mampu:
+
+1. Menjelaskan apa itu **paham semu** dan mengapa meminta jawaban langsung ke AI bisa memicunya.
+2. Menyebutkan dan menerapkan empat prinsip belajar dengan AI: *coba sendiri dulu*, *retrieval practice*, *jelaskan dengan kata sendiri*, dan *AI sebagai tutor, bukan pemberi jawaban*.
+3. Membedakan percakapan AI yang membimbing dari yang hanya memberi jawaban, lalu memeriksa apakah jawaban AI benar.
+4. Menyebutkan batas AI (bisa keliru, bisa meyakinkan padahal salah) dan cara mengeceknya.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+Banyak mahasiswa membuka chatbot, menempelkan soal, lalu membaca jawabannya. Penjelasan AI biasanya rapi dan masuk akal, sehingga muncul rasa "oh, ngerti". Rasa itu sering menipu. Mengenali jawaban yang benar saat membacanya berbeda dari mampu menghasilkannya sendiri saat ujian, tanpa AI.
+
+Inilah **paham semu**: merasa paham padahal belum bisa menjelaskan atau mengerjakan ulang. Ada dua temuan penelitian yang relevan:
+
+- Siswa yang hanya membaca ulang materi merasa lebih yakin, tetapi mengingat lebih sedikit dalam tes tertunda dibanding siswa yang mengerjakan tes (Roediger & Karpicke, 2006).
+- Dalam eksperimen lapangan pada hampir 1.000 siswa SMA, akses ke chatbot tanpa pengaman membuat skor latihan naik, tetapi saat akses dicabut, skor kelompok itu lebih rendah daripada kelompok yang tidak pernah memakai AI. Versi tutor dengan pengaman sebagian besar menghilangkan efek negatif itu (Bastani dkk., 2025).
+
+Kesimpulannya, AI bukan masalahnya. **Cara memakainya** yang menentukan apakah kita belajar atau hanya merasa belajar.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+**Definisi singkat.** Belajar efektif dengan AI berarti memakai AI untuk *mendukung usaha berpikir kita sendiri*, bukan menggantikannya.
+
+### 1. Coba sendiri dulu
+Kerjakan soal atau jelaskan konsepnya lebih dulu tanpa bantuan, walaupun hasilnya salah atau macet. Titik macet itu berguna: ia menunjukkan bagian mana yang sebenarnya belum dipahami, sehingga bantuan AI nanti tepat sasaran.
+
+### 2. Retrieval practice (latihan menarik ingatan)
+Menarik informasi dari ingatan, misalnya lewat soal latihan atau menutup catatan lalu menulis ulang, memperkuat ingatan jangka panjang lebih baik daripada membaca ulang (Roediger & Karpicke, 2006). Dunlosky dkk. (2013) menilai *practice testing* dan *distributed practice* berutilitas tinggi, sedangkan membaca ulang, menyorot, dan merangkum berutilitas rendah.
+
+### 3. Jelaskan dengan kata sendiri
+Orang cenderung melebih-lebihkan pemahamannya tentang cara kerja sesuatu sampai mereka dipaksa menjelaskannya langkah demi langkah (*illusion of explanatory depth*; Rozenblit & Keil, 2002). Karena itu, setelah belajar, tutup sumbernya dan jelaskan konsep itu ke diri sendiri atau ke teman. Bagian yang tersendat adalah celah pemahaman.
+
+### 4. AI sebagai tutor, bukan pemberi jawaban
+
+| | AI pemberi jawaban | AI tutor |
+|---|---|---|
+| Permintaan | "Jawab soal ini." | "Bimbing aku, jangan kasih jawaban akhir." |
+| Peran AI | Memberi hasil jadi | Bertanya, memberi petunjuk bertahap |
+| Peran kita | Membaca | Berpikir, mencoba, memperbaiki |
+| Risiko | Paham semu, ketergantungan | Lebih lambat, perlu disiplin |
+
+### 5. Batas AI
+- AI bisa **keliru dengan nada yakin**, termasuk soal hitungan dan kutipan sumber.
+- AI bisa **mengarang referensi** yang tampak nyata. Selalu cek sumber ke halaman aslinya.
+- AI tidak tahu seberapa paham kita kecuali kita mengungkapkan proses berpikir kita.
+- Penjelasan AI yang bagus tidak sama dengan pemahaman kita. Ujinya: bisakah kita mengulanginya **tanpa AI**?
+
+### Miskonsepsi umum
+- *"Kalau penjelasannya masuk akal, berarti aku sudah paham."* Belum tentu. Uji dengan mengerjakan ulang tanpa melihat.
+- *"AI pasti benar karena pintar."* Jawaban AI tetap harus dicek.
+- *"Dibimbing AI itu sama saja dengan dikasih jawaban."* Tidak. Dalam bimbingan, kitalah yang menghasilkan jawabannya.
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+```{mermaid}
+flowchart LR
+    A[Soal atau konsep sulit] --> B[1. Coba sendiri dulu]
+    B --> C{Macet?}
+    C -- Ya --> D[2. Minta AI jadi tutor<br/>pertanyaan dan petunjuk bertahap]
+    C -- Tidak --> E
+    D --> E[3. Tutup catatan<br/>susun ulang dari ingatan]
+    E --> F[4. Jelaskan dengan kata sendiri]
+    F --> G[5. Cek jawaban dan sumber<br/>AI bisa keliru]
+```
+
+*Caption:* Alur belajar dengan AI. AI hanya masuk saat macet, dan setelahnya kita kembali bekerja tanpa AI untuk membuktikan pemahaman.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+**Konsep: Teorema Bayes lewat soal tes penyakit.** (Konsep ini dipakai juga di S-L01 dan P-L01.)
+
+**Soal.** Suatu penyakit diderita 1% populasi. Tes untuk penyakit itu mendeteksi 90% orang sakit (hasil positif), tetapi juga memberi hasil positif pada 10% orang sehat. Seseorang dites dan hasilnya positif. Berapa peluang ia benar-benar sakit?
+
+**Langkah 1: coba sendiri dulu.** Jawaban yang sering muncul adalah "90%". Ini kesalahan umum: mengabaikan seberapa langka penyakitnya (*base-rate neglect*) dan menukar "peluang positif jika sakit" dengan "peluang sakit jika positif".
+
+**Langkah 2: susun tabel dari 1.000 orang** (cara frekuensi alami; lihat Gigerenzer & Hoffrage, 1995):
+
+| | Positif | Negatif | Jumlah |
+|---|---:|---:|---:|
+| Sakit (1% × 1.000) | 9 | 1 | 10 |
+| Sehat (99% × 1.000) | 99 | 891 | 990 |
+| **Jumlah** | **108** | 892 | 1.000 |
+
+**Langkah 3: baca penyebutnya.** Yang ditanyakan adalah peluang sakit *di antara yang positif*, jadi penyebutnya adalah seluruh yang positif (108), bukan seluruh yang sakit (10).
+
+Peluang sakit jika positif = 9 / 108 ≈ **8,3%**.
+
+**Perbandingan dua cara memakai AI** (ilustrasi alur, bukan transkrip uji):
+
+- *AI pemberi jawaban:* "Jawabannya sekitar 8,3% karena ... (rumus Bayes lengkap)." Kita membaca dan mengangguk, tapi belum pernah menyusun tabelnya sendiri.
+- *AI tutor:* "Dari 1.000 orang, berapa yang kamu perkirakan benar-benar sakit?" → kita menjawab → "Dari yang sakit itu, berapa yang hasilnya positif?" → ... → "Sekarang, di antara semua yang positif, berapa persen yang sakit? Kelompok mana yang jadi penyebutnya?" Kitalah yang menghitung angka akhirnya.
+
+Transkrip asli percakapan dengan AI tutor (prompt P-L01, Claude Sonnet 5.5, 6 Desember 2026) tersedia di [S-L01](../02-skills/01-02-01-s-l01.qmd) ([tautan langsung ke transkrip di GitHub](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd), ditambahkan melalui [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46)). Halaman ini sengaja tidak menyalinnya agar contoh tidak dobel; ilustrasi di atas hanya menggambarkan perbedaan alurnya.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+**Soal 1 (konsep).** Dina meminta chatbot menyelesaikan lima soal statistik, membaca jawabannya, dan merasa paham. Seminggu kemudian ia tidak bisa mengerjakan soal serupa saat kuis. (a) Istilah apa yang menggambarkan keadaan Dina? (b) Sebutkan dua perubahan cara belajar yang akan membantu.
+
+**Sebelum membuka kunci**, tuliskan dulu jawaban dan alasanmu (di kertas atau catatan). Setelah itu bandingkan dengan kunci.
+
+<details>
+<summary>Lihat kunci / indikator benar (Soal 1)</summary>
+
+- (a) Paham semu (*illusion of understanding*). Jawaban yang menyebut "tidak menarik ingatan sendiri" atau "terlalu bergantung pada jawaban AI" juga diterima.
+- (b) Dua dari: mencoba soal sendiri dulu sebelum bertanya ke AI; menutup jawaban lalu mengerjakan ulang dari ingatan (*retrieval practice*); menjelaskan langkahnya dengan kata sendiri; meminta AI membimbing dengan pertanyaan dan petunjuk, bukan jawaban akhir; mengecek jawaban AI.
+
+</details>
+
+**Soal 2 (penerapan).** Suatu penyakit diderita 5% populasi. Tes mendeteksi 80% orang sakit dan memberi hasil positif palsu pada 10% orang sehat. Seseorang dites positif. Susun tabel dari 1.000 orang, lalu hitung peluang ia sakit. Sebutkan kelompok mana yang menjadi penyebut.
+
+**Sebelum menghitung dan sebelum membuka kunci**, tuliskan dulu kelompok mana yang akan kamu pakai sebagai penyebut dan alasannya. Lalu hitung, tuliskan jawabanmu, dan baru bandingkan dengan kunci. Perhatikan apakah kamu sempat membalik arah peluang (peluang positif jika sakit vs peluang sakit jika positif).
+
+<details>
+<summary>Lihat kunci (Soal 2)</summary>
+
+- Sakit = 50 orang → 40 positif, 10 negatif.
+- Sehat = 950 orang → 95 positif (10%), 855 negatif.
+- Total positif = 40 + 95 = 135 (inilah **penyebutnya**).
+- Peluang sakit jika positif = 40 / 135 ≈ **29,6%**.
+- Indikator benar: tabel disusun dengan benar dan penyebutnya seluruh yang positif (135), bukan seluruh yang sakit (50). Jawaban "80%" menunjukkan kesalahan umum yang sama dengan contoh.
+
+</details>
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+Format: sumber, lalu bagian yang mendukung. Tanda ✔ berarti DOI sudah dibuka dan dicocokkan dengan halaman aslinya.
+
+1. ✔ Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x>. *Mendukung:* tes mengungguli belajar ulang pada tes tertunda (2 hari, 1 minggu), padahal belajar ulang membuat siswa lebih yakin.
+2. ✔ Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>. *Mendukung:* akses AI tanpa pengaman meningkatkan performa latihan tetapi menurunkan hasil saat akses dicabut; versi tutor dengan pengaman mengurangi efek itu. *Batas:* subjek siswa SMA pada pelajaran matematika, bukan mahasiswa.
+3. ✔ Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684>. *Mendukung:* format frekuensi alami meningkatkan proporsi jawaban Bayesian dibanding format probabilitas.
+4. ✔ Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest, 14*(1), 4–58. <https://doi.org/10.1177/1529100612453266>. *Mendukung:* practice testing dan distributed practice berutilitas tinggi; membaca ulang, menyorot, merangkum berutilitas rendah.
+5. ✔ Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. *Cognitive Science, 26*(5), 521–562. <https://doi.org/10.1207/s15516709cog2605_1>. *Mendukung:* orang melebih-lebihkan pemahamannya tentang cara kerja benda sehari-hari sampai diminta menjelaskan.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+- **Peran AI:** Claude (Anthropic, Sonnet 5.5) membantu menyusun kerangka halaman, merumuskan teks, dan membuat contoh angka. Pemilihan konsep dan keputusan isi tetap di penulis.
+- **Pengecekan manusia:** referensi dicari dan dibuka ke halaman aslinya (bukan dari ingatan AI); angka contoh Bayes (9/108 dan 40/135) dihitung ulang manual.
+- **Batas contoh:** perbandingan "AI pemberi jawaban vs AI tutor" di atas adalah ilustrasi alur, bukan transkrip. Transkrip asli ada di S-L01.
+- **Data yang tidak dibagikan:** tidak ada data pribadi, identitas penguji, atau dokumen berhak cipta yang dimasukkan ke AI.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: vescentongit (Tim 02), review pada 6 dan 7 Desember 2026 di [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23).
+- Bukti uji: halaman ini dipakai sebagai acuan konsep pada sesi belajar uji [C-L01](../04-case-studies/01-04-01-c-l01.qmd) pada 6 Desember 2026 (4 peserta di luar Tim 01–02; rata-rata skor 3 → 7,5 dari 10; [tabel hasil per peserta](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd), ditambahkan melalui [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)).
+- Temuan dan revisi:
+  1. Review 6 Desember: kunci latihan sebaiknya disembunyikan agar pembaca menjawab dulu. Revisi: kunci dilipat dan pembaca diminta menulis jawaban lebih dulu (sebelum merge #23).
+  2. Review 7 Desember: target pembaca belum ditulis eksplisit. Revisi: ditambah bagian *Target pembaca*.
+  3. Review 7 Desember: tautan relatif ke transkrip S-L01 tidak tampil di snapshot PR. Revisi: ditambah tautan langsung ke berkas S-L01 di GitHub dan ke PR #46.
+  4. Review 7 Desember: bukti skor 3 → 7,5 perlu tautan langsung ke tabel C-L01. Revisi: ditambah tautan langsung ke tabel hasil C-L01 dan ke PR #61.
+  5. Review 7 Desember: bagian peer review masih kosong. Revisi: diisi dengan reviewer, tanggal, temuan, dan revisi (tindak lanjut setelah #23 di-merge).
+- Tautan PR: <https://github.com/azral1962/kipp-triune-academic-commons/pull/23>
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+> **Status DRAFT:** isi dan referensi sudah lengkap dan dicek ke sumber aslinya. Halaman ini sudah dipakai sebagai acuan pada sesi uji C-L01 (6 Desember 2026); review Tim 02 (vescentongit) sudah ditindaklanjuti.

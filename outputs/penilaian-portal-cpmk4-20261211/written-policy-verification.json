@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "numeric_grades": 55,
+  "BT_students": 8,
+  "BT_NIM": [
+    "18225041",
+    "18225099",
+    "18225113",
+    "18222041",
+    "18223103",
+    "18225105",
+    "18225123",
+    "18225111"
+  ],
+  "minimum": 65.625,
+  "maximum": 95.3125,
+  "average": 79.51704545454545,
+  "attained_75_or_higher": 50,
+  "below75": 5,
+  "source_links_preserved": 436,
+  "scores_and_evidence_unchanged": true,
+  "unrelated_sheets_values_formulas_preserved": true,
+  "panes_tables_column_widths_print_areas_preserved": true,
+  "formula_errors": 0,
+  "written_weights": [
+    0.1875,
+    0.25,
+    0,
+    0.25,
+    0.1875,
+    0.125
+  ],
+  "input_change_checks": "Zero counted; blank written criterion leaves BT; oral score has no effect; linked output and independent student checked."
+}

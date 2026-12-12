@@ -7,39 +7,325 @@ theme: "problem-solving"
 owner: "Tim 12"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk menyusun draf prosedur, tabel contoh, tabel simulasi, dan tabel troubleshooting S-P02; pemilihan skenario, keputusan isi, dan pemeriksaan akhir dilakukan oleh tim. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+> **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
+>
+> **Penanggung jawab peran Skill Tim 12:** Owen Reyhan Martua Pasaribu.
+
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **decision matrix, simulasi, dan risiko**.]
+
+Tutorial ini berada di tahap PUDAL **Decide** dan membutuhkan waktu praktik sekitar 60 menit. S-P02 melanjutkan [S-P01](../02-skills/06-02-01-s-p01.qmd), yang menghasilkan analisis masalah (akar penyebab, kendala, dan need statement), dan menjadi bagian praktik dari [K-P02](../01-knowledge/06-01-02-k-p02.qmd), yang menjelaskan konsep alternatif, kriteria, bobot, dan evaluasi nilai.
+
+Setelah menyelesaikan tutorial ini, mahasiswa dapat:
+
+1. Menyusun decision matrix berbobot di spreadsheet untuk minimal tiga alternatif, dengan bobot berjumlah 1 yang ditetapkan dan disetujui **sebelum** skor diberikan, serta total yang dihitung dengan rumus `SUMPRODUCT`.
+2. Menjalankan uji sensitivitas +/-0,10 pada setiap bobot dan simulasi what-if, lalu menyatakan apakah peringkat alternatif stabil atau rapuh.
+3. Menyusun tabel risiko (risiko | kemungkinan | dampak | mitigasi) untuk alternatif yang dipilih, lalu menulis keputusan beserta alasan kualitatif ketika selisih skor terlalu kecil untuk membedakan alternatif.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+**Prasyarat materi**
+
+- Sudah membaca [K-P02](../01-knowledge/06-01-02-k-p02.qmd), terutama bagian kriteria, bobot, dan satisficing.
+- Memiliki simpulan dari [S-P01](../02-skills/06-02-01-s-p01.qmd): daftar akar penyebab, kendala, dan need statement untuk masalahnya sendiri.
+- Memiliki minimal tiga alternatif solusi, termasuk satu yang murah atau sederhana.
+
+**Alat**
+
+- Spreadsheet gratis: Google Sheets atau LibreOffice Calc. Tidak perlu pemrograman.
+- Catatan: rumus di tutorial ini memakai pemisah titik koma (`;`), yang biasa dipakai pada pengaturan bahasa Indonesia. Jika spreadsheet Anda memakai pengaturan bahasa Inggris, ganti `;` dengan koma (`,`) dan ganti koma desimal dengan titik.
+
+**Data**
+
+- Jangan memasukkan data pribadi (nama lengkap, NIM, nomor telepon) ke spreadsheet atau ke chat AI. Cukup tulis nama mata kuliah secara umum, misalnya "Mata kuliah 1".
+
+**Kasus contoh yang dipakai di seluruh tutorial**
+
+Kasus berasal dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) Tim 11: "tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama". Tenggat dari dosen diperlakukan sebagai **kendala**, bukan akar penyebab.
+
+Serah-terima dari tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd) / [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd)):
+
+| No | Akar penyebab | Bukti dari S-P01 |
+|---|---|---|
+| 1 | Perkiraan jam terlalu optimis | Rasio jam nyata dibagi perkiraan = 1,64; 11 dari 11 tugas lebih lama dari perkiraan |
+| 2 | Tenggat tidak pernah dilihat bersama | Termasuk tiga penyebab teratas Pareto |
+| 3 | Tidak ada tenggat internal dalam tugas kelompok | 7 dari 40 catatan kendala |
+
+- Kendala: tanggal tenggat dari pengampu.
+- Pareto: tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 13, R02 15, R03 12).
+- Need statement (S-P01): "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok, agar pekerjaan tersebar ke beberapa minggu".
+
+Ringkasan pengguna dari C-P01 (kode anonim):
+
+- R01 (tingkat 2): baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya; perkiraan jamnya jauh terlalu rendah.
+- R02 (tingkat 1, aktif di kepanitiaan): menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat.
+- R03 (tingkat 2, ketua kelompok): menghadapi anggota yang baru mulai H-3.
+- Nilai bagi pengguna: yang dihargai adalah tidur cukup dan kualitas tugas, bukan sekadar "selesai".
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+Alur sepuluh langkah di bawah dapat diringkas sebagai berikut.
+
+```{mermaid}
+%%| fig-cap: "Alur prosedur S-P02: dari daftar alternatif sampai keputusan"
+%%| fig-alt: "Diagram alir sepuluh langkah: alternatif, kriteria, bobot disetujui, rubrik, skor, total SUMPRODUCT, uji sensitivitas, simulasi, tabel risiko, lalu keputusan. Dari uji sensitivitas ada cabang: jika selisih kecil, pakai alasan kualitatif."
+flowchart TD
+  L1["1. Daftar alternatif"] --> L2["2. Kriteria"]
+  L2 --> L3["3. Bobot berjumlah 1, disetujui sebelum skor"]
+  L3 --> L4["4. Rubrik skor 1-5"]
+  L4 --> L5["5. Beri skor"]
+  L5 --> L6["6. Total dengan SUMPRODUCT"]
+  L6 --> L7["7. Uji sensitivitas +/-0,10"]
+  L7 --> L8["8. Simulasi what-if dan titik impas"]
+  L8 --> L9["9. Tabel risiko"]
+  L9 --> L10["10. Keputusan"]
+  L7 -.->|"selisih kecil"| Q["Alasan kualitatif"]
+  Q -.-> L10
+```
+
+Alt text: diagram alir sepuluh langkah prosedur S-P02, dengan cabang menuju alasan kualitatif bila uji sensitivitas menunjukkan selisih skor yang kecil.
+
+**Langkah 1. Tulis daftar alternatif.**
+Buka spreadsheet baru. Di kolom A mulai baris 3, tulis minimal tiga alternatif. Untuk setiap alternatif, catat akar penyebab mana dari S-P01 yang disasarnya. Sertakan satu alternatif yang murah atau sederhana, dan boleh juga satu alternatif yang hanya menyasar kendala sebagai pembanding.
+Hasil yang diharapkan: minimal tiga alternatif dengan nama yang jelas, masing-masing diberi catatan akar penyebab yang disasar (atau keterangan "menyasar kendala").
+
+**Langkah 2. Tetapkan kriteria.**
+Di baris 1 mulai kolom B, tulis 3-6 kriteria. Kriteria menilai alternatif, jadi kriteria tidak boleh berupa nama alternatif. Usahakan nilai yang sulit diukur (misalnya tidur cukup dan kualitas tugas) tetap terwakili, misalnya lewat kriteria "Aman (risiko efek samping kecil)".
+Hasil yang diharapkan: daftar kriteria yang saling berbeda dan berlaku untuk semua alternatif.
+
+**Langkah 3. Tetapkan bobot (jumlah 1) sebelum memberi skor, dan catat siapa yang menyetujuinya.**
+Di baris 2, isi bobot tiap kriteria. Di sel G2 tulis `=SUM(B2:F2)` untuk memastikan jumlahnya 1. Di bawah tabel, tulis satu baris catatan: siapa yang menyetujui bobot dan kapan. Jika memakai bantuan AI, AI boleh menawarkan bobot awal, tetapi Anda sendiri yang menyetujui atau mengubahnya. Ini sejalan dengan tahap D butir b) di [Agent Package](../index.qmd): pengguna U02 pada C-P01 bingung menentukan bobot, sehingga Agent Package sekarang menawarkan bobot awal dan meminta pengguna menyetujuinya sebelum skor diisi.
+Hasil yang diharapkan: G2 menampilkan 1, dan ada catatan persetujuan bobot yang ditulis sebelum kolom skor diisi.
+
+**Langkah 4. Buat rubrik skor 1-5 dengan patokan per kriteria.**
+Di lembar kedua, tulis arti skor 1, 3, dan 5 untuk setiap kriteria. Contoh untuk kasus C-P01:
+
+| Kriteria | Skor 1 | Skor 3 | Skor 5 |
+|---|---|---|---|
+| Dampak pada akar penyebab | Tidak menyasar akar penyebab maupun kendala | Menyasar sebagian satu akar penyebab | Langsung menyasar akar penyebab utama |
+| Bisa dijalankan sendiri | Hampir seluruhnya butuh orang lain untuk mulai | Bisa dimulai sendiri, tetapi butuh bantuan di tengah jalan | Bisa dijalankan sendiri dari awal sampai akhir |
+| Ringan | Butuh banyak waktu atau tenaga tambahan setiap minggu | Butuh waktu rutin yang wajar | Hampir tidak menambah beban |
+| Aman (risiko efek samping kecil) | Efek samping besar, misalnya merusak relasi atau kualitas tugas | Ada efek samping yang bisa dikelola | Efek samping hampir tidak ada |
+| Tidak bergantung pihak lain (mandiri) | Hasilnya ditentukan keputusan pihak lain | Sebagian hasil bergantung pada pihak lain | Hasilnya tidak bergantung pada pihak lain |
+
+Skor 2 dan 4 dipakai untuk posisi di antara patokan; misalnya, alternatif yang hanya menyasar kendala (seperti D) diberi skor 2.
+
+Hasil yang diharapkan: setiap kriteria punya patokan tertulis, sehingga dua orang yang memberi skor bisa menjelaskan alasan angkanya.
+
+**Langkah 5. Beri skor.**
+Isi skor 1-5 untuk setiap alternatif di setiap kriteria (sel B3:F6), dengan merujuk rubrik langkah 4. Tulis satu kalimat alasan untuk skor yang paling Anda ragukan.
+Hasil yang diharapkan: semua sel skor terisi bilangan bulat 1-5, dan bobot di baris 2 tidak berubah setelah skor diisi.
+
+**Langkah 6. Hitung bobot x skor dan totalnya dengan SUMPRODUCT.**
+Di G3 tulis `=SUMPRODUCT(B$2:F$2;B3:F3)`, lalu salin ke G4:G6. Tanda `$` mengunci baris bobot. Di H3 tulis `=RANK(G3;G$3:G$6)` untuk peringkat, lalu salin ke bawah. Untuk memeriksa, hitung satu baris secara manual (bobot dikali skor per sel, lalu dijumlah).
+Hasil yang diharapkan: kolom total dan peringkat terisi, dan hitungan manual satu baris sama dengan hasil rumus.
+
+**Langkah 7. Uji sensitivitas +/-0,10.**
+Ubah **satu** bobot saja sebesar -0,10 atau +0,10. Jumlah bobot menjadi 0,90 atau 1,10, lalu bagi **semua** bobot dengan jumlah baru itu agar totalnya kembali 1. Di spreadsheet:
+
+- Salin baris bobot ke baris 9, lalu ubah satu sel (misalnya B9 `=B2-0,1`).
+- Di baris 10 tulis bobot yang sudah dinormalisasi: B10 `=B9/SUM($B$9:$F$9)`, salin ke C10:F10.
+- Hitung total baru: `=SUMPRODUCT($B$10:$F$10;B3:F3)` untuk setiap alternatif.
+- Ulangi untuk kelima kriteria, masing-masing -0,10 dan +0,10, sehingga ada 10 variasi.
+
+Catat peringkat 1 dan peringkat 2 pada setiap variasi.
+Hasil yang diharapkan: tabel 10 variasi yang menunjukkan apakah peringkat 1 selalu sama, dan alternatif mana yang bergantian di peringkat 2.
+
+**Langkah 8. Jalankan simulasi: what-if skor dan titik impas bobot.**
+Dua pertanyaan simulasi:
+
+- What-if skor: bagaimana jika skor yang paling diragukan (langkah 5) ternyata lebih rendah? Ubah sel itu satu per satu (misalnya skor Dampak alternatif peringkat 1 dari 5 menjadi 4, lalu 3) dan lihat peringkat baru. Bobot tidak diubah.
+- Titik impas bobot: turunkan bobot kriteria paling berat sedikit demi sedikit (bobot lain dinormalisasi agar jumlah tetap 1), sampai alternatif peringkat 2 menyamai peringkat 1. Catat bobot pada titik itu.
+
+Hasil yang diharapkan: dua tabel simulasi dan satu kalimat simpulan tentang asumsi mana yang paling menentukan keputusan.
+
+**Langkah 9. Buat tabel risiko.**
+Untuk setiap alternatif yang akan dijalankan, tulis risiko, kemungkinan (rendah/sedang/tinggi), dampak (rendah/sedang/tinggi), dan mitigasi. Prinsipnya mengikuti ISO 31000: kenali risiko, analisis kemungkinan dan dampaknya, lalu tentukan cara menanganinya.
+Hasil yang diharapkan: minimal dua risiko per alternatif terpilih, masing-masing dengan mitigasi yang bisa dikerjakan sendiri.
+
+**Langkah 10. Tulis keputusan.**
+Tulis keputusan dalam 3-5 kalimat: alternatif mana yang dijalankan, pada putaran berapa, dan alasannya. Jika selisih skor antara dua alternatif kecil dan peringkatnya bergantian pada uji sensitivitas, nyatakan bahwa skor tidak bisa membedakan keduanya, lalu pakai alasan kualitatif (misalnya akar penyebab mana yang hanya disasar oleh satu alternatif). Keputusan diambil oleh Anda sendiri, bukan oleh AI.
+Hasil yang diharapkan: paragraf keputusan yang menyebut alternatif, putaran, angka pendukung, dan alasan kualitatif bila diperlukan.
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+Contoh berikut menghasilkan ulang tabel di [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+
+### Masukan: alternatif, kriteria, dan bobot
+
+Alternatif:
+
+- A. Peta beban kerja semester + cek mingguan 15 menit
+- B. Tenggat internal + kontrak kerja kelompok (bagian anggota H-7, penggabungan H-3)
+- C. Pengingat otomatis (tanggal saja)
+- D. Meminta perpanjangan tenggat kepada pengampu (menyasar kendala, bukan akar penyebab)
+
+Kriteria dan bobot, ditetapkan sebelum memberi skor:
+
+| Kriteria | Bobot |
+|---|---|
+| Dampak pada akar penyebab | 0,35 |
+| Bisa dijalankan sendiri | 0,25 |
+| Ringan | 0,15 |
+| Aman (risiko efek samping kecil) | 0,15 |
+| Tidak bergantung pihak lain (mandiri) | 0,10 |
+| **Jumlah** (`=SUM(B2:F2)`) | **1,00** |
+
+### a) Tabel bobot x skor
+
+Skor 1-5:
+
+| Alternatif | Dampak (0,35) | Sendiri (0,25) | Ringan (0,15) | Aman (0,15) | Mandiri (0,10) |
+|---|---|---|---|---|---|
+| A | 5 | 4 | 3 | 4 | 5 |
+| B | 4 | 4 | 3 | 4 | 3 |
+| C | 2 | 5 | 5 | 4 | 5 |
+| D | 2 | 2 | 4 | 2 | 1 |
+
+Hasil kali bobot x skor per sel dan total:
+
+| Alternatif | Dampak | Sendiri | Ringan | Aman | Mandiri | Total (`=SUMPRODUCT`) | Peringkat |
+|---|---|---|---|---|---|---|---|
+| A | 1,75 | 1,00 | 0,45 | 0,60 | 0,50 | **4,30** | 1 |
+| C | 0,70 | 1,25 | 0,75 | 0,60 | 0,50 | **3,80** | 2 |
+| B | 1,40 | 1,00 | 0,45 | 0,60 | 0,30 | **3,75** | 3 |
+| D | 0,70 | 0,50 | 0,60 | 0,30 | 0,10 | **2,20** | 4 |
+
+Rumus yang dipakai (tata letak: bobot di B2:F2, skor A sampai D di B3:F6):
+
+```
+G2  =SUM(B2:F2)
+G3  =SUMPRODUCT(B$2:F$2;B3:F3)      (salin ke G4:G6)
+H3  =RANK(G3;G$3:G$6)               (salin ke H4:H6)
+```
+
+### b) Tabel sensitivitas
+
+Setiap baris mengubah satu bobot sebesar 0,10, lalu semua bobot dibagi jumlah barunya (0,90 atau 1,10). Isi sel: peringkat 1 / peringkat 2.
+
+| Bobot yang diubah | -0,10 | +0,10 |
+|---|---|---|
+| Dampak pada akar penyebab | A 4,22 / C 4,00 | A 4,36 / B 3,77 |
+| Bisa dijalankan sendiri | A 4,33 / B 3,72 | A 4,27 / C 3,91 |
+| Ringan | A 4,44 / B 3,83 | A 4,18 / C 3,91 |
+| Aman (risiko efek samping kecil) | A 4,33 / C 3,78 | A 4,27 / C 3,82 |
+| Tidak bergantung pihak lain (mandiri) | A 4,22 / B 3,83 | A 4,36 / C 3,91 |
+
+Rumus normalisasi untuk satu variasi (contoh Dampak -0,10):
+
+```
+B9   =B2-0,1          (C9:F9 = salinan C2:F2)
+B10  =B9/SUM($B$9:$F$9)  (salin ke C10:F10)
+I3   =SUMPRODUCT($B$10:$F$10;B3:F3)  (salin ke I4:I6)
+```
+
+Cara membaca: A tetap peringkat 1 pada kesepuluh variasi. Peringkat 2 diisi C pada 6 variasi dan B pada 4 variasi. Artinya pilihan A stabil, sedangkan B dan C tidak bisa dibedakan dengan skor (3,75 vs 3,80).
+
+### c) Tabel simulasi
+
+**What-if skor Dampak alternatif A** (bobot tetap; cukup ubah sel B3):
+
+| Skor Dampak A | A | C | B | D | Peringkat A |
+|---|---|---|---|---|---|
+| 5 | 4,30 | 3,80 | 3,75 | 2,20 | 1 |
+| 4 | 3,95 | 3,80 | 3,75 | 2,20 | 1 (selisih dengan C tinggal 0,15) |
+| 3 | 3,60 | 3,80 | 3,75 | 2,20 | 3 |
+
+Artinya keputusan memilih A sangat bergantung pada keyakinan bahwa A berdampak besar pada akar penyebab. Keyakinan ini perlu diperiksa lewat evaluasi nilai setelah putaran 1.
+
+**Titik impas bobot "Dampak pada akar penyebab"** (bobot lain dinormalisasi agar jumlah tetap 1):
+
+| Pembanding | Titik impas | Penjelasan |
+|---|---|---|
+| C terhadap A | Bobot Dampak turun dari 0,35 ke sekitar 0,22 atau lebih rendah | Di bawah titik itu, keunggulan C pada kriteria Sendiri dan Ringan lebih besar daripada keunggulan A pada Dampak |
+| B terhadap A | Tidak ada | B tidak pernah mengungguli A hanya dengan mengubah bobot Dampak, karena skor B tidak lebih tinggi dari A di kriteria mana pun |
+
+### d) Tabel risiko
+
+Keputusan C-P01: putaran 1 menjalankan A saja; putaran 2 menjalankan A dengan faktor koreksi (default 1,5 jika belum ada data), ditambah B untuk tugas kelompok. D tidak dipilih sebagai strategi. Tabel risiko di bawah karena itu hanya untuk A dan B.
+
+| Alternatif | Risiko | Kemungkinan | Dampak | Mitigasi |
+|---|---|---|---|---|
+| A | Perkiraan jam di peta beban kerja tetap optimis | Tinggi | Tinggi | Kalikan perkiraan jam dengan faktor koreksi (default 1,5 jika belum ada data), lalu perbarui faktornya dari catatan jam nyata |
+| A | Cek mingguan 15 menit tidak dijalankan | Sedang | Sedang | Pasang jadwal tetap di kalender pada hari dan jam yang sama setiap minggu; jika terlewat, jalankan keesokan harinya |
+| B | Anggota kelompok tidak menepati tenggat internal | Sedang | Tinggi | Sepakati tenggat internal (bagian anggota H-7, penggabungan H-3) di awal tugas, dan cek kemajuan sebelum H-7 |
+| B | Kontrak kelompok terasa kaku bagi anggota | Sedang | Sedang | Susun kontrak bersama, buat singkat, dan sepakati cara mengubahnya jika ada halangan |
+
+Dicocokkan dengan tabel risiko C-P01. Risiko "perkiraan jam tetap optimis" sama (kemungkinan Tinggi, dampak Tinggi). "Cek mingguan tidak dijalankan" sejalan dengan "peta beban kerja ditinggalkan setelah 2–3 minggu" di C-P01, tetapi C-P01 menilai dampaknya Tinggi. "Anggota tidak menepati tenggat internal" melengkapi risiko "anggota tidak menyepakati tenggat internal" di C-P01. C-P01 juga mencatat risiko "pemilihan alternatif diserahkan ke AI", yang tidak dimasukkan di sini karena bukan risiko dari alternatif A atau B.
+
+### Hasil per putaran (evaluasi nilai)
+
+Tabel ini dari C-P01 dan menunjukkan bahwa keputusan dievaluasi dengan nilai pengguna (jam minggu puncak dan malam kurang tidur), bukan hanya "tugas selesai".
+
+| Kondisi | Mulai | Jam minggu puncak | Malam kurang tidur | Rasio |
+|---|---|---|---|---|
+| Kondisi awal | H-6 | 38 | 5 | 1,6 |
+| Putaran 1 (A) | H-10 | 31 | 3 | 1,6 |
+| Putaran 2 (A + faktor koreksi, ditambah B) | H-15 | 24 | 1 | 1,1 |
+| Target | >= H-14 | <= 25 | <= 2 | <= 1,2 |
+
+### Keputusan contoh
+
+A dipilih untuk putaran 1 karena totalnya tertinggi (4,30) dan tetap peringkat 1 pada kesepuluh variasi sensitivitas. Untuk putaran 2, B ditambahkan walaupun totalnya (3,75) sedikit di bawah C (3,80). Selisih itu terlalu kecil dan peringkat 2 bergantian antara B dan C, sehingga keputusan memakai alasan kualitatif: B satu-satunya alternatif yang menyasar penyebab nomor 3 (tidak ada tenggat internal dalam tugas kelompok). D tidak dipilih sebagai strategi karena menyasar kendala, bukan akar penyebab. Bertanya kepada pengampu tetap hak dan keputusan mahasiswa sendiri, bukan AI.
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+| Gejala | Penyebab | Cara memeriksa | Perbaikan |
+|---|---|---|---|
+| Bobot tidak berjumlah 1 | Bobot diketik ulang atau dibulatkan sendiri-sendiri | Lihat sel `=SUM(B2:F2)`; hasilnya harus 1 | Sesuaikan satu bobot, atau bagi semua bobot dengan jumlahnya: `=B2/SUM($B$2:$F$2)` |
+| Skor diberikan sebelum bobot | Bobot disusun setelah melihat skor, sehingga bisa diatur agar alternatif favorit menang | Periksa catatan persetujuan bobot (langkah 3): apakah ditulis sebelum skor? | Kosongkan skor, tetapkan dan setujui bobot dulu, lalu isi ulang skor dengan rubrik |
+| Satu kriteria terlalu dominan | Bobot satu kriteria jauh lebih besar dari yang lain, sehingga kriteria lain tidak berpengaruh | Jalankan uji sensitivitas dan simulasi titik impas; jika peringkat berubah begitu bobot itu sedikit diturunkan, keputusan bergantung pada satu kriteria saja | Tinjau ulang bobot dengan pihak yang menyetujuinya, atau pecah kriteria itu menjadi dua kriteria yang lebih spesifik |
+| Total berbeda dengan hitungan manual | Rentang rumus bergeser saat disalin (tanda `$` hilang), ada sel kosong, atau skor tersimpan sebagai teks | Klik sel total dan periksa rentang rumus; hitung manual satu baris | Kunci baris bobot dengan `B$2:F$2`, isi sel kosong, ubah format sel menjadi angka |
+| Hasil rumus error karena pemisah | Pengaturan bahasa spreadsheet memakai koma, bukan titik koma | Lihat pesan error rumus | Ganti `;` dengan `,` dan koma desimal dengan titik |
+
+**Kondisi berhasil.** Praktik dianggap berhasil jika: (1) jumlah bobot sama dengan 1 dan ada catatan bahwa bobot disetujui sebelum skor; (2) total dari rumus sama dengan hitungan manual minimal satu baris; (3) tabel sensitivitas berisi 10 variasi; (4) ada minimal satu simulasi what-if dan satu titik impas; (5) tabel risiko memiliki mitigasi untuk setiap risiko; (6) paragraf keputusan menyebut alasan kualitatif bila selisih skor kecil. Untuk kasus contoh, angka Anda harus sama persis dengan bagian Contoh masukan dan hasil: 4,30 / 3,80 / 3,75 / 2,20.
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+**Tugas.** Pakai simpulan S-P01 untuk masalah akademik Anda sendiri. Susun minimal tiga alternatif (satu di antaranya murah atau sederhana), 3-6 kriteria, dan bobot yang disetujui sebelum skor. Kerjakan langkah 1-10 di spreadsheet, lalu kumpulkan tautan spreadsheet (akses lihat saja) dan paragraf keputusan. Jangan cantumkan data pribadi.
+
+**Rubrik penilaian**
+
+| Kriteria | Belum | Cukup | Baik |
+|---|---|---|---|
+| Alternatif | Kurang dari tiga alternatif, atau tidak dikaitkan dengan akar penyebab | Tiga alternatif, sebagian dikaitkan dengan akar penyebab | Minimal tiga alternatif, termasuk satu yang sederhana, semuanya dikaitkan dengan akar penyebab atau kendala |
+| Bobot dan rubrik | Bobot tidak berjumlah 1 atau ditetapkan setelah skor | Bobot berjumlah 1, tetapi tidak ada catatan persetujuan atau rubrik skor | Bobot berjumlah 1, disetujui sebelum skor, dan ada rubrik patokan 1-5 per kriteria |
+| Perhitungan | Total dihitung manual tanpa rumus atau ada kesalahan | Rumus `SUMPRODUCT` benar, tetapi tidak ada pemeriksaan manual | Rumus benar, dan satu baris dicek manual dengan hasil sama |
+| Sensitivitas dan simulasi | Tidak ada | Sensitivitas dikerjakan sebagian atau tanpa normalisasi | Sepuluh variasi sensitivitas dengan normalisasi, ditambah what-if dan titik impas beserta simpulannya |
+| Risiko | Tidak ada tabel risiko | Risiko ditulis tanpa mitigasi yang jelas | Minimal dua risiko per alternatif terpilih, dengan kemungkinan, dampak, dan mitigasi yang bisa dikerjakan |
+| Keputusan | Keputusan hanya menyebut skor tertinggi, atau diserahkan ke AI | Keputusan beralasan, tetapi mengabaikan hasil sensitivitas | Keputusan mempertimbangkan sensitivitas, risiko, dan alasan kualitatif bila selisih skor kecil |
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+- Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. https://doi.org/10.1007/978-1-4615-1495-4
+  Mendukung dasar decision matrix berbobot, pemilihan kriteria dan bobot, serta analisis sensitivitas yang dipakai pada langkah 2-8.
+- Edwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. *Organizational Behavior and Human Decision Processes, 60*(3), 306-325. https://doi.org/10.1006/obhd.1994.1087
+  Mendukung metode sederhana memberi bobot kriteria lalu menjumlahkan skor berbobot, yang dipakai pada langkah 3 dan 6.
+- International Organization for Standardization. (2018). *ISO 31000:2018 Risk management - Guidelines*. https://www.iso.org/standard/65694.html
+  Mendukung prinsip mengidentifikasi, menganalisis, dan menangani risiko yang dipakai untuk tabel risiko pada langkah 9.
+
+**Izin penggunaan data.** Semua angka contoh berasal dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) Tim 11 dan tidak memakai data pribadi. Responden dan penguji hanya disebut dengan kode anonim (R01–R03).
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** menyusun draf prosedur, tabel contoh, tabel simulasi, dan tabel troubleshooting S-P02.
+- **Pengecekan manusia:** Owen Reyhan Martua Pasaribu membuka setiap tautan referensi, menghitung ulang setiap angka, dan mencocokkannya dengan C-P01.
+- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Ringkasan R01–R03 dikutip dari C-P01 (Tim 11).
+- **Batasan:** skor 1-5 dan bobot pada contoh adalah penilaian Tim 11 untuk satu kasus, sehingga hasil decision matrix ini tidak bisa dipakai langsung untuk masalah mahasiswa lain; selain pengecekan ulang perhitungan oleh reviewer Tim 01, tutorial ini belum diuji oleh pengguna sasaran di luar tim.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+**Reviewer dari tim lain:** AgastyaTristan (Tim 01), review di PR #28, 6 Desember 2026.
+
+**Bukti uji:** Reviewer Tim 01 (AgastyaTristan) menjalankan ulang langkah 3–8 di spreadsheet memakai rumus di tutorial (`SUM`, `SUMPRODUCT`, `RANK`, dan normalisasi bobot). Hasilnya cocok dengan file: total 4,30 / 3,80 / 3,75 / 2,20; A tetap peringkat 1 pada kesepuluh variasi sensitivitas (peringkat 2 diisi C enam kali dan B empat kali); what-if skor Dampak A 5 / 4 / 3 sama; titik impas bobot Dampak 0,22. Pengecekan ini dicatat sebagai bukti uji awal oleh pembaca dari tim lain. Uji pengguna U06 (mahasiswa di luar Tim 11 dan Tim 12 yang memakai langkah S-P02 untuk masalahnya sendiri) belum dilakukan.
+
+| No | Temuan reviewer | Tanggapan | Revisi |
+|---|---|---|---|
+| 1 | Masih ada dua penanda yang menunggu Tim 11, di need statement dan di tabel risiko; perlu dicocokkan dengan C-P01 sebelum status naik ke reviewed. | Diperbaiki. | Need statement dilengkapi sesuai S-P01, dan catatan di bawah tabel risiko dicocokkan dengan tabel risiko C-P01. |
+| 2 | Catatan AI menyebut tutorial belum diuji pengguna di luar tim; percobaan reviewer boleh dicatat sebagai bukti uji awal. | Diperbaiki. | Pengecekan ulang reviewer dicatat di Bukti uji sebagai uji awal. Uji pengguna U06 menyusul dan akan ditambahkan di bagian yang sama. |
+
+**Refleksi:** diisi setelah review lintas tim.
+
+**Tautan PR/Issue:** [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28)

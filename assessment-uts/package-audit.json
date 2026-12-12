@@ -1,0 +1,2602 @@
+[
+  {
+    "nim": "18222009",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222009\\kasus_1_18222009.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222009",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222009\\kasus_2a_18222009.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222009",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222009\\kasus_2b_18222009.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222009",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222009\\kasus_3a_18222009.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222009",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222009\\kasus_3b_18222009.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225001",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225001\\kasus_1_18225001.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225001",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225001\\kasus_2a_18225001.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225001",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225001\\kasus_2b_18225001.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225001",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225001\\kasus_3a_18225001.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225001",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225001\\kasus_3b_18225001.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225003",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225003\\kasus_1_18225003.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225003",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225003\\kasus_2a_18225003.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225003",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225003\\kasus_2b_18225003.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225003",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225003\\kasus_3a_18225003.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225003",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225003\\kasus_3b_18225003.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225007",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225007\\kasus_1_18225007.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225007",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225007\\kasus_2a_18225007.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225007",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225007\\kasus_2b_18225007.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225007",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225007\\kasus_3a_18225007.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225007",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225007\\kasus_3b_18225007.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225011",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225011\\kasus_1_18225011.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225011",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225011\\kasus_2a_18225011.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225011",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225011\\kasus_2b_18225011.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225011",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225011\\kasus_3a_18225011.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225011",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225011\\kasus_3b_18225011.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225013",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225013\\kasus_1_18225013.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225013",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225013\\kasus_2a_18225013.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225013",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225013\\kasus_2b_18225013.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225013",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225013\\kasus_3a_18225013.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225013",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225013\\kasus_3b_18225013.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225015",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225015\\kasus_1_18225015.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225015",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225015\\kasus_2a_18225015.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225015",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225015\\kasus_2b_18225015.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225015",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225015\\kasus_3a_18225015.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225015",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225015\\kasus_3b_18225015.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225017",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225017\\kasus_1_18225017.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225017",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225017\\kasus_2a_18225017.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225017",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225017\\kasus_2b_18225017.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225017",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225017\\kasus_3a_18225017.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225017",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225017\\kasus_3b_18225017.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225021",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225021\\kasus_1_18225021.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225021",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225021\\kasus_2a_18225021.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225021",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225021\\kasus_2b_18225021.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225021",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225021\\kasus_3a_18225021.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225021",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225021\\kasus_3b_18225021.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225025",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225025\\kasus_1_18225025.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225025",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225025\\kasus_2a_18225025.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225025",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225025\\kasus_2b_18225025.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225025",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225025\\kasus_3a_18225025.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225025",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225025\\kasus_3b_18225025.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225029",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225029\\kasus_1_18225029.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225029",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225029\\kasus_2a_18225029.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225029",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225029\\kasus_2b_18225029.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225029",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225029\\kasus_3a_18225029.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225029",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225029\\kasus_3b_18225029.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225033",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225033\\kasus_1_18225033.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225033",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225033\\kasus_2a_18225033.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225033",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225033\\kasus_2b_18225033.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225033",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225033\\kasus_3a_18225033.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225033",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225033\\kasus_3b_18225033.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225035",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225035\\kasus_1_18225035.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225035",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225035\\kasus_2a_18225035.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225035",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225035\\kasus_2b_18225035.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225035",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225035\\kasus_3a_18225035.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225035",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225035\\kasus_3b_18225035.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225039",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225039\\kasus_1_18225039.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225039",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225039\\kasus_2a_18225039.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225039",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225039\\kasus_2b_18225039.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225039",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225039\\kasus_3a_18225039.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225039",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225039\\kasus_3b_18225039.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225041",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225041\\kasus_1_18225041.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225041",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225041\\kasus_2a_18225041.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225041",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225041\\kasus_2b_18225041.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225041",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225041\\kasus_3a_18225041.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225041",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225041\\kasus_3b_18225041.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225043",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225043\\kasus_1_18225043.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225043",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225043\\kasus_2a_18225043.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225043",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225043\\kasus_2b_18225043.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225043",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225043\\kasus_3a_18225043.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225043",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225043\\kasus_3b_18225043.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225047",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225047\\kasus_1_18225047.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225047",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225047\\kasus_2a_18225047.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225047",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225047\\kasus_2b_18225047.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225047",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225047\\kasus_3a_18225047.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225047",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225047\\kasus_3b_18225047.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225049",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225049\\kasus_1_18225049.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225049",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225049\\kasus_2a_18225049.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225049",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225049\\kasus_2b_18225049.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225049",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225049\\kasus_3a_18225049.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225049",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225049\\kasus_3b_18225049.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225051",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225051\\kasus_1_18225051.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225051",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225051\\kasus_2a_18225051.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225051",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225051\\kasus_2b_18225051.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225051",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225051\\kasus_3a_18225051.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225051",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225051\\kasus_3b_18225051.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225053",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225053\\kasus_1_18225053.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225053",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225053\\kasus_2a_18225053.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225053",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225053\\kasus_2b_18225053.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225053",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225053\\kasus_3a_18225053.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225053",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225053\\kasus_3b_18225053.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225055",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225055\\kasus_1_18225055.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225055",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225055\\kasus_2a_18225055.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225055",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225055\\kasus_2b_18225055.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225055",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225055\\kasus_3a_18225055.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225055",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225055\\kasus_3b_18225055.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225057",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225057\\kasus_1_18225057.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225057",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225057\\kasus_2a_18225057.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225057",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225057\\kasus_2b_18225057.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225057",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225057\\kasus_3a_18225057.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225057",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225057\\kasus_3b_18225057.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225059",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225059\\kasus_1_18225059.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225059",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225059\\kasus_2a_18225059.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225059",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225059\\kasus_2b_18225059.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225059",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225059\\kasus_3a_18225059.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225059",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225059\\kasus_3b_18225059.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225061",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225061\\kasus_1_18225061.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225061",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225061\\kasus_2a_18225061.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225061",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225061\\kasus_2b_18225061.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225061",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225061\\kasus_3a_18225061.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225061",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225061\\kasus_3b_18225061.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225063",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225063\\kasus_1_18225063.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225063",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225063\\kasus_2a_18225063.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225063",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225063\\kasus_2b_18225063.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225063",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225063\\kasus_3a_18225063.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225063",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225063\\kasus_3b_18225063.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225065",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225065\\kasus_1_18225065.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225065",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225065\\kasus_2a_18225065.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225065",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225065\\kasus_2b_18225065.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225065",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225065\\kasus_3a_18225065.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225065",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225065\\kasus_3b_18225065.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225067",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225067\\kasus_1_18225067.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225067",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225067\\kasus_2a_18225067.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225067",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225067\\kasus_2b_18225067.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225067",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225067\\kasus_3a_18225067.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225067",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225067\\kasus_3b_18225067.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225069",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225069\\kasus_1_18225069.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225069",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225069\\kasus_2a_18225069.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225069",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225069\\kasus_2b_18225069.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225069",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225069\\kasus_3a_18225069.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225069",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225069\\kasus_3b_18225069.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225071",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225071\\kasus_1_18225071.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225071",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225071\\kasus_2a_18225071.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225071",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225071\\kasus_2b_18225071.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225071",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225071\\kasus_3a_18225071.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225071",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225071\\kasus_3b_18225071.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225075",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225075\\kasus_1_18225075.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225075",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225075\\kasus_2a_18225075.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225075",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225075\\kasus_2b_18225075.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225075",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225075\\kasus_3a_18225075.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225075",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225075\\kasus_3b_18225075.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225077",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225077\\kasus_1_18225077.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225077",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225077\\kasus_2a_18225077.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225077",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225077\\kasus_2b_18225077.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225077",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225077\\kasus_3a_18225077.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225077",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225077\\kasus_3b_18225077.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225081",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225081\\kasus_1_18225081.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225081",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225081\\kasus_2a_18225081.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225081",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225081\\kasus_2b_18225081.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225081",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225081\\kasus_3a_18225081.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225081",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225081\\kasus_3b_18225081.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225085",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225085\\kasus_1_18225085.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225085",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225085\\kasus_2a_18225085.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225085",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225085\\kasus_2b_18225085.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225085",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225085\\kasus_3a_18225085.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225085",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225085\\kasus_3b_18225085.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225087",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225087\\kasus_1_18225087.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225087",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225087\\kasus_2a_18225087.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225087",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225087\\kasus_2b_18225087.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225087",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225087\\kasus_3a_18225087.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225087",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225087\\kasus_3b_18225087.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225091",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225091\\kasus_1_18225091.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225091",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225091\\kasus_2a_18225091.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225091",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225091\\kasus_2b_18225091.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225091",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225091\\kasus_3a_18225091.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225091",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225091\\kasus_3b_18225091.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225093",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225093\\kasus_1_18225093.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225093",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225093\\kasus_2a_18225093.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225093",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225093\\kasus_2b_18225093.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225093",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225093\\kasus_3a_18225093.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225093",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225093\\kasus_3b_18225093.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225095",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225095\\kasus_1_18225095.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225095",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225095\\kasus_2a_18225095.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225095",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225095\\kasus_2b_18225095.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225095",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225095\\kasus_3a_18225095.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225095",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225095\\kasus_3b_18225095.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225097",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225097\\kasus_1_18225097.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225097",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225097\\kasus_2a_18225097.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225097",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225097\\kasus_2b_18225097.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225097",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225097\\kasus_3a_18225097.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225097",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225097\\kasus_3b_18225097.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225099",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225099\\kasus_1_18225099.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225099",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225099\\kasus_2a_18225099.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225099",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225099\\kasus_2b_18225099.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225099",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225099\\kasus_3a_18225099.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225099",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225099\\kasus_3b_18225099.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225101",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225101\\kasus_1_18225101.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225101",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225101\\kasus_2a_18225101.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225101",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225101\\kasus_2b_18225101.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225101",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225101\\kasus_3a_18225101.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225101",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225101\\kasus_3b_18225101.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225103",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225103\\kasus_1_18225103.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225103",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225103\\kasus_2a_18225103.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225103",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225103\\kasus_2b_18225103.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225103",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225103\\kasus_3a_18225103.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225103",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225103\\kasus_3b_18225103.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225107",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225107\\kasus_1_18225107.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225107",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225107\\kasus_2a_18225107.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225107",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225107\\kasus_2b_18225107.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225107",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225107\\kasus_3a_18225107.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225107",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225107\\kasus_3b_18225107.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225113",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225113\\kasus_1_18225113.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225113",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225113\\kasus_2a_18225113.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225113",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225113\\kasus_2b_18225113.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225113",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225113\\kasus_3a_18225113.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225113",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225113\\kasus_3b_18225113.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225117",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225117\\kasus_1_18225117.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225117",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225117\\kasus_2a_18225117.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225117",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225117\\kasus_2b_18225117.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225117",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225117\\kasus_3a_18225117.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225117",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225117\\kasus_3b_18225117.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "07381119",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\07381119\\kasus_1_07381119.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "07381119",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\07381119\\kasus_2a_07381119.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "07381119",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\07381119\\kasus_2b_07381119.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "07381119",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\07381119\\kasus_3a_07381119.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "07381119",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\07381119\\kasus_3b_07381119.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "73811190",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\73811190\\kasus_1_73811190.zip",
+    "available": true,
+    "target": "Ali, ID K1-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "73811190",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\73811190\\kasus_2a_73811190.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "73811190",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\73811190\\kasus_2b_73811190.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "73811190",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\73811190\\kasus_3a_73811190.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "73811190",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\73811190\\kasus_3b_73811190.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222041",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222041\\kasus_1_18222041.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222041",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222041\\kasus_2a_18222041.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222041",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222041\\kasus_2b_18222041.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222041",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222041\\kasus_3a_18222041.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18222041",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18222041\\kasus_3b_18222041.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18223103",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18223103\\kasus_1_18223103.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18223103",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18223103\\kasus_2a_18223103.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18223103",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18223103\\kasus_2b_18223103.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18223103",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18223103\\kasus_3a_18223103.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18223103",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18223103\\kasus_3b_18223103.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225005",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225005\\kasus_1_18225005.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225005",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225005\\kasus_2a_18225005.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225005",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225005\\kasus_2b_18225005.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225005",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225005\\kasus_3a_18225005.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225005",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225005\\kasus_3b_18225005.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225019",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225019\\kasus_1_18225019.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225019",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225019\\kasus_2a_18225019.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225019",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225019\\kasus_2b_18225019.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225019",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225019\\kasus_3a_18225019.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225019",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225019\\kasus_3b_18225019.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225023",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225023\\kasus_1_18225023.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225023",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225023\\kasus_2a_18225023.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225023",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225023\\kasus_2b_18225023.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225023",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225023\\kasus_3a_18225023.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225023",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225023\\kasus_3b_18225023.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225027",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225027\\kasus_1_18225027.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225027",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225027\\kasus_2a_18225027.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225027",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225027\\kasus_2b_18225027.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225027",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225027\\kasus_3a_18225027.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225027",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225027\\kasus_3b_18225027.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225037",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225037\\kasus_1_18225037.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225037",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225037\\kasus_2a_18225037.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225037",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225037\\kasus_2b_18225037.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225037",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225037\\kasus_3a_18225037.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225037",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225037\\kasus_3b_18225037.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225045",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225045\\kasus_1_18225045.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225045",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225045\\kasus_2a_18225045.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225045",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225045\\kasus_2b_18225045.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225045",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225045\\kasus_3a_18225045.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225045",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225045\\kasus_3b_18225045.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225073",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225073\\kasus_1_18225073.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225073",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225073\\kasus_2a_18225073.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225073",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225073\\kasus_2b_18225073.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225073",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225073\\kasus_3a_18225073.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225073",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225073\\kasus_3b_18225073.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225079",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225079\\kasus_1_18225079.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225079",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225079\\kasus_2a_18225079.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225079",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225079\\kasus_2b_18225079.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225079",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225079\\kasus_3a_18225079.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225079",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225079\\kasus_3b_18225079.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225083",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225083\\kasus_1_18225083.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225083",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225083\\kasus_2a_18225083.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225083",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225083\\kasus_2b_18225083.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225083",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225083\\kasus_3a_18225083.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225083",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225083\\kasus_3b_18225083.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225089",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225089\\kasus_1_18225089.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225089",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225089\\kasus_2a_18225089.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225089",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225089\\kasus_2b_18225089.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225089",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225089\\kasus_3a_18225089.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225089",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225089\\kasus_3b_18225089.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225105",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225105\\kasus_1_18225105.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225105",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225105\\kasus_2a_18225105.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225105",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225105\\kasus_2b_18225105.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225105",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225105\\kasus_3a_18225105.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225105",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225105\\kasus_3b_18225105.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225109",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225109\\kasus_1_18225109.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225109",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225109\\kasus_2a_18225109.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225109",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225109\\kasus_2b_18225109.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225109",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225109\\kasus_3a_18225109.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225109",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225109\\kasus_3b_18225109.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225115",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225115\\kasus_1_18225115.zip",
+    "available": true,
+    "target": "Fajar, ID K1-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225115",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225115\\kasus_2a_18225115.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225115",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225115\\kasus_2b_18225115.zip",
+    "available": true,
+    "target": "Budi, ID K2-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225115",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225115\\kasus_3a_18225115.zip",
+    "available": true,
+    "target": "Ali, ID K3-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225115",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225115\\kasus_3b_18225115.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225119",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225119\\kasus_1_18225119.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225119",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225119\\kasus_2a_18225119.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225119",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225119\\kasus_2b_18225119.zip",
+    "available": true,
+    "target": "Fajar, ID K2-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225119",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225119\\kasus_3a_18225119.zip",
+    "available": true,
+    "target": "Budi, ID K3-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225119",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225119\\kasus_3b_18225119.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225123",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225123\\kasus_1_18225123.zip",
+    "available": true,
+    "target": "Dimas, ID K1-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225123",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225123\\kasus_2a_18225123.zip",
+    "available": true,
+    "target": "Ali, ID K2-01",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225123",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225123\\kasus_2b_18225123.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225123",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225123\\kasus_3a_18225123.zip",
+    "available": true,
+    "target": "Elsa, ID K3-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225123",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225123\\kasus_3b_18225123.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225121",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225121\\kasus_1_18225121.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225121",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225121\\kasus_2a_18225121.zip",
+    "available": true,
+    "target": "Elsa, ID K2-05",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225121",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225121\\kasus_2b_18225121.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225121",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225121\\kasus_3a_18225121.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225121",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225121\\kasus_3b_18225121.zip",
+    "available": true,
+    "target": "Cyntia, ID K3-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225111",
+    "sesi": "uts-1",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225111\\kasus_1_18225111.zip",
+    "available": true,
+    "target": "Budi, ID K1-02",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225111",
+    "sesi": "uts-2a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225111\\kasus_2a_18225111.zip",
+    "available": true,
+    "target": "Cyntia, ID K2-03",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225111",
+    "sesi": "uts-2b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225111\\kasus_2b_18225111.zip",
+    "available": true,
+    "target": "Dimas, ID K2-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225111",
+    "sesi": "uts-3a",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225111\\kasus_3a_18225111.zip",
+    "available": true,
+    "target": "Dimas, ID K3-04",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  },
+  {
+    "nim": "18225111",
+    "sesi": "uts-3b",
+    "path": "C:\\github\\kipp-students\\lk\\lk-UTS\\peserta\\18225111\\kasus_3b_18225111.zip",
+    "available": true,
+    "target": "Fajar, ID K3-06",
+    "prompt_sha256": "c512a8b26c9ad38bd4fe0368ea13db546ecf25e6cc3894a70537de02770d7e11"
+  }
+]

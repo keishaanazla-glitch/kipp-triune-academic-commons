@@ -7,39 +7,193 @@ theme: "writing"
 owner: "Tim 06"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk membantu menyusun draf panduan dan contoh kalimat; semua langkah diperiksa manusia dan belum diuji ke pengguna nyata. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **revisi paragraf, koherensi, dan argumentasi**.]
+
+Pengguna dapat mendemonstrasikan **revisi paragraf** yang meliputi tiga hal:
+
+1. **Koherensi antarkalimat** — kalimat dalam satu paragraf tersambung, tidak melompat, dan punya satu ide utama.
+2. **Koherensi antarparagraf** — paragraf berikutnya menyambung dengan paragraf sebelumnya, bukan tulisan yang terasa seperti blok-blok terpisah.
+3. **Argumentasi** — klaim di dalam paragraf didukung bukti, alasan, atau sitasi yang benar, bukan hanya pernyataan yang terasa meyakinkan.
+
+Setelah menyelesaikan panduan ini, pengguna dapat: menemukan paragraf yang paling perlu direvisi, memberi alasan perbaikan, dan memeriksa apakah hasil revisinya benar-benar lebih baik.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+- Draf tulisan sendiri yang sudah memiliki beberapa paragraf (tidak harus rapi; justru draf yang masih kasar cocok).
+- Editor teks apa pun (Word, Google Docs, VS Code).
+- Pemeriksa referensi: Google Scholar, DOI resolver (`https://doi.org/...`), atau PDF paper aslinya.
+- AI generatif (ChatGPT, Gemini, Claude) — opsional, dipakai sebagai pembantu, bukan penulis pengganti.
+- Daftar pertanyaan pemeriksa yang ada di bagian "Latihan mandiri".
+- Semua contoh di panduan ini memakai data fiktif atau draf milik penulis sendiri. Tidak ada data pribadi atau responden yang dibagikan.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+Lakukan langkah berikut pada satu paragraf paling bermasalah, bukan pada seluruh draf sekaligus.
+
+### 1. Tandai satu ide utama per paragraf
+
+Baca paragraf, lalu jawab satu pertanyaan: **"Kalau orang lain hanya baca kalimat pertama, sudah paham isi paragraf ini atau belum?"**
+
+- Kalau sudah → paragraf ini punya satu ide utama yang jelas.
+- Kalau belum → tandai paragraf ini sebagai prioritas revisi.
+
+### 2. Cek alur antarkalimat dan antarparagraf
+
+Baca dua kalimat berurutan, lalu tanya: **"Kalimat kedua ini lanjutan dari kalimat pertama, atau awal topik baru?"**
+
+- Kalau lanjutan → aman.
+- Kalau awal topik baru tanpa jembatan → tandai sebagai tempat perlu kalimat transisi.
+
+Setelah itu, cek sambungan **antarparagraf**:
+
+1. Baca kalimat **terakhir** paragraf sebelumnya.
+2. Baca kalimat **pertama** paragraf berikutnya.
+3. Kalau keduanya masih terasa dua topik berbeda, tambahkan kalimat transisi di awal paragraf berikutnya yang menyebut kata kunci dari paragraf sebelumnya.
+
+**Contoh sambungan antarparagraf:**
+
+> **Akhir paragraf 1:** "Hasil uji ini menunjukkan bahwa draf AI yang terlihat rapi bisa menyembunyikan kesalahan analisis."
+>
+> **Awal paragraf 2:** "Kesalahan analisis seperti itu penting dicatat karena draf yang kelihatan selesai bisa memberi kepercayaan palsu kepada pembaca."
+
+Kalau dibaca berurutan, kalimat awal paragraf 2 mengulang kata kunci dari akhir paragraf 1, sehingga alurnya tidak melompat.
+
+### 3. Tandai jenis kalimat: klaim atau bukti
+
+Di dalam satu paragraf, tandai setiap kalimat sebagai:
+
+- **Klaim** — pernyataan yang perlu dibuktikan.
+- **Bukti** — data, contoh, hasil penelitian, atau sitasi yang mendukung klaim.
+- **Penjelasan** — alasan mengapa bukti itu berarti.
+
+Paragraf yang sehat biasanya punya minimal satu bukti dan satu penjelasan. Paragraf yang hanya berisi klaim tanpa bukti akan terasa "asal ngomong", seperti yang sering disebutkan mahasiswa saat ditanya kesulitan menulis.
+
+### 4. Perbaiki kalimat yang terlalu kaku
+
+Kalimat hasil AI sering terlalu teknis dan terasa seperti template. Cara paling aman adalah bukan menulis ulang semuanya, tetapi meminta AI **mengkritik**, bukan menulis ulang. Contoh perintah yang aman:
+
+> "Baca paragraf ini, lalu sebutkan bagian mana yang terasa kaku atau tidak mengikuti gaya tulisanku. Jangan tulis ulang paragrafnya."
+
+Dengan begitu, yang menulis ulang tetap penulisnya, bukan AI. Kalau kamu sudah punya draf yang lebih panjang, gunakan template [P-W02 Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd) supaya format kritiknya lebih terstruktur.
+
+### 5. Cek sitasi yang dipakai di paragraf
+
+Setiap sitasi di paragraf harus dicek ke sumber aslinya:
+
+1. Buka DOI atau judul paper di Google Scholar.
+2. Pastikan klaim yang dikutip benar-benar ada di paper tersebut, bukan hanya di abstrak.
+3. Kalau klaimnya tidak ada, ganti sitasi atau hapus klaim.
+
+Langkah ini penting karena dari wawancara singkat ke 3 mahasiswa luar tim (kode anonim **R01, R02, R03**), masalah paling sering disebut adalah: (a) sulit menemukan referensi yang pas, (b) sulit mengecek ulang sitasi, dan (c) sitasi hasil AI kadang ngarang atau tidak sesuai isi paper.
+
+### 6. Tulis ulang dengan urutan klaim → bukti → penjelasan
+
+Setelah tahu masalahnya, tulis ulang paragraf dengan pola:
+
+1. Kalimat pertama: klaim utama.
+2. Kalimat berikutnya: bukti (data, contoh, atau sitasi yang sudah dicek).
+3. Kalimat terakhir: penjelasan kenapa bukti itu mendukung klaim.
+
+Polanya bukan aturan mati, tetapi cukup sebagai pembanding ketika paragraf terasa melompat.
+
+### 7. Verifikasi hasil revisi
+
+Cek kembali hasil revisi dengan pertanyaan pemeriksa di bagian "Latihan mandiri". Kalau masih ada masalah, ulangi dari langkah 1 pada paragraf tersebut.
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+Berikut ilustrasi proses revisi pada satu paragraf. Contoh ini dibuat untuk demonstrasi, bukan hasil uji pada draf mahasiswa; hasil uji nyata dicatat di bagian "Peer review, uji pengguna, dan refleksi".
+
+**Paragraf sebelum revisi:**
+
+> AI generatif banyak dipakai mahasiswa. Mahasiswa merasa terbantu. Namun ada kekhawatiran tentang plagiarisme. Penelitian menunjukkan pengaruh yang berbeda-beda. Oleh karena itu perlu aturan yang jelas.
+
+**Hasil pemeriksaan:**
+
+- Kalimat pertama: klaim tanpa bukti.
+- Kalimat kedua: klaim tanpa bukti.
+- Kalimat ketiga: klaim, tapi tidak disambungkan.
+- Kalimat keempat: klaim sangat umum, tidak menyebut penelitian apa.
+- Kalimat kelima: kesimpulan yang belum didukung bukti.
+
+**Paragraf sesudah revisi (contoh pola klaim → bukti → penjelasan):**
+
+> AI generatif banyak dipakai mahasiswa untuk membantu menulis draf awal. Sebagai ilustrasi, Zhao, Cox, dan Cai (2024) menemukan bahwa mahasiswa memakai ChatGPT bersama alat lain secara individual untuk mengatasi hambatan tertentu dalam menulis, sementara kekhawatiran utamanya justru soal plagiarisme, informasi tidak akurat, dan ketergantungan. Pola pemakaian ini penting dipahami karena kekhawatiran tentang plagiarisme muncul dari cara memakai AI, bukan dari kemunculannya sebagai alat. Maka aturan yang jelas perlu difokuskan pada batas pemakaian, bukan pada larangan total.
+
+**Catatan:** contoh di atas memakai satu sumber yang sudah dicek pada kasus [C-W01](../04-case-studies/03-04-01-c-w01.qmd). Kalau kamu memakai panduan ini untuk drafmu sendiri, ganti sitasinya dengan sumber yang relevan dan sudah kamu buka langsung.
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+**Kondisi berhasil:**
+
+- Setiap paragraf yang direvisi sudah punya satu ide utama yang bisa ditebak dari kalimat pertamanya.
+- Setiap klaim penting di paragraf itu punya bukti atau sitasi yang bisa dibuka.
+- Sitasi yang dipakai cocok dengan isi sumber aslinya, bukan hanya cocok dengan judulnya.
+- Setelah dibaca ulang, alur antarkalimat tidak terasa melompat.
+
+**Kesalahan umum:**
+
+- Mengganti semua kalimat dengan hasil AI, sehingga gaya penulis hilang dan tulisan terasa kaku.
+- Menambah bukti dari AI tanpa mengecek sumber aslinya.
+- Mengira paragraf yang panjang otomatis lebih kuat; paragraf yang bagus bukan soal panjang, tapi soal urutan klaim → bukti → penjelasan.
+- Menyisakan kalimat transisi yang terasa paksaan, seperti "di sisi lain" padahal isinya bukan kontras.
+
+**Cara memeriksa:**
+
+1. Baca ulang hanya kalimat pertama dari setiap paragraf. Kalau alur masih tersambung, artinya struktur besar tulisan sudah baik.
+2. Tandai klaim dan bukti. Kalau ada klaim tanpa bukti, tandai untuk revisi berikutnya.
+3. Minta satu orang lain membaca paragraf itu dan menanyakan "isi utamanya apa?" tanpa melihat judul paragraf. Kalau jawabannya sesuai, revisi berhasil.
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+**Tugas:**
+
+1. Pilih satu paragraf dari draf tulisanmu sendiri yang paling terasa bermasalah.
+2. Terapkan langkah 1–7 di bagian "Prosedur praktikum".
+3. Catat perubahannya dengan format singkat: `sebelum → masalah → sesudah → alasan`. Format ini nyambung ke tabel jejak perbaikan di [C-W01](../04-case-studies/03-04-01-c-w01.qmd).
+
+**Rubrik sederhana:**
+
+| Kriteria | Belum | Cukup | Baik |
+| --- | --- | --- | --- |
+| Satu ide utama per paragraf | Tidak jelas | Ada, tapi tersebar | Jelas di kalimat pertama |
+| Bukti mendukung klaim | Tidak ada | Ada, tapi lemah | Ada dan relevan |
+| Sitasi dicek ke sumber asli | Tidak dicek | Dicek sebagian | Semua klaim penting dicek |
+| Alur antarkalimat | Melompat | Terkadang tersambung | Tersambung dengan transisi wajar |
+| Gaya penulis tetap terasa | Hilang | Sebagian hilang | Tetap terasa |
+
+**Patokan lulus:** dianggap berhasil jika tidak ada kriteria yang berada di kolom "Belum" dan minimal 3 kriteria berada di kolom "Baik".
+
+**Jawaban acuan:** latihan ini tidak punya satu jawaban tunggal. Kriteria evaluasinya adalah hasil pemeriksaan pada rubrik di atas, bukan kesamaan teks dengan contoh.
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+- Rangkuman wawancara singkat dengan 3 mahasiswa luar Tim 06 (dianonimkan sebagai R01, R02, R03) tentang kesulitan menulis dan pemakaian AI.
+- [S-W01 Membuat outline dari pertanyaan penelitian](03-02-01-s-w01.qmd) — panduan tahap awal sebelum revisi.
+- [K-W01 Struktur karya ilmiah dan argumentasi](../01-knowledge/03-01-01-k-w01.qmd) — cara memeriksa struktur argumen.
+- [K-W02 Integritas akademik, sitasi, dan atribusi AI](../01-knowledge/03-01-02-k-w02.qmd) — aturan cek sitasi dan pencatatan bantuan AI.
+- [P-W02 Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd) — template perintah untuk meminta kritik, bukan tulisan ulang.
+- Purdue Online Writing Lab. (t.t.). *On Paragraphs*. Diakses dari https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html (acuan koherensi, kalimat topik, dan transisi antarparagraf).
+- Purdue Online Writing Lab. (t.t.). *Revising for Cohesion*. Diakses dari https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/revising_for_cohesion.html (acuan mengecek keterhubungan antarkalimat dan antarparagraf).
+- Zhao, Xin, Andrew Cox, dan Liang Cai. (2024). *ChatGPT and the digitisation of writing*. Humanities and Social Sciences Communications. https://doi.org/10.1057/s41599-024-02904-x (sumber yang juga sudah dicek pada kasus C-W01).
+
+Semua contoh di file ini adalah ilustrasi buatan sendiri. Belum ada materi berhak cipta yang dikutip tanpa izin.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI generatif membantu menyusun draf panduan dan contoh kalimat yang dijadikan ilustrasi. AI tidak dipakai untuk menulis ulang draf mahasiswa.
+- **Pengecekan manusia:** langkah-langkah di panduan ini diperiksa ulang oleh penulis dan akan diuji oleh pengguna nyata sebelum status diubah.
+- **Data yang tidak dibagikan:** hasil wawancara disimpan dalam bentuk rangkuman dengan kode anonim R01–R03. Tidak ada nama, NIM, atau data pribadi responden yang ditampilkan.
+- **Batasan:** panduan ini belum diuji ke pengguna nyata. Status tetap `draft` sampai hasil uji pengguna dicatat di bagian berikutnya.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- Reviewer dari tim lain: Nathanael Louis Cahyono (Tim 05). Status review: request changes, menyusul perbaikan di PR ini.
+- Bukti uji: belum diuji ke pengguna nyata. Uji 1 mahasiswa luar tim akan dicatat setelah selesai.
+- Temuan dan revisi: sedang memperbaiki temuan dari review Nathanael (sinkronisasi status uji, penambahan koherensi antarparagraf, tautan P-W02, patokan lulus rubrik, dan contoh sitasi nyata).
+- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/42
+
+> **Status DRAFT:** berkas ini belum diuji ke pengguna nyata. Status akan diubah setelah bukti uji dan review dicatat.

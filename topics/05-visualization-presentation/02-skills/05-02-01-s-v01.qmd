@@ -7,39 +7,75 @@ theme: "visualization"
 owner: "Tim 09"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan untuk menyusun draf prosedur dan membuat 2 pasang contoh grafik salah/benar dari data dummy; isi diperiksa dan disesuaikan oleh Sarah (S-V01) sebelum dipakai; belum diuji pengguna."
 ---
 
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **diagram konsep dan grafik yang benar**.]
+Pengguna dapat membuat diagram konsep dan grafik dari data secara benar: memilih jenis grafik yang sesuai dengan jenis data, membuat sumbu dan skala yang jujur, serta mengenali dan menghindari dua kesalahan visualisasi paling umum — sumbu yang dipotong dan skala/sumbu ganda yang menyesatkan.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+**Prasyarat:** sudah membaca Knowledge 05.01.01 "Prinsip komunikasi visual ilmiah"; terbiasa membaca tabel data sederhana (jumlah, rata-rata, persentase).
+
+**Alat gratis (pilih salah satu, tanpa akun berbayar):**
+- Google Sheets atau LibreOffice Calc — fitur chart bawaan, cukup untuk sebagian besar kebutuhan.
+- Python + matplotlib (opsional, untuk yang terbiasa coding) — open source, gratis.
+- Canva versi gratis — untuk merapikan tata letak/anotasi setelah grafik dasar jadi.
+
+**Data aman:** gunakan data dummy/contoh buatan sendiri, atau data publik yang bebas dipakai ulang. Jangan pernah memakai data pribadi orang lain (nama, nilai individu, dll.) tanpa izin eksplisit.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+1. Tentukan satu temuan/angka yang mau divisualisasikan, beserta sumber dan lokasinya (judul paper/tabel, halaman). Untuk data latihan, tulis sumbernya sebagai judul tabel, kolom, dan tahun. Contoh: "Tabel BPS, kolom Perkotaan+Perdesaan, 2024".
+2. Pilih jenis grafik sesuai jenis data: kategori → bar chart; perubahan dari waktu ke waktu → line chart; proporsi dari keseluruhan (maks 5–6 kategori) → pie/bar chart; hubungan dua variabel numerik → scatter plot.
+3. Buat draf pertama: masukkan data persis seperti di sumber (jangan dibulatkan dulu), baru pilih jenis grafik.
+4. Terapkan 3 aturan jujur: (a) sumbu mulai dari nol untuk bar chart, (b) satu grafik = satu skala, kecuali memang dipisah jadi panel berbeda, (c) label sumbu dan satuan ditulis lengkap.
+
+   **PENTING: bar chart wajib dimulai dari nol.** Di Google Sheets: klik grafik → titik tiga → Edit chart → Customize → Vertical axis → isi Min dengan 0. Judul grafik sebaiknya menyebut siapa yang diukur dan tahunnya.
+
+5. Uji akal sehat: coba potong sumbu atau ubah skalanya — kalau kesan datanya berubah drastis, itu tanda grafik aslinya perlu diperbaiki.
+6. Minta satu rekan memeriksa: apakah tiap angka di grafik cocok dengan angka di sumber aslinya (tabel verifikasi sederhana: angka di grafik vs lokasi di sumber vs cocok/tidak).
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+**Pasangan 1 — Sumbu Y terpotong** (data dummy: rata-rata nilai kuis Kelas A 82,4 vs Kelas B 85,1)
+
+![](images/pasangan1_perbandingan.png)
+
+Versi kiri (SALAH) memotong sumbu Y mulai dari 80, sehingga selisih 2,7 poin terlihat seperti perbedaan besar. Versi kanan (BENAR) memakai sumbu dari 0, selisih terlihat proporsional dengan kenyataan (sekitar 3%).
+
+**Pasangan 2 — Dua sumbu Y yang menyesatkan** (data dummy: jam belajar/hari vs jumlah tugas selesai per minggu)
+
+![](images/pasangan2_perbandingan.png)
+
+Versi kiri (SALAH) memakai dua sumbu Y yang rentangnya diatur manual, sehingga dua garis terlihat "menyatu"/berkorelasi kuat padahal skalanya tidak sebanding. Versi kanan (BENAR) memisahkan jadi dua panel dengan skala masing-masing dari 0, sehingga tiap tren dinilai secara jujur dan terpisah.
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+- **Selisih antar batang terlihat sangat kecil:** untuk bar chart, sumbu tetap dimulai dari nol. Tampilkan angka di atas batang, atau pakai jenis grafik lain, daripada memotong sumbu.
+- **Dua variabel beda satuan dipaksa satu grafik:** pisahkan jadi panel/subplot berbeda, jangan pakai sumbu ganda kecuali benar-benar perlu dan dijelaskan di caption.
+- **Angka di grafik tidak cocok dengan sumber:** cek ulang apakah ada pembulatan berlapis atau salah kolom saat menyalin dari tabel asli.
+- **Cara memeriksa cepat:** tutup grafik, baca angkanya saja dari tabel sumber — apakah kesan yang didapat dari grafik sama dengan kesan dari angka mentahnya?
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+**Tugas:** ambil 1 tabel data sederhana (boleh dummy), buat 1 grafik, lalu uji dengan daftar berikut.
+
+**Rubrik (ya/tidak):**
+1. Sumbu numerik dimulai dari nol (untuk bar chart)?
+2. Tidak ada dua sumbu Y yang digabung tanpa alasan jelas?
+3. Label sumbu + satuan lengkap?
+4. Jenis grafik sesuai jenis data?
+5. Semua angka di grafik bisa ditelusuri ke sumbernya?
+
+**Kriteria lulus:** minimal 4 dari 5 poin "ya".
 
 ## Sumber dan izin penggunaan
-[ISI]
+Data dummy dibuat sendiri untuk keperluan ilustrasi, bukan dari sumber berhak cipta. Prinsip sumbu/skala mengacu pada Knowledge 05.01.01 dan referensi Rougier, Droettboom, Bourne (2014), *Ten Simple Rules for Better Figures*, PLOS Computational Biology 10(9): e1003833.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+AI digunakan untuk menyusun draf prosedur, membuat skrip dan dua pasang contoh grafik salah/benar dari data dummy, dan menyusun dokumen panduan uji untuk penguji; keluaran diperiksa dengan [ISI: apa yang kamu lakukan sendiri, mis. membandingkan dengan Knowledge 05.01.01 dan membuka tiap gambar]; bagian yang diubah adalah [ISI: bagian yang kamu ubah sendiri, mis. kalimat langkah 4 dan butir troubleshooting]; keterbatasan yang tersisa: belum ada hasil uji pengguna nyata dan belum ada review tim lain. Data pada contoh adalah data dummy tanpa informasi pribadi.
+
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: Tim 10 (Jevon/Aquilla, diatur Olsen); belum direview.
+- Bukti uji: uji pengguna U01 dan U02 (penguji di luar Tim 09 dan 10) sedang berjalan; hasil belum dicatat.
+- Temuan dan revisi: belum ada; akan dicatat setelah review dan uji pengguna selesai.
+- Tautan PR/Issue: PR #27, Issue #48.
 
 > **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.

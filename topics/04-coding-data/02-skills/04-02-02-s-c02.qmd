@@ -5,41 +5,155 @@ index_code: "04.02.02"
 type: "skills"
 theme: "coding-data"
 owner: "Tim 08"
+author: "Muhammad Rafi Fadillah (18225115) - Skill (S), Tim 08; koordinasi: Eka Suci Ramadhani (18225063)"
 priority: P1
-status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+status: reviewed
+ai_usage: "AI (asisten Antigravity) membantu menulis kode notebook dan merapikan prosedur. Angka acuan pada halaman ini dicocokkan dengan implementasi ulang independen atas CSV yang sama dan dengan angka Tim 07; notebook telah dijalankan ulang penuh (Restart & Run All) oleh penulis di Jupyter lokal dan oleh reviewer Tim 09 di Google Colab, dengan keluaran sesuai nilai acuan."
 ---
 
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **notebook pandas dan matplotlib**.]
+
+Pengguna dapat **menjalankan dan menjelaskan** notebook `pandas`–`matplotlib` yang (1) mencatat lingkungan dan *checksum* data, (2) merekonstruksi *pipeline* pembersihan hingga `142` mahasiswa unik, (3) meringkas data per Program Studi dengan `groupby`, (4) membandingkan Pearson vs Spearman serta uji sensitivitas imputasi, dan (5) membuat dua grafik yang informatif dan tidak menyesatkan.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+- **Prasyarat belajar:** [`04.01.02 (K-C02)`](../01-knowledge/04-01-02-k-c02.qmd) dan [`04.02.01 (S-C01)`](04-02-01-s-c01.qmd).
+- **Alat gratis:** Python `>= 3.10`, `pandas`, `numpy`, `matplotlib`, Jupyter Notebook atau Google Colab. Tidak membutuhkan `scipy`: Spearman dihitung sebagai Pearson atas peringkat (`x.rank().corr(y.rank())`).
+- **Data aman:** [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv) (sintetis, NIM fiktif; baca saja, jangan diubah).
+- **Berkas praktik:** [`notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb`](../../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb).
+- **Instalasi (opsional, lokal):** `pip install pandas numpy matplotlib notebook`.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+
+1. **Siapkan dan catat lingkungan.** Buka notebook dari dalam folder repositori. Sel 1 mencetak versi Python/`pandas`/`numpy`/`matplotlib`, `SEED = 42`, jumlah byte, dan SHA-256 data, lalu memeriksa kecocokan checksum dengan `assert`.
+2. **Rekonstruksi *pipeline*.** Sel 2 membaca CSV sebagai teks, mengganti koma desimal, menjalankan `drop_duplicates(subset=["NIM"])`, mengarantina anomali domain ke `NaN`, **mencatat penanda `*_imputed`**, mengimputasi median, dan menjalankan `assert` (`142` unik, tanpa `NaN`, `0 <= IPK <= 4`, `0 <= Kehadiran <= 100`, `4` prodi).
+3. **Agregasi `groupby`.** Sel 3 menghitung `count`, `mean`, `median`, `std`, dan IQR `IPK` serta jam belajar per Program Studi, dan mencocokkan rata-rata `IPK` dengan tabel Tim 07.
+4. **Pencilan perilaku.** Sel 4 menerapkan Aturan A (`Kehadiran < 75` dan `IPK >= ambang`, diuji pada ambang 3.50, 3.40, dan 3.30) dan Aturan B (jam belajar `>= 15` tetapi `IPK <= 2.80`), dilaporkan dengan dan tanpa nilai imputasi.
+5. **Pearson vs Spearman dan sensitivitas.** Sel 5–6 membandingkan skenario A (imputasi), B (eksklusi `J`/`IPK` kosong), dan C (*complete-case*).
+6. **Diagnostik residu.** Sel 7 menghitung regresi `IPK ~ Jam`, residu, pencilan `> 2 SD`, regresi berganda, dan kontrol negatif (IPK diacak dengan `seed`).
+7. **Grafik.** Sel 8 menyimpan dua PNG ke `visuals/`.
+8. ***Restart & Run All*** dari awal, lalu bandingkan dengan tabel "Contoh masukan dan hasil".
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+
+Masukan: `datasets/04_akademik_survei_kotor.csv` (`150` baris × `7` kolom). Keluaran yang diharapkan (nilai acuan hasil verifikasi silang; keluaran notebook harus sama):
+
+**Pipeline (Sel 2):**
+
+| Pemeriksaan | Nilai |
+|---|---|
+| Mahasiswa unik setelah deduplikasi `NIM` | `142` |
+| Anomali dikarantina (IPK / Kehadiran) | `4` / `4` |
+| Sel diimputasi (Jam / Kehadiran / Nilai Tugas / IPK) | `7` / `10` / `8` / `9` |
+| Median imputasi | `15.0` / `82.6` / `77.1` / `3.19` |
+| `IPK` akhir | mean `3.170`, SD `0.374` |
+
+**`groupby("Program_Studi")` (Sel 3):**
+
+| Program Studi | `n` | IPK mean | IPK median | IPK SD | IPK IQR | Jam median | Jam SD | Jam IQR |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Sistem dan Teknologi Informasi | 36 | 3.086 | 3.090 | 0.401 | 0.598 | 15.000 | 5.149 | 6.550 |
+| Teknik Biomedis | 35 | 3.237 | 3.200 | 0.327 | 0.390 | 15.100 | 4.657 | 7.350 |
+| Teknik Elektro | 35 | 3.158 | 3.190 | 0.338 | 0.430 | 14.900 | 4.460 | 6.400 |
+| Teknik Informatika | 36 | 3.202 | 3.195 | 0.418 | 0.608 | 15.000 | 5.290 | 6.300 |
+
+**Pencilan perilaku (Sel 4):** Aturan A (`Kehadiran < 75` dan `IPK >= ambang`) pada ambang `3.50` dan `3.40` menghasilkan `0` baris; ambang `3.30` menghasilkan `2` baris (`18229065`, `18229100`). Aturan B menghasilkan `5` baris jika semua nilai dihitung, tetapi hanya `1` (`18229141`) jika nilai imputasi dikeluarkan. Jadi 4 dari 5 "pencilan" adalah artefak imputasi.
+
+**Pearson vs Spearman dan sensitivitas (Sel 5–6):**
+
+| Skenario | `n` | Pearson `r` | Spearman ρ | Kemiringan |
+|---|---:|---:|---:|---:|
+| A. Imputasi median | 142 | 0.727 | 0.728 | 0.0552 |
+| B. Eksklusi `J`/`IPK` kosong | 126 | 0.792 | 0.788 | 0.0604 |
+| C. *Complete-case* | 108 | 0.801 | 0.809 | 0.0593 |
+
+Skenario A dipakai sebagai acuan karena mempertahankan seluruh 142 mahasiswa unik dan sama dengan skenario resmi Tim 07. Skenario B dan C memberi `r` lebih tinggi karena imputasi median mengisi semua jam belajar kosong dengan nilai yang sama (`15.0`) sehingga korelasi melemah; sebaliknya, C membuang 34 mahasiswa (24%). Karena itu, laporkan ketiga skenario saat menulis kesimpulan, bukan hanya angka acuan.
+
+| Variabel vs `IPK` (skenario A) | Pearson `r` | Spearman ρ |
+|---|---:|---:|
+| Jam Belajar | 0.727 | 0.728 |
+| Kehadiran | 0.670 | 0.656 |
+| Nilai Tugas | 0.708 | 0.709 |
+
+**Residu dan regresi berganda (Sel 7):** `IPK = 0.0552 × Jam + 2.336`, `R² = 0.529`, SD residu `0.257`; 6 pencilan residu `> 2 SD` (`18229006`, `18229025`, `18229072`, `18229075`, `18229090`, `18229141`), tiga di antaranya memiliki jam belajar hasil imputasi. Koefisien Jam turun dari `0.0552` menjadi `0.0296` pada `IPK ~ Jam + Kehadiran + Nilai_Tugas` (`R² = 0.626`).
+
+**Grafik keluaran:**
+
+![Boxplot, titik sebaran, dan nilai median IPK serta jam belajar untuk empat Program Studi; lingkaran kosong menandai nilai hasil imputasi median. Singkatan: STI = Sistem dan Teknologi Informasi, TB = Teknik Biomedis, TE = Teknik Elektro, TIF = Teknik Informatika.](../../../visuals/04_02_02_distribusi_prodi.png)
+
+![Tiga panel: batang korelasi Pearson vs Spearman, regresi Jam Belajar terhadap IPK, dan residual plot dengan garis plus minus dua simpangan baku.](../../../visuals/04_02_02_verifikasi_residu_korelasi.png)
+
+*Sumber data:* dataset sintetis Tim 07 (`seed = 42`). *Lisensi/izin:* data sintetis tanpa informasi pribadi; grafik dibuat Tim 08 dari data tersebut.
+
+### Desain grafik yang informatif dan anti-bias
+
+| Prinsip | Penerapan pada grafik |
+|---|---|
+| Tampilkan data, bukan hanya ringkasan | *Boxplot* **ditambah** semua titik (jitter dibangkitkan dengan `seed`) |
+| Tandai ketidakpastian dan rekayasa data | Nilai imputasi berupa lingkaran kosong, nilai asli berupa titik terisi |
+| Tulis `n` dan anotasi median | Label sumbu-x memuat `n`; nilai median ditulis di samping kotak tanpa menimpa titik; singkatan prodi dijelaskan di bawah grafik |
+| Sumbu jujur | Rentang IPK `1.9–4.05` dinyatakan eksplisit; tidak dipotong untuk mendramatisasi selisih |
+| Tampilkan skenario pembanding | Pearson **dan** Spearman berdampingan |
+| Jangan menyiratkan kausalitas | Judul menyebut "korelasi", bukan "pengaruh" |
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+
+**Kondisi berhasil:** semua sel berjalan tanpa error pada *Restart & Run All*; teks `[PASS]` tercetak pada sel 1, 2, 3, 4, 5, dan ringkasan akhir (sel 9); dua berkas PNG muncul di `visuals/`; angka sama dengan tabel di atas.
+
+| Gejala | Penyebab umum | Perbaikan |
+|---|---|---|
+| `FileNotFoundError: Jalankan notebook dari dalam folder repositori` | Notebook dibuka di luar repositori (misal Colab tanpa klon) | Klon/unggah repositori, atau unggah CSV ke `datasets/` dengan struktur sama |
+| `AssertionError: Dataset berubah!` | CSV terubah (diedit di Excel, desimal berubah) | Ambil ulang berkas asli dari repositori; jangan simpan ulang dari spreadsheet |
+| `AssertionError` pada `df_raw.shape` | Berkas terpotong atau salah versi | Periksa jumlah baris (`150` data + 1 header) |
+| `NameError` atau variabel tidak ditemukan | Sel dijalankan tidak berurutan | *Restart & Run All* |
+| Angka beda tipis (digit ke-3) | Versi `pandas`/`numpy` berbeda | Cek versi pada Sel 1; toleransi `assert` 0.002 sudah disiapkan |
+| `matplotlib` menolak `tick_labels` atau argumen baru | Versi lama | Notebook memakai `set_xticklabels`, kompatibel versi 3.x; perbarui bila masih error |
+| `FutureWarning` dari `groupby.apply` | Perubahan API `pandas` 2.x | Peringatan saja, hasil tidak berubah |
+| `ModuleNotFoundError: No module named 'scipy'` | Versi notebook lama memakai `.corr(method="spearman")`, yang memanggil `scipy` | Ambil notebook terbaru; Spearman kini dihitung lewat peringkat tanpa `scipy` |
+| Peringatan debugger tentang *frozen modules* (misalnya di Google Colab) | Pesan dari `debugpy`/`ipykernel`, bukan dari kode notebook | Peringatan saja, hasil tidak berubah; boleh diabaikan |
+
+**Cara memeriksa:** (1) bandingkan SHA-256 dan jumlah baris; (2) cocokkan `r = 0.727` dan `142`; (3) buka kedua PNG dan pastikan anotasi median serta lingkaran imputasi tampak; (4) minta rekan menjalankan ulang dan membandingkan keluaran Sel 5.
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+
+**Tugas.** Salin notebook, lalu: (a) ubah ambang Aturan A ke `3.20` dan laporkan jumlah baris; (b) tambahkan perbandingan Pearson vs Spearman **per Program Studi** untuk Kehadiran → IPK; (c) tulis satu paragraf (maks. 120 kata) tentang apa yang **tidak** boleh disimpulkan dari hasil Anda.
+
+**Jawaban acuan:** (a) `3` baris (`18229065`, `18229100`, `18229136`); `18229136` ikut terhitung karena IPK-nya tepat `3.20` dan aturan memakai `IPK >= ambang`. (b) Hasil tergantung data; periksa bahwa tiap prodi menampilkan `n`, `r`, dan ρ. (c) Paragraf tidak boleh memuat klaim kausal ("menyebabkan", "pasti") dan harus menyebut data sintetis serta pengaruh imputasi.
+
+**Rubrik (100 poin):**
+
+| Kriteria | Poin | Indikator penuh |
+|---|---:|---|
+| Reproduksibilitas | 25 | *Restart & Run All* bersih; checksum cocok; versi tercatat |
+| Ketepatan angka | 25 | Jawaban (a) benar; tabel (b) lengkap dengan `n` |
+| Kualitas grafik | 20 | Menampilkan data, `n`, penanda imputasi, sumbu jujur |
+| Interpretasi anti-kausal | 20 | Paragraf (c) bebas klaim kausal dan menyebut batas data |
+| Kejelasan kode | 10 | Nama variabel dan komentar singkat jelas |
 
 ## Sumber dan izin penggunaan
-[ISI]
+
+- Dataset dan seed: Tim 07, `datasets/04_akademik_survei_kotor.csv` (sintetis).
+- Pustaka: `pandas` (McKinney, 2010, <https://doi.org/10.25080/Majora-92bf1922-00a>), `numpy` (Harris dkk., 2020, <https://doi.org/10.1038/s41586-020-2649-2>), `matplotlib` (Hunter, 2007, <https://doi.org/10.1109/MCSE.2007.55>).
+- Teori pendukung: [`04.01.02 (K-C02)`](../01-knowledge/04-01-02-k-c02.qmd).
+- Kode dan grafik dibuat Tim 08 dan dapat dipakai ulang di repositori ini dengan atribusi.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Penggunaan AI:** AI digunakan untuk menulis draf kode notebook dan merapikan prosedur; keluaran diperiksa dengan perhitungan ulang independen atas CSV yang sama, pencocokan dengan angka Tim 07, dan eksekusi penuh notebook oleh penulis serta reviewer Tim 09; bagian yang diubah setelah pemeriksaan adalah penulisan Aturan A (`IPK >= ambang`), alasan memilih skenario A sebagai acuan, tata letak label dan legenda kedua grafik, perhitungan Spearman tanpa `scipy` (klaim awal AI bahwa notebook tidak butuh `scipy` ternyata keliru), serta tabel troubleshooting; keterbatasan yang tersisa adalah data sintetis, imputasi median yang menyempitkan sebaran dan dapat memunculkan pencilan palsu, serta korelasi yang tidak diuji signifikansinya.
+- **Pengecekan manusia:** notebook dijalankan penuh (*Restart & Run All*) oleh penulis di Jupyter lokal (Python 3.14, `pandas` 3.1.2) dan oleh reviewer Tim 09 di Google Colab (Python 3.13, `pandas` 2.2.3) pada 6 Desember 2026; semua pemeriksaan `[PASS]` dan angka sesuai tabel di atas.
+- **Data yang tidak dibagikan:** tidak ada data pribadi, kredensial, atau API key; seluruh data sintetis.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Sarah (Tim 09), 6 Desember 2026, keputusan *Comment*.
+- **Bukti uji (penguji U01, Tim 09, di luar Tim 08):** penguji menjalankan notebook dari awal di Google Colab tanpa error; `[PASS]` muncul untuk checksum, 142 mahasiswa unik (mean IPK 3.170, SD 0.374), dan rata-rata per prodi; Pearson/Spearman skenario A–C serta Aturan A ambang 3.30 cocok dengan dokumen.
+- **Temuan dan revisi:**
+    - Aturan A kini ditulis eksplisit `IPK >= ambang`, termasuk penjelasan `18229136` (IPK tepat 3.20) pada jawaban latihan.
+    - Ditambahkan alasan memilih skenario A sebagai acuan di bawah tabel sensitivitas.
+    - Peringatan *frozen modules* ditambahkan ke tabel troubleshooting.
+    - Grafik diperbaiki: label median tidak lagi menimpa, singkatan prodi dijelaskan, legenda dipindah agar tidak menutupi batang, dan label NIM pada residual plot tidak lagi saling menimpa.
+    - Saat penulis menjalankan notebook di Jupyter lokal tanpa `scipy`, perhitungan Spearman gagal (`ModuleNotFoundError`), padahal halaman ini menyatakan tidak butuh `scipy`. Spearman diganti menjadi Pearson atas peringkat; hasil tetap sama (ρ = 0.728).
+    - Catatan penggunaan AI dilengkapi dengan siapa yang menjalankan notebook, bagian yang diubah, dan keterbatasan yang tersisa.
+- **Tautan PR/Issue:** [Pull Request #29](https://github.com/azral1962/kipp-triune-academic-commons/pull/29).
+
+> **Status REVIEWED:** sudah direview Tim 09 (6 Desember 2026); temuan review ditindaklanjuti pada revisi 7 Desember 2026.

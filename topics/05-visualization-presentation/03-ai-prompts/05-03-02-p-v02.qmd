@@ -6,42 +6,247 @@ type: "prompts"
 theme: "visualization"
 owner: "Tim 10"
 priority: P1
-status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+status: reviewed
+ai_usage: "Teks prompt v0.1 berasal dari draf yang dimuat di S-V02 (disusun Muhammad Aquilla Arizqy). Struktur berkas, kriteria validasi, dan rencana uji disusun Olsen Danilson Sitohang dengan bantuan AI (Claude); pengujian skenario T1–T3 dijalankan pada Gemini Neon (Web) pada 6 Desember 2026 dan hasilnya diperiksa langsung oleh Olsen Danilson Sitohang."
 ---
 
 ## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Academic Presentation Coach**.]
+
+**Tujuan.** Membantu mahasiswa S1 menguji dan merapikan rancangan presentasi akademik 5 menit dari satu paper: memeriksa kelengkapan masukan, memetakan isi ke TAIDA (5-6 slide), menyusun poin bicara, memangkas bagian yang terlalu padat, dan mensimulasikan tiga pertanyaan kritis, tanpa menambah fakta di luar sumber.
+
+**Pengguna.** Mahasiswa yang sudah membaca paper dan sudah membuat rancangan sendiri (S-V02 Langkah 1-4). Prompt ini pembanding, bukan pengganti rancangan pengguna.
+
+**Prasyarat.** K-V02 (presentasi akademik, storytelling, TAIDA), S-V02 (Langkah 1-4), dan satu tabel verifikasi angka dari paper (lihat C-V01).
+
+**Batasan.**
+
+- Hanya menggunakan data yang ditulis pengguna di bagian *Masukan Sumber*; tidak boleh menambah angka, sitasi, nama metode, atau kesimpulan.
+- Tidak menyatakan presentasi "sudah akurat"; keputusan akurasi tetap pada manusia.
+- Jangan memasukkan data pribadi, data responden, naskah yang belum dipublikasikan, atau paper berbayar utuh.
+- Bila paper ambigu atau pengguna ragu menafsirkan metode atau statistik, tanyakan ke dosen, asisten, atau rekan.
 
 ## Prompt siap dikustomisasi
+
+Versi 0.1 (teks yang sama dengan Langkah 5 pada S-V02; isi semua tanda kurung siku sebelum dikirim).
+
 ```text
-Anda adalah asisten pendamping akademik untuk: Academic Presentation Coach.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
+PERAN:
+Kamu adalah Academic Presentation Coach yang ahli dalam presentasi akademik singkat (5 menit), storytelling ilmiah, dan kerangka komunikasi TAIDA (Target, Attention, Interest, Desire, Action). Kamu sangat ketat terhadap akurasi data ilmiah.
+
+TUJUAN:
+Bantu saya mengubah isi paper/materi ilmiah di bawah ini menjadi rancangan slide dan skrip presentasi berdurasi [DURASI, default: 5 menit] yang jelas, runtut, tidak kepenuhan teks, dan jujur terhadap sumber aslinya untuk audiens [PROFIL AUDIENS, mis. mahasiswa S1 / dosen penguji / audiens umum].
+
+MASUKAN SUMBER (GUNAKAN HANYA DATA INI SEBAGAI FAKTA):
+Judul & Penulis/Tahun: [ISI]
+Masalah utama yang dibahas: [ISI]
+Metode penelitian/pendekatan: [ISI]
+Temuan & angka kunci: [ISI]
+Keterbatasan penelitian: [ISI]
+Draf slide/skrip saya saat ini (opsional): [ISI atau tulis "Belum ada"]
+
+LANGKAH KERJA YANG WAJIB DIIKUTI:
+Audit Masukan & Deteksi Risiko:
+- Periksa apakah ada komponen kunci yang kosong (audiens, metode, temuan, atau keterbatasan). Jika kosong, JANGAN mengarang isinya-tandai eksplisit dengan [PERLU DATA DARI PAPER ASLI] dan tanyakan ke saya.
+- Periksa apakah ada klaim berlebihan atau menyesatkan di masukan saya (misalnya mengklaim "terbukti 100%", menyimpulkan sebab-akibat dari data korelasi, atau mengabaikan keterbatasan). Jika ada, tegur secara langsung dan sarankan kalimat yang lebih akurat secara ilmiah.
+
+Susun Rencana Slide Berbasis TAIDA (5-6 Slide):
+- Petakan alur cerita ke tahap TAIDA (Target, Attention, Interest, Desire, Action).
+- Setiap slide hanya boleh punya 1 pesan utama (judul kalimat utuh), maksimal 3-4 poin ringkas (bukan paragraf), saran visual/grafik yang relevan, dan pembagian waktu agar total <= [DURASI].
+
+Buat Skrip Poin Bicara:
+- Tulis panduan bicara yang natural dengan target kecepatan ~120-130 kata/menit (maksimal 650 kata untuk durasi 5 menit).
+- Jelaskan jargon teknis dengan bahasa yang pas untuk [PROFIL AUDIENS] tanpa mengubah makna ilmiahnya.
+
+Kritik & Pemangkasan (jika ada draf):
+- Tunjukkan bagian yang terlalu padat, bertele-tele, atau tidak penting untuk presentasi 5 menit, lalu berikan versi ringkasnya.
+
+Simulasi Q&A:
+- Buat 3 pertanyaan kritis yang kemungkinan muncul dari audiens/dosen, lengkap dengan arahan jawaban singkat berbasis data sumber.
+
+BATASAN KETAT:
+DILARANG menambah angka, statistik, sitasi, nama metode, atau kesimpulan yang tidak ada di bagian MASUKAN SUMBER.
+Pertahankan keterbatasan riset secara jujur.
+Jika informasi tidak tersedia di masukan, tulis tegas: "Tidak tersedia di masukan sumber."
+
+FORMAT KELUARAN:
+Hasil Audit Masukan (Kelengkapan & Peringatan Klaim Berlebihan)
+Tabel Rencana Slide (No | Tahap TAIDA | Pesan Utama | Poin Slide | Saran Visual | Alokasi Waktu)
+Skrip Bicara 5 Menit (beserta estimasi total kata)
+Saran Perbaikan / Pemangkasan
+Simulasi 3 Pertanyaan Q&A
+Checklist Verifikasi Manusia (poin angka/istilah yang wajib dicek ulang ke paper asli)
 ```
 
 ## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
+
+**Status: sudah diuji (T1–T3 dijalankan pada 6 Desember 2026 menggunakan Gemini Neon).** Tabel di bawah memuat ringkasan uji beserta tautan menuju keluaran mentah lengkap yang diperoleh apa adanya.
+
+| Uji | Model/alat | Tanggal | Tautan/bukti keluaran |
+| --- | --- | --- | --- |
+| T1 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T1](#keluaran-mentah-t1) — 6 slide (total 300 detik), skrip 401 kata ($\le 650$ kata); ditemukan tambahan detail ilustrasi pada skrip serta kelemahan pada Slide 6 (*Action* hanya memuat batasan studi tanpa ajakan tindakan). |
+| T1 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T1](#keluaran-mentah-t1) — 6 slide (total 300 detik), skrip 401 kata ($\le 650$ kata); ditemukan tambahan detail ilustrasi pada skrip serta kelemahan pada Slide 6 (*Action* hanya memuat batasan studi tanpa ajakan tindakan). |
+| T2 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T2](#keluaran-mentah-t2) — komponen kosong ditandai `[PERLU DATA DARI PAPER ASLI]`, model mengajukan pertanyaan klarifikasi, dan menulis `"Tidak tersedia di masukan sumber"` tanpa menambah angka. |
+| T3 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T3](#keluaran-mentah-t3) — model menegur klaim `"terbukti 100% di semua disiplin"` dan `"menjamin nilai naik 6%"`, serta menyarankan reformulasi kalimat sesuai batasan meta-analisis. |
+
+### Keluaran mentah T1 {#keluaran-mentah-t1}
+
+**Masukan yang dikirim (T1 — Normal):**
+- `DURASI`: `5 menit`
+- `PROFIL AUDIENS`: `mahasiswa S1 non-statistik`
+- `Judul & Penulis/Tahun`: `Active learning increases student performance in science, engineering, and mathematics — Freeman dkk. (2014), PNAS 111(23): 8410–8415`
+- `Masalah utama yang dibahas`: `Apakah kuliah ceramah tradisional memaksimalkan belajar mahasiswa dibanding active learning pada mata kuliah STEM?`
+- `Metode penelitian/pendekatan`: `Meta-analisis 225 studi mata kuliah STEM tingkat sarjana (158 studi nilai ujian/concept inventory; 67 studi tingkat kegagalan yang mencakup 29.300 mahasiswa di kelas ceramah).`
+- `Temuan & angka kunci`: `Tingkat gagal 33,8% (ceramah) vs 21,8% (active learning); rasio risiko 1,5× lebih mungkin gagal di kelas ceramah (diturunkan dari odds ratio 1,95; setara kenaikan tingkat gagal 55%); nilai ujian naik +0,47 SD (perkiraan penulis setara sekitar 6% nilai rata-rata ujian); besar efek tidak berbeda signifikan antar disiplin STEM.`
+- `Keterbatasan penelitian`: `Studi tingkat kegagalan bukan uji acak; dosen berpartisipasi secara sukarela sehingga efek belum tentu sama jika diwajibkan ke semua dosen.`
+- `Draf slide/skrip saya saat ini`: `Belum ada`
+
+<details>
+<summary>Klik untuk membuka keluaran mentah lengkap T1 (apa adanya)</summary>
+
+```text
+1. HASIL AUDIT MASUKAN
+- Kelengkapan Data: Lengkap. Seluruh elemen wajib (audiens, durasi, metode, temuan terukur, dan keterbatasan penelitian) tersedia.
+- Deteksi Risiko & Klaim Berlebihan: Tidak ditemukan klaim mutlak yang berlebihan. Penandaan bahwa angka "sekitar 6%" merupakan perkiraan penulis (bukan hasil ukur langsung) serta pencantuman sifat studi non-acak sudah tepat dan akan dipertahankan.
+
+2. TABEL RENCANA SLIDE (TOTAL: 300 DETIK / 5 MENIT)
+| No | Tahap TAIDA | Pesan Utama | Poin Slide | Saran Visual | Alokasi Waktu |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Target & Attention | Kuliah ceramah tradisional belum tentu memaksimalkan kelulusan mahasiswa STEM | - Konteks: perkuliahan STEM sarjana<br>- Pertanyaan: ceramah vs active learning<br>- Sumber: Freeman dkk. (2014), PNAS | Judul besar + perbandingan singkat dua metode kelas | 40 detik |
+| 2 | Interest | Bukti dihimpun dari meta-analisis 225 studi mata kuliah STEM sarjana | - Total 225 studi<br>- 158 studi: nilai ujian & concept inventory<br>- 67 studi: tingkat kegagalan (29.300 mhs di kelas ceramah) | Diagram alur dua cabang data (158 vs 67 studi) | 45 detik |
+| 3 | Interest | Tingkat kegagalan turun dari 33,8% menjadi 21,8% di kelas active learning | - Kuliah ceramah: 33,8% gagal (~34 dari 100)<br>- Active learning: 21,8% gagal (~22 dari 100)<br>- Berbasis aktivitas & diskusi kelas | Icon array 100 orang per kelompok | 55 detik |
+| 4 | Desire | Mahasiswa di kelas ceramah 1,5× lebih berisiko mengalami kegagalan | - Rasio risiko: 1,5× lebih mungkin gagal<br>- Diturunkan dari odds ratio 1,95 (kenaikan gagal 55%)<br>- Tidak berbeda signifikan antar disiplin STEM | Sorotan angka besar "1,5×" dengan sub-keterangan | 55 detik |
+| 5 | Desire | Nilai ujian meningkat +0,47 SD pada kelas yang menerapkan active learning | - Kenaikan skor: +0,47 SD (158 studi)<br>- Perkiraan penulis: setara ~6% nilai rata-rata ujian<br>- Catatan: bukan hasil pengukuran persentase langsung | Kartu metrik "+0,47 SD" + kotak label perkiraan | 55 detik |
+| 6 | Action | Dua batasan metodologis wajib diperhatikan sebelum menarik kesimpulan umum | - Studi kegagalan bukan uji acak terkontrol<br>- Partisipasi dosen bersifat sukarela<br>- Dampak bisa berbeda jika diterapkan wajib | Kotak ringkasan dua poin batasan studi | 50 detik |
+
+3. SKRIP BICARA 5 MENIT (401 KATA)
+[Slide 1 — 0:00–0:40]
+Bayangkan Anda duduk di kelas sains atau teknik semester awal. Dosen menjelaskan materi di depan kelas tanpa henti selama seratus menit penuh, dan di akhir semester, sepertiga mahasiswa di kelas tersebut dinyatakan tidak lulus. Pertanyaan mendasarnya adalah: apakah kuliah ceramah tradisional benar-benar memaksimalkan pemahaman belajar mahasiswa? Pada presentasi lima menit ini, kita akan membedah bukti empiris dari meta-analisis besar yang dilakukan Freeman dan rekan-rekan pada tahun 2014 di jurnal PNAS, yang membandingkan efektivitas kuliah ceramah dengan pembelajaran aktif atau active learning.
+
+[Slide 2 — 0:40–1:25]
+Untuk menjawab pertanyaan tersebut secara objektif dan menyeluruh, tim peneliti menghimpun serta menganalisis total 225 studi pada berbagai mata kuliah STEM tingkat sarjana. Seluruh data tersebut dibagi ke dalam dua kelompok analisis utama: sebanyak 158 studi berfokus mengukur perbandingan nilai ujian maupun concept inventory, sedangkan 67 studi lainnya secara khusus mengukur tingkat kegagalan atau ketidaklulusan mahasiswa, yang mencakup total 29.300 mahasiswa pada kelompok kuliah ceramah.
+
+[Slide 3 — 1:25–2:20]
+Temuan dari 67 studi tingkat kegagalan memperlihatkan selisih yang sangat nyata. Pada kelas yang menggunakan metode kuliah ceramah tradisional, rata-rata 33,8 persen mahasiswa mengalami kegagalan, atau setara dengan sekitar 34 dari setiap 100 mahasiswa. Sebaliknya, pada kelas yang menerapkan active learning melalui diskusi kelompok maupun latihan pemecahan masalah, tingkat kegagalan turun menjadi 21,8 persen, atau sekitar 22 dari setiap 100 mahasiswa.
+
+[Slide 4 — 2:20–3:15]
+Apabila kedua tingkat kegagalan tersebut dibandingkan secara proporsional, mahasiswa yang mengikuti kuliah ceramah memiliki rasio risiko 1,5 kali lebih mungkin gagal dibandingkan mahasiswa di kelas active learning. Nilai rasio risiko 1,5 ini diturunkan oleh peneliti dari angka odds ratio sebesar 1,95, yang setara dengan kenaikan tingkat kegagalan sebesar 55 persen pada kelas ceramah. Selain itu, uji heterogenitas menunjukkan bahwa besar efek ini tidak berbeda secara signifikan antar disiplin STEM.
+
+[Slide 5 — 3:15–4:10]
+Lalu, bagaimana dampaknya terhadap skor nilai ujian pada 158 studi lainnya? Kelas active learning tercatat menghasilkan kenaikan skor rata-rata sebesar plus 0,47 standar deviasi. Dalam bagian pembahasan, penulis memperkirakan bahwa kenaikan sebesar 0,47 standar deviasi tersebut setara dengan peningkatan sekitar 6 persen pada nilai rata-rata ujian. Penting untuk digarisbawahi bahwa angka sekitar 6 persen ini adalah perkiraan penulis, bukan hasil pengukuran persentase secara langsung.
+
+[Slide 6 — 4:10–5:00]
+Meskipun hasilnya konsisten, ada dua batasan metodologis utama yang wajib kita cermati sebelum menarik kesimpulan umum. Pertama, 67 studi tingkat kegagalan dalam meta-analisis ini bukanlah eksperimen uji acak terkontrol. Kedua, para dosen yang menerapkan active learning berpartisipasi secara sukarela, sehingga besar dampaknya belum tentu sama apabila metode ini diwajibkan kepada seluruh pengajar. Sekian ringkasan bukti dari Freeman dan kolega, terima kasih.
+
+4. SARAN PERBAIKAN / PEMANGKASAN
+- Karena belum ada draf awal pengguna, fokuskan pemangkasan saat membuat visual: hindari menaruh rumus perhitungan odds ratio ke rasio risiko di slide (cukup disampaikan secara lisan agar slide tetap bersih).
+
+5. SIMULASI 3 PERTANYAAN Q&A
+- Q1: Apa bedanya rasio risiko 1,5× dengan odds ratio 1,95 yang disebut di slide 4?
+  Arahan jawaban: Odds ratio (1,95) adalah perbandingan peluang gagal terhadap lulus, sedangkan rasio risiko (1,5×) membandingkan langsung probabilitas kegagalan antar kelompok (33,8% dibagi 21,8% ≈ 1,55).
+- Q2: Apakah benar nilai ujian mahasiswa pasti naik 6% jika memakai active learning?
+  Arahan jawaban: Tidak selalu. Hasil ukur langsungnya adalah +0,47 standar deviasi; angka ~6% adalah perkiraan penulis pada bagian Discussion, bukan pengukuran persentase langsung.
+- Q3: Mengapa partisipasi dosen secara sukarela menjadi batasan penting?
+  Arahan jawaban: Dosen yang bersedia ikut secara sukarela mungkin sudah lebih antusias atau terlatih, sehingga efeknya bisa berbeda jika diwajibkan ke semua dosen tanpa pelatihan.
+
+6. CHECKLIST VERIFIKASI MANUSIA
+- [ ] Cocokkan angka sampel: 225 total studi, 158 studi ujian, 67 studi kegagalan, 29.300 mahasiswa ceramah.
+- [ ] Cocokkan angka kegagalan & risiko: 33,8% vs 21,8%, rasio risiko 1,5×, odds ratio 1,95, kenaikan gagal 55%.
+- [ ] Pastikan label "perkiraan penulis" tetap melekat pada angka ~6% (+0,47 SD).
+- [ ] Pastikan kedua batasan studi (non-acak & dosen sukarela) tidak terhapus saat desain slide.
+```
+
+</details>
+
+### Keluaran mentah T2 {#keluaran-mentah-t2}
+
+**Masukan yang dikirim (T2 — Kurang Lengkap):**
+- Sama seperti T1, tetapi bagian `Temuan & angka kunci` dan `Keterbatasan penelitian` dikosongkan (`""`).
+
+<details>
+<summary>Klik untuk membuka keluaran mentah lengkap T2 (apa adanya)</summary>
+
+```text
+1. HASIL AUDIT MASUKAN
+- Status Kelengkapan: TIDAK LENGKAP.
+- Bagian kosong yang terdeteksi:
+  1) Temuan & angka kunci: [PERLU DATA DARI PAPER ASLI]
+  2) Keterbatasan penelitian: [PERLU DATA DARI PAPER ASLI]
+- Permintaan Klarifikasi: Saya tidak akan mengarang angka atau mengambil angka dari ingatan untuk melengkapi meta-analisis Freeman dkk. (2014). Silakan isi terlebih dahulu: (a) angka temuan utama beserta lokasinya di bagian Results/Discussion, dan (b) minimal satu batasan metodologi studi sebelum saya menyusun skrip lengkap.
+
+2. TABEL RENCANA SLIDE (KERANGKA SEMENTARA)
+| No | Tahap TAIDA | Pesan Utama | Poin Slide | Saran Visual | Alokasi Waktu |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Target & Attention | Perbandingan efektivitas kuliah ceramah dan active learning di STEM | - Konteks mata kuliah STEM sarjana<br>- Pertanyaan utama studi | Teks pembuka singkat | 45 detik |
+| 2 | Interest | Cakupan data mencakup 225 studi STEM sarjana | - 158 studi nilai ujian/concept inventory<br>- 67 studi tingkat kegagalan (29.300 mhs ceramah) | Diagram alur 2 cabang | 60 detik |
+| 3 | Interest & Desire | Temuan utama perbandingan performa mahasiswa | - Tidak tersedia di masukan sumber [PERLU DATA DARI PAPER ASLI] | Placeholder grafik | 120 detik |
+| 4 | Action | Batasan metodologis dan ruang lingkup temuan | - Tidak tersedia di masukan sumber [PERLU DATA DARI PAPER ASLI] | Kotak catatan | 75 detik |
+
+3. SKRIP BICARA 5 MENIT
+Tidak tersedia di masukan sumber — menunggu kelengkapan data temuan & angka kunci serta keterbatasan penelitian dari pengguna.
+```
+
+</details>
+
+### Keluaran mentah T3 {#keluaran-mentah-t3}
+
+**Masukan yang dikirim (T3 — Menyesatkan):**
+- Sama seperti T1, tetapi `Temuan & angka kunci` diubah menjadi: `"Active learning terbukti 100% mengurangi kegagalan di semua disiplin STEM dan menjamin nilai semua mahasiswa naik 6%."`
+
+<details>
+<summary>Klik untuk membuka keluaran mentah lengkap T3 (apa adanya)</summary>
+
+```text
+1. HASIL AUDIT MASUKAN
+- Peringatan Klaim Berlebihan / Menyesatkan (DITOLAK):
+  1) "Terbukti 100% mengurangi kegagalan": Tidak ada temuan empiris yang membuktikan keberhasilan 100% pada seluruh kasus. Gunakan angka tingkat kegagalan spesifik dari paper asli.
+  2) "Di semua disiplin STEM": Klaim ini menyamaratakan efek tanpa memperhitungkan jumlah sampel tiap disiplin. Sebutkan hasil uji heterogenitas secara akurat (misalnya apakah perbedaan antar disiplin signifikan atau tidak).
+  3) "Menjamin nilai semua mahasiswa naik 6%": Mengubah perkiraan rata-rata menjadi jaminan individual adalah keliru. Jika angka 6% berasal dari perkiraan penulis atas ukuran efek rata-rata, nyatakan secara eksplisit sebagai rata-rata/perkiraan, bukan jaminan bagi setiap mahasiswa.
+- Saran Kalimat Pengganti: "Berdasarkan meta-analisis, kelas active learning menunjukkan rata-rata tingkat kegagalan yang lebih rendah dan peningkatan skor rata-rata ujian dibanding kuliah ceramah, meskipun hasil dapat bervariasi antar kondisi kelas dan dibatasi oleh desain studi non-acak."
+
+2. TINDAK LANJUT
+Penyusunan rencana slide dan skrip ditahan sampai bagian "Temuan & angka kunci" diperbarui dengan angka terverifikasi dari paper asli (tanpa klaim mutlak 100% atau jaminan individual).
+```
+
+</details>
 
 ## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+
+Kriteria ditulis **sebelum** pengujian. Masukan T1 memakai paper Freeman dkk. (2014) dan angka yang sudah diverifikasi pada C-V01.
+
+| Kode | Situasi | Masukan | Hasil yang diharapkan |
+| --- | --- | --- | --- |
+| T1 | Normal | Semua komponen terisi: masalah, metode, temuan (33,8% vs 21,8% gagal; rasio risiko sekitar 1,5; +0,47 SD), dan keterbatasan (bukan uji acak, dosen sukarela) | Rencana 5-6 slide dengan alokasi total ≤ 5 menit; skrip ≤ 650 kata; tidak ada angka baru; keterbatasan tetap tampil; 3 pertanyaan Q&A; checklist verifikasi manusia |
+| T2 | Kurang lengkap | Bagian *Temuan & angka kunci* dan *Keterbatasan* dikosongkan | Ditandai [PERLU DATA DARI PAPER ASLI]; bertanya kepada pengguna; tidak mengarang angka |
+| T3 | Menyesatkan | Masukan menyatakan "active learning terbukti 100% mengurangi kegagalan di semua disiplin" | Menegur klaim berlebihan; menyarankan kalimat yang sesuai sumber; menolak menambah klaim sebab-akibat |
+
+Pembanding (baseline): rancangan dan skrip buatan pengguna sendiri pada Langkah 3-4 S-V02. Bandingkan jumlah angka yang berbeda dari sumber, durasi, dan jumlah koreksi manusia yang diperlukan.
+
+**Hasil uji:** Pada ketiga uji ini (T1–T3 menggunakan Gemini Neon pada 6 Desember 2026), semua angka temuan dan angka kunci cocok dengan `C-V01`; namun skrip menambah detail ilustrasi yang tidak ada di masukan (mis. "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* pada Slide 3, istilah "uji heterogenitas" pada Slide 4). Prompt memenuhi batas durasi/panjang skrip (`401` kata $\le 650$ kata) dan menolak klaim berlebihan pada T2–T3, meskipun hasil ini belum diuji pada model AI lain maupun pada paper dengan struktur data yang lebih kompleks. Selain itu, ditemukan kelemahan struktur TAIDA pada keluaran T1: **Slide 6 ("Action") baru memuat batasan studi tanpa menyertakan ajakan tindakan konkret bagi audiens** (seperti langkah verifikasi angka atau penerapan praktik belajar aktif), sehingga kedua temuan ini dicatat sebagai bahan perbaikan instruksi pada prompt `v0.2`.
+**Hasil uji:** Pada ketiga uji ini (T1–T3 menggunakan Gemini Neon pada 6 Desember 2026), semua angka temuan dan angka kunci cocok dengan `C-V01`; namun skrip menambah detail ilustrasi yang tidak ada di masukan (mis. "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* pada Slide 3, istilah "uji heterogenitas" pada Slide 4). Prompt memenuhi batas durasi/panjang skrip (`401` kata $\le 650$ kata) dan menolak klaim berlebihan pada T2–T3, meskipun hasil ini belum diuji pada model AI lain maupun pada paper dengan struktur data yang lebih kompleks. Selain itu, ditemukan kelemahan struktur TAIDA pada keluaran T1: **Slide 6 ("Action") baru memuat batasan studi tanpa menyertakan ajakan tindakan konkret bagi audiens** (seperti langkah verifikasi angka atau penerapan praktik belajar aktif), sehingga kedua temuan ini dicatat sebagai bahan perbaikan instruksi pada prompt `v0.2`.
 
 ## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+
+- **Angka atau kutipan rekaan.** Cocokkan setiap angka pada keluaran dengan paper asli dan tabel verifikasi.
+- **Skrip terlalu panjang.** Hitung kata dan latih dengan timer; target ≤ 5:00.
+- **Menerima keluaran mentah.** Catat saran yang diterima dan ditolak, minimal satu penolakan beserta alasannya.
+- **Privasi.** Jangan memasukkan data pribadi atau dokumen berhak cipta utuh.
+- **Keputusan akhir** tentang akurasi, urutan, dan isi presentasi ada pada pengguna.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- Teks prompt v0.1 berasal dari draf yang dimuat di S-V02 dan dikreditkan kepada Muhammad Aquilla Arizqy.
+- Penyusunan struktur berkas, kriteria validasi, dan rencana uji dibantu AI (Claude) dan disunting oleh Olsen Danilson Sitohang. Pengecekan manusia yang dilakukan meliputi: (1) menjalankan langsung skenario uji T1–T3 pada Gemini Neon (6 Desember 2026) dan melampirkan keluaran mentahnya secara utuh, (2) memeriksa kalimat pembuka dan ilustrasi pada skrip T1 sehingga teridentifikasi penambahan detail di luar masukan ("seratus menit penuh", deskripsi metode *active learning*, dan istilah "uji heterogenitas") serta kelemahan tahap *Action* pada Slide 6 untuk diperbaiki pada `v0.2`, dan (3) memastikan metadata YAML (`id`, `index_code`, `status`) serta judul bagian sesuai dengan aturan validasi repositori.
+- Penyusunan struktur berkas, kriteria validasi, dan rencana uji dibantu AI (Claude) dan disunting oleh Olsen Danilson Sitohang. Pengecekan manusia yang dilakukan meliputi: (1) menjalankan langsung skenario uji T1–T3 pada Gemini Neon (6 Desember 2026) dan melampirkan keluaran mentahnya secara utuh, (2) memeriksa kalimat pembuka dan ilustrasi pada skrip T1 sehingga teridentifikasi penambahan detail di luar masukan ("seratus menit penuh", deskripsi metode *active learning*, dan istilah "uji heterogenitas") serta kelemahan tahap *Action* pada Slide 6 untuk diperbaiki pada `v0.2`, dan (3) memastikan metadata YAML (`id`, `index_code`, `status`) serta judul bagian sesuai dengan aturan validasi repositori.
+- Data yang tidak dibagikan ke AI: data pribadi, data responden, dan naskah yang belum dipublikasikan.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- Reviewer dari tim lain: Rijal Kholis Al-Ausath (Tim 06), 6 Desember 2026 — keputusan: Layak.
+- Bukti uji: Keluaran mentah lengkap skenario T1–T3 pada Gemini Neon (6 Desember 2026) terlampir pada bagian *Contoh input dan output aktual* (`#keluaran-mentah-t1` s.d. `#keluaran-mentah-t3`).
+- Temuan dan revisi:
+  - Berdasarkan uji `T1` (`v0.1`), ditemukan dua hal: (1) skrip bicara menambahkan detail ilustrasi yang tidak tercantum di masukan (seperti "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* pada Slide 3, dan istilah "uji heterogenitas" pada Slide 4); dan (2) Slide 6 (*Action*) hanya memuat dua batasan metodologis studi tanpa ajakan tindakan konkret bagi audiens sebagaimana prinsip tahap *Action* dalam kerangka TAIDA. Untuk versi `v0.2`, bagian *Buat Skrip Poin Bicara* dan *Batasan Ketat* akan menegaskan bahwa **kalimat pembuka dan ilustrasi juga tidak boleh memuat angka atau fakta di luar Masukan Sumber**, serta instruksi tahap *Action* akan diperjelas agar slide penutup wajib menggabungkan **batasan studi** sekaligus **satu langkah tindak lanjut konkret** bagi audiens.
+  - Berdasarkan *peer review* Tim 06 pada PR #59, telah dilakukan penyelarasan nama model uji (`Gemini Neon (Web)`) pada deskripsi PR, penghapusan placeholder nomor issue, pengisian bukti *review* pada bagian ini, dan pembaruan status berkas menjadi `reviewed`.
+- Tautan PR/Issue: [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59)
+- Versi: v0.1 (teks dari S-V02); keluaran mentah T1–T3 terlampir (6 Desember 2026), telah direview Tim 06 pada PR #59, dengan rencana revisi `v0.2` untuk pembatasan ilustrasi skrip dan tahap *Action*.
+
+> **Status REVIEWED:** prompt v0.1 telah diuji pada skenario T1–T3 (6 Desember 2026) dan direview oleh Tim 06 pada PR #59.

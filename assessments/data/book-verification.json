@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "html_pages": 19,
+  "local_links_checked": 1151,
+  "broken_local_links": 0,
+  "student_appendix_coverage": {
+    "a-peserta": 63,
+    "b-tugas": 63,
+    "c-uts": 63,
+    "d-uas": 63,
+    "e-rekap": 63,
+    "f-audit": 63
+  },
+  "snapshot_unchanged": true,
+  "source_workbook_unchanged": true,
+  "statistics": {
+    "peserta_csv": 65,
+    "mahasiswa": 63,
+    "nonmahasiswa": 2,
+    "nilai_akhir_lengkap": 49,
+    "BT_nilai_akhir": 14,
+    "huruf": {
+      "AB": 21,
+      "A": 11,
+      "BC": 4,
+      "B": 13,
+      "BT": 14
+    },
+    "CPMK_numerik": [
+      58,
+      52,
+      57,
+      60
+    ],
+    "CPMK_BT": [
+      5,
+      11,
+      6,
+      3
+    ],
+    "pages_tercantum": 60,
+    "UTS_admin_terukur": 0,
+    "UTS_sesi_terukur": [
+      52,
+      40,
+      36,
+      37,
+      33
+    ],
+    "UAS_TAIDA_terukur": 50,
+    "UAS_proyek_terukur": 55,
+    "UAS_aspek_terukur": 57
+  },
+  "pdf": {
+    "pages": 151,
+    "all_63_NIM_present": true,
+    "bytes": 527374,
+    "horizontal_page_overflows": 0
+  }
+}

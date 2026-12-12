@@ -1,43 +1,176 @@
 ---
-title: "Pemrograman berbantuan AI dan debugging"
+title: "Struktur, validasi, dan pembersihan dataset"
+subtitle: "K-C01 · Pemrograman berbantuan AI dan debugging — Fondasi Kualitas Data"
 id: "K-C01"
 index_code: "04.01.01"
 type: "knowledge"
 theme: "coding-data"
 owner: "Tim 07"
+author: "Ragawa Bhramastya Aquila S (18225037)"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan sebagai mitra penyusunan kerangka penjelasan dan pemeriksaan konsistensi tabel; seluruh konsep, angka dataset, verifikasi sumber, dan kunci jawaban dicek manual oleh penulis."
 ---
 
+> **Penulis:** Ragawa Bhramastya Aquila S (`18225037`) — Tim 07  
+> **Dataset Acuan:** [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv)  
+> **Notebook Praktik:** [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb)
+
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **pemrograman berbantuan ai dan debugging** dan memeriksa contoh.]
+
+Setelah mempelajari modul pengetahuan ini dengan pendekatan ***Learning by Teaching*** (belajar dengan mampu menjelaskan ulang dan mengaudit pekerjaan rekan), peserta — khususnya mahasiswa sarjana tahun awal hingga menengah yang baru mulai mengolah data akademik menggunakan Python — diharapkan mampu:
+
+1. **Mengidentifikasi struktur dan cacat kualitas data** (*missing values*, duplikasi berbasis kunci primer, inkonsistensi format desimal, serta anomali batas domain) melalui *data profiling* sistematis.
+2. **Menjelaskan dan membedakan strategi pembersihan data** (*standardization*, *deduplication*, *domain quarantine*, dan *imputation*) serta dampaknya terhadap validitas statistik.
+3. **Merancang aturan *range validation*** berbasis domain akademik (misalnya `0.00 <= IPK <= 4.00` dan `0 <= Kehadiran_Persen <= 100`) dan mampu mengajarkannya kembali kepada rekan satu tim sebelum menjalankan analisis atau meminta kode ke AI.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Dalam praktikum, survei organisasi kemahasiswaan, maupun tugas akhir, dataset yang diterima mahasiswa hampir tidak pernah bersih (*ready-to-analyze*). Data hasil gabungan formulir daring (*Google Forms*), ekspor *spreadsheet* lokal Indonesia (yang memakai koma `,` sebagai pemisah desimal), dan pengisian berulang sering menimbulkan empat masalah tersembunyi:
+
+- **Tipe data salah tafsir:** Satu nilai bertanda koma seperti `"3,07"` membuat seluruh kolom `IPK` terbaca sebagai teks (`str`/`object`), bukan numerik (`float64`).
+- **Duplikasi entitas tersembunyi:** Responden yang mengirim formulir dua kali dengan sedikit perbedaan format (*near-duplicate*) lolos dari penghapusan duplikat baris penuh.
+- **Penghapusan data secara membabi buta:** Menjalankan `dropna()` secara naif setelah konversi paksa dapat menghapus puluhan baris mahasiswa yang sebenarnya valid.
+- **Anomali batas logis (*garbage in, garbage out*):** Nilai mustahil secara domain seperti `IPK = 4.45`, `IPK = -0.45`, atau `Kehadiran_Persen = 115` tidak memicu *syntax error* di Python, tetapi secara diam-diam merusak rata-rata, simpangan baku, korelasi, hingga keputusan kebijakan akademik.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+Pendekatan *Learning by Teaching* menekankan bahwa seseorang baru benar-benar memahami pembersihan data bila ia sanggup menjelaskan **mengapa** suatu langkah dipilih dan **apa risikonya** jika dilewati kepada rekan lain. Terdapat tiga pilar utama:
+
+### 1. Data Profiling (Diagnosis Sebelum Bertindak)
+*Data profiling* adalah pemeriksaan menyeluruh terhadap metadata, tipe data, kelengkapan, keunikan kunci, dan distribusi nilai mentah sebelum baris pertama kode pembersihan ditulis.
+
+| Aspek Profiling | Pertanyaan Diagnostik yang Diajukan ke Rekan | Fungsi Python / Pandas |
+|---|---|---|
+| Struktur & Tipe | Apakah kolom numerik terbaca `float64`/`int64` atau tersamar jadi `str`/`object`? | `df.shape`, `df.info()` |
+| Kelengkapan (*Completeness*) | Berapa banyak `NaN` di tiap kolom dan apakah polanya acak? | `df.isnull().sum()` |
+| Keunikan (*Uniqueness*) | Apakah kunci primer (`NIM`) benar-benar unik, atau ada duplikat penuh & *near-duplicate*? | `df.duplicated(subset=["NIM"]).sum()` |
+| Konsistensi Format | Apakah ada campuran tanda desimal `,` dan `.` atau spasi berlebih? | `df["IPK"].astype(str).str.contains(",")` |
+| Kewajaran Rentang (*Validity*) | Apakah nilai `min` dan `max` berada di dalam batas dunia nyata? | `df.describe(include="all")` |
+
+### 2. Data Cleaning (Standardisasi, Deduplikasi, dan Imputasi)
+Pembersihan data bukan sekadar "menghapus semua baris bermasalah", melainkan memperbaiki representasi data tanpa menciptakan bias sampel baru:
+
+- **Standardisasi format sebelum konversi tipe:** Ubah koma `,` menjadi titik `.` dan bersihkan spasi *sebelum* memanggil `pd.to_numeric()`.
+- **Deduplikasi berbasis entitas (*primary key*):** Gunakan `drop_duplicates(subset=["NIM"], keep="first")` agar satu mahasiswa dihitung tepat satu kali, bukan sekadar `drop_duplicates()` tanpa subset.
+- **Karantina anomali & imputasi tahan-pencilan (*robust imputation*):** Untuk nilai kosong atau nilai yang dikarantina karena melanggar batas domain (sementara kolom lain milik mahasiswa tersebut valid), **imputasi median** lebih stabil dibanding rata-rata (*mean*) karena median tidak tertarik oleh nilai ekstrem.
+
+### 3. Range Validation (Penjaga Kontrak Domain)
+Validasi rentang memeriksa apakah setiap nilai memenuhi **aturan bisnis/akademik**, bukan hanya tipe data Python:
+
+- `IPK`: wajib memenuhi `0.00 <= IPK <= 4.00`.
+- `Kehadiran_Persen`: wajib memenuhi `0 <= Kehadiran_Persen <= 100`.
+- `Nilai_Tugas`: wajib memenuhi `0 <= Nilai_Tugas <= 100`.
+- `Jam_Belajar_Per_Minggu`: wajib memenuhi `>= 0`.
+- `NIM`: wajib unik (`is_unique == True`) dan tidak kosong.
+
+Dalam praktik *defensive programming*, aturan ini dikunci di kode menggunakan pernyataan `assert` sehingga skrip langsung berhenti (*fail-fast*) apabila ada anomali yang lolos.
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
 
-## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+Perbandingan visual dampak pembersihan naif (**Putaran 1**) versus pembersihan dengan validasi domain ketat (**Putaran 2**) dari eksekusi nyata notebook Tim 07:
+
+![Perbandingan distribusi IPK antara pembersihan naif Putaran 1 dan pembersihan terverifikasi Putaran 2](../../../visuals/04_02_01_validasi_ipk.png)
+
+*Caption: Distribusi IPK hasil eksekusi [`04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb) pada `datasets/04_akademik_survei_kotor.csv`. Panel kiri menunjukkan Putaran 1 yang kehilangan 44 mahasiswa unik namun tetap meloloskan anomali `IPK = 4.45`, `4.32`, `4.78`, dan `-0.45`; panel kanan menunjukkan Putaran 2 yang mempertahankan seluruh 142 mahasiswa unik dengan 0 anomali (lisensi: CC-BY 4.0, data sintetis Tim 07).*
+
+## Contoh penerapan: Perbandingan Sebelum–Sesudah Dataset
+
+Tabel berikut merangkum hasil audit nyata atas [`datasets/04_akademik_survei_kotor.csv`](../../../datasets/04_akademik_survei_kotor.csv) (150 baris sintetis, `seed=42`) sebelum pembersihan, sesudah pembersihan naif (Putaran 1), dan sesudah pembersihan + validasi ketat (Putaran 2):
+
+| Metrik Kualitas Data | Sebelum (Dataset Mentah) | Putaran 1 (Pembersihan Naif) | Putaran 2 (Validasi Ketat) | Perubahan & Makna |
+|---|---:|---:|---:|---|
+| Jumlah baris total | 150 | 98 | **142** | Putaran 1 membuang 44 mahasiswa unik secara keliru; Putaran 2 menyelamatkan 100% entitas unik. |
+| Tipe data kolom `IPK` | `str` (`object`) | `float64` (21 koma jadi `NaN`) | **`float64`** | Standardisasi `,` ke `.` mencegah hilangnya 21 baris IPK valid. |
+| Duplikat berbasis `NIM` | 8 (5 *exact*, 3 *near*) | 0 (5 *exact* via `drop_duplicates()`, 3 *near* ikut terbuang `dropna`) | **0** | Deduplikasi eksplisit `subset=["NIM"]` menghapus 8 duplikat secara terkendali. |
+| Total sel kosong (`NaN`) | 26 | 0 | **0** | Imputasi median mengisi sel kosong & karantina tanpa menghapus baris. |
+| Anomali `IPK` di luar `[0.00, 4.00]` | 4 (`4.45`, `4.32`, `4.78`, `-0.45`) | 4 (lolos semua!) | **0** | Seluruh nilai mustahil dikarantina dan dijamin oleh `assert`. |
+| Anomali `Kehadiran_Persen` di luar `[0, 100]` | 4 (`115.0`, `108.5`, `122.0`, `-12.0`) | 4 (lolos semua!) | **0** | Anomali persentase tidak lagi mendistorsi sebaran kehadiran. |
+| Mean / Std `IPK` | 3.168 / — *(teks)* | 3.199 / 0.573 | **3.170 / 0.374** | Simpangan baku turun drastis dari `0.573` ke `0.374` karena pencilan tidak logis dihilangkan. |
+| Rentang `IPK` (`min` – `max`) | `-0.45` – `4.78` | `-0.45` – `4.78` | **`2.09` – `3.98`** | Sepenuhnya patuh terhadap batas skala akademik `0.00` – `4.00`. |
+
+## Batasan dan miskonsepsi umum
+
+1. **Miskonsepsi 1: "Kalau `df.isnull().sum()` sudah nol dan kode tidak error, berarti data sudah bersih."**
+   - *Fakta:* Pada Putaran 1, total `NaN = 0` dan kode berjalan tanpa error, tetapi `IPK = 4.45`, `4.78`, `-0.45`, serta `Kehadiran_Persen = 115.0` tetap lolos. Tanpa *range validation*, nol error bukan jaminan kebenaran analisis.
+2. **Miskonsepsi 2: "`dropna()` selalu merupakan cara teraman menangani `NaN`."**
+   - *Fakta:* Menghapus baris secara menyeluruh (*listwise deletion*) dapat memangkas ukuran sampel drastis (di dataset kita turun dari 142 ke 98 mahasiswa, atau hilang 31%) dan menimbulkan bias seleksi bila kekosongan berasal dari format koma lokal.
+3. **Miskonsepsi 3: "Imputasi median selalu merupakan kebenaran absolut."**
+   - *Batasan:* Imputasi median pada nilai kosong/anomali mempertahankan ukuran sampel dan stabil terhadap pencilan, tetapi sedikit menyempitkan variansi distribusi. Pada riset nyata, setiap nilai yang dikarantina sebaiknya diverifikasi terlebih dahulu ke sumber primer (misalnya sistem akademik resmi) sebelum diputuskan apakah diperbaiki, diimputasi, atau dieksklusi, serta wajib dilaporkan jumlah sel terimputasinya secara transparan.
+4. **Batasan data sintetis:** Dataset `04_akademik_survei_kotor.csv` adalah data simulasi pendidikan (`seed=42`). Polanya realistis untuk latihan validasi, namun **tidak boleh dikutip sebagai temuan empiris nyata** atas mahasiswa institusi mana pun.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+Gunakan pendekatan *Learning by Teaching*: jawab ketiga soal berikut seolah-olah Anda sedang menjelaskan dan mengoreksi pekerjaan rekan satu tim.
+
+### Soal 1 (Diagnosis Tipe Data & Format Lokal)
+Seorang rekan menulis kode:
+```python
+df["IPK"] = pd.to_numeric(df["IPK"], errors="coerce")
+df = df.dropna()
+```
+Ketika dijalankan pada `04_akademik_survei_kotor.csv`, jumlah baris menyusut drastis dari 150 menjadi 103. Jelaskan **akar penyebab teknisnya** dan tunjukkan **urutan perbaikan kode** yang tepat!
+
+<details>
+<summary><strong>Kunci jawaban & indikator benar (Soal 1)</strong></summary>
+
+- **Akar penyebab:** Kolom `IPK` memiliki 21 baris berformat desimal koma (misalnya `"3,07"`, `"2,71"`). Fungsi `pd.to_numeric(..., errors="coerce")` hanya mengenali titik `.` sebagai pemisah desimal sehingga mengubah seluruh 21 baris koma yang valid menjadi `NaN`. Perintah `dropna()` kemudian menghapus seluruh baris tersebut bersama baris yang memiliki kekosongan di kolom lain.
+- **Mengapa 103, bukan 98:** Dari 103 baris yang tersisa, hanya 98 yang merupakan `NIM` unik. Lima baris lainnya adalah duplikat *exact* yang lolos karena `dropna()` hanya membuang baris ber-`NaN`, bukan baris kembar. Angka 98 pada tabel Putaran 1 baru tercapai setelah deduplikasi, sehingga kode ini sekaligus menunjukkan bahwa `dropna()` tidak menggantikan `drop_duplicates(subset=["NIM"])`.
+- **Perbaikan:** Lakukan standardisasi string terlebih dahulu (`df["IPK"].astype(str).str.strip().str.replace(",", ".", regex=False)`), lalu konversi numerik, deduplikasi berbasis `NIM`, validasi domain, dan imputasi median (atau keputusan penanganan `NaN` yang terdokumentasi).
+- **Indikator benar:** Menyebutkan dampak `errors="coerce"` pada tanda koma `,` dan urutan standardisasi *sebelum* konversi tipe.
+</details>
+
+### Soal 2 (Perbedaan Deduplikasi Penuh vs Berbasis Kunci Primer)
+Pada dataset survei akademik, ditemukan `df.duplicated().sum() == 5`, sedangkan `df.duplicated(subset=["NIM"]).sum() == 8`. Mengapa kedua angka tersebut berbeda, dan mengapa kita wajib memakai `subset=["NIM"]`?
+
+<details>
+<summary><strong>Kunci jawaban & indikator benar (Soal 2)</strong></summary>
+
+- **Penjelasan:** Terdapat 5 baris duplikat identik di seluruh kolom (*exact duplicates*) dan 3 baris *near-duplicates* yang memiliki `NIM` sama tetapi berbeda kecil pada format `IPK` (koma vs titik) atau revisi `Nilai_Tugas`.
+- **Alasan `subset=["NIM"]`:** Karena `NIM` adalah kunci primer unik tiap mahasiswa, mempertahankan lebih dari satu baris per `NIM` akan menghitung satu mahasiswa dua kali (*double counting*) dan membiaskan rata-rata maupun korelasi.
+- **Indikator benar:** Mampu membedakan *exact duplicate* dan *near-duplicate* serta mengaitkannya dengan keunikan entitas `NIM`.
+</details>
+
+### Soal 3 (Merancang Validasi Rentang Domain)
+Jika dataset telah melalui standardisasi koma, deduplikasi `NIM`, dan imputasi median, mengapa kita tetap perlu menambahkan blok `assert` untuk `IPK` dan `Kehadiran_Persen`? Tuliskan dua baris kode `assert` yang sesuai!
+
+<details>
+<summary><strong>Kunci jawaban & indikator benar (Soal 3)</strong></summary>
+
+- **Alasan:** Standardisasi format dan imputasi hanya menyelesaikan masalah tipe data dan `NaN`, tetapi **tidak otomatis mendeteksi nilai numerik yang mustahil secara domain** seperti `IPK = 4.45`, `IPK = -0.45`, atau `Kehadiran_Persen = 115.0`. Pernyataan `assert` berfungsi sebagai *safety net* otomatis (*fail-fast*) sebelum statistik dan grafik dihitung.
+- **Contoh kode benar:**
+```python
+assert df_clean["IPK"].between(0.00, 4.00).all(), "Ditemukan IPK di luar skala [0.00, 4.00]!"
+assert df_clean["Kehadiran_Persen"].between(0.0, 100.0).all(), "Ditemukan Kehadiran di luar [0, 100]!"
+```
+- **Indikator benar:** Menjelaskan perbedaan validitas sintaksis vs validitas domain, dan menuliskan rentang batas tertutup `[0.00, 4.00]` serta `[0, 100]`.
+</details>
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+1. **Wickham, H. (2014).** *Tidy Data*. Journal of Statistical Software, 59(10), 1–23. DOI: [https://doi.org/10.18637/jss.v059.i10](https://doi.org/10.18637/jss.v059.i10) — *Mendukung prinsip struktur tabel teratur (satu observasi per baris, satu variabel per kolom).*
+2. **Rahm, E., & Do, H. H. (2000).** *Data Cleaning: Problems and Current Approaches*. IEEE Data Engineering Bulletin, 23(4), 3–13. — *Mendukung klasifikasi masalah kualitas data tunggal (nilai kosong, format inkonsisten, duplikasi entitas, dan pelanggaran aturan domain).*
+3. **Pandas Development Team.** *Pandas Documentation — Working with Missing Data & `to_numeric` / `drop_duplicates`*. Tersedia di: [https://pandas.pydata.org/docs/user_guide/missing_data.html](https://pandas.pydata.org/docs/user_guide/missing_data.html) — *Mendukung perilaku `errors="coerce"`, `dropna()`, `fillna()`, dan `drop_duplicates(subset=...)`.*
+4. **Python Software Foundation.** *The `assert` Statement — Python 3 Language Reference*. Tersedia di: [https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement) — *Mendukung penggunaan `assert` untuk pemeriksaan invariants/kontrak domain pada kode.*
+
+## Keterkaitan dengan artefak Tema 04
+
+- **Lanjut ke praktik eksekusi kode:** [`04.02.01 (S-C01) — Eksplorasi dan analisis data di Python/Notebook`](../02-skills/04-02-01-s-c01.qmd)
+- **Gunakan asisten prompt terverifikasi:** [`04.03.01 (P-C01) — Code & Data Analysis Assistant`](../03-ai-prompts/04-03-01-p-c01.qmd)
+- **Lihat studi kasus integratif:** [`04.04.01 (C-C01) — Analisis dataset akademik dengan verifikasi`](../04-case-studies/04-04-01-c-c01.qmd)
+- **Kembali ke alur belajar:** [Alur Belajar Tema 04](../../../learning-paths/04-coding-data.qmd)
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** Asisten AI dimanfaatkan terbatas untuk membantu menyusun struktur awal modul, merapikan tabel perbandingan sebelum–sesudah, dan menyarankan variasi soal latihan *Learning by Teaching*.
+- **Verifikasi manusia:** Seluruh angka pada tabel perbandingan diverifikasi langsung terhadap keluaran eksekusi [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../../../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb); seluruh referensi (Wickham 2014, Rahm & Do 2000, dokumentasi resmi Pandas dan Python) diperiksa kebenarannya tanpa sitasi fiktif.
+- **Privasi & keamanan data:** Dataset yang digunakan 100% sintetis (`NIM` fiktif `18229001`–`18229142`, nama acak non-nyata) sehingga tidak ada data personal mahasiswa maupun kredensial sensitif yang dibagikan ke AI atau repositori publik.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Menunggu review silang dari mitra review **Tim 08** (sesuai `governance/team-roster.csv`) pada Pull Request Tim 07.
+- **Bukti uji:** Pengujian internal Tim 07 telah memverifikasi konsistensi seluruh angka dan soal dengan notebook eksekusi (`150` baris mentah -> `98` baris Putaran 1 -> `142` baris terverifikasi Putaran 2). Uji pemahaman oleh pengguna di luar pencipta akan dicatat pada saat peer review.
+- **Temuan dan revisi:** Revisi awal memastikan perbedaan *exact duplicate* (5) vs *NIM duplicate* (8) dan risiko imputasi median dijelaskan secara eksplisit sebagai batasan.
+- **Tautan PR/Issue:** Akan ditautkan setelah Pull Request Tim 07 dibuka secara manual oleh koordinator tim.
+
+> **Status DRAFT:** Konten fondasi Tim 07 telah lengkap dan terverifikasi secara internal terhadap eksekusi notebook. Status akan dinaikkan ke `reviewed` setelah umpan balik peer review dari Tim 08 dan uji pengguna eksternal dicatat sesuai `QUALITY_GATE.md`.

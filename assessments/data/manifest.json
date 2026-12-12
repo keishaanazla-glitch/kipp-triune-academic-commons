@@ -1,0 +1,129 @@
+{
+  "snapshot_date": "2026-12-12",
+  "timezone": "Asia/Jakarta",
+  "status": "Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya",
+  "workbook": "rekap-nilai-akhir-kipp.xlsx",
+  "source_files": [
+    {
+      "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
+      "sha256": "ce2c33a83511db2cb36b6efd6e0ff98f84042f3676191ef492321d6be98e5d86",
+      "bytes": 184589
+    },
+    {
+      "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
+      "sha256": "6ed4da5f4411843d55c9e4d7147ecb743730a0d0c669fa94a9f6f11d96abe10d",
+      "bytes": 231084
+    },
+    {
+      "path": "rubrik.md",
+      "sha256": "d007e4910747458751daaca20bf75bb04d5818b3b98e0a30e4072b57aec63325",
+      "bytes": 22052
+    },
+    {
+      "path": "peserta.csv",
+      "sha256": "17cf7e81826b9ec9583162fdb3f2fa296f0c69d158fffcff1109c022c0e88bdd",
+      "bytes": 55379
+    },
+    {
+      "path": "assessments/bahan/Mata Kuliah _ SIX.pdf",
+      "sha256": "b8d7dcd96963be73521f3c69ea2b75bbf01cf9250349653f76ddfb5d29d3f76b",
+      "bytes": 87564
+    },
+    {
+      "path": "assessments/bahan/nilai-sementara.md",
+      "sha256": "ea38055a4f31633d8ba148daccb3253d6f5509d759de7fbbe9a1a02339187d58",
+      "bytes": 7908
+    },
+    {
+      "path": "assessment-uts/recheck-cpmk2/decisions.json",
+      "sha256": "b5330df22b58c205874dbd54b5921cb155bb2de584e28168b106fee638a7849e",
+      "bytes": 57386
+    },
+    {
+      "path": "assessment-uts/recheck-cpmk2/verification.json",
+      "sha256": "8e42f1c5bd75cf50b661fe26f7fe9bea10f799c05cf71c898b29077a01e47ff0",
+      "bytes": 6261
+    },
+    {
+      "path": "assessment-portal/final-data.json",
+      "sha256": "fdfad6ec168b811dd48cc13cfce97f28665835e39dd87f8a14d6da5beb3e0f20",
+      "bytes": 1054660
+    },
+    {
+      "path": "assessment-portal/workbook-data.json",
+      "sha256": "6c3159cf5b25204373a2cc95f490c394aa9120f8a2b655692e93c6f82201cf7d",
+      "bytes": 1415464
+    },
+    {
+      "path": "assessment-taida/build_report.py",
+      "sha256": "6185064cbd3cf16ca1ae2d355a490614574b9ac4c1cd108e5ffe42fffc439873",
+      "bytes": 12080
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225059/adoption.json",
+      "sha256": "16a20bd28c8ee0383b7dedf5b4b6fc4f82fbec1510d718fb31ce1ff26cf501ac",
+      "bytes": 240922
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225047/adoption.json",
+      "sha256": "b22b3b93420f5e499e0b2b46563f0d8fc7fb918f874315accc7ae07aafb05ead",
+      "bytes": 109970
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225021/adoption.json",
+      "sha256": "71a60a2dc3331f831ef0a0dd52050e05614ca2cceae97f957e2d28c57a05b057",
+      "bytes": 111584
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225061/adoption.json",
+      "sha256": "577ba8e7ec91bb26cf210ba4b273a2d26bd50dd248ec8462d3d6e27c8b82d247",
+      "bytes": 184030
+    }
+  ],
+  "reconciliation": {
+    "passed": true,
+    "students": 63,
+    "rows_preserved": 65,
+    "workbook_formula_errors": 0,
+    "all_student_results_reconciled": true,
+    "source_workbooks_modified": false
+  },
+  "statistics": {
+    "peserta_csv": 65,
+    "mahasiswa": 63,
+    "nonmahasiswa": 2,
+    "nilai_akhir_lengkap": 49,
+    "BT_nilai_akhir": 14,
+    "huruf": {
+      "AB": 21,
+      "A": 11,
+      "BC": 4,
+      "B": 13,
+      "BT": 14
+    },
+    "CPMK_numerik": [
+      58,
+      52,
+      57,
+      60
+    ],
+    "CPMK_BT": [
+      5,
+      11,
+      6,
+      3
+    ],
+    "pages_tercantum": 60,
+    "UTS_admin_terukur": 0,
+    "UTS_sesi_terukur": [
+      52,
+      40,
+      36,
+      37,
+      33
+    ],
+    "UAS_TAIDA_terukur": 50,
+    "UAS_proyek_terukur": 55,
+    "UAS_aspek_terukur": 57
+  }
+}

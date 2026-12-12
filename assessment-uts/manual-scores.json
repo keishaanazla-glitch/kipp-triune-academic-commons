@@ -1,0 +1,2511 @@
+{
+  "18222009|uts-1": {
+    "nim": "18222009",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "SIM-10/12/14 mengoreksi pesan terlalu umum menjadi rekaman dua menit; SIM-16 alternatif satu menit saat tenggat. Demonstrasi dialog diri, bukan bukti presentasi terlaksana."
+  },
+  "18222009|uts-2a": {
+    "nim": "18222009",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U005 mengakui pembagian belum diukur; U009–10 merevisi tenggat setelah keberatan; U012–13 memprioritaskan dua tabel. Komitmen simulasi dibedakan dari hasil terkirim."
+  },
+  "18222009|uts-2b": {
+    "nim": "18222009",
+    "kind": "uts-2b",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Sumber eksplisit menyebut contoh simulasi dan transkrip asli tidak tersedia; tidak digunakan sebagai demonstrasi mahasiswa."
+  },
+  "18222009|uts-3a": {
+    "nim": "18222009",
+    "kind": "uts-3a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U006–09 tidak memaksakan AI tanpa baseline; U014–15 menerima PIC belum tersedia dan menunda pilot. Batas keputusan tim dihormati."
+  },
+  "18222009|uts-3b": {
+    "nim": "18222009",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 mengakui belum punya bukti bisnis target; U011 memakai data sintetis; U014 memasukkan beban pemeriksaan dan kriteria henti; persetujuan hanya peninjauan."
+  },
+  "18225007|uts-1": {
+    "nim": "18225007",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      3
+    ],
+    "note": "U003 self-talk sepuluh menit dan respons batin; U005 mengoreksi cara transaksional, menjauhkan HP dan memecah satu halaman tiga poin; uji ulang masih respons hipotetis."
+  },
+  "18225007|uts-2b": {
+    "nim": "18225007",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U003–04 menggali peran dan meredistribusi kerja; U005 respons kendala baru terbatas bantuan lima menit. U006 menyimpulkan perubahan mental lebih luas daripada bukti dialog."
+  },
+  "18225007|uts-3a": {
+    "nim": "18225007",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U003 bertanya jam sibuk dan kekhawatiran staf; U004 klaim sekitar 80% otomatis tidak didukung data; U005 menawarkan panduan dan pelatihan tetapi hasil belum diuji; refleksi berlebihan."
+  },
+  "18225007|uts-3b": {
+    "nim": "18225007",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U003 menjanjikan dua jam menjadi nol detik dan nol pesanan tercecer tanpa baseline; U004 menjamin keamanan dan kecepatan tanpa verifikasi. Adaptasi ada, ketepatan klaim dan refleksi terbatas."
+  },
+  "18225011|uts-1": {
+    "nim": "18225011",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 mencatat frustrasi dan godaan mencari jawaban; U006 mengubah self-talk dengan jeda lima menit, petunjuk konsep dan prioritas; U007 mengakui tujuan belum sepenuhnya tercapai."
+  },
+  "18225011|uts-2a": {
+    "nim": "18225011",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 mengakui kontribusi Elsa; U004 pembagian ulang dengan H-1; U006 menangani Budi tanpa membebani Elsa lagi; refleksi menghubungkan mendengar dan keadilan."
+  },
+  "18225011|uts-2b": {
+    "nim": "18225011",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 bertanya tanpa memaksa; U006 memberi jeda dan bantuan bertahap saat panik; U007 menyadari tidak mengambil alih seluruh pekerjaan."
+  },
+  "18225011|uts-3a": {
+    "nim": "18225011",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Memilih Google Sheets sederhana, PIC Rian; U007 memperkecil beban saat retest, U008 menekankan kapasitas dan evaluasi seminggu."
+  },
+  "18225011|uts-3b": {
+    "nim": "18225011",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Demo praktis dan dropdown Google Form; keberatan internet ditangani dengan pencatatan cadangan offline; refleksi merujuk mitigasi konkret."
+  },
+  "18225017|uts-1": {
+    "nim": "18225017",
+    "kind": "uts-1",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "note": "U001 menyerahkan diagnosis diri kepada AI; U002–03 afirmasi umum. Ketika diminta aksi diri saat cemas, U004 justru menjawab Budi; adaptasi interpersonal tidak membuktikan perbaikan dialog diri. U005 mengklaim teknik napas yang tidak didemonstrasikan."
+  },
+  "18225017|uts-2a": {
+    "nim": "18225017",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Mengakui kebutuhan keluarga Ali dan menyepakati pekerjaan dua puluh–tiga puluh menit; U004 menyesuaikan keadaan rumah sakit; refleksi tidak membuktikan pelaksanaan luar simulasi."
+  },
+  "18225017|uts-2b": {
+    "nim": "18225017",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      4,
+      2,
+      4,
+      2
+    ],
+    "note": "Pilihan A/B dan kriteria selesai jelas; janji tugas 100% clear tanpa revisi melampaui kendali. Saat retest mengambil variabel baru, tetapi kesimpulan hasil terlalu pasti."
+  },
+  "18225017|uts-3a": {
+    "nim": "18225017",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "Menanggapi kebutuhan Dimas dan kendala pesanan khusus; klaim akurasi stok 100% serta pembagian 80:20 tanpa verifikasi; refleksi mengklaim hambatan selesai sepenuhnya."
+  },
+  "18225017|uts-3b": {
+    "nim": "18225017",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "Pilot tujuh hari dan fallback sesuai kebutuhan Budi, tetapi jaminan zero data loss 100% serta presisi tanpa bukti membatasi eksekusi; solusi buffer retest belum teruji."
+  },
+  "18225029|uts-1": {
+    "nim": "18225029",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 reframing rasa takut; U004 latihan sepuluh menit terukur; U005 menyesuaikan lima menit. Nilai dialog diri, tidak otomatis kemampuan public speaking aktual."
+  },
+  "18225029|uts-2a": {
+    "nim": "18225029",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 memvalidasi ketergantungan API; U003 mock data dan kontrak antarmuka; U005 menyepakati ISO-8601, empty array dan revisi tenggat setelah inkonsistensi ditemukan."
+  },
+  "18225029|uts-2b": {
+    "nim": "18225029",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 memeriksa ketimpangan sembilan tabel; U003 pembagian lima tabel dan panduan; U005 tidak membongkar pengiriman tahap pertama ketika kolom Req-ID baru muncul."
+  },
+  "18225029|uts-3a": {
+    "nim": "18225029",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 mengakui AI tidak sempurna; U003 checklist dan fallback; U005 mengubah panduan saat admin sakit serta menanyakan penerimaan video. Pujian AI tidak dijadikan hasil bisnis."
+  },
+  "18225029|uts-3b": {
+    "nim": "18225029",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      4,
+      2,
+      4,
+      3
+    ],
+    "note": "Pilot dan SOP tertulis cocok dengan kebutuhan; U005 menangani nota foto dan internet putus; klaim sebelumnya kembali manual satu detik tanpa pesan hilang terlalu pasti."
+  },
+  "18225033|uts-1": {
+    "nim": "18225033",
+    "kind": "uts-1",
+    "scores": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "note": "U002 hanya tetap semangat, be grateful; U003 indikator progress tanpa ukuran. Percobaan Budi tidak menunjukkan uji ulang dialog diri konkret."
+  },
+  "18225033|uts-2a": {
+    "nim": "18225033",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U001 menggali kendala; U002 mengambil pencarian data/draf; U003 menanggapi urusan mendadak dengan pengalihan, tetapi kapasitas pengganti dan tenggat final belum diperiksa."
+  },
+  "18225033|uts-2b": {
+    "nim": "18225033",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "Template membantu kesulitan analisis; saat koneksi terputus U003 menunggu hingga enam jam sebelum tenggat, belum memberi solusi koneksi langsung atau menguji hasil."
+  },
+  "18225033|uts-3a": {
+    "nim": "18225033",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2
+    ],
+    "note": "Sistem hibrida merespons kekhawatiran; U003 menyimpulkan tanpa komplain dua minggu berarti terbukti berhasil dan permanen, tanpa baseline. Tahap disebut retest tetapi hanya persetujuan konsep, tanpa hambatan baru."
+  },
+  "18225033|uts-3b": {
+    "nim": "18225033",
+    "kind": "uts-3b",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Transkrip U001 menyatakan Ali Baba NIM 07381119, dan penutup menyebut Sesi 3a/hasil_3a_07381119, bukan identitas Faiq dan sesi 3b. Atribusi perlu verifikasi."
+  },
+  "18225035|uts-1": {
+    "nim": "18225035",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 dialog diri mengakui lelah; U006 memeriksa prioritas, menjauhkan HP dan mulai dua puluh menit; U007 membatasi keberhasilan pada perencanaan, bukan kebiasaan delapan minggu."
+  },
+  "18225035|uts-2a": {
+    "nim": "18225035",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 mengoreksi pembagian tanpa diskusi; U005–06 membagi peran dan check-in; U008 mengubah layout dan checkpoint ketika draf baru 40%."
+  },
+  "18225035|uts-2b": {
+    "nim": "18225035",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 memeriksa beban data mentah; U006 jujur keterbatasan waktu sendiri; U008 menolak membuang lima belas baris dan memberi penandaan NA saat retest."
+  },
+  "18225035|uts-3a": {
+    "nim": "18225035",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U001–04 menjaga sentuhan personal dan kontrol manusia; U005 evaluasi sementara; U006 menyederhanakan kolom serta eskalasi kepada Elsa saat staf senior izin. Tidak ada refleksi akhir substantif, sehingga refleksi dibatasi evaluasi U005."
+  },
+  "18225035|uts-3b": {
+    "nim": "18225035",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 memilih masalah mendesak lewat pertanyaan; U005 solusi balasan cepat dan catatan; adaptasi menjaga lingkup dan pembagian tanggung jawab. Klaim hasil hanya komitmen simulasi."
+  },
+  "18225039|uts-1": {
+    "nim": "18225039",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 mengakui menjauhkan HP belum efektif; U005 menyadari jeda bisa menjadi penundaan; U006 menetapkan lima menit dan bertanya setelah duduk kembali."
+  },
+  "18225039|uts-2a": {
+    "nim": "18225039",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      4,
+      3,
+      2,
+      2,
+      3
+    ],
+    "note": "U005 mengoreksi dugaan iri menjadi takut membebani; tetapi U002–06 berulang menjamin teman pasti mengerti. Saat tim menolak, belum ada negosiasi kapasitas atau pembagian operasional yang diperiksa."
+  },
+  "18225039|uts-2b": {
+    "nim": "18225039",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 mengoreksi dugaan ketidakadilan menjadi kendala format; U003 checklist PIC; U005 mengambil perapihan tabel sambil tetap memverifikasi data."
+  },
+  "18225039|uts-3a": {
+    "nim": "18225039",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 discovery tanpa memaksa; U003 pilot dengan buku kasir; U005 SOP internet putus memakai nomor urut dan rekonsiliasi, U006 mengaitkan evaluasi dengan metrik."
+  },
+  "18225039|uts-3b": {
+    "nim": "18225039",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U002 memprioritaskan satu masalah; U003 menetapkan Rina dan dua minggu; U005 menunda payment gateway ke fase berikut agar PIC tidak kewalahan."
+  },
+  "18225043|uts-1": {
+    "nim": "18225043",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U005 penghinaan diri dikoreksi U008 menjadi dugaan tanpa bukti dan langkah lima detik; U009 menilai perbedaannya; U018 dan U021 memberi tindakan serta tanggal. Bagian yang dirapikan AI dipisahkan dari ucapan asli."
+  },
+  "18225043|uts-2a": {
+    "nim": "18225043",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U024 menanyakan keberatan tetapi U026 mengaku pembagi tugas padahal menyangkal faktanya; U029–33 memperjelas bab, halaman dan waktu; U036 membuka akses edit. Refleksi kejujuran tidak konsisten dengan pengakuan semu."
+  },
+  "18225043|uts-2b": {
+    "nim": "18225043",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      3
+    ],
+    "note": "Dinilai dari ucapan asli U003–05: bertanya beban, minta maaf dan redistribusi dalam 24 jam. U007 hanya menawarkan bantuan umum saat retest; pengembangan kalimat oleh AI tidak diberi kredit tambahan."
+  },
+  "18225043|uts-3a": {
+    "nim": "18225043",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      4,
+      3,
+      2,
+      3,
+      3
+    ],
+    "note": "U001 penjelasan teori AI ditolak; U002 mengubah ke discovery. U004 batas dan hak berhenti; U006 fallback otomatis belum dijelaskan kelayakannya. Refleksi tertulis di D mengoreksi dugaan customer perlu teori dan menautkan penolakan AI003; diterima sebagai refleksi tertulis, tidak dianggap giliran C yang hilang."
+  },
+  "18225043|uts-3b": {
+    "nim": "18225043",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      3
+    ],
+    "note": "U001–02 discovery volume/waktu; U006 biaya dilabeli asumsi. Fallback otomatis dan kendali risiko masih terlalu pasti. Refleksi tertulis D mengaitkan transparansi biaya dan kontrol dengan respons Budi; tidak diperlakukan sebagai percakapan refleksi yang tidak tercatat."
+  },
+  "18225049|uts-1": {
+    "nim": "18225049",
+    "kind": "uts-1",
+    "scores": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "note": "U002 niat mendengar dan U003 menenangkan diri, tetapi tanpa respons diri/ukuran operasional. U004 pelajaran umum; belum menunjukkan koreksi self-talk pada hambatan spesifik."
+  },
+  "18225049|uts-2a": {
+    "nim": "18225049",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U002 menghargai kontribusi Elsa dan usul redistribusi; U004 bantuan format masih tanpa PIC/tenggat rinci; U005 menyatakan tujuan maksimal melebihi bukti kesepakatan."
+  },
+  "18225049|uts-2b": {
+    "nim": "18225049",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U002 memetakan bobot kerja; U004 uji ulang hanya tawaran bertanya/bantuan umum tanpa prosedur baru; U005 menyatakan maksimal tanpa bukti penyelesaian."
+  },
+  "18225049|uts-3a": {
+    "nim": "18225049",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U001 bertanya alur; U004 membatasi FAQ dan eskalasi manusia tetapi belum menyepakati ukuran pilot secara rinci; U005 menyebut sempurna walau belum terlaksana."
+  },
+  "18225049|uts-3b": {
+    "nim": "18225049",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "Hanya bagian Cecilia sebelum konflik merge digunakan. U002 klaim 80% waktu dan eliminasi risiko tanpa baseline; U004 menjamin aman tanpa data ganda. Transkrip Ali Baba setelah konflik tidak dinilai sebagai Cecilia."
+  },
+  "18225051|uts-1": {
+    "nim": "18225051",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U003 prioritas dan time blocking; U004 mempertahankan larangan HP, tetapi tidak mengevaluasi respons batin atau memperbaiki strategi saat gagal. Refleksi laporan lebih umum daripada episode."
+  },
+  "18225051|uts-2a": {
+    "nim": "18225051",
+    "kind": "uts-2a",
+    "scores": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "note": "U001 bertanya kendala Doni, U002–03 hanya mengingatkan pembagian di grup dan menawarkan pertanyaan. Tidak ada redistribusi/ukuran tindak lanjut spesifik atau retest aktual; narasi retest tidak didukung giliran C."
+  },
+  "18225051|uts-2b": {
+    "nim": "18225051",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U001 membandingkan pembagian; U002 memberi urutan tiga langkah; U003 tawaran bertanya bila buntu. Klaim laporan tentang uji ulang berulang tidak tampak sebagai episode dialog."
+  },
+  "18225051|uts-3a": {
+    "nim": "18225051",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U001 klaim lebih efektif belum berbukti; U002–03 metrik dan pilot dua minggu memperjelas usulan. Narasi tindak lanjut masih rencana, bukan retest hambatan baru."
+  },
+  "18225051|uts-3b": {
+    "nim": "18225051",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U001 empati dan U002 menjelaskan eskalasi manusia; U003 menyepakati minggu depan. Pertanyaan peralihan dijawab umum, tanpa episode uji ulang; refleksi tertulis generik."
+  },
+  "18225053|uts-1": {
+    "nim": "18225053",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U014 mengenali takut dianggap bodoh; U015 merevisi self-talk; U023–25 membuat pembukaan cerita dan kriteria sehari; U029 mengakui sebagian, U030 membedakan stimulus membantu/tidak."
+  },
+  "18225053|uts-2a": {
+    "nim": "18225053",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+    ],
+    "note": "U010 mengoreksi asumsi tidak paham materi menjadi beban bantuan tersembunyi; U014 eksplisit revisi dugaan; U016–18 menegosiasikan bagian dan gabung pukul tujuh, tetap menjaga batas tanggung jawab."
+  },
+  "18225053|uts-2b": {
+    "nim": "18225053",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "note": "U005 menyadari bias terbawa sesi Elsa; U016 merevisi menjadi takut gagal; U018–21 membimbing Ali menulis poin tanpa mengambil alih; U023–25 mengakui pekerjaan belum terkirim dan mengoreksi jaminan serta pemaksaan."
+  },
+  "18225053|uts-3a": {
+    "nim": "18225053",
+    "kind": "uts-3a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "note": "U011 mengoreksi biaya gratis yang mengabaikan waktu belajar; U017 mengakui offline belum diuji di HP Doni dan menyiapkan pengujian/fallback; U018 membedakan komitmen simulasi dari implementasi."
+  },
+  "18225053|uts-3b": {
+    "nim": "18225053",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "note": "U009 meminta maaf setelah menyebut gampang; U013 mengakui kelalaian mengajar staf; U014–15 menjaga hak menolak dan beban staf lain. U016 memindahkan pelajaran tentang tidak meremehkan kesulitan ke konteks berikut, dengan batas simulasi."
+  },
+  "18225055|uts-1": {
+    "nim": "18225055",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U002 metrik fokus, U005 self-talk dan target satu paragraf; U003 mengklaim memangkas waktu setengah tanpa dasar. Perubahan emosi/hasil belum diperiksa, refleksi terbatas pada rencana."
+  },
+  "18225055|uts-2a": {
+    "nim": "18225055",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U002 bertanya beban dan U003 redistribusi serta cek 19.00; U004 justru meminta lawan bicara menyusun respons kendala baru. Tidak didemonstrasikan adaptasi mahasiswa sendiri; refleksi laporan belum menunjukkan koreksi spesifik."
+  },
+  "18225055|uts-2b": {
+    "nim": "18225055",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U003 memberi pembagian 25% dan jadwal tertulis; U004 meminta target menjawab prosedur tambahan tiga jam, bukan mendemonstrasikan penyesuaian sendiri. Label laporan uji ulang lengkap tidak cukup untuk skor tinggi."
+  },
+  "18225055|uts-3a": {
+    "nim": "18225055",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U002–03 sistem hibrida, eskalasi dan pilot tujuh hari; sedikit discovery. U004 menyodorkan lonjakan notifikasi sebagai pertanyaan, tanpa jawaban adaptif mahasiswa."
+  },
+  "18225055|uts-3b": {
+    "nim": "18225055",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "note": "U002 demo kecil dan dukungan; U003 mengklaim sistem tidak bisa salah ketik; U004 meminta jawaban pendampingan dari target tanpa mendemonstrasikannya. Refleksi lebih kuat klaim daripada episode."
+  },
+  "18225063|uts-1": {
+    "nim": "18225063",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U009 membedakan berkurang panik dari hasil belajar; U010 memisahkan fakta dan tidak berbakat; U015–17 micro-step serta fallback energi/perangkat. Perubahan jangka panjang belum dibuktikan."
+  },
+  "18225063|uts-2a": {
+    "nim": "18225063",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U004–06 menyepakati tiga happy path dan review; U008 menyederhanakan alur hak akses ketika terhambat. U009 menyebut tuntas 100% dan perubahan psikologis melebihi bukti simulasi."
+  },
+  "18225063|uts-2b": {
+    "nim": "18225063",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U004 meminta maaf setelah mengetahui ide Cyntia diabaikan; U005 dua alur dan check-in; U007 memecah analisis menjadi poin saat jadwal berubah. Refleksi di laporan terlalu memastikan keadaan internal."
+  },
+  "18225063|uts-3a": {
+    "nim": "18225063",
+    "kind": "uts-3a",
+    "scores": [
+      4,
+      3,
+      4,
+      2,
+      4,
+      2
+    ],
+    "note": "U003 klaim nol pesanan dan hemat dua–tiga jam dibantah target; U005 menerima penundaan; U008 mengisolasi dapur dari perubahan. Ringkasan U007/09 menggantikan sebagian ucapan asli dan hasil 100% belum terbukti."
+  },
+  "18225067|uts-1": {
+    "nim": "18225067",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      3
+    ],
+    "note": "U003 self-talk saat agenda menumpuk, U005 stop-and-dump, prioritas dan langkah kecil. Adaptasi konkret tetapi respons hasil uji ulang diri belum diperiksa mendalam."
+  },
+  "18225067|uts-2a": {
+    "nim": "18225067",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U003 memisahkan kerja tambahan dan inti; U004 menangani data belum datang dengan batas jam sepuluh dan asumsi sementara. Validasi kelayakan data/kapasitas tim belum cukup; refleksi laporan bersifat umum."
+  },
+  "18225067|uts-2b": {
+    "nim": "18225067",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U003 mengakui ketergantungan Bab 2, merinci antarmuka; U004 memberi otorisasi koreksi dan menyelaraskan Bab 1 saat variabel C bermasalah. Refleksi belum menguji klaim hasil."
+  },
+  "18225067|uts-3a": {
+    "nim": "18225067",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U002–03 menjanjikan private deployment, enkripsi dan zero interruption tanpa verifikasi kebutuhan teknis; U004 confidence score dan fine-tuning diperlakukan pasti meningkatkan akurasi. Ada respons keberatan tetapi batas klaim lemah."
+  },
+  "18225067|uts-3b": {
+    "nim": "18225067",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U002 garansi keamanan dan U003 zero interruption melampaui bukti; U004 menanggapi scan miring dengan bantuan teknis, tetapi janji tinggal terima beres belum didukung pengujian atau beban dukungan."
+  },
+  "18225069|uts-1": {
+    "nim": "18225069",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      3
+    ],
+    "note": "U003 menenangkan diri dengan dekomposisi; U005 timer lima belas menit dan satu pertanyaan teknis. Respons batin dilaporkan, perubahan kebiasaan belum diuji."
+  },
+  "18225069|uts-2a": {
+    "nim": "18225069",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U004 menemukan bantuan Bab 1/2 tersembunyi dan membagi Bab 3; U005 mengatur ulang file rusak dan checkpoint 18.00. Refleksi tidak hadir sebagai giliran substantif, laporan lebih bersifat rangkuman."
+  },
+  "18225069|uts-2b": {
+    "nim": "18225069",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U004 mengoreksi kata menyeluruh menjadi tiga variabel dan lima halaman; U005 menyediakan template agar draf 15.00 tidak terganggu. Pembelajaran akhir terutama narasi laporan."
+  },
+  "18225069|uts-3a": {
+    "nim": "18225069",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U003 discovery dan U004 pilot kecil sesuai keraguan Ali; U006 menjamin aman serta ringan pada HP terbatas tanpa menguji perangkat. Reaksi target belum membuktikan staf benar-benar mampu."
+  },
+  "18225069|uts-3b": {
+    "nim": "18225069",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U004 kalkulasi hemat 80% tidak berlandaskan pengukuran target; U005 jaminan disrupsi nol/rollback lima detik terlalu pasti; U006 SOP gangguan ada tetapi keandalannya belum diuji."
+  },
+  "18225071|uts-1": {
+    "nim": "18225071",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U015–16 memperbaiki tuntutan harus percaya diri; U018–20 menghadapi sanggahan dan mengevaluasi kejelasan, bukan hanya penerimaan ide. Transkrip parsial ditandai tanpa melengkapi bagian hilang."
+  },
+  "18225071|uts-2a": {
+    "nim": "18225071",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "note": "U004–05 menanyakan beban nyata; U014–16 membatasi bantuan dan memecah tugas sesuai kemampuan; U019 membatasi hasil pada langkah lebih jelas, bukan tugas pasti selesai."
+  },
+  "18225071|uts-2b": {
+    "nim": "18225071",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U009–13 membedakan perbaikan darurat dan keadilan jangka panjang; U014–15 memperbaiki definisi selesai dan batas respons satu jam; U019 menekankan kapasitas penolong perlu dikonfirmasi."
+  },
+  "18225071|uts-3a": {
+    "nim": "18225071",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      4,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U007–10 menggali pengalaman spreadsheet yang menambah kerja dan tidak memaksakan AI; U016–18 memetakan beban ganda. U019–20 meminta refleksi target, belum menunjukkan refleksi mahasiswa yang mendalam."
+  },
+  "18225071|uts-3b": {
+    "nim": "18225071",
+    "kind": "uts-3b",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Sumber secara eksplisit menyatakan contoh latihan hipotetis, bukan transkrip aktual; penutup meminta penggantian dengan bukti yang benar-benar terjadi. Tidak diatribusikan sebagai performa mahasiswa."
+  },
+  "18225075|uts-1": {
+    "nim": "18225075",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      null
+    ],
+    "note": "U003 self-talk dan penelusuran error sepuluh menit; U005 hanya placeholder menyampaikan evaluasi tanpa ucapan. Berkas terputus di tabel evaluasi; refleksi substantif belum tersedia."
+  },
+  "18225075|uts-2a": {
+    "nim": "18225075",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U004 membandingkan bobot bukan jumlah bab; U006 pembagian modul dan jadwal; U008–09 menangani dua variabel dan tidak mengisi data kosong sembarangan. U010 hanya ringkasan refleksi tanpa teks asli."
+  },
+  "18225075|uts-2b": {
+    "nim": "18225075",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      4,
+      3,
+      3,
+      3,
+      null
+    ],
+    "note": "U004–05 menemukan dependensi, spesifikasi variabel dan dummy data. Berkas berhenti pada U006 placeholder evaluasi; uji ulang dan refleksi akhir tidak tersedia, sehingga sesi belum dapat dihitung."
+  },
+  "18225075|uts-3a": {
+    "nim": "18225075",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U003–05 discovery saluran dan beban admin; U007 menyesuaikan fallback perubahan pesanan. U008 hanya pernyataan bahwa refleksi disampaikan, bukan isinya; refleksi tertulis terbatas."
+  },
+  "18225075|uts-3b": {
+    "nim": "18225075",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "File berakhir pada rencana TAIDA bagian B; klaim identitas bahwa transkrip lengkap tidak diikuti bagian C atau giliran U/AI. Rencana tidak menggantikan demonstrasi."
+  },
+  "18225081|uts-1": {
+    "nim": "18225081",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      3
+    ],
+    "note": "U003 melaporkan respons lebih tenang; U006 mengulang afirmasi pada retest tanpa langkah teknis baru. U007 minimal satu kali bicara dan evaluasi berikutnya, bukan bukti sudah tampil."
+  },
+  "18225081|uts-2a": {
+    "nim": "18225081",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 mengakui ide Cyntia diabaikan; U005 memindahkan fokus ke visual; U006 mengusulkan kerangka sambil mengejar data teknis. Refleksi mengaitkan penghakiman dan koordinasi."
+  },
+  "18225081|uts-2b": {
+    "nim": "18225081",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 menggali ketidakpastian Ali; U004 langkah kecil; U005 memeriksa tabel bersama sepuluh–lima belas menit sambil mempertahankan pengerjaan Ali."
+  },
+  "18225081|uts-3a": {
+    "nim": "18225081",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 discovery dan hak tidak berubah; U005 membatasi stok terverifikasi; U006 merespons salah stok dengan PIC dan prosedur tanpa menjamin kesalahan mustahil."
+  },
+  "18225081|uts-3b": {
+    "nim": "18225081",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 menggali sentuhan personal; U004 eskalasi dan latihan bertahap; U005 mengubah gaya bahasa serta jadwal pemantauan ketika staf kewalahan."
+  },
+  "18225087|uts-1": {
+    "nim": "18225087",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "note": "U004 memisahkan query salah dari tidak mampu SQL; U006 contoh JOIN nyata; U012–14 beberapa hambatan dengan langkah spesifik; U015 membedakan keterbukaan Budi dari bukti metode sudah dijalankan."
+  },
+  "18225087|uts-2a": {
+    "nim": "18225087",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+    ],
+    "note": "U005–07 membandingkan beban dan memeriksa kapasitas sendiri; tidak mewakili persetujuan anggota C. U012–14 data kosong tidak dikarang dan jadwal disesuaikan; U015 batas komitmen jelas."
+  },
+  "18225087|uts-2b": {
+    "nim": "18225087",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "note": "U005 menghitung alokasi ulang, U006–09 definisi selesai dan penerimaan file; U012–14 membedakan screenshot dari berkas valid. U011 membandingkan cara kepada Budi/Fajar, U015–16 menahan klaim hasil terkirim."
+  },
+  "18225087|uts-3a": {
+    "nim": "18225087",
+    "kind": "uts-3a",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+    ],
+    "note": "U003 mengakui belum ada pengukuran; U008–10 demo sintetis dengan kunci dan batas waktu; U012–14 memperbaiki kontrol draf serta menolak penggunaan nyata jika gagal. Tidak menilai demo seolah sudah berlangsung."
+  },
+  "18225087|uts-3b": {
+    "nim": "18225087",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+    ],
+    "note": "U006 memisahkan biaya demo dan produksi; U009 fallback ID sama; U012–14 petugas sinkronisasi utama/cadangan dan menunda pilot bila belum siap. U015 menghargai keputusan menunda."
+  },
+  "18225093|uts-1": {
+    "nim": "18225093",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U005 belajar/praktik harian dan U006 self-talk memberi semangat; U013–15 durasi berubah tanpa pemeriksaan respons yang rinci. Log Kaggle U012 adalah hasil teknis, bukan bukti langsung efektivitas dialog diri; U016 klaim skill luas."
+  },
+  "18225093|uts-2a": {
+    "nim": "18225093",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U002 menganggap pembagian sudah tepat sebelum menggali; U003–05 mengambil laporan dan rekan query dengan satu hari; U007–08 memeriksa error sambil meminta detail. Refleksi belum membahas koreksi dugaan secara kuat."
+  },
+  "18225093|uts-2b": {
+    "nim": "18225093",
+    "kind": "uts-2b",
+    "scores": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U003–06 memperkecil tugas menjadi tombol login, tetapi target dan tenggat belum operasional. U008 hanya materi/hint dan U009 menunggu push; ukuran berhasil/rapi masih umum."
+  },
+  "18225093|uts-3a": {
+    "nim": "18225093",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "note": "U003 risiko hampir tidak ada dan keberhasilan 85% tanpa dasar; U004 mengakui salah input, tetapi lingkup semua pesanan dan retest berupa memperbaiki web belum menguji respons target."
+  },
+  "18225093|uts-3b": {
+    "nim": "18225093",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U006 mempersempit pilot dua staf dan kriteria 90%; U003 membatasi risiko hanya salah tempel, mengabaikan risiko lain. U007 pelaporan/training, refleksi U008 masih generik dan terlalu minim risiko."
+  },
+  "18225097|uts-1": {
+    "nim": "18225097",
+    "kind": "uts-1",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "note": "U009 menilai respons diri, U010 pilihan lebih konkret; U013 mengoreksi klaim efisiensi dan biaya belajar; U015 mengatur ulang waktu sesuai lelah; U024–26 memisahkan sandbox dari tugas utama serta mengakui baru tercapai sebagian."
+  },
+  "18225097|uts-2a": {
+    "nim": "18225097",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U002 menanyakan instruksi; U004 membimbing simbol flowchart; U006 menangani looping. U003 menunda isu keadilan, dan U007 menganggap ketakutan hilang/skill mandiri tanpa menguji produk; teks refleksi terpotong."
+  },
+  "18225097|uts-2b": {
+    "nim": "18225097",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U002 menemukan pekerjaan format/referensi; U004 meminta file mentah dan mengalihkan beban agar Elsa fokus. U005 menyebut perubahan menyeluruh dan hambatan selesai melebihi bukti komitmen."
+  },
+  "18225097|uts-3a": {
+    "nim": "18225097",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U003 menjamin tidak mengarang karena sumber tabel; U004 setel kurang lima belas menit tanpa dasar; U006 menambahkan konfirmasi ganda, tetapi klaim 100% tidak pernah mengirim dan hasil skill terlalu pasti."
+  },
+  "18225097|uts-3b": {
+    "nim": "18225097",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U002–03 menghargai jadwal Cyntia dan membatasi FAQ; U005 label/arsip untuk anak magang tetapi menjamin tidak ada tabrakan balasan tanpa uji. U006 menganggap hambatan seluruhnya selesai."
+  },
+  "18225101|uts-1": {
+    "nim": "18225101",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U010 membedakan penundaan rasional dari penghindaran; U012 mengoreksi target 60 menit aktif; U019–20 merevisi self-talk saat terlambat/lelah. U025 refleksi menghubungkan struktur tugas dan kedisiplinan, dengan bantuan peringkasan AI dicatat."
+  },
+  "18225101|uts-2a": {
+    "nim": "18225101",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      3,
+      3
+    ],
+    "note": "U007 memperjelas pembagian setelah diminta; U009 menolak mengambil semua pekerjaan dan mencari referensi alternatif. Satu respons retest membatasi bukti konsistensi, penggabung/pengumpul belum jelas; U010 mengakui belum terlaksana."
+  },
+  "18225101|uts-2b": {
+    "nim": "18225101",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U-C003 menemukan usulan Cyntia diabaikan; U-C008 tidak menjamin selesai sebelum kapasitas dicek; U-E001–03 alternatif Rani berhalangan dan batas bantuan sendiri; U-G001 mengakui terlalu cepat mengusulkan pembagian."
+  },
+  "18225101|uts-3a": {
+    "nim": "18225101",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U009 tidak memaksakan AI; U010 baseline dan dua minggu; U013–15 memeriksa penyebab status tidak diperbarui dan evaluasi akhir hari. G-U01 mengakui perlu verifikasi fitur dan keamanan."
+  },
+  "18225101|uts-3b": {
+    "nim": "18225101",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 tidak menjamin dua jam menjadi satu; U008 membedakan hemat 25% dari target 50%; U013–15 menetapkan perbaikan satu minggu dan batas berhenti. G-U01 menghubungkan angka dan penghargaan waktu."
+  },
+  "18225103|uts-1": {
+    "nim": "18225103",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 self-talk menghubungkan nilai pribadi dan satu soal; U007 menurunkan tiga soal hard menjadi editorial dua puluh menit saat jenuh; U009 mengakui peningkatan coding perlu bukti luar simulasi."
+  },
+  "18225103|uts-2a": {
+    "nim": "18225103",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U002 bertanya kegiatan, U004 membagi visual/analisis dengan dependensi; U005 menurunkan draf ke sketsa saat rapat mendadak. Refleksi tertulis tidak sekuat demonstrasi adaptasinya."
+  },
+  "18225103|uts-2b": {
+    "nim": "18225103",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "note": "U001 bertanya teknis atau waktu; U002 definisi selesai dapat direproduksi dan cek satu jam; U003 hanya tawaran kabari lagi, tanpa hambatan baru atau evaluasi hasil."
+  },
+  "18225103|uts-3a": {
+    "nim": "18225103",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U001 menghargai prosedur dan hak tidak berubah; U003 indikator dari Budi dan jadwal Rina; U004 menanggapi kerja ganda dengan satu sentuhan dan pilot satu jam."
+  },
+  "18225103|uts-3b": {
+    "nim": "18225103",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U002 membatasi AI pada draf dan demo fiktif tanpa pelanggan asli; U003 checklist serta cadangan staf baru, keputusan berhenti dihormati. U004 hanya konfirmasi, refleksi tertulis masih umum."
+  },
+  "18225107|uts-1": {
+    "nim": "18225107",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "note": "U003 self-talk dan debugging bertahap, U006 jeda sepuluh menit serta kembali memeriksa error. Refleksi U005 membedakan kebutuhan diri dan Budi; belum ada retest berlapis untuk skor empat."
+  },
+  "18225107|uts-2a": {
+    "nim": "18225107",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U002 mempertahankan tanggung jawab Ali dengan pendampingan; U003 menanyakan titik bingung grafik dan target malam ini. Refleksi laporan umum dan tindak lanjut belum rinci."
+  },
+  "18225107|uts-2b": {
+    "nim": "18225107",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U002 membandingkan empat/tiga/tiga jam sambil mempertimbangkan kesulitan; U003 mengambil dua jam analisis tambahan dan menuliskan revisi. Konfirmasi kapasitas pengganti dan evaluasi hasil belum kuat."
+  },
+  "18225107|uts-3a": {
+    "nim": "18225107",
+    "kind": "uts-3a",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U002 pilot pencatatan seminggu; U003 menjaga lingkup ketika diminta bot harga/ongkir dan menjadwalkan evaluasi Senin. Refleksi belum menunjukkan batas serta transfer konkret."
+  },
+  "18225107|uts-3b": {
+    "nim": "18225107",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      2
+    ],
+    "note": "U001 bertanya sumber kekhawatiran; U002 demo tanpa kewajiban beli; U003 melatih staf senior bertahap tanpa membandingkan kecepatan. Hasil latihan belum diperiksa."
+  },
+  "18225117|uts-1": {
+    "nim": "18225117",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      3,
+      3,
+      3,
+      3
+    ],
+    "note": "U004–06 membandingkan situasi aman dan hafalan yang membuat kaku; U012 self-talk/napas/pembuka; U014–15 reframing dan latihan dua–tiga teman. Respons diri setelah taktik baru belum diuji berlapis."
+  },
+  "18225117|uts-2a": {
+    "nim": "18225117",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U005–06 menggali volume selain instruksi; U007–08 pembagian dan pertemuan; U009 recovery auto-save serta checkpoint saat laptop hang; U012 mengakui terlambat menggali keadilan."
+  },
+  "18225117|uts-2b": {
+    "nim": "18225117",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "note": "U002 menerapkan pelajaran Ali dengan urutan berbeda; U005 mengakui lima jam vs empat/tiga; U006 revisi tertulis; U007 template dan skip bagian terhambat; U009 membandingkan bukti dua pendekatan."
+  },
+  "18225117|uts-3a": {
+    "nim": "18225117",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003–05 discovery FAQ versus order; U007 pilot satu platform; U009 model champion dan panduan saat staf takut belajar bersamaan. Label kepribadian di rencana tidak dihitung sebagai validasi."
+  },
+  "18225117|uts-3b": {
+    "nim": "18225117",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      4
+    ],
+    "note": "U004 memprioritaskan dua minggu; U007–09 menahan scope loyalitas/pembayaran agar Doni tidak kewalahan; U010 membandingkan kebutuhan Elsa dengan Cyntia berdasarkan respons."
+  },
+  "07381119|uts-3b": {
+    "nim": "07381119",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      null,
+      3
+    ],
+    "note": "Transkrip tersedia hingga U016; U007–08 klaim kapasitas tiga kali tanpa bukti dan tanpa discovery awal. U014 mengakui belum tercapai, U015 mengusulkan bertanya dahulu; tidak ada giliran uji ulang untuk menilai adaptasi."
+  },
+  "18223103|uts-1": {
+    "nim": "18223103",
+    "kind": "uts-1",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2
+    ],
+    "note": "U013–18 afirmasi tanpa langkah, U019–21 memakai pengalaman diri sebagai bukti untuk Dimas; U024–25 menambah doa/napas dan mencerna pertanyaan. U027 mengakui target bulan depan belum tercapai."
+  },
+  "18223103|uts-2a": {
+    "nim": "18223103",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U004 menggali kendala; U006–08 bantuan instruksi tetapi menyebut gampang; U011–14 menyesuaikan pertemuan dan tenggat namun malam ini/besok sempat rancu. Refleksi umum."
+  },
+  "18223103|uts-2b": {
+    "nim": "18223103",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U007 bertanya hambatan; U009 membatasi bantuan subbagian; U010 menjamin data tak berubah tanpa kontrol; U013–14 memilih versi rekan dan tenggat. Dugaan dan refleksi belum membedakan kebutuhan secara mendalam."
+  },
+  "18225019|uts-1": {
+    "nim": "18225019",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Bagian C: evaluasi pesan awal mengakui instruksi terlalu banyak; self-talk revisi membuka main.py dan tiga baris. Evaluasi revisi mengoreksi jaminan dua hari cukup; refleksi micro-action dan batas riset. Retest bug pembanding hanya pendukung, bukan pengganti diri."
+  },
+  "18225019|uts-2a": {
+    "nim": "18225019",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+    ],
+    "note": "C pembukaan menggali analisis/visualisasi; mengoreksi perkiraan pembersihan data; setelah rekan menolak, menghormati kapasitas dan menyederhanakan grafik. Kesepakatan anggota lain tidak diasumsikan."
+  },
+  "18225019|uts-2b": {
+    "nim": "18225019",
+    "kind": "uts-2b",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Bagian Transkrip: menggabungkan tenggat dan keadilan lewat protokol singkat 10–15 menit, toleransi dan delegasi; menyesuaikan luaran minimum dengan data valid. Aturan lima menit diakui contoh, bukan universal."
+  },
+  "18225019|uts-3a": {
+    "nim": "18225019",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Konteks aktual pendampingan rekan mengolah data, bukan customer: eksperimen dua puluh menit/sepuluh baris, koreksi risiko bias dan verifikasi. Dihitung pada profesional 4.1 sesuai isi; tidak dihitung sebagai cakupan pelanggan."
+  },
+  "18225019|uts-3b": {
+    "nim": "18225019",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Konteks aktual rekan/koordinator: ketika eksperimen gagal, membedakan format dan error; mengoreksi prioritas menurut rumusan masalah, mempertahankan ekstrem valid dan merinci enam puluh menit. Bukan bukti komunikasi customer; hasil teknis masih rencana."
+  },
+  "18225027|uts-1": {
+    "nim": "18225027",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      2,
+      3,
+      null,
+      2
+    ],
+    "note": "U003 hanya kutipan pendek self-talk dengan elipsis; U006 menyebut tindakan tiga tahap sebagai ringkasan, bukan dialog/perilaku uji ulang. Tidak cukup untuk menilai dimensi adaptasi dari bukti langsung."
+  },
+  "18225027|uts-2a": {
+    "nim": "18225027",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      null,
+      2
+    ],
+    "note": "U003 pertanyaan beban tersedia; U004–08 sebagian besar ringkasan tindakan/refleksi, bukan ucapan lengkap. Adaptasi yang diklaim U007 belum dapat dinilai dari dialog aktual."
+  },
+  "18225027|uts-2b": {
+    "nim": "18225027",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      null,
+      2
+    ],
+    "note": "U003 membuka ruang kendala, tetapi U004–07 merupakan ringkasan pendampingan/retest; klaim psikologis dan capaian 100% tidak diberi kredit. Bukti langsung adaptasi belum tersedia."
+  },
+  "18225027|uts-3a": {
+    "nim": "18225027",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      null,
+      2
+    ],
+    "note": "U003 menjanjikan hemat 50%/nol pesanan tanpa baseline. U007 adaptasi demo tiga menit hanya diringkas, sehingga dimensi lima BT, bukan menerima skor penuh laporan."
+  },
+  "18225027|uts-3b": {
+    "nim": "18225027",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      null,
+      2
+    ],
+    "note": "U003 menghargai SOP; rincian perbandingan biaya, fallback dan retest U004–08 berupa ringkasan. Bukti ucapan adaptif belum cukup untuk menghitung sesi."
+  },
+  "18225113|uts-1": {
+    "nim": "18225113",
+    "kind": "uts-1",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Bagian C secara eksplisit hanya ringkasan interaksi; teks asli dan ID giliran belum tersedia. Sumber menyatakan ringkasan bukan pengganti transkrip wajib; enam dimensi demonstrasi BT."
+  },
+  "18225113|uts-2a": {
+    "nim": "18225113",
+    "kind": "uts-2a",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Bagian C secara eksplisit hanya ringkasan interaksi; teks asli dan ID giliran belum tersedia. Sumber menyatakan ringkasan bukan pengganti transkrip wajib; enam dimensi demonstrasi BT."
+  },
+  "18225113|uts-2b": {
+    "nim": "18225113",
+    "kind": "uts-2b",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Bagian C secara eksplisit hanya ringkasan interaksi; teks asli dan ID giliran belum tersedia. Sumber menyatakan ringkasan bukan pengganti transkrip wajib; enam dimensi demonstrasi BT."
+  },
+  "18225113|uts-3a": {
+    "nim": "18225113",
+    "kind": "uts-3a",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Bagian C secara eksplisit hanya ringkasan interaksi; teks asli dan ID giliran belum tersedia. Sumber menyatakan ringkasan bukan pengganti transkrip wajib; enam dimensi demonstrasi BT."
+  },
+  "18225113|uts-3b": {
+    "nim": "18225113",
+    "kind": "uts-3b",
+    "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "Bagian C secara eksplisit hanya ringkasan interaksi; teks asli dan ID giliran belum tersedia. Sumber menyatakan ringkasan bukan pengganti transkrip wajib; enam dimensi demonstrasi BT."
+  },
+  "18225037|uts-1": {
+    "nim": "18225037",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "note": "U004 self-talk menjaga blok dua jam, U008–09 prioritas dan penjadwalan ulang. Validasi respons batin belum tampak; U010 membedakan komunikasi diri dan Budi."
+  },
+  "18225037|uts-2a": {
+    "nim": "18225037",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "Tabel C U004 membagi fungsi pembantu; U006 menyediakan akses gambar; baris Uji Ulang memakai kartu tamu saat kartu utama belum aktif. Refleksi laporan belum menunjukkan koreksi kuat."
+  },
+  "18225037|uts-2b": {
+    "nim": "18225037",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      null,
+      2
+    ],
+    "note": "Tabel C U004 mengalihkan koordinasi, U006 tenggat besok siang. Baris Uji Ulang hanya pertanyaan Elsa tentang data baru tanpa jawaban Ragawa, sehingga dimensi lima BT."
+  },
+  "18225037|uts-3a": {
+    "nim": "18225037",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      null,
+      2
+    ],
+    "note": "Tabel C U004 melunakkan klaim tiga kali dan U006 demo/pilot kecil. Pertanyaan kecemasan staf pada baris Uji Ulang tidak dijawab mahasiswa; adaptasi belum terukur."
+  },
+  "18225037|uts-3b": {
+    "nim": "18225037",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      null,
+      2
+    ],
+    "note": "Tabel C U002–04 menjanjikan lima belas menjadi satu menit dan dua puluh jam per minggu tanpa baseline yang disepakati; baris Uji Ulang soal format panjang tidak memiliki jawaban mahasiswa."
+  },
+  "18225045|uts-1": {
+    "nim": "18225045",
+    "kind": "uts-1",
+    "scores": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "note": "U018–21 self-talk menenangkan tetapi indikator awal niat U024 belum operasional; U037–47 akhirnya memilih analisis tipe dataset dan referensi; U051 mengoreksi kebiasaan langsung memilih model."
+  },
+  "18225045|uts-2a": {
+    "nim": "18225045",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U007 memprioritaskan tugas Elsa; U017–22 mengambil perapihan setelah bagian sendiri selesai dan melibatkan anggota pemilik. Tenggat rinci/kapasitas anggota belum dikonfirmasi kuat; refleksi menganggap semua bantuan efektif."
+  },
+  "18225045|uts-2b": {
+    "nim": "18225045",
+    "kind": "uts-2b",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2
+    ],
+    "note": "U002 menyebut malas sebelum validasi, U008–19 mendorong eksplorasi tools dan menganggap dua hari cukup; U025–26 baru menghubungkan kolom dengan pertanyaan. U030 menolak melihat perlunya perubahan pendekatan meski Ali sungkan."
+  },
+  "18225045|uts-3a": {
+    "nim": "18225045",
+    "kind": "uts-3a",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2
+    ],
+    "note": "U010–15 menganggap SQL mudah berdasar pengalaman pribadi, belum memeriksa kesiapan customer; U017 menyarankan delete lalu U018 mengoreksi update. U021 data dummy membantu, tetapi pilot dan metrik belum operasional."
+  },
+  "18225045|uts-3b": {
+    "nim": "18225045",
+    "kind": "uts-3b",
+    "scores": [
+      2,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "note": "U008 semua bisa AI dan U014 menganggap tak ada asumsi; U016 gagasan AI makin pintar lewat tanya tidak diverifikasi. U021 checklist belum menentukan PIC dan target belum siap; U025 baru menyadari perlu discovery, belum diuji ulang."
+  },
+  "18225083|uts-1": {
+    "nim": "18225083",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U008 membedakan lega dari bertindak; U009 memprioritaskan Tugas A, U017–19 menyesuaikan target saat beban menumpuk dan mencatat hasil. Sebagian riwayat diringkas dan dibanding profil hanya sesudah sesi; batas ini dicatat."
+  },
+  "18225083|uts-2a": {
+    "nim": "18225083",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U001–03 menggali invisible labor dan kapasitas anggota; U008–09 memberi batas bantuan hangat tanpa mengambil semua tugas. Refleksi U010 mengaitkan kepedulian dan batas realistis."
+  },
+  "18225083|uts-2b": {
+    "nim": "18225083",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U003 membedakan beban dari ide diabaikan; U006 pembagian masih usulan kelompok; U008–09 menanggapi anggota berhalangan dengan prioritas dua poin dan tenggat konfirmasi malam."
+  },
+  "18225083|uts-3a": {
+    "nim": "18225083",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U006 menilai akurasi dan beban koreksi, U008 pilot tiga puluh menit; U011 menerima contoh sederhana belum representatif lalu uji laporan lama aman. U013–15 mengakui baseline belum cukup dan adopsi belum terbukti."
+  },
+  "18225083|uts-3b": {
+    "nim": "18225083",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004–07 memetakan alur/PIC sebelum aplikasi; U009–10 latihan satu staf dan lima kolom; U012–14 memperbaiki status lalu mengumpulkan kejadian, bukan langsung membeli teknologi. U016 menyadari perlunya pesan lebih singkat."
+  },
+  "18225089|uts-1": {
+    "nim": "18225089",
+    "kind": "uts-1",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U006 mempertahankan prinsip, tetapi U009–12 membedakan prinsip dari cara bertindak dan menilai konsekuensi akademik; U016 menata respons terhadap benturan organisasi/pribadi; U017 membatasi hasil pada pemahaman dan rencana."
+  },
+  "18225089|uts-2a": {
+    "nim": "18225089",
+    "kind": "uts-2a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Transkrip sesungguhnya berada sebelum bagian C: U002–05 menilai beban dan kapasitas; U010 mengoreksi bantuan yang menambah pemeriksaan ulang; U011 memberi umpan balik menghargai usaha sambil menjaga mutu. U009/12 mengakui kepedulian emosional perlu ditingkatkan."
+  },
+  "18225089|uts-2b": {
+    "nim": "18225089",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      null,
+      null,
+      null,
+      null,
+      3
+    ],
+    "note": "Bagian B hanya kronologi ringkas dan kutipan respons Cyntia; kalimat mahasiswa tidak tersedia sebagai dialog. Tujuan dan refleksi tertulis dapat dibaca, tetapi empat dimensi demonstrasi belum dapat ditetapkan."
+  },
+  "18225089|uts-3a": {
+    "nim": "18225089",
+    "kind": "uts-3a",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 meminta volume/PIC; U006 mengakui prosedur perlu; U009 tidak menunjuk staf teliti yang paling sibuk dan menyesuaikan privasi. Refleksi lengkap disimpan di D, U011 menyetujui batas hasil simulasi."
+  },
+  "18225089|uts-3b": {
+    "nim": "18225089",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Hanya U020–23 verbatim dipakai: menunda pelatihan di luar jam kerja, memverifikasi sumber/status informasi, menghormati keputusan berhenti. Simulasi awal hanya ringkasan; tidak diklaim validasi seluruh alur awal."
+  },
+  "18225105|uts-1": {
+    "nim": "18225105",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "note": "U004 melarang tidur sebelum draf selesai, U009 menolak revisi dan U010 mempertahankan komitmen meski diuji. Tujuan screentime terukur tetapi pendekatan belum menyeimbangkan kondisi diri dan adaptasi; refleksi lebih banyak membahas perasaan terhadap Fajar."
+  },
+  "18225105|uts-2a": {
+    "nim": "18225105",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U003 menggali ketidakadilan, U004 usul tukar total lalu U005–06 bantuan terbatas; U008 memeriksa kecukupan internet untuk PDF. Refleksi U009 belum membahas koreksi dugaan dengan rinci."
+  },
+  "18225105|uts-2b": {
+    "nim": "18225105",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "note": "U003–06 menanyakan waktu/referensi, U007 mengubah dugaan tidak paham menjadi kesulitan prioritas; U008 meminjamkan laptop. Batas waktu bantuan dan pemeriksaan hasil belum rinci."
+  },
+  "18225105|uts-3a": {
+    "nim": "18225105",
+    "kind": "uts-3a",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "note": "U004–06 usul pengawasan/pelatihan umum tanpa baseline/pilot operasional; U008 meminta jangan kembali manual walau ada masalah, hanya menyebut pendampingan. Koreksi risiko dan hasil belum diperiksa."
+  },
+  "18225105|uts-3b": {
+    "nim": "18225105",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U005 demo dan pengawasan; U006 berhenti/manual saat error; U008 mendiagnosis overload tanpa verifikasi lalu restart. Refleksi U009 menganggap kepercayaan berarti proses lancar, belum data hasil."
+  },
+  "18225109|uts-1": {
+    "nim": "18225109",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      3,
+      3
+    ],
+    "note": "U004 pesan diri dan U005 revisi yang dikutip mengurangi penilaian serta langkah lima menit. Banyak bagian C lain memakai narasi pihak ketiga; skor dibatasi pada self-talk dan evaluasi yang dapat dibaca, bukan transfer Dimas sebagai hasil diri."
+  },
+  "18225109|uts-2a": {
+    "nim": "18225109",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      3,
+      null,
+      null,
+      3
+    ],
+    "note": "C diberi ID tetapi ucapan mahasiswa disajikan sebagai narasi pihak ketiga (Mahasiswa menetapkan/memilih), bukan pesan persis. Rancangan dan refleksi terbaca; kejelasan eksekusi serta adaptasi langsung memerlukan transkrip asli untuk diverifikasi."
+  },
+  "18225109|uts-2b": {
+    "nim": "18225109",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      3,
+      null,
+      null,
+      3
+    ],
+    "note": "Seluruh respons utama berupa narasi pihak ketiga dan penilaian sendiri. Atribusi dan koreksi direncanakan secara spesifik, tetapi kalimat eksekusi/retest mahasiswa tidak tersedia secara langsung."
+  },
+  "18225109|uts-3a": {
+    "nim": "18225109",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      null,
+      null,
+      3
+    ],
+    "note": "Laporan menyebut koreksi integrasi otomatis dan pengujian dummy, tetapi C merangkum respons sebagai Mahasiswa meminta/memilih. Tidak memberi skor eksekusi/adaptasi dari parafrasa laporan semata."
+  },
+  "18225109|uts-3b": {
+    "nim": "18225109",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      3,
+      3,
+      null,
+      null,
+      3
+    ],
+    "note": "Rencana demo dan fallback terinci dalam narasi, tetapi kalimat mahasiswa/retest tidak disalin persis; dimensi empat/lima BT sambil menunggu verifikasi sumber dialog yang telah ada."
+  },
+  "18225115|uts-1": {
+    "nim": "18225115",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "Petikan U004–06 membedakan tenang dari tindakan; U012–13 menyesuaikan latihan yang terlewat tanpa menganggap satu sesi pulih konsisten. Petikan parsial dinilai sebatas yang tersedia, bukan dianggap protokol lengkap."
+  },
+  "18225115|uts-2a": {
+    "nim": "18225115",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U04 tidak menjanjikan kelompok setuju; U11 menerapkan masukan agar satu pertanyaan dulu; U12–13 laporan progres dan eskalasi satu jam. Refleksi tertulis menautkan care dengan ruang koreksi; transkrip petikan parsial."
+  },
+  "18225115|uts-2b": {
+    "nim": "18225115",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U09 menyusun langkah ketika bantuan belum merespons dan tidak menjamin pihak lain. U10 menunjuk refleksi lengkap di D; hanya bagian dialog/teks refleksi tersedia yang dinilai, kelengkapan awal perlu dicatat."
+  },
+  "18225115|uts-3a": {
+    "nim": "18225115",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U04–05 mengakui Sheets bisa menambah kerja lalu kembali WhatsApp; U11 memperjelas satu PIC per pesanan, bukan seluruh pesanan; U12 menahan penambahan aplikasi sebelum penyebab diketahui."
+  },
+  "18225115|uts-3b": {
+    "nim": "18225115",
+    "kind": "uts-3b",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 menyatakan prototipe belum membaca WA otomatis; U007 meringkas penjelasan; U009–11 mengubah desain untuk pesan belum tercatat, mengukur salah deteksi dan menetapkan kondisi berhenti. Petikan dan refleksi lengkap D dibedakan dari bagian hilang."
+  },
+  "18225119|uts-1": {
+    "nim": "18225119",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      2,
+      null,
+      2,
+      2
+    ],
+    "note": "Tabel U001–20 memuat rencana latihan musik dan kebiasaan, tetapi tidak ada pesan dialog diri beserta responsnya. U023 belum tahu strategi selain konsisten; latihan pembanding tidak menggantikan eksekusi komunikasi diri. Dimensi empat BT."
+  },
+  "18225119|uts-2a": {
+    "nim": "18225119",
+    "kind": "uts-2a",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "note": "Transkrip di heading Transkrip Simulasi Awal: usul pertemuan kapan saja dan jawaban iya; retest kita berdua/abis pulang kuliah belum merinci subtugas/PIC/ukuran. Rincian solusi sebagian besar datang dari Elsa, bukan mahasiswa."
+  },
+  "18225119|uts-2b": {
+    "nim": "18225119",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "note": "Usul pertemuan malam ini dan bahas grup relevan, tetapi meminta Fajar to the point serta kerjakan masing-masing belum merinci pembagian/indikator. Rincian kerja banyak disusun Fajar; refleksi umum bonding."
+  },
+  "18225119|uts-3a": {
+    "nim": "18225119",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      null,
+      2
+    ],
+    "note": "U004–08 usul pilot, panduan dan akses; U011 mengakui terlalu cepat solusi teknis. U012–15 discovery saat retest hanya diparafrasakan, bukan pesan mahasiswa yang dapat diverifikasi; adaptasi langsung BT."
+  },
+  "18225119|uts-3b": {
+    "nim": "18225119",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "note": "U005 menjanjikan otomatis 70–80% dan tanpa pesanan terlewat; U006 tanpa risiko. U008 merespons staf kurang dengan menambah otomatisasi tanpa memeriksa kapasitas/risiko; refleksi U010 sangat umum."
+  },
+  "18225111|uts-1": {
+    "nim": "18225111",
+    "kind": "uts-1",
+    "scores": [
+      3,
+      2,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004 target prototipe/14 hari, U007 self-talk dua puluh menit; U011 menolak komitmen tidak mendesak dan U012 menaruh fitur di backlog. Respons batin/validasi dugaan awal belum terlihat."
+  },
+  "18225111|uts-2a": {
+    "nim": "18225111",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "note": "U004–07 menggali kendala Rian lalu mengunci 17.00 dan eskalasi; U009 huddle untuk memangkas fitur saat kendala baru. U008 mengakui waktu perlu spesifik sejak awal."
+  },
+  "18225111|uts-2b": {
+    "nim": "18225111",
+    "kind": "uts-2b",
+    "scores": [
+      3,
+      3,
+      4,
+      2,
+      4,
+      2
+    ],
+    "note": "U007 mengutip standar interoperabilitas yang lalu diakui lupa U008; U013–15 membagi potongan dan countdown dengan Rian. Refleksi tertulis mengklaim kelancaran lebih dari bukti, dan kekeliruan acuan tidak diverifikasi tuntas."
+  },
+  "18225111|uts-3a": {
+    "nim": "18225111",
+    "kind": "uts-3a",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "U002–04 kapasitas tiga kali dan roadmap satu hari/minggu tanpa dasar; U005 menganggap video kantor pemerintah bebas izin; U008 menanggapi kecemasan dengan analogi tes, tetapi menganggap kemampuan pihak lain otomatis setara."
+  },
+  "18225111|uts-3b": {
+    "nim": "18225111",
+    "kind": "uts-3b",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      null,
+      2
+    ],
+    "note": "U004 mengakui kekhawatiran tetapi U006–08 menjanjikan biaya/kemampuan supervisi tanpa validasi; U009 menghormati penundaan. Tidak ada demonstrasi uji ulang atau perbaikan pendekatan yang dapat dinilai."
+  },
+  "18225007|uts-2a": {
+    "nim": "18225007",
+    "kind": "uts-2a",
+    "scores": [
+      3,
+      4,
+      4,
+      3,
+      4,
+      2
+    ],
+    "note": "U004 mengakui input berubah dan membatasi dua–tiga indikator; U005 menawarkan perbaikan format atau acuan saat retest. U006 terlalu memastikan skill eksekusi mandiri hanya dari komitmen simulasi; beberapa rencana/refleksi dipotong elipsis."
+  }
+}

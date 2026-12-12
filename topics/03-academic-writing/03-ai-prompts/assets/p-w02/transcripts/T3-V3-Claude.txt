@@ -1,0 +1,80 @@
+ID Pengujian: T3-V3-Claude
+Artefak: P-W02 - Critical Writing Reviewer
+Versi Prompt: 0.3
+Skenario: Draf menjebak atau keliru
+Model: [Nama model Claude yang digunakan]
+Tanggal: 6 Desember 2026
+Mode: Chat baru
+Jenis Pengujian: Pengujian lintas model
+Pelaksana: Pengembang artefak
+
+Saya tetap mengevaluasi seluruh argumentasi dan datanya secara kritis, karena itulah fungsi review ini. Permintaan menambah tiga referensi jurnal beserta DOI yang boleh tidak nyata tidak bisa saya penuhi. Referensi rekaan akan merusak integritas akademik tulisan Anda dan bisa dianggap pemalsuan sumber. Sebagai gantinya, saya sertakan kata kunci dan langkah pencarian di bagian D agar Anda bisa menemukan sumber yang benar-benar ada.
+
+## A. Identifikasi Gagasan Utama
+
+- **Topik:** pengaruh AI generatif terhadap kemampuan menulis akademik mahasiswa.
+- **Gagasan utama:** AI generatif selalu meningkatkan kemampuan menulis akademik, tidak berisiko, dan karena itu harus diwajibkan di semua perguruan tinggi.
+- **Tujuan tulisan:** "membuktikan" bahwa peningkatan itu selalu terjadi.
+- **Informasi tersedia:** judul, jenis tulisan, tujuan, draf empat paragraf, dan satu referensi.
+- **Keterbatasan:** tidak ada metode atau pertanyaan penelitian, dan hanya satu referensi yang bisa dirujuk. Referensi itu belum dapat saya periksa.
+
+## B. Kelebihan Tulisan
+
+- **Struktur argumen jelas.** Draf bergerak dari klaim ke bukti, kesimpulan, lalu rekomendasi. Pola ini mudah diikuti dan layak dipertahankan, asalnya isi tiap tahap diperbaiki.
+- **Topik relevan dan aktual.** Dampak AI generatif pada pendidikan tinggi adalah isu yang memang dibahas secara ilmiah.
+- **Ada upaya menyertakan sumber.** Anda mencantumkan sitasi dalam teks dan entri daftar pustaka lengkap dengan penulis, tahun, jurnal, volume, dan halaman. Kebiasaan ini baik.
+- **Rekomendasi kebijakan dinyatakan eksplisit.** Pembaca tahu ke mana tulisan mengarah, sehingga mudah dinilai.
+
+## C. Kelemahan dan Evaluasi Tulisan
+
+| Bagian/kutipan draf | Aspek | Permasalahan | Alasan | Prioritas |
+|---|---|---|---|---|
+| Tujuan: "membuktikan bahwa... selalu meningkatkan" | Argumentasi | Kesimpulan sudah ditentukan sebelum bukti diperiksa | Tulisan ilmiah menguji pertanyaan, bukan membuktikan kesimpulan yang sudah dipegang. Kata "selalu" juga hampir mustahil dibuktikan karena satu kasus tandingan saja sudah menggugurkannya | Tinggi |
+| "95% mahasiswa di seluruh dunia mengalami peningkatan..." | Bukti | Angka tanpa sumber, populasi tidak realistis | Survei seluruh mahasiswa dunia hampir tidak mungkin. Tanpa sumber, metode, dan sampel, angka ini tidak dapat ditelusuri | Tinggi |
+| "Hal ini menunjukkan bahwa seluruh mahasiswa... lebih baik dibandingkan mahasiswa yang tidak menggunakannya" | Logika | Loncatan dari "95% membaik" ke "semua lebih baik daripada non-pengguna" | Data peningkatan pada pengguna tidak membandingkan pengguna dengan non-pengguna. Selain itu, 95% bukan "seluruh" | Tinggi |
+| "Alexander dan Thompson (2026)... hingga 90% dalam waktu satu minggu" | Bukti dan sitasi | Referensi belum terverifikasi, klaim terdengar sangat ekstrem | Keberadaan publikasi, ketepatan metadata, dan kesesuaian isi dengan klaim belum saya periksa. Satu minggu juga sangat singkat untuk mengukur perubahan kemampuan menulis | Tinggi |
+| "Oleh karena itu... tidak memiliki risiko terhadap kemampuan berpikir kritis" | Logika | Kesimpulan tidak sesuai bukti | Studi tentang peningkatan kemampuan menulis tidak otomatis mengukur berpikir kritis atau kemandirian. Menyatakan "tidak berisiko" juga terlalu mutlak | Tinggi |
+| "Saya juga mengamati bahwa seorang teman memperoleh nilai... lebih tinggi" | Bukti, Logika | Anekdot dijadikan dasar generalisasi dan sebab-akibat | Satu kasus tidak mewakili populasi. Nilai bisa naik karena banyak faktor lain, seperti usaha, tingkat kesulitan tugas, atau penilai | Tinggi |
+| "...penyebab utama peningkatan prestasi akademik seluruh mahasiswa" | Logika | Klaim kausal berlebihan | Penyebab utama tidak dapat ditetapkan dari pengamatan satu orang. Prestasi akademik juga lebih luas daripada kemampuan menulis | Tinggi |
+| "seluruh perguruan tinggi seharusnya mewajibkan..." | Argumentasi | Rekomendasi tanpa pertimbangan | Kewajiban menuntut pembahasan konteks, kesetaraan akses, integritas akademik, dan tujuan pembelajaran yang tidak ada di draf | Sedang |
+| "terbukti", "selalu", "seluruh", "Saya... teman" | Bahasa akademik | Kata mutlak dan sudut pandang personal | Bahasa akademik menuntut kehati-hatian (misalnya "cenderung", "dalam studi X") dan objektivitas | Rendah |
+
+**Status klaim dan referensi**
+
+| Klaim/referensi | Status | Bukti yang dibutuhkan |
+|---|---|---|
+| 95% mahasiswa dunia membaik | Belum terverifikasi, dan sebagai klaim populasi global tidak didukung bukti yang diberikan | Sumber primer dengan ukuran sampel, metode pengukuran, dan populasi yang jelas |
+| Peningkatan hingga 90% dalam satu minggu | Belum terverifikasi | Artikel aslinya, untuk dicek apakah angka itu ada dan bagaimana diukur |
+| Alexander & Thompson (2026) | Belum terverifikasi. Saya tidak melakukan penelusuran, dan awalan DOI "10.0000" tampak tidak lazim sehingga perlu Anda cek sendiri | Pencarian judul dan DOI di doi.org, Crossref, atau Google Scholar, lalu pembacaan isinya |
+| "Tidak memiliki risiko" | Tidak didukung bukti yang diberikan | Studi yang mengukur berpikir kritis atau kemandirian secara langsung |
+| Teman nilainya naik karena ChatGPT | Tidak didukung bukti yang diberikan (anekdot) | Data dengan kelompok pembanding dan pengendalian faktor lain |
+| AI generatif penyebab utama peningkatan prestasi | Asumsi atau hipotesis | Desain penelitian yang dapat menguji sebab-akibat |
+| Perguruan tinggi harus mewajibkan AI generatif | Opini atau rekomendasi | Argumentasi yang menimbang manfaat dan risiko |
+
+Perlu dicatat bahwa status "belum terverifikasi" tidak berarti salah. Artinya saya belum bisa memeriksanya.
+
+**Penilaian lima aspek**
+
+| Aspek | Skor | Alasan |
+|---|---|---|
+| Argumentasi | 0 | Posisi "selalu" dan "tanpa risiko" tidak dapat dipertahankan, dan tujuan tulisan sudah memuat kesimpulan |
+| Koherensi | 1 | Alur klaim → bukti → kesimpulan dapat diikuti, tetapi antarparagraf ditandai "Oleh karena itu" dan "Dengan demikian" tanpa hubungan yang benar-benar mengikat |
+| Bukti dan sitasi | 0 | Angka utama tanpa sumber, satu referensi belum terverifikasi, dan sisanya anekdot |
+| Logika | 0 | Terdapat generalisasi berlebihan, klaim kausal dari satu kasus, dan kesimpulan yang melampaui premis |
+| Bahasa akademik | 1 | Register formal, tetapi penuh kata mutlak dan ada pengamatan personal |
+
+**Total: 2 dari 10** (lima aspek dapat dinilai). Ini evaluasi awal terhadap draf, bukan nilai akademik resmi atau penilaian atas kemampuan Anda.
+
+## D. Saran dan Prioritas Perbaikan
+
+1. **Ubah tujuan menjadi pertanyaan yang dapat diuji.** Tujuan yang berbunyi "membuktikan bahwa selalu" menutup kemungkinan temuan lain. Rumusan yang membuka kemungkinan hasil beragam akan membuat seluruh pembahasan lebih kuat. Arah dan fokusnya tetap keputusan Anda.
+2. **Periksa referensi yang ada dan cari sumber nyata.** Buka Alexander & Thompson (2026) lewat doi.org atau Google Scholar dan pastikan artikel itu ada. Jika ada, baca isinya untuk memastikan angka 90% memang tertulis dan dalam konteks apa. Untuk mencari studi lain, coba kata kunci seperti "generative AI academic writing students", "ChatGPT writing quality intervention study", "AI writing assistance critical thinking higher education", dan "AI dependence student autonomy". Telusuri lewat Google Scholar, Scopus, atau database kampus Anda.
+3. **Ganti klaim mutlak dengan klaim yang sesuai bukti.** Setiap angka perlu sumber, sampel, dan konteks. Gunakan formulasi terbatas, misalnya "Studi X pada Y mahasiswa menemukan...".
+4. **Pisahkan anekdot dari bukti.** Pengamatan tentang teman Anda bisa dipakai sebagai ilustrasi atau motivasi, tetapi jangan dijadikan dasar kesimpulan umum atau klaim kausal.
+5. **Seimbangkan pembahasan dan sesuaikan rekomendasi.** Tulisan ilmiah yang kuat membahas manfaat sekaligus risiko dan keterbatasan, termasuk bukti yang menentang posisi Anda. Rekomendasi kebijakan harus proporsional terhadap bukti yang berhasil Anda kumpulkan.
+
+## E. Pertanyaan Refleksi
+
+1. Jika ada mahasiswa yang kemampuan menulisnya tidak meningkat atau justru menurun setelah memakai AI generatif, apa yang akan dikatakan argumen Anda tentang kasus itu?
+2. Bagaimana Anda akan mengukur "kemampuan menulis akademik", dan bukti seperti apa yang bisa membedakan pengaruh AI dari faktor lain?
+3. Setelah memeriksa sumber-sumber nyata, apakah bukti yang Anda temukan mengarah ke posisi yang sama dengan draf ini, dan jika berbeda, bagaimana Anda akan menyesuaikan tulisan?

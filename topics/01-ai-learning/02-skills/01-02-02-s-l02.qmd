@@ -7,39 +7,363 @@ theme: "learning"
 owner: "Tim 02"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: AI digunakan untuk membantu membuat draf soal dan distraktor dari daftar miskonsepsi. Kunci jawaban, hitungan, dan umpan balik diverifikasi manual oleh penulis. Rincian model dan alur ada di bagian Catatan penggunaan AI dan etika
 ---
 
 ## Kompetensi yang dihasilkan
-[ISI: pengguna dapat mendemonstrasikan **membuat latihan, kuis, dan umpan balik formatif**.]
+
+Setelah mempraktikkan skill ini, pengguna diharapkan dapat mendemonstrasikan cara **membuat latihan, kuis, dan umpan balik formatif** yang menguji *pemahaman* (bukan hafalan rumus) dan menunjukkan *letak kesalahan* konsep, dengan Teorema Bayes sebagai topik praktik.
+
+**Pengguna sasaran:** mahasiswa yang belajar mandiri (dari slide dosen dan sumber internet) dan ingin mengecek apakah ia benar-benar sudah paham.
+
+**Masalah yang diatasi:** kuis buatan sendiri atau buatan AI sering hanya menguji hafalan rumus, sehingga salah paham (miskonsepsi) tidak ketahuan.
+
+**Secara konkret, pengguna mampu:**
+
+1. Memetakan miskonsepsi umum pada sebuah topik dan menjadikannya dasar pembuatan soal.
+2. Membuat soal bertingkat (interpretasi, frekuensi alami, cari kesalahan, ubah parameter, uraian) yang pilihan salahnya mewakili miskonsepsi nyata.
+3. Membuat dua set soal paralel (pre-test dan post-test) beserta kunci dan alasannya.
+4. Menulis umpan balik formatif yang menjelaskan jenis kesalahan dan langkah perbaikan, bukan sekadar benar atau salah.
+5. Memeriksa hasilnya dengan dua indikator: **skor post-test naik** dan **jumlah miskonsepsi berkurang**.
 
 ## Prasyarat dan alat
-[ISI: prasyarat, alat gratis, versi, dan data aman.]
+
+**Prasyarat pengetahuan:** probabilitas dasar dan probabilitas bersyarat, serta rumus Teorema Bayes: P(A|B) = P(B|A) · P(A) / P(B).
+
+**Alat (semua gratis):**
+
+- Dokumen materi dari dosen (slide) dan minimal satu sumber referensi terbuka.
+- Kertas dan pena untuk kuis dan pencatatan.
+- Kalkulator.
+- Chatbot AI gratis (opsional, untuk draf soal). Nama dan versi model dicatat di bagian Catatan penggunaan AI dan etika.
+
+**Waktu:** sekitar 2 jam untuk menyusun bank soal; pre-test dan post-test masing-masing sekitar 15 menit per orang; jeda belajar ulang sekitar 2 hari.
+
+**Data aman:** pakai kode peserta (P1, P2, dst.), bukan nama atau nilai asli. Jangan mengunggah slide dosen secara utuh ke layanan AI atau repositori publik tanpa izin; cukup tempelkan ringkasan buatan sendiri.
 
 ## Prosedur praktikum
-1. [ISI]
-2. [ISI]
-3. [ISI]
+1. **Tulis tujuan belajar (3 kalimat, berawalan "Saya dapat...").**
+   Contoh: "Saya dapat menjelaskan arti P(A|B); menghitung probabilitas posterior dari prior, sensitivitas, dan positif palsu; dan menjelaskan mengapa hasil tes positif belum tentu berarti sakit."
+
+2. **Buat ringkasan sendiri maksimal 1 halaman** dari slide dosen dan satu sumber lain. Tandai istilah kunci: *prior*, *likelihood*, *posterior*, dan *evidence* (P(B)). Tandai juga bagian yang berbeda antar sumber atau yang belum kamu mengerti.
+
+3. **Susun daftar miskonsepsi** untuk topik ini. Untuk Teorema Bayes, titik awalnya:
+
+   | Kode | Miskonsepsi | Gejala jawaban |
+   |---|---|---|
+   | M1 | Menukar P(A\|B) dengan P(B\|A) | Menjawab "90%" padahal 90% adalah sensitivitas |
+   | M2 | Mengabaikan prevalensi (*base rate neglect*) | Prior tidak dipakai sama sekali |
+   | M3 | Lupa menghitung P(B) total | Penyebut hanya memuat satu jalur positif |
+   | M4 | Menganggap peluang positif palsu 5% berarti peluang sehat setelah positif 5% | Menjawab 95% |
+   | M5 | Hafal rumus tetapi salah memetakan prior, likelihood, posterior | Angka tertukar saat diisi ke rumus |
+   | M6 | Menganggap posterior tidak berubah ketika prior berubah | Tidak peka terhadap perubahan prevalensi |
+
+   Tambahkan miskonsepsi lain yang kamu temukan dari sumber atau dari percakapan dengan teman.
+
+4. **Rancang soal yang menguji pemahaman.** Aturannya:
+   - Satu soal menargetkan satu miskonsepsi utama.
+   - Jangan membuat soal "tuliskan rumus Bayes". Pakai jenis soal berikut: **interpretasi** (arti sebuah angka), **frekuensi alami** (hitung dalam populasi 10.000 orang), **cari kesalahan** (menilai jawaban orang lain), **ubah parameter** (prediksi dampak perubahan prior), dan **uraian** (menjelaskan dengan kata sendiri).
+   - Setiap pilihan salah (*distraktor*) harus mewakili satu miskonsepsi, bukan pilihan asal.
+   - Bila memakai AI, tempelkan daftar miskonsepsi pada langkah 3 dan minta AI membuat draf soal serta distraktor. Hasil AI hanyalah draf.
+
+5. **Buat dua set soal paralel (Set A = pre-test, Set B = post-test)** yang strukturnya sama dan konteksnya berbeda, supaya kenaikan skor bukan karena menghafal soal. Contoh lengkap ada di bagian Contoh masukan dan hasil. Untuk setiap soal tulis kunci, alasan, dan kode miskonsepsi tiap pilihan.
+
+6. **Verifikasi kunci** sebelum dipakai: hitung ulang secara manual, bandingkan dengan perhitungan frekuensi alami, dan cek ke sumber. Pastikan hanya satu pilihan yang benar dan kedua set setara tingkat kesulitannya.
+
+7. **Jalankan pre-test (Set A)** pada pengguna, termasuk dirimu. Setiap jawaban diberi **tingkat keyakinan**: 1 = menebak, 2 = ragu, 3 = yakin. Jawaban salah dengan keyakinan 3 menandakan miskonsepsi yang kuat.
+
+8. **Tulis umpan balik formatif tiga bagian** untuk tiap jawaban salah:
+   - **Sudah benar:** apa yang sudah tepat (sebutkan spesifik).
+   - **Letak dan jenis kesalahan:** nama miskonsepsinya dan di langkah mana ia muncul. Jelaskan bahwa ini kesalahan konsep atau kesalahan hitung.
+   - **Langkah perbaikan:** tindakan konkret, misalnya "ubah soal menjadi tabel 10.000 orang, lalu hitung dari yang positif saja", plus bagian slide atau sumber yang perlu dibaca ulang.
+
+9. **Belajar ulang terarah, lalu post-test (Set B)** setelah jeda sekitar 2 hari. Pengguna hanya mempelajari miskonsepsi yang muncul pada umpan balik, bukan seluruh materi.
+
+10. **Hitung indikator dan revisi.** Bandingkan skor pre dan post, serta jumlah miskonsepsi aktif per orang (jumlah kode M berbeda yang muncul dari jawaban salah). Catat soal atau umpan balik yang perlu diperbaiki, lalu revisi dan ajukan lewat pull request.
 
 ## Contoh masukan dan hasil
-[ISI: screenshot/tautan notebook/kode yang telah diuji.]
+### Langkah 1 - Tujuan belajar
+- **Masukan:** topik "Teorema Bayes" dan kebutuhan.
+- **Hasil:**
+  1. Saya dapat menjelaskan arti P(A|B) dan membedakannya dari P(B|A).
+  2. Saya dapat menghitung probabilitas posterior dari prior, sensitivitas, dan positif palsu.
+  3. Saya dapat menjelaskan mengapa hasil tes positif belum tentu berarti pasti sakit.
+
+### Langkah 2 - Ringkasan sendiri
+- **Masukan:** slide dosen (ilustrasi: 4 slide "Probabilitas Bersyarat dan Bayes") dan satu sumber referensi terbuka.
+- **Hasil (potongan ringkasan):**
+
+  > P(A|B) = peluang A jika B sudah diketahui. Bayes: P(A|B) = P(B|A)·P(A) / P(B). Prior = P(A), likelihood = P(B|A), posterior = P(A|B).
+  
+  > **Belum paham:** slide tidak menjelaskan dari mana P(B); sumber lain memakai "hukum probabilitas total". Kenapa hasilnya tidak sama dengan sensitivitas tes?
+
+### Langkah 3 - Daftar miskonsepsi
+- **Masukan:** ringkasan langkah 2 dan sumber referensi.
+- **Hasil:** tabel M1-M6 pada langkah 3 prosedur. Pertanyaan di atas ("kenapa tidak sama dengan sensitivitas?") sesuai dengan M1, sedangkan "dari mana P(B)?" sesuai dengan M3.
+
+### Langkah 4 - Rancang soal
+- **Masukan:** daftar M1-M6 dan jenis soal (interpretasi, frekuensi alami, cari kesalahan, ubah parameter, uraian).
+- **Hasil (peta soal):**
+
+  | No. | Jenis soal | Miskonsepsi yang diuji |
+  |---|---|---|
+  | 1 | Interpretasi | M1, M2, M4 |
+  | 2 | Frekuensi alami | M2, M3 |
+  | 3 | Hitung posterior | M1, M2, M4 |
+  | 4 | Cari kesalahan | M3, M5 |
+  | 5 | Ubah parameter | M1, M6 |
+  | 6 | Uraian (prior, likelihood, posterior) | M5 |
+
+  - **Contoh pemakaian AI :**
+    - *Masukan ke AI:* "Buat 1 soal pilihan ganda tentang Teorema Bayes pada tes penyakit (prevalensi 1%, sensitivitas 90%, positif palsu 5%). Tiap pilihan salah harus mewakili miskonsepsi berikut: [tabel M1 - M6] Sertakan kunci dan alasan."
+    - *Hasil AI:* soal dan empat pilihan dengan kunci "18%".
+    - *Hasil pemeriksaan manusia:* kunci AI salah. 18% berasal dari 0,009 / 0,05, yaitu kesalahan M3 yang justru ingin diuji. Kunci diganti menjadi **15,4%**. Kasus ini dicatat pada bagian Troubleshooting sebagai alasan wajibnya verifikasi manual.
+
+### Langkah 5 - Dua set soal paralel (Set A dan Set B)
+
+- **Masukan:** peta soal langkah 4 dan konteks berbeda untuk tiap set.
+- **Hasil:** bank soal di bawah. Nomor yang sama pada Set A dan B menguji miskonsepsi yang sama.
+
+#### Set A (pre-test): konteks tes penyakit
+
+Informasi untuk soal 1-6: prevalensi penyakit **1%**, sensitivitas tes **90%**, peluang hasil positif palsu **5%**.
+
+**A1.** Pernyataan yang benar tentang "sensitivitas 90%" adalah...
+
+- A. Dari semua orang yang hasil tesnya positif, 90% benar-benar sakit. *(M1)*
+- B. Dari semua orang yang sakit, 90% hasil tesnya positif. **(kunci)**
+- C. Dari semua orang yang diuji, 90% hasil tesnya positif. *(M2)*
+- D. Dari semua orang yang hasil tesnya positif, hanya 5% yang sehat. *(M4)*
+
+**A2.** Dari 10.000 orang yang diuji, berapa orang yang hasil tesnya positif?
+
+- A. 90 *(M3: hanya menghitung positif benar)*
+- B. 495 *(M3: hanya menghitung positif palsu)*
+- C. 9.000 *(M2: menerapkan 90% ke seluruh populasi)*
+- D. 585 **(kunci)**
+
+**A3.** Seseorang hasil tesnya positif. Berapa peluang ia benar-benar sakit?
+
+- A. 90% *(M1)*
+- B. 95% *(M4)*
+- C. Sekitar 15,4% **(kunci)**
+- D. 94,7% *(M2: mengabaikan prevalensi, yaitu 0,90 / (0,90 + 0,05))*
+
+**A4.** Seorang teman menghitung peluang sakit setelah positif sebagai (0,90 × 0,01) / 0,05 = 18%. Di mana kesalahannya?
+
+- A. Penyebut hanya memuat peluang positif palsu; seharusnya jumlah semua jalur positif: 0,90 × 0,01 + 0,05 × 0,99. **(kunci)**
+- B. Pembilang seharusnya 0,05 × 0,01, bukan 0,90 × 0,01. *(M5)*
+- C. Hasilnya tidak perlu dibagi sama sekali. *(M3)*
+- D. Prevalensi seharusnya 10%, bukan 1%. *(salah membaca soal)*
+
+**A5.** Bila prevalensi naik dari 1% menjadi 10% (sensitivitas dan positif palsu tetap), peluang sakit setelah hasil positif akan...
+
+- A. Tetap 15,4% karena sifat tesnya tidak berubah. *(M6)*
+- B. Turun, karena makin banyak orang sakit membuat tes kurang bisa dipercaya. *(M6)*
+- C. Naik menjadi sekitar 66,7%. **(kunci)**
+- D. Naik menjadi 90% sesuai sensitivitas tes. *(M1)*
+
+**A6 (uraian).** Pada soal A3, sebutkan mana yang merupakan prior, likelihood, dan posterior. Lalu jelaskan dengan kata-katamu sendiri mengapa hasil positif belum tentu berarti 90% pasti sakit.
+
+**Kunci A6:** prior = P(sakit) = 1%; likelihood = P(positif | sakit) = 90% (dan P(positif | sehat) = 5%); posterior = P(sakit | positif) ≈ 15,4%. Alasan: penyakitnya jarang, sehingga positif palsu dari kelompok sehat yang sangat besar jumlahnya melebihi positif benar. Skor 1 bila ketiga unsur dan alasan benar. *(M5 bila peran tertukar; M2 bila alasan mengabaikan prevalensi.)*
+
+Peluang sakit | positif = 90 / 585 ≈ **15,4%**. Cek rumus Bayes: (0,90 × 0,01) / (0,90 × 0,01 + 0,05 × 0,99) = 0,009 / 0,0585 ≈ 0,154.
+Untuk A5: (0,90 × 0,10) / (0,90 × 0,10 + 0,05 × 0,90) = 0,090 / 0,135 ≈ 0,667.
+
+#### Set B (post-test): konteks filter email phishing
+
+Informasi untuk soal 1-6: **2%** email adalah phishing; filter menandai **80%** email phishing (sensitivitas); filter salah menandai **10%** email sah (positif palsu).
+
+**B1.** Pernyataan yang benar tentang "filter menandai 80% email phishing" adalah...
+
+- A. Dari semua email yang ditandai, 80% benar-benar phishing. *(M1)*
+- B. Dari semua email yang masuk, 80% ditandai. *(M2)*
+- C. Dari semua email phishing, 80% berhasil ditandai. **(kunci)**
+- D. Dari semua email yang ditandai, hanya 10% yang sah. *(M4)*
+
+**B2.** Dari 10.000 email yang masuk, berapa email yang ditandai filter?
+
+- A. 160 *(M3: hanya menghitung yang benar-benar phishing)*
+- B. 1.140 **(kunci)**
+- C. 8.000 *(M2)*
+- D. 980 *(M3: hanya menghitung email sah yang salah ditandai)*
+
+**B3.** Sebuah email ditandai filter. Berapa peluang email itu benar-benar phishing?
+
+- A. 80% *(M1)*
+- B. 90% *(M4)*
+- C. 88,9% *(M2: mengabaikan prevalensi, yaitu 0,80 / (0,80 + 0,10))*
+- D. Sekitar 14,0% **(kunci)**
+
+**B4.** Seorang teman menghitung peluang phishing setelah ditandai sebagai (0,80 × 0,02) / 0,10 = 16%. Di mana kesalahannya?
+
+- A. Penyebut hanya memuat peluang email sah yang salah ditandai; seharusnya jumlah semua jalur ditandai: 0,80 × 0,02 + 0,10 × 0,98. **(kunci)**
+- B. Pembilang seharusnya 0,10 × 0,02, bukan 0,80 × 0,02. *(M5)*
+- C. Hasilnya tidak perlu dibagi sama sekali. *(M3)*
+- D. Proporsi phishing seharusnya 20%, bukan 2%. *(salah membaca soal)*
+
+**B5.** Bila proporsi phishing naik dari 2% menjadi 10% (sensitivitas dan positif palsu tetap), peluang email yang ditandai benar-benar phishing akan...
+
+- A. Naik menjadi sekitar 47,1%. **(kunci)**
+- B. Tetap 14,0% karena kemampuan filternya tidak berubah. *(M6)*
+- C. Turun, karena makin banyak phishing membuat filter kurang bisa dipercaya. *(M6)*
+- D. Naik menjadi 80% sesuai sensitivitas filter. *(M1)*
+
+**B6 (uraian).** Pada soal B3, sebutkan mana yang merupakan prior, likelihood, dan posterior. Lalu jelaskan dengan kata-katamu sendiri mengapa email yang ditandai belum tentu 80% pasti phishing.
+
+**Kunci B6:** prior = P(phishing) = 2%; likelihood = P(ditandai | phishing) = 80% (dan P(ditandai | sah) = 10%); posterior = P(phishing | ditandai) ≈ 14,0%. Alasan: phishing jarang, sedangkan email sah sangat banyak, sehingga salah tandai pada email sah lebih banyak daripada tandai benar pada phishing.
+
+**Verifikasi kunci (10.000 email):** phishing 200 → 160 ditandai; sah 9.800 → 980 ditandai; total ditandai 1.140. Peluang phishing | ditandai = 160 / 1.140 ≈ **14,0%**. Cek rumus: 0,016 / (0,016 + 0,098) = 0,016 / 0,114 ≈ 0,140. Untuk B5: 0,080 / (0,080 + 0,090) = 0,080 / 0,170 ≈ 0,471.
+
+**Kesetaraan Set A dan B:** nomor yang sama menguji miskonsepsi yang sama (1: M1/M2/M4; 2: M2/M3; 3: M1/M2/M4; 4: M3/M5; 5: M1/M6; 6: M5).
+
+### Langkah 6 - Verifikasi kunci
+
+- **Masukan:** kunci dari langkah 5.
+- **Hasil:**
+
+  | Soal | Cara memeriksa | Hasil |
+  |---|---|---|
+  | A2, B2 | Hitung dalam populasi 10.000 | A2: 90 + 495 = 585; B2: 160 + 980 = 1.140 |
+  | A3, B3 | Rumus Bayes dan hitung ulang dari tabel frekuensi | A3 ≈ 15,4%; B3 ≈ 14,0% (kunci sama) |
+  | A5, B5 | Hitung ulang dengan prior baru | A5 ≈ 66,7%; B5 ≈ 47,1% |
+  | Seluruh soal | Bandingkan dengan sumber referensi dan baca ulang oleh orang kedua | Satu pilihan benar per soal; tingkat kesulitan Set A dan B setara |
+  | A3, B3 (distraktor M2) | Hitung tanpa prior | A3: 0,90 / 0,95 ≈ 0,947; B3: 0,80 / 0,90 ≈ 0,889 |
+
+  Perhitungan frekuensi alami Set A (10.000 orang):
+
+  | Kelompok | Jumlah | Hasil positif |
+  |---|---|---|
+  | Sakit (1%) | 100 | 90 (sensitivitas 90%) |
+  | Sehat (99%) | 9.900 | 495 (positif palsu 5%) |
+  | **Total positif** | | **585** |
+
+  Peluang sakit | positif = 90 / 585 ≈ **15,4%**. Cek rumus: 0,009 / 0,0585 ≈ 0,154. Set B (10.000 email): phishing 200 → 160 ditandai; sah 9.800 → 980 ditandai; total 1.140; 160 / 1.140 ≈ **14,0%**.
+
+### Langkah 7 - Pre-test (Set A) dengan tingkat keyakinan
+
+- **Masukan:** Set A dikerjakan tanpa membuka materi. Keyakinan: 1 = menebak, 2 = ragu, 3 = yakin. Skor: soal 1-6 masing-masing 1 poin (maksimum 6).
+- **Hasil (ilustrasi, peserta P1):**
+
+  | Soal | Jawaban | Benar? | Keyakinan | Kode miskonsepsi |
+  |---|---|---|---|---|
+  | A1 | B | Ya | 3 | - |
+  | A2 | A (90) | Tidak | 2 | M3 |
+  | A3 | A (90%) | Tidak | 3 | M1 |
+  | A4 | C | Tidak | 1 | M3 |
+  | A5 | A (tetap) | Tidak | 2 | M6 |
+  | A6 | Peran prior dan likelihood tertukar | Tidak | 2 | M5 |
+
+  **Skor pre = 1/6. Miskonsepsi aktif = 4 (M1, M3, M5, M6). Miskonsepsi kuat = M1** (salah dengan keyakinan 3). Perhatikan bahwa M1 baru terlihat setelah soal diberi keyakinan dan distraktor bermuatan miskonsepsi. Pada kuis hafalan rumus, peserta mungkin tampak "paham".
+
+### Langkah 8 - Umpan balik formatif
+
+- **Masukan:** jawaban salah pada tabel langkah 7.
+- **Hasil (dua contoh dari lima jawaban salah; pada pengujian nyata, buat umpan balik untuk semuanya):**
+
+  **Soal A3 (jawaban 90%, keyakinan 3):**
+
+  - **Sudah benar:** kamu menangkap bahwa 90% adalah informasi kunci, yaitu sensitivitas tes.
+  - **Letak dan jenis kesalahan:** kamu menukar P(positif | sakit) dengan P(sakit | positif) (M1). Ini kesalahan konsep, bukan salah hitung. Keyakinan 3 menandakan miskonsepsi yang kuat.
+  - **Langkah perbaikan:** ubah soal menjadi tabel 10.000 orang (lihat langkah 6), hitung berapa dari semua yang positif yang benar-benar sakit, lalu baca ulang bagian probabilitas bersyarat pada slide.
+
+  **Soal A5 (jawaban "tetap 15,4%", keyakinan 2):**
+
+  - **Sudah benar:** kamu benar bahwa sensitivitas dan positif palsu tidak berubah.
+  - **Letak dan jenis kesalahan:** kamu mengira hasil akhir ikut tetap, padahal prior ikut menentukan posterior (M6).
+  - **Langkah perbaikan:** hitung ulang dengan prevalensi 10% menggunakan tabel 10.000 orang, lalu bandingkan dengan hasil untuk prevalensi 1%.
+
+### Langkah 9 - Belajar ulang terarah, lalu post-test (Set B)
+
+- **Masukan:** umpan balik langkah 8, jeda 2 hari, dan Set B.
+- **Hasil (ilustrasi):** Hanya mempelajari M1, M3, M5, dan M6 (sekitar 30 menit), lalu mengerjakan Set B.
+
+  | Soal | Jawaban | Benar? | Keyakinan | Kode miskonsepsi |
+  |---|---|---|---|---|
+  | B1 | C | Ya | 3 | - |
+  | B2 | B | Ya | 2 | - |
+  | B3 | D | Ya | 2 | - |
+  | B4 | A | Ya | 2 | - |
+  | B5 | B (tetap) | Tidak | 1 | M6 |
+  | B6 | Prior, likelihood, posterior benar; alasan benar | Ya | 2 | - |
+
+### Langkah 10 - Hitung indikator dan revisi
+
+- **Masukan:** tabel langkah 7 dan 9.
+- **Hasil (ilustrasi):**
+
+  | Indikator | Pre (Set A) | Post (Set B) | Perubahan |
+  |---|---|---|---|
+  | Skor | 1/6 | 5/6 | +4 |
+  | Miskonsepsi aktif | 4 (M1, M3, M5, M6) | 1 (M6) | -3 |
+  | Miskonsepsi kuat (salah dengan keyakinan 3) | 1 (M1) | 0 | -1 |
+
+  **Temuan:** M6 (peka terhadap perubahan prior) paling bertahan. **Revisi:** tambahkan satu soal M6 pada tiap set dan tambahkan contoh tabel "prior 1% vs 10%" pada umpan balik. Ajukan lewat pull request.
 
 ## Troubleshooting dan verifikasi
-[ISI: kondisi berhasil, kesalahan umum, cara memeriksa.]
+Kondisi berhasil:
+
+- Skor post-test lebih tinggi dari pre-test
+- Jumlah miskonsepsi aktif per orang berkurang
+- Pengguna dapat menjelaskan ulang konsep dengan kata sendiri tanpa melihat materi 
+- Tingkat keyakinan mulai sejalan dengan ketepatan jawaban
+
+Kesalahan umum & cara memeriksa
+
+| Masalah | Cara memeriksa | Solusi |
+|---|---|---|
+| Soal hanya menguji hafalan rumus | Apakah soal bisa dijawab dengan menghafal saja? | Ganti dengan soal interpretasi, cari kesalahan, atau ubah parameter |
+| Distraktor tidak masuk akal | Setiap pilihan salah punya kode M? | Tulis ulang distraktor dari daftar miskonsepsi |
+| Kunci dari AI salah | Hitung ulang manual dan dengan frekuensi alami | Jangan pakai soal sebelum kuncinya terverifikasi |
+| Soal pre-test dan post-test tidak setara | Nomor yang sama menguji miskonsepsi yang sama? | Samakan struktur, ganti hanya konteks dan angka |
+| Skor naik tapi pemahaman belum tentu naik | Soal post sama persis dengan pre? Bisa ditebak? | Pakai soal paralel, tambahkan soal uraian |
+| Umpan balik hanya "salah" atau "benar" | Ada jenis kesalahan dan langkah perbaikan? | Gunakan format tiga bagian |
 
 ## Latihan mandiri
-[ISI: tugas, rubrik, dan jawaban acuan atau kriteria evaluasi.]
+**Tugas:** Pilih satu topik sulit dari mata kuliah lain (misalnya standar deviasi, turunan, atau hukum Newton). Ikuti prosedur di atas:
+
+1. Daftar minimal 4 miskonsepsi topik itu beserta kodenya.
+2. Buat Set A dan Set B (masing-masing 5 soal pilihan ganda dan 1 uraian) dengan distraktor dari miskonsepsi tersebut, lengkap dengan kunci dan alasan.
+3. Kerjakan pre-test (dengan keyakinan), tulis umpan balik tiga bagian untuk jawaban salah, belajar ulang, lalu kerjakan post-test.
+4. Hitung perubahan skor dan miskonsepsi aktifmu.
+
+Rubrik:
+
+| Kriteria | 0 | 1 | 2 |
+|---|---|---|---|
+| Daftar miskonsepsi | Tidak ada atau generik | Ada tetapi tidak dikaitkan ke soal | Spesifik dan dipakai merancang soal |
+| Jenis soal | Hanya hafalan | Campuran tanpa pola | Mencakup interpretasi, cari kesalahan, dan ubah parameter |
+| Kualitas distraktor | Asal | Sebagian mewakili miskonsepsi | Semua mewakili miskonsepsi |
+| Kunci dan verifikasi | Tidak diverifikasi atau ada yang salah | Diverifikasi sebagian | Semua kunci terverifikasi dengan cara berbeda |
+| Umpan balik formatif | Hanya benar atau salah | Menyebut kesalahan tanpa perbaikan | Tiga bagian lengkap, spesifik, dan bisa ditindaklanjuti |
+| Bukti hasil | Tidak ada | Ada skor tanpa analisis miskonsepsi | Skor dan miskonsepsi dibandingkan, dengan refleksi jujur |
+
+**Jawaban acuan / kriteria evaluasi:**
+
+- Tidak ada satu jawaban tunggal; nilai berdasarkan rubrik.
+- Contoh pasangan yang baik (topik standar deviasi): miskonsepsi "standar deviasi besar berarti rata-rata besar" → distraktor pada soal "Dua kelas punya rata-rata sama, standar deviasi A lebih besar dari B. Apa artinya?" → umpan balik: "Standar deviasi mengukur sebaran, bukan besarnya rata-rata. Gambar dua histogram dengan rata-rata sama tetapi sebaran berbeda."
+- Hasil dianggap baik bila pembaca lain dapat menjalankan ulang prosedur dan menghasilkan soal yang setara.
 
 ## Sumber dan izin penggunaan
-[ISI]
+- Referensi terbuka tentang Teorema Bayes dan probabilitas bersyarat: Pengertian Teorema Bayes dan Contoh Soalnya - Materi Matematika Kelas 12, Maulia Indriana Ghani, https://www.zenius.net/blog/teorema-bayes/
+
+**Izin dan hak cipta:**
+
+- Seluruh soal, kunci, ringkasan, dan umpan balik pada dokumen ini disusun oleh Tim 02 dan dibantu dengan AI untuk beberapa bagian seperti pembuatan soal.
+- Data uji akan dicatat tanpa identitas (kode peserta) dan dengan persetujuan peserta.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+- Peran AI: membantu membuat draf soal dan distraktor dari daftar miskonsepsi yang disusun manusia. AI tidak menentukan kunci akhir, tidak menjadi sumber utama materi, dan tidak menulis hasil uji.
+- Model/alur: Claude, 1 Desember 2026. "Buat 1 soal pilihan ganda tentang Teorema Bayes pada tes penyakit (prevalensi 1%, sensitivitas 90%, positif palsu 5%)."
+- Pengecekan manusia: seluruh hitungan, kunci, dan pemetaan miskonsepsi diperiksa manual (rumus dan frekuensi alami). Setiap draf AI yang dipakai diedit atau diverifikasi oleh penulis. 
+- Data yang tidak dibagikan: identitas dan nilai asli peserta, dan slide dosen utuh yang tidak boleh dibagikan.
+- Tanggung jawab akademik: isi dokumen ini tetap menjadi tanggung jawab penulis. Kutipan harus dapat diverifikasi, dan penggunaan AI dinyatakan secara transparan.
+- Etika uji pengguna: peserta diberi tahu tujuan uji, boleh berhenti kapan saja, dan hasil individu tidak dipublikasikan dengan identitas.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: Belum dilakukan
+- Bukti uji: Belum tersedia
+- Temuan dan revisi: Menunggu pengujian
+- Tautan PR/Issue: Belum tersedia
 
 > **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.

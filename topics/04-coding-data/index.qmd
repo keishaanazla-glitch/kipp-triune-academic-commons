@@ -5,10 +5,24 @@ title: "AI for Coding & Data Analysis"
 # AI for Coding & Data Analysis
 
 **Penanggung jawab:** Tim 07–08.  
-**Status:** rancangan awal / draft.
+**Status:** `reviewed` (paket artefak Tim 08 telah melalui *peer review* lintas tim; bagian Tim 07 mengikuti status masing-masing PR).
 
 ## Target pengguna
-[ISI hasil wawancara tentang kebutuhan belajar pada tema ini.]
+Mahasiswa sarjana lintas program studi yang mulai memakai Python/Notebook dan asisten AI untuk mengolah data akademik (survei organisasi, data praktikum, tugas akhir). Kebutuhan belajar yang dituju: (1) memastikan data benar-benar bersih sebelum dianalisis (jalur Tim 07), dan (2) memastikan kesimpulan statistik tervalidasi, tidak melebihi bukti, dan dapat diulang orang lain (jalur Tim 08). Deskripsi ini dirumuskan dari isi artefak, bukan dari hasil wawancara; wawancara pengguna masih perlu dilakukan pada tahap uji pengguna.
+
+## Paket artefak Tim 08 (9 komponen)
+
+| # | Komponen | Lokasi |
+|---|---|---|
+| 1 | Knowledge `04.01.02` (K-C02) | [01-knowledge/04-01-02-k-c02.qmd](01-knowledge/04-01-02-k-c02.qmd) |
+| 2 | Skill `04.02.02` (S-C02) | [02-skills/04-02-02-s-c02.qmd](02-skills/04-02-02-s-c02.qmd) |
+| 3 | Prompt `04.03.02` (P-C02) | [03-ai-prompts/04-03-02-p-c02.qmd](03-ai-prompts/04-03-02-p-c02.qmd) |
+| 4 | Notebook analisis | [04_02_02_pandas_matplotlib_reproduksibilitas.ipynb](../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) |
+| 5 | Visual distribusi Program Studi | [04_02_02_distribusi_prodi.png](../../visuals/04_02_02_distribusi_prodi.png) |
+| 6 | Visual verifikasi residu dan korelasi | [04_02_02_verifikasi_residu_korelasi.png](../../visuals/04_02_02_verifikasi_residu_korelasi.png) |
+| 7 | Dataset bersama (rujukan, milik Tim 07) | [04_akademik_survei_kotor.csv](../../datasets/04_akademik_survei_kotor.csv) |
+| 8 | Bagian Tim 08 pada studi kasus `04.04.01` | [04-case-studies/04-04-01-c-c01.qmd](04-case-studies/04-04-01-c-c01.qmd) |
+| 9 | Jalur artefak Tim 08 pada alur belajar | [learning-paths/04-coding-data.qmd](../../learning-paths/04-coding-data.qmd) |
 
 ## Daftar artefak berdasarkan prioritas
 
@@ -21,3 +35,10 @@ title: "AI for Coding & Data Analysis"
 - [C-C01 — Analisis dataset akademik dengan verifikasi](04-case-studies/04-04-01-c-c01.qmd) · P2 · Tim 07+08
 
 Lihat [alur belajar tema ini](../../learning-paths/04-coding-data.qmd).
+
+## Peer Review dan Tindak Lanjut (Tim 08)
+
+- **Reviewer:** Azka Atha'us Salam (18225011) — Tim 09 (6 Desember 2026)
+- **Keputusan:** `Approve`
+- **Ringkasan temuan:** Struktur indeks paket 9 komponen, angka karakteristik dataset (`150` baris, `142` NIM unik, `8` duplikat, `21` koma desimal, `26` nilai kosong, `8` anomali domain), alur lintas jalur Tim 07 ke Tim 08, serta rubrik reproduksibilitas dinilai jelas, akurat, dan bebas data pribadi (PII).
+- **Tindak lanjut:** Mengoordinasikan urutan *merge* kepada pengelola repositori agar PR yang memuat berkas notebook (`notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb`) dan visual (`visuals/04_02_02_*.png`) digabungkan lebih dulu sebelum PR indeks ini supaya seluruh tautan internal langsung terhubung di `main`, serta memperbarui status paket Tim 08 menjadi `reviewed`.

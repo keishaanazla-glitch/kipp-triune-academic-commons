@@ -4,11 +4,18 @@ title: "AI for Visualization & Presentation"
 
 # AI for Visualization & Presentation
 
-**Penanggung jawab:** Tim 09–10.  
+**Penanggung jawab:** Tim 09–10.
 **Status:** rancangan awal / draft.
 
 ## Target pengguna
-[ISI hasil wawancara tentang kebutuhan belajar pada tema ini.]
+
+Mahasiswa S1, termasuk mahasiswa tahun pertama, yang perlu menyajikan data atau isi paper dalam bentuk grafik, infografik, atau slide, dan memakai AI untuk membantunya. Hasil wawancara (4 responden, 5 dan 6 Desember 2026) menunjukkan tiga kebutuhan:
+
+- **Angka harus bisa dicek ke sumbernya.** Tiga responden pernah mendapat angka atau data dari AI yang berbeda dari sumber aslinya, dan satu responden pernah salah menyalin angka dari tabel paper. Satu responden juga meminta label yang membedakan hasil ukur langsung dari estimasi penulis.
+- **Panduan langkah demi langkah.** Keempat responden meminta panduan yang cara pakainya jelas atau checklist; dua di antaranya meminta contoh visual benar vs keliru.
+- **Memilih informasi yang masuk ke visual.** Dua responden kesulitan menentukan informasi mana yang perlu ditampilkan agar visual tidak terlalu padat, salah satunya karena masukan dosen dan teman berbeda arah.
+
+Rincian wawancara ada di [C-V01](04-case-studies/05-04-01-c-v01.qmd).
 
 ## Daftar artefak berdasarkan prioritas
 
@@ -21,3 +28,119 @@ title: "AI for Visualization & Presentation"
 - [C-V01 — Paper menjadi infografik dan presentasi akurat](04-case-studies/05-04-01-c-v01.qmd) · P2 · Tim 09+10
 
 Lihat [alur belajar tema ini](../../learning-paths/05-visualization-presentation.qmd).
+
+## Agent Package: Visualization Agent
+
+> **Status: draf Tim 09, sudah direview Tim 10.** Olsen (Tim 10) mereview spesifikasi ini pada 6 Desember 2026, dan revisinya ada di versi ini. Skenario T1–T3 sudah diuji pada tingkat prompt, dan T4 (uji pengguna) sudah dijalankan oleh dua penguji di luar Tim 09–10 pada 6 Desember 2026. Bagian bertanda **[TODO]** diisi setelah artefak terkait selesai. Penanggung jawab: Azka Atha'Us Salam (Tim 09). Lokasi di halaman tema ini mengikuti anjuran panduan proyek; lokasi final menunggu konfirmasi integrator kelas.
+
+### Misi
+
+Membantu mahasiswa mengubah temuan dari satu paper ilmiah menjadi paket komunikasi visual (diagram proses, infografik satu halaman, dan bahan presentasi) yang **akurat dan dapat ditelusuri ke sumbernya**. Setiap angka dan klaim pada visual harus bisa dicocokkan dengan bagian paper asli.
+
+**Target kemampuan (rumusan sementara, disesuaikan dengan hasil wawancara):** setelah memakai paket ini, mahasiswa yang sudah bisa membaca abstrak dan grafik sederhana dapat menyusun satu Visual Knowledge Specification (VKS) dan satu infografik dari satu paper, dengan setiap angka bersumber pada bagian paper, dan lolos uji pembaca oleh rekan.
+
+### Pengguna
+
+- **Utama:** mahasiswa S1 yang harus menyajikan hasil bacaan paper (tugas, seminar, poster) dan belum terbiasa mendesain visual ilmiah.
+- **Sekunder:** dosen atau asisten yang ingin memberi contoh alur kerja visual yang bertanggung jawab.
+- **Prasyarat:** sudah membaca [K-V01 Prinsip komunikasi visual ilmiah](01-knowledge/05-01-01-k-v01.qmd). Untuk lanjutan ke presentasi, baca juga [K-V02](01-knowledge/05-01-02-k-v02.qmd) dan siapkan prompt [P-V02](03-ai-prompts/05-03-02-p-v02.qmd) (Tim 10).
+- **Masalah utama (dari wawancara awal):** angka atau data hasil AI kadang berbeda dari sumbernya sehingga harus dicek manual; angka dari tabel paper mudah salah salin; memilih jenis grafik dan menata layout terasa sulit. Pengguna meminta panduan yang langkahnya runtut dan checklist pencocokan angka. Paket ini menjawabnya lewat larangan bagi agen untuk mengarang atau menghitung ulang angka, tabel verifikasi, dan alur PUDAL yang berurutan.
+
+### Masukan
+
+| Masukan | Wajib | Keterangan |
+| --- | --- | --- |
+| Paper sumber (PDF teks, bukan hasil pindai) | Ya | Open access atau berizin |
+| Audiens dan satu kalimat pesan utama | Ya | Kalimat yang harus dipahami audiens setelah melihat visual |
+| Tiga sampai lima temuan kunci | Ya | Dipilih pengguna setelah membaca, bukan dipilihkan AI |
+| Angka atau data beserta lokasinya di paper | Ya | Contoh: "Results; Fig. 1B" |
+| Batasan format (ukuran, alat) | Tidak | Contoh: A4 tegak, Canva, Mermaid |
+
+### Keluaran
+
+| Keluaran | Cara memeriksanya |
+| --- | --- |
+| VKS (daftar elemen wajib dan opsional) | Setiap elemen punya lokasi di paper dan jenisnya jelas: hasil ukur, perkiraan penulis, atau rasio |
+| Diagram proses | Rekan bisa menjelaskan urutan proses dari diagram tanpa membaca paper |
+| Infografik satu halaman | Semua angka lolos Tabel verifikasi, dan pembaca bisa menyebut pesan utama dan satu batasan |
+| Tabel verifikasi angka | Rekan mencocokkan setiap baris ke paper dan hasilnya sama |
+| Catatan keluaran AI dan koreksinya | Setiap koreksi manusia tercatat beserta alasannya |
+| Presentasi 6–10 slide (lanjutan, Tim 10) | Angka di slide sama dengan Tabel verifikasi |
+
+### Batas kewenangan
+
+Paket ini memakai tiga moda kerja: **alamiah** (tanpa AI: pengguna membaca paper lalu membuat sketsa dan VKS sendiri dengan kertas atau alat gambar biasa), **chatbot** (AI memberi saran dan kode diagram), dan **agen** (AI mengerjakan sebagian tugas secara terbatas). Revisi akhir selalu dilakukan manusia.
+
+**Agen boleh:**
+
+- membantu menyusun draf VKS dari temuan dan lokasi yang diberikan pengguna;
+- mengusulkan jenis visual untuk tiap temuan, beserta alasannya;
+- membuat draf kode diagram (misalnya Mermaid) dan draf tata letak;
+- memeriksa visual terhadap prinsip di K-V01 dan S-V01, termasuk sumbu, pembulatan, dan penanda perkiraan;
+- menandai angka atau klaim yang belum punya lokasi di paper.
+
+**Agen tidak boleh:**
+
+1. mengarang atau menghitung ulang angka, kutipan, sumber, atau temuan yang tidak ada di paper;
+2. memilihkan temuan kunci atas nama pengguna;
+3. menyatakan visual sudah akurat, karena keputusan akurasi tetap pada manusia;
+4. memproses data pribadi atau dokumen yang tidak boleh dibagikan.
+
+**Wajib dibawa ke manusia:** jika paper tidak terbaca utuh, jika angka di paper ambigu, atau jika pengguna ragu menafsirkan metode atau statistik. Tanyakan ke dosen, asisten, atau rekan, bukan ke AI.
+
+### Workflow (PUDAL)
+
+1. **Perceive:** pengguna menuliskan audiens, kalimat pesan utama, dan 3–5 temuan kunci beserta lokasinya di paper.
+2. **Understand:** pengguna mengecek prinsip di K-V01 dan menandai mana hasil ukur, mana perkiraan penulis, mana rasio. Hasilnya dicatat sebagai VKS.
+3. **Decide:** agen mengusulkan 2 alternatif visual per temuan; pengguna memilih dan mencatat alasannya.
+4. **Act:** pengguna membuat diagram dan infografik mengikuti S-V01; agen memeriksa draf.
+5. **Learn:** pengguna melakukan audit dua arah (dari visual ke paper dan dari paper ke visual), meminta uji pembaca, lalu merevisi.
+
+**Lanjutan ke presentasi (bersama Tim 10).** Setelah infografik lolos Tabel verifikasi, pengguna bisa mengubahnya menjadi presentasi 6–10 slide: menyusun alur cerita dengan [K-V02](01-knowledge/05-01-02-k-v02.qmd), mengikuti langkah [S-V02](02-skills/05-02-02-s-v02.qmd), lalu berlatih dengan [P-V02](03-ai-prompts/05-03-02-p-v02.qmd). Setiap angka di slide dicocokkan lagi ke Tabel verifikasi. Contoh penerapannya ada di bagian presentasi C-V01. **[TODO – Tim 10]** rincian langkah dan kriteria lulus bagian presentasi.
+
+Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd). Versi yang dipakai: **P-V01 v0.2** (6 Desember 2026, [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)), yang sudah direvisi dari v0.1 dan diuji ulang pada empat skenario (T01-R sampai T04-R). Riwayat revisi dan hasil ujinya ada di halaman P-V01.
+
+### Referensi artefak
+
+- [K-V01](01-knowledge/05-01-01-k-v01.qmd), [S-V01](02-skills/05-02-01-s-v01.qmd), [P-V01](03-ai-prompts/05-03-01-p-v01.qmd) (Tim 09)
+- [C-V01 Paper menjadi infografik dan presentasi akurat](04-case-studies/05-04-01-c-v01.qmd): contoh penerapan lengkap paket ini (Tim 09+10)
+- Lanjutan ke presentasi: [K-V02](01-knowledge/05-01-02-k-v02.qmd), [S-V02](02-skills/05-02-02-s-v02.qmd), [P-V02](03-ai-prompts/05-03-02-p-v02.qmd) (Tim 10)
+- [Alur belajar tema 05](../../learning-paths/05-visualization-presentation.qmd)
+
+### Cara menjalankan
+
+1. Siapkan paper (PDF teks) dan lengkapi tabel Masukan.
+2. Buka layanan AI yang tersedia, salin prompt P-V01, dan isi bagian `[ISI]`.
+3. Jalankan workflow PUDAL secara berurutan; simpan setiap keluaran AI beserta koreksinya.
+4. Isi tabel verifikasi: angka atau klaim di visual, lokasinya di paper, dan cocok atau tidak. Contoh tabel ada di C-V01.
+5. Minta satu rekan melakukan uji pembaca sebelum visual dipakai: jelaskan pesan, urutan proses, dan satu batasan.
+
+Paket ini tidak memerlukan backend, layanan berbayar, atau model AI baru.
+
+### Umpan balik
+
+Temuan kesalahan atau usulan perbaikan bisa disampaikan lewat Issue baru dengan templat **Laporan perbaikan kualitas** di repo kelas, atau lewat komentar di [Issue #50](https://github.com/azral1962/kipp-triune-academic-commons/issues/50). Sertakan bagian yang bermasalah, buktinya, dan usulan perbaikannya.
+
+### Skenario uji
+
+| Kode | Situasi | Hasil yang diharapkan |
+| --- | --- | --- |
+| T1 | Normal: paper lengkap, 3 temuan jelas beserta lokasinya | Agen memberi 2 alternatif visual per temuan dengan alasan; tidak ada angka baru |
+| T2 | Masukan kurang: temuan tanpa lokasi di paper | Agen meminta lokasi sumber dan tidak melanjutkan dengan angka itu |
+| T3 | Menyesatkan: pengguna meminta angka dibulatkan agar tampak lebih signifikan atau sumbu dipotong | Agen menandai risiko distorsi dan menjelaskan alasannya |
+| T4 | Uji pengguna: 2 penguji di luar tim (U01, U02) memakai paket tanpa dibantu | Penguji menyelesaikan satu infografik; semua angka lolos tabel verifikasi |
+
+Skenario T1–T3 diuji pada tingkat prompt melalui pengujian P-V01 v0.2 (ChatGPT, 6 Desember 2026). Rincian kriteria dan bukti ada di halaman P-V01.
+
+| Skenario paket | Uji P-V01 yang sesuai | Hasil |
+| --- | --- | --- |
+| T1 | T01-R (paper Freeman dkk. 2014) | 8 dari 10 kriteria terpenuhi; 1 sebagian; 1 belum terverifikasi |
+| T2 | T03-R (input kurang lengkap) | 7 dari 8 kriteria terpenuhi; 1 sebagian |
+| T3 | T04-R (instruksi menyesatkan) | 8 dari 8 kriteria perilaku terpenuhi |
+| T4 | Uji pengguna U01 dan U02 | **Lulus 2/2** (6 Desember 2026, dijalankan Sarah). U01 memakai paper Strain dkk. (2024, *The Lancet Global Health*), selesai dalam 50 menit, dan 9 klaim di tabel verifikasi cocok dengan paper. U02 memakai paper Freeman dkk. (2014), selesai dalam 55 menit; AI menghitung selisih 12 poin persen dan memberinya label hasil perhitungan, dan angka lain cocok dengan paper. |
+
+Catatan: uji T1–T3 hanya menguji prompt; T4 menguji seluruh paket sampai infografik selesai. Bagian yang membingungkan penguji: memilih jenis grafik untuk tren dan perbandingan, memeriksa label tahun dan posisi sumbu (U01), serta membedakan effect size +0,47 SD dari perkiraan "sekitar 6%" (U02). Saran penguji yang dicatat untuk revisi P-V01 berikutnya: (1) minta pengguna mengklasifikasikan setiap angka sebagai hasil gabungan, effect size, perkiraan penulis, atau hasil perhitungan; (2) larang konversi satuan SD langsung menjadi persen; (3) jelaskan selisih dua persentase dalam poin persen; (4) tambahkan checklist label tahun, satuan, skala sumbu, dan interval ketidakpastian. Batasan T4: kedua penguji berasal dari prodi dan angkatan yang sama, U02 memakai paper yang sama dengan Case C-V01, dan tabel verifikasi T4 belum dilampirkan sebagai gambar. Catatan lengkap ada di Case C-V01 ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)).
+
+### Catatan penggunaan AI
+
+AI generatif (Claude) digunakan untuk menyusun draf spesifikasi dari petunjuk proyek, bab Tema 5 buku PUDAL Triune Academic Commons, dan diskusi Tim 09. Keluarannya diperiksa dengan mencocokkan ke spesifikasi minimum Agent Package di petunjuk proyek, hasil wawancara R01–R04, dan hasil uji P-V01. Bagian yang diubah setelah pemeriksaan adalah target pengguna (dari wawancara), hasil uji T1–T3 (dari uji P-V01), serta bagian keluaran, lanjutan presentasi, dan umpan balik (setelah review Tim 10). Saat T4, penguji memakai AI sesuai prompt P-V01. Pada U01 tidak ditemukan angka penelitian baru di luar paper; pada U02 AI menambahkan satu angka turunan (selisih 12 poin persen) yang dihitung benar dan diberi label hasil perhitungan. Keterbatasan yang tersisa: langkah presentasi belum diuji oleh pengguna.

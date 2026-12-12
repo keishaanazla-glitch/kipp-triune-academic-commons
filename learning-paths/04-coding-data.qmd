@@ -4,34 +4,66 @@ title: "Alur Belajar — AI for Coding & Data Analysis"
 
 # AI for Coding & Data Analysis
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** 2,5–3 jam (mandiri + praktikum notebook) · **Tingkat:** Pemula–Menengah · **Status:** DRAFT
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Peserta mampu **mengaudit dataset akademik mentah yang kotor, membersihkan dan mengunci validitas domainnya menggunakan Python/Notebook (`pandas`, `numpy`, `matplotlib`) serta pernyataan `assert`, memanfaatkan asisten AI dengan prompt terkendali, dan memverifikasi hasil statistik serta visualisasi secara reproduksibel** sehingga pekerjaan tersebut dapat diperiksa ulang oleh rekan satu tim.
 
 ## Prasyarat
-[ISI]
+
+- Pemahaman dasar bahasa Python (variabel, list/dictionary, fungsi dasar) dan literasi dasar *spreadsheet*/CSV.
+- Lingkungan Python `>= 3.10` dengan pustaka `pandas`, `numpy`, `matplotlib`, dan Jupyter Notebook (lokal atau Google Colab).
+- Komitmen integritas akademik: menggunakan data sintetis/terbuka dan memverifikasi setiap keluaran AI sebelum dipakai.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+1. **Target** — Peserta menyelesaikan alur analisis dari dataset kotor (`150` baris) hingga dataset terverifikasi (`142` mahasiswa unik, `0` duplikat `NIM`, `0` `NaN`, `0` anomali domain) yang lulus seluruh `assert` dan menghasilkan 2 visualisasi akurat.
+2. **Attention** — Peserta melihat bukti nyata kegagalan pembersihan naif (*Putaran 1*): kode AI yang berjalan tanpa error ternyata menghapus 44 mahasiswa unik secara keliru namun meloloskan `IPK = 4.45` dan `Kehadiran_Persen = 115`.
+3. **Interest** — Kasus tersebut merefleksikan masalah sehari-hari mahasiswa saat mengolah survei organisasi, data praktikum, atau tugas akhir yang bercampur format desimal koma `,` dan titik `.`.
+4. **Desire** — Peserta memperoleh rangkaian lengkap yang saling terhubung: konsep inti, notebook siap dijalankan, template prompt anti-halusinasi, dan studi kasus pembanding Putaran 1 vs Putaran 2.
+5. **Action** — Peserta menjalankan ulang [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb), menguji prompt `v0.2` pada kasus jebakan, serta mengerjakan tugas asesmen integratif di bawah.
+
+## Alur Pembelajaran Berbasis Siklus PUDAL (Jalur Tim 07)
+
+Untuk artefak yang dikelola **Tim 07** (`04.01.01` -> `04.02.01` -> `04.03.01` -> `04.04.01`), peserta disarankan mengikuti urutan **PUDAL** (*Perceive, Understand, Decide, Act, Learn*) secara runtut:
+
+| Tahap PUDAL | Fokus Kegiatan Belajar | Artefak & Aset Acuan Tim 07 |
+|---|---|---|
+| **1. Perceive & Understand** | Mengenali cacat kualitas data (*missing values*, duplikat `NIM`, koma desimal, anomali batas skala) dan memahami prinsip *data profiling*, *cleaning*, serta *range validation* melalui *Learning by Teaching*. | [`04.01.01 (K-C01) — Struktur, validasi, dan pembersihan dataset`](../topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd) & [`datasets/04_akademik_survei_kotor.csv`](../datasets/04_akademik_survei_kotor.csv) |
+| **2. Decide & Act (Kode)** | Mempraktikkan langkah demi langkah eksplorasi data, membandingkan Putaran 1 (naif) vs Putaran 2 (validasi ketat dengan `assert`), dan membangkitkan grafik terverifikasi di Jupyter Notebook. | [`04.02.01 (S-C01) — Eksplorasi dan analisis data di Python/Notebook`](../topics/04-coding-data/02-skills/04-02-01-s-c01.qmd) & [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb) |
+| **3. Decide & Act (AI Terkendali)** | Mengendalikan bantuan AI menggunakan template prompt 6-komponen (`v0.2`) lengkap dengan *Constraints* dan *Verification Criteria*, serta menguji skenario normal vs jebakan `IPK > 4.00`. | [`04.03.01 (P-C01) — Code & Data Analysis Assistant`](../topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd) |
+| **4. Learn & Integrate** | Merefleksikan seluruh siklus PUDAL Putaran 1 -> Putaran 2, menelaah dampak validasi terhadap korelasi akademik (`r = 0.727`), dan menggabungkan pembelajaran lintas tim bersama Tim 08. | [`04.04.01 (C-C01) — Analisis dataset akademik dengan verifikasi`](../topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) & [`visuals/04_04_01_korelasi_akademik.png`](../visuals/04_04_01_korelasi_akademik.png) |
 
 ## Urutan artefak
 
-- [K-C01 — Pemrograman berbantuan AI dan debugging](../topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd)
+### Jalur Artefak Tim 07 (Lengkap & Terhubung dengan Dataset/Notebook)
+- [K-C01 (`04.01.01`) — Struktur, validasi, dan pembersihan dataset (Pemrograman berbantuan AI dan debugging)](../topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd) · Tim 07
+- [S-C01 (`04.02.01`) — Eksplorasi dan analisis data di Python/Notebook (Notebook Python dari masalah ke pengujian)](../topics/04-coding-data/02-skills/04-02-01-s-c01.qmd) · Tim 07
+- [P-C01 (`04.03.01`) — Code & Data Analysis Assistant (Coding Tutor and Debugging Assistant)](../topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd) · Tim 07
+
+### Jalur Artefak Tim 08 (Mitra Tema 04 — Dikelola Tim 08)
 - [K-C02 — Analisis data, validasi, dan reproduksibilitas](../topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd)
-- [S-C01 — Notebook Python dari masalah ke pengujian](../topics/04-coding-data/02-skills/04-02-01-s-c01.qmd)
 - [S-C02 — Notebook Pandas dan Matplotlib](../topics/04-coding-data/02-skills/04-02-02-s-c02.qmd)
-- [P-C01 — Coding Tutor and Debugging Assistant](../topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd)
 - [P-C02 — Data Analysis and Result Verification](../topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd)
-- [C-C01 — Analisis dataset akademik dengan verifikasi](../topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd)
+
+### Studi Kasus Kolaboratif Tema 04 (Tim 07 + Tim 08)
+- [C-C01 (`04.04.01`) — Analisis dataset akademik dengan verifikasi](../topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) · Tim 07+08
 
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+### Tugas Integratif Akhir Alur Belajar
+1. Jalankan ulang [`notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`](../notebooks/04_02_01_analisis_verifikasi_akademik.ipynb) secara penuh (*Restart & Run All Cells*) pada [`datasets/04_akademik_survei_kotor.csv`](../datasets/04_akademik_survei_kotor.csv).
+2. Jawab 3 soal pemahaman pada [`04.01.01 (K-C01)`](../topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd) dan kerjakan latihan mandiri (deteksi *outlier perilaku* + *boxplot* IPK per Program Studi) pada [`04.02.01 (S-C01)`](../topics/04-coding-data/02-skills/04-02-01-s-c01.qmd).
+3. Uji template prompt `v0.2` dari [`04.03.01 (P-C01)`](../topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd) lalu dokumentasikan satu contoh kesalahan yang berhasil dicegah oleh blok `assert`.
+
+### Rubrik Penilaian Ringkas
+- **Kebenaran Diagnosis & Pembersihan (30%):** Seluruh duplikat `NIM` (8), koma desimal (21), nilai kosong (26), dan anomali domain (8) teridentifikasi dan tertangani tanpa kehilangan mahasiswa unik (`n = 142`).
+- **Kepatuhan Validasi Domain (30%):** Seluruh pernyataan `assert` aktif dan lulus 100%.
+- **Verifikasi Statistik & Visualisasi (20%):** Angka korelasi (`r = 0.727` untuk Jam Belajar vs IPK) dan grafik selaras dengan keluaran eksekusi notebook.
+- **Transparansi AI & Refleksi PUDAL (20%):** Peran AI, batasan imputasi median, dan bukti pemeriksaan manusia dicatat jujur.
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+- **Pengujian Internal Tim 07:** Seluruh aset data, notebook (8 sel kode), 2 visualisasi PNG, dan 4 artefak Tim 07 telah diuji konsistensinya dan tervalidasi secara lokal terhadap skrip kualitas repositori.
+- **Peer Review & Uji Pengguna Lintas Tim:** Menunggu catatan integrasi dan peer review dari **Tim 08** serta penguji mahasiswa di luar Tim 07–08 pada Pull Request Tema 04 sebelum status dinaikkan ke `reviewed`.

@@ -4,21 +4,42 @@ title: "Alur Belajar — AI for Learning"
 
 # AI for Learning
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** ± 2,5–3 jam (3 sesi @ 45–60 menit) · **Tingkat:** Dasar (mahasiswa S1 tahun 1–2, belum pernah belajar probstat) · **Status:** DRAFT
+
+Alur belajar ini membantu mahasiswa memahami satu konsep sulit dengan AI sebagai **tutor yang bertanya**, bukan pemberi jawaban. Konsep contoh yang dipakai adalah **probabilitas bersyarat dan Teorema Bayes**. Peserta mencoba sendiri dulu, memakai AI saat macet, lalu membuktikan pemahamannya pada soal baru tanpa AI. Alurnya mengikuti siklus PUDAL: **Perceive → Understand → Decide → Act → Learn**.
+
+> Konsep contoh disepakati Tim 01–02 pada 5 Desember 2026 dan sudah diuji pada sesi uji [C-L01](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) tanggal 6 Desember 2026.
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Setelah menyelesaikan alur ini, peserta mampu **menjelaskan dan menerapkan probabilitas bersyarat pada soal baru tanpa bantuan AI**, serta mengenali jawaban AI yang keliru.
+
+Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
+
+| No | Indikator yang dapat diperiksa | Bukti yang dikumpulkan |
+| --- | --- | --- |
+| 1 | Membedakan P(A\|B) dan P(B\|A) dengan bahasa sendiri | Jawaban soal konsep pada post-test |
+| 2 | Menyusun tabel populasi 2×2 dan menghitung posterior dengan benar | Tabel dan perhitungan |
+| 3 | Menjelaskan pengaruh prevalensi (*base rate*) terhadap posterior | Jawaban soal penalaran |
+| 4 | Menemukan kesalahan pada jawaban chatbot | Jawaban soal deteksi kesalahan AI |
+| 5 | Menyelesaikan satu soal transfer dengan konteks baru tanpa AI | Jawaban soal transfer |
 
 ## Prasyarat
-[ISI]
+
+- **Tidak perlu** pernah belajar probabilitas dan statistik; cukup memahami pecahan dan persentase.
+- Memiliki akses ke satu chatbot AI generatif (versi gratis cukup).
+- Bersedia mengerjakan pre-test dan post-test **tanpa AI** agar peningkatan pemahaman dapat diukur.
+- Tidak perlu kemampuan pemrograman.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+| Tahap | Yang dialami pengguna | Artefak yang menjawab |
+| --- | --- | --- |
+| **Target** | "Saya ingin benar-benar paham, bukan sekadar bisa menyalin jawaban AI." Pengguna menetapkan lima indikator di atas sebagai ukuran berhasil. | Sasaran kompetensi |
+| **Attention** | Pada pre-test, pengguna menjawab soal tes penyakit. Banyak orang mengira peluang sakit setelah hasil positif sama dengan "tes mendeteksi 90% orang sakit", padahal angkanya bisa jauh lebih kecil. | Pre-test (lihat C-L01) |
+| **Interest** | Pengguna memahami **mengapa** salah paham terjadi: kondisi yang tertukar, *base rate* yang diabaikan, dan rasa paham semu ketika AI langsung memberi jawaban. | K-L01, K-L02 |
+| **Desire** | Pengguna mencoba sendiri dengan tabel 2×2, lalu dibantu tutor AI yang **bertanya** alih-alih menjawab. Pengguna merasakan bahwa jawabannya kini bisa ia pertanggungjawabkan. | S-L01, P-L01, S-L02 |
+| **Action** | Pengguna mengerjakan post-test dan soal transfer tanpa AI, memeriksa miskonsepsi yang tersisa, lalu membandingkan skornya sendiri. | P-L02, asesmen di bawah; C-L01 sebagai contoh |
 
 ## Urutan artefak
 
@@ -30,8 +51,114 @@ title: "Alur Belajar — AI for Learning"
 - [P-L02 — Penguji pemahaman dan miskonsepsi](../topics/01-ai-learning/03-ai-prompts/01-03-02-p-l02.qmd)
 - [C-L01 — Mengukur peningkatan pemahaman satu konsep](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd)
 
+### Cara memakai artefak dalam siklus PUDAL
+
+```{mermaid}
+flowchart LR
+  P["Perceive<br/>Pre-test tanpa AI<br/>Kenali salah pahammu"] --> U["Understand<br/>K-L01 · K-L02"]
+  U --> D["Decide<br/>Coba sendiri dulu<br/>atau minta tutor?"]
+  D --> A["Act<br/>S-L01 tabel 2×2<br/>P-L01 tutor · S-L02 latihan"]
+  A --> L["Learn<br/>P-L02 cek miskonsepsi<br/>Post-test · transfer"]
+  L -. "belum memuaskan" .-> U
+```
+
+| Sesi | Tahap PUDAL | Artefak | Yang dilakukan peserta | Output | Waktu |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Perceive** | C-L01 (Form pre-test) | Mengerjakan pre-test tanpa AI dan menandai tingkat keyakinan tiap jawaban | Lembar pre-test | 15 menit |
+| 1 | **Understand** | K-L01 | Mempelajari prinsip belajar efektif dengan AI: mencoba sendiri dulu, *retrieval practice*, menjelaskan dengan bahasa sendiri | Jawaban latihan K-L01 | 20 menit |
+| 1 | **Understand** | K-L02 | Mempelajari metakognisi: membedakan "merasa paham" dan "benar-benar paham" | Jawaban latihan K-L02 | 20 menit |
+| 2 | **Decide** | S-L01 | Memutuskan titik macet: mencoba soal dengan tabel 2×2 **tanpa AI dulu**, mencatat langkah yang macet | Tabel 2×2 + catatan titik macet | 20 menit |
+| 2 | **Act** | P-L01 | Memakai Socratic AI Tutor hanya pada titik macet. AI bertanya bertahap, peserta yang menghitung | Transkrip sesi tutor + tabel yang diperbaiki | 25 menit |
+| 2 | **Act** | S-L02 | Mengerjakan latihan formatif dengan umpan balik, lalu menutup catatan dan merekonstruksi tabel sendiri | Jawaban latihan | 15 menit |
+| 3 | **Learn** | P-L02 | Menguji pemahaman dengan penguji miskonsepsi; memverifikasi setiap koreksi AI | Daftar miskonsepsi yang tersisa | 15 menit |
+| 3 | **Learn** | C-L01 (Form post-test) | Mengerjakan post-test dan soal transfer tanpa AI, lalu membandingkan skor dengan pre-test | Lembar post-test + skor | 20 menit |
+
+**Versi ringkas untuk sesi uji C-L01 (±40 menit):** S-L01 (tabel 2×2) → P-L01 saat macet → satu latihan, lalu P-L02 untuk memeriksa miskonsepsi.
+
+**Aturan jalan:** urutan K → S → P disengaja. Peserta selalu mencoba sendiri dulu (S-L01) sebelum meminta bantuan tutor AI (P-L01), dan pre-test serta post-test selalu dikerjakan tanpa AI. Urutan ini menjaga agar yang terukur adalah pemahaman peserta, bukan kemampuan AI.
+
+> **Hasil uji versi ringkas (6 Desember 2026, 4 peserta):** rata-rata skor naik dari 3 menjadi 7,5 dari 10, tetapi indikator 4 (menemukan kesalahan pada jawaban chatbot) paling lambat berkembang. Karena itu, pada putaran berikutnya waktu untuk soal deteksi kesalahan AI ditambah, dan langkah memeriksa jawaban AI di S-L01 diberi latihan tambahan sebelum post-test.
+
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+### Tugas integratif
+
+Peserta mengumpulkan satu paket berisi:
+
+1. Lembar pre-test dan post-test beserta tingkat keyakinan per soal.
+2. Tabel 2×2 versi awal (tanpa AI) dan versi akhir.
+3. Transkrip singkat sesi Socratic AI Tutor, dengan tanda pada bagian saat peserta macet dan petunjuk yang membantu.
+4. Satu kesalahan AI yang ditemukan (bila ada) dan cara peserta memeriksanya.
+5. Refleksi singkat (3–5 kalimat): apa yang awalnya salah dipahami dan apa yang berubah.
+
+### Rubrik
+
+Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban tersedia di [C-L01](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd).
+
+| Kriteria | 2 – Tercapai | 1 – Sebagian | 0 – Belum |
+| --- | --- | --- | --- |
+| **Pemahaman** (K-L01, K-L02) | Membedakan "peluang positif jika sakit" dan "peluang sakit jika positif" serta menyebut informasi yang kurang | Menolak klaim keliru tanpa alasan tepat | Menyamakan kedua peluang |
+| **Akurasi** (S-L01) | Tabel dan posterior benar | Tabel atau hitungan benar, tidak keduanya | Penyebut salah |
+| **Penalaran** (S-L01, S-L02) | Arah, angka, dan peran prior dijelaskan | Arah benar tanpa alasan | Arah salah |
+| **Kemandirian** (P-L01, P-L02) | Menyebut kondisi tertukar dan positif palsu yang diabaikan | Hanya menyatakan jawaban AI salah | Menerima jawaban AI |
+| **Transfer** | Soal konteks baru benar dengan proses jelas | Struktur benar, angka salah | Menjawab dengan angka deteksi |
+
+**Kriteria tercapai:** skor post-test ≥ 8, soal transfer bernilai 2, dan *normalized gain* ≥ 0,5.
+
+### Umpan balik
+
+- **Umpan balik formatif:** diberikan pada latihan S-L02 dan sesi tutor P-L01, bukan pada pre-test atau post-test.
+- **Uji penjelasan ulang:** setelah post-test, teman meminta peserta menjelaskan tabel 2×2 tanpa melihat catatan.
+- **Di portal:** umpan balik terhadap artefak alur ini (bagian yang membingungkan, contoh yang kurang) disampaikan melalui Issue atau komentar Pull Request di repositori, dengan menyebut ID artefaknya.
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+| Bukti | Status | Tautan |
+| --- | --- | --- |
+| Rancangan kasus C-L01: instrumen pre/post-test paralel, rubrik, dan protokol uji | Ada (draf, menunggu peer review) | [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) |
+| Pilot Form A pada 5 orang di luar tim (P01–P05) | Selesai, 6 Desember 2026 | [C-L01 — Pilot instrumen](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) |
+| Uji alur versi ringkas oleh 4 pengguna di luar Tim 01–02 yang belum belajar probstat (U01–U04), P-L01 v0.4 pada Gemini | Selesai, 6 Desember 2026 | [C-L01 — Proses pengujian dan data](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) |
+| Hasil skor pre/post: rata-rata 3 → 7,5; *normalized gain* rata-rata 0,64; 2 dari 4 peserta memenuhi semua kriteria | Selesai; revisi alur direncanakan (lihat catatan di atas) | [C-L01 — Evaluasi dan tindak lanjut](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) |
+
+**Format catatan uji (diisi pengamat):** kode penguji · asal tim · sesi yang dijalankan · berapa lama · bantuan yang diberikan · bagian yang membingungkan · skor pre/post · saran perbaikan.
+
+### Keterbatasan
+
+- Yang sudah diuji baru versi ringkas (±40 menit). Durasi alur lengkap tiga sesi masih berupa estimasi.
+- Artefak K, S, dan P masih berstatus draf (belum di-merge). Langkah di tabel PUDAL perlu dicek lagi setelah isi final tiap artefak disetujui.
+- Pada uji, soal deteksi kesalahan AI (indikator 4) paling sulit dan waktunya kurang, sehingga hasil untuk indikator ini belum mencerminkan kemampuan peserta sepenuhnya.
+- Jumlah penguji kecil, sehingga hasil tidak dapat digeneralisasi.
+- Alur ini memakai satu konsep contoh. Untuk konsep lain, instrumen pre/post-test perlu disusun ulang mengikuti pola yang sama.
+
+## Sumber
+
+Sumber di bawah ini dipakai untuk konsep, rancangan alur, dan pengukuran di Learning Path ini. Rinciannya, termasuk bagian yang didukung tiap sumber, ada di artefak yang disebut. DOI sudah dibuka dan dicocokkan dengan halaman aslinya oleh penulis artefak terkait.
+
+**Kerangka kerja**
+
+- Buku PUDAL — Triune Academic Commons (versi gabungan), buku ajar mata kuliah II2100. Dasar siklus PUDAL, TAIDA, dan konsep Bayes (Bab 19). <https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/> (tanpa DOI)
+
+**Prinsip belajar (Understand: K-L01, K-L02)**
+
+- Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x> — dasar pre-test/post-test tanpa AI dan latihan mengingat.
+- Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4–58. <https://doi.org/10.1177/1529100612453266> — teknik belajar berutilitas tinggi (*practice testing*).
+- Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. *American Psychologist, 34*(10), 906–911. <https://doi.org/10.1037/0003-066X.34.10.906> — dasar mencatat tingkat keyakinan dan membedakan merasa paham dengan benar-benar paham.
+- Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. *Cognitive Science, 26*(5), 521–562. <https://doi.org/10.1207/s15516709cog2605_1> — dasar "rasa paham semu" dan uji penjelasan ulang.
+
+**AI sebagai tutor (Act: P-L01)**
+
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122> — dasar AI sebagai tutor yang bertanya, bukan pemberi jawaban. *Batas:* subjek siswa SMA.
+
+**Konsep contoh dan tabel 2×2 (Act: S-L01)**
+
+- Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684> — dasar tabel populasi (frekuensi alami) untuk menghitung posterior.
+
+**Pengukuran (Learn: C-L01)**
+
+- Hake, R. R. (1998). Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses. *American Journal of Physics, 66*(1), 64–74. <https://doi.org/10.1119/1.18809> — rumus *normalized gain*. Batas g ≥ 0,5 adalah target yang ditetapkan tim.
+
+## Tim penyusun
+
+Disusun oleh **Rosianna Maria Aviv Silalahi** (Leader Tim 01) dan **Winda Naila Nur Aisyah** (Leader Tim 02), berdasarkan artefak Tim 01 (Farrel, Agastya, Banu, Tirta, Athaillah) dan Tim 02 (Orkhan, Cecilia, Daffa, Virdhi).
+
+**Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Daftar sumber disusun dari referensi terverifikasi di K-L01, K-L02, S-L01, dan C-L01, bukan dari ingatan AI. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.

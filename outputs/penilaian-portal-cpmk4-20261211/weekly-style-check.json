@@ -1,0 +1,84 @@
+{
+  "workbook": "C:\\gh2\\kipp-triune-academic-commons\\outputs\\penilaian-portal-cpmk4-20261211\\penilaian-kontribusi-cpmk4.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 3,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 10,
+    "cells": 11594,
+    "ordinaryTableRows": 6
+  },
+  "titleRanges": {
+    "Rekap CPMK1-3!B2:Q2": {
+      "expectedColumns": 16,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Peta Mingguan!B2:J2": {
+      "expectedColumns": 9,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Skor Mingguan!B2:V2": {
+      "expectedColumns": 21,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Rekap CPMK1-3": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Peta Mingguan": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Skor Mingguan": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {
+    "Rekap CPMK1-3!E8:P72": 780
+  },
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [
+    "Peta Mingguan!B7:J7",
+    "Rekap CPMK1-3!B7:Q7",
+    "Skor Mingguan!B7:V7"
+  ],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Rekap CPMK1-3": {
+      "bodySizePt": 10,
+      "checkedCells": 758
+    },
+    "Peta Mingguan": {
+      "bodySizePt": 10,
+      "checkedCells": 70
+    },
+    "Skor Mingguan": {
+      "bodySizePt": 10,
+      "checkedCells": 1013
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check."
+}

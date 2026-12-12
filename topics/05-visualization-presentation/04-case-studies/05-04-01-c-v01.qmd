@@ -7,37 +7,309 @@ theme: "visualization"
 owner: "Tim 09+10"
 priority: P2
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif (Claude) dipakai untuk membantu membaca paper, menyusun draf infografik v0.1–v0.2, dan menyusun draf teks case study. Setiap angka di infografik dicocokkan ke bagian paper asli (lihat Tabel verifikasi angka). Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+## Tim penyusun dan pembagian tugas
+
+Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) dari Tim 09 dan Tim 10. Case ini mengikuti Kasus 2 Tema 5 di buku PUDAL Triune Academic Commons (bab Tema 5 — Visualization): satu paper jurnal diubah menjadi *Scientific Visual Communication Package*, yaitu diagram konseptual/proses, infografik satu halaman, dan presentasi 6–10 slide. Tim 09 memegang Visual Knowledge Specification (VKS), diagram, dan infografik; Tim 10 memegang presentasi. Bagian yang masih kosong ditandai **[TODO – nama]** sesuai penanggung jawabnya.
+
+| Nama | Tim | Peran | Tugas di C-V01 | Status |
+| --- | --- | --- | --- | --- |
+| Azka Atha'Us Salam | 09 | L/C | Menyusun masalah, target, alternatif dan keputusan, evaluasi; membuka PR; koordinasi dengan Tim 10 | Draf |
+| Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | Selesai |
+| Olsen Danilson Sitohang | 10 | L/C | Koordinasi Tim 10, menyusun presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik, dan TAIDA sisi presentasi | Draf |
+| Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | TODO |
+| Fayza Kamilia | 10 | S (pemilik S-V02) | Membantu menyusun presentasi 6–10 slide dengan tutorial S-V02 | Selesai: S-V02 sudah direview Tim 11 dan diuji dua pengguna ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)); menyediakan prosedur penyusunan kerangka slide TAIDA, aturan judul berbasis klaim, pembatasan kepadatan teks, serta alokasi waktu bicara 5 menit sebagai acuan kerangka presentasi. |
+| Sarah Christine R. Tambunan | 09 | S (koordinator uji) | **Uji pengguna** U01 dan U02 di luar Tim 09–10 | Selesai: uji pembaca Case dan T4 Agent Package dengan U01 dan U02 (6 Desember 2026) |
+
+Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
+
+| Artefak | Penanggung jawab | Tim |
+| --- | --- | --- |
+| K-V01 Prinsip komunikasi visual ilmiah | Natasha Aurellia | 09 |
+| S-V01 Diagram konsep dan grafik yang benar | Sarah Christine R. Tambunan | 09 |
+| P-V01 Scientific Visual Designer | Muhammad Kafka Ghaisan Yusuf | 09 |
+| K-V02 Presentasi akademik, storytelling, dan TAIDA | Jevon Cleverivello Aritonang | 10 |
+| S-V02 Presentasi akademik lima menit | Fayza Kamilia | 10 |
+| P-V02 Academic Presentation Coach | Muhammad Aquilla Arizqy | 10 |
+
 ## Masalah nyata dan siapa pengguna
-[ISI: **Paper menjadi infografik dan presentasi akurat**, konteks, persetujuan pengguna, dan observasi.]
+
+**Pengguna:** mahasiswa S1 yang harus menyajikan isi paper ilmiah dalam bentuk visual, misalnya poster, infografik tugas, atau slide seminar, dan memakai AI untuk membantu membuatnya.
+
+**Masalah:** visual dari paper sering terlihat meyakinkan tetapi tidak setia pada isinya. Angka disalin keliru, perkiraan penulis disajikan seolah hasil pengukuran, sumbu grafik dipotong sehingga perbedaan tampak lebih besar, dan batasan studi hilang. AI mempercepat pembuatan visual, tetapi juga dapat mengubah atau melebih-lebihkan klaim tanpa terlihat. Pembaca visual biasanya tidak membuka paper aslinya, sehingga kesalahan pada visual langsung menjadi "fakta" bagi mereka.
+
+**Bukti kebutuhan dari wawancara:** sampai 6 Desember 2026, 4 wawancara sudah dilakukan sehingga syarat minimal 3 responden terpenuhi (tanpa identitas; catatan lengkap disimpan di dokumen koordinasi tim).
+
+| Kode | Profil | Kesulitan utama | Pengalaman dengan AI | Bantuan yang diharapkan |
+| --- | --- | --- | --- | --- |
+| R01 | Mahasiswa Teknik Tenaga Listrik angkatan 2025; tugas besar pengolahan data kelistrikan | Mengolah data harian menjadi grafik butuh waktu lama; data harian kadang tidak konsisten | AI pernah memberi data yang berbeda dari data aslinya, sehingga harus diverifikasi dan divalidasi ulang | Panduan yang cara pakainya jelas dan langkahnya runtut |
+| R02 | Mahasiswa Teknik Informatika angkatan 2025; poster, infografik, dan slide dari paper untuk kuliah, proposal lomba, dan hackathon | Membedakan angka hasil ukur langsung dari estimasi penulis; angka mudah dikutip tanpa konteks (ukuran sampel, kondisi eksperimen, baseline) | AI sering menukar atau mengarang angka dan menghilangkan batasan penelitian, sehingga angka selalu diverifikasi manual ke paper | Checklist verifikasi: sumber halaman/tabel untuk tiap angka, label hasil ukur vs estimasi, batasan penelitian, konsistensi satuan dan skala, klaim tidak melampaui kesimpulan penulis |
+| R03 | Mahasiswa Teknik Industri angkatan 2025; infografik dan slide ringkasan paper | Menyaring poin utama paper, memilih jenis grafik, menata layout; pernah salah menyalin satuan/angka dari tabel paper | AI membantu merangkum, tetapi kadang terlalu umum atau mencantumkan angka/klaim yang berbeda dari teks asli | Panduan langkah demi langkah, contoh visual benar vs keliru, checklist pencocokan angka dengan paper |
+| R04 | Mahasiswa Aktuaria angkatan 2022; infografik hasil penelitian untuk tugas model linear, dengan data dari Kaggle | Menata layout infografik agar semua informasi penting masuk tanpa terlalu padat | Memakai AI untuk meringkas informasi dan merapikan susunan kalimat | Contoh visual benar vs kurang tepat, checklist, dan rekomendasi penataan, karena masukan dosen (minta lebih ringkas) dan teman (bilang sudah bagus) berbeda arah |
+
+Pola yang muncul: keempat responden meminta **panduan yang runtut atau checklist**, dan R03 serta R04 sama-sama meminta **contoh visual benar vs keliru**. R01, R02, dan R03 pernah mendapat angka atau data dari AI yang **berbeda dari sumbernya** dan harus mengecek ulang secara manual. R03 secara khusus menyebut kesalahan salin angka dari tabel paper, masalah yang langsung dijawab oleh Tabel verifikasi angka di case ini. R01 menunjukkan bahwa sebagian mahasiswa kesulitan di tahap mengolah data menjadi grafik, bukan hanya di tahap membaca paper. R04 menunjukkan masalah lain: memilih informasi mana yang perlu masuk ke satu visual, yang dijawab case ini lewat VKS (elemen wajib vs opsional) sebelum desain dimulai. R02 menambahkan kebutuhan membedakan hasil ukur langsung dari estimasi penulis; case ini menjawabnya dengan label "perkiraan penulis" pada angka 6% dan bagian Batasan di infografik.
+
+> Kutipan R03: "Paling susah pas harus milih angka mana aja yang penting dari paper terus dimasukin ke satu halaman biar tetap enak dibaca dan nggak salah kutip datanya."
+
+**Kasus yang dipakai:** paper Freeman dkk. (2014), *Active learning increases student performance in science, engineering, and mathematics*, PNAS 111(23): 8410–8415, [doi:10.1073/pnas.1319030111](https://doi.org/10.1073/pnas.1319030111). Paper ini open access di [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/). Paper dipilih karena:
+
+- relevan bagi mahasiswa (membandingkan kuliah ceramah dan active learning);
+- temuannya ringkas dan berupa angka yang bisa divisualkan;
+- memuat jebakan yang umum: rasio odds versus rasio risiko, ukuran efek dalam satuan SD, dan angka "6%" yang merupakan perkiraan penulis, bukan hasil pengukuran langsung.
+
+**Keadaan A (kondisi awal):** paper 6 halaman dengan statistik meta-analisis (ukuran efek, odds ratio, uji heterogenitas). Belum ada visual ringkas yang bisa dipahami mahasiswa non-statistik tanpa kehilangan akurasi.
 
 ## Target dan ukuran keberhasilan
-[ISI: kondisi awal, target hasil, kriteria nyata.]
+
+**Keadaan B (hasil akhir):** satu paket komunikasi visual (diagram proses, infografik satu halaman, presentasi 6–10 slide) yang setiap angkanya dapat ditelusuri ke bagian paper asli dan dapat dipahami pembaca tanpa membuka paper.
+
+**Kriteria penerimaan:** semua baris tabel di bawah mencapai target B, audit dua arah lulus (setiap klaim visual punya sumber, dan batasan paper tidak hilang), dan dua penguji di luar Tim 09–10 lulus uji pembaca.
+
+**Tenggat:** **[TODO – Azka]** isi tanggal sesuai pengumuman dosen.
+
+**Batas etika, akses, dan mutu:** hanya memakai paper open access; angka di visual harus berasal dari paper, bukan dibuat ulang oleh AI; tidak ada data pribadi penguji.
+
+**Kondisi eskalasi:** jika ada angka yang tidak bisa ditemukan di paper atau maknanya ambigu, angka itu tidak dipakai sampai dicek bersama (Azka dan Obert), dan bila perlu ditanyakan ke dosen.
+
+| Ukuran | Kondisi A | Target B | Hasil saat ini (v1.1) |
+| --- | --- | --- | --- |
+| Angka di infografik yang punya lokasi sumber di paper | – | 100% | 100% (12 dari 12, lihat Tabel verifikasi angka) |
+| Angka yang dicek manusia ke paper asli | – | 100% | **100% (12 dari 12, lihat Tabel verifikasi angka)** |
+| Perkiraan penulis diberi label sebagai perkiraan | – | Semua | 1 dari 1 ("sekitar 6%") |
+| Batasan studi tercantum di visual | Tidak ada | ≥ 2 butir | 2 butir |
+| Elemen paper yang dipetakan di VKS dengan bukti sumber | – | 100% | 8 dari 8 (lihat VKS) |
+| Penguji di luar tim menjawab benar ≥ 4 dari 5 pertanyaan uji pembaca | – | 2 dari 2 penguji | **2 dari 2 penguji (U01 5/5, U02 5/5)** |
+| Presentasi lima menit memakai angka yang sama dengan infografik | – | 100% | **[TODO – Lana]** |
+
+Uji pembaca (disiapkan sebelum uji, mengikuti checklist Tema 5: pesan, urutan proses, dan satu batas kesimpulan):
+
+1. Apa pesan utama infografik ini dalam satu kalimat?
+2. Jelaskan urutan proses studinya: dari mana data berasal sampai kesimpulan (pakai diagram proses).
+3. Di kelas mana tingkat kegagalan lebih tinggi, dan berapa persen?
+4. Apakah "6%" adalah hasil pengukuran langsung? Jelaskan.
+5. Sebutkan satu batasan studi ini.
+
+**Hasil uji pembaca (6 Desember 2026, dijalankan Sarah):** U01 dan U02, mahasiswa STEI-K angkatan 2025 di luar Tim 09–10, menjawab benar kelima pertanyaan. Keduanya menangkap pesan utama, menyebut tingkat gagal 33,8% vs 21,8% dengan selisih 12 poin persen, membedakan "sekitar 6%" (perkiraan penulis) dari +0,47 SD, dan menyebut batasan studi (bukan uji acak, dosen sukarela). U02 mengaku sempat mengira +0,47 SD dan "sekitar 6%" bermakna sama sebelum membaca labelnya. Catatan lengkap: [U01](catatan-uji-T4-CaseCV01-U01.md) dan [U02](catatan-uji-T4-CaseCV01-U02.md).
 
 ## Artefak yang digunakan
-[ISI: tautan ke knowledge, skill, prompt, visual, notebook, dan forum.]
+
+| Artefak | Dipakai pada tahap | Untuk apa |
+| --- | --- | --- |
+| [K-V01 Prinsip komunikasi visual ilmiah](../01-knowledge/05-01-01-k-v01.qmd) | Understand | Memeriksa apakah visual jujur terhadap data: skala, pembulatan, label perkiraan |
+| [S-V01 Diagram konsep dan grafik yang benar](../02-skills/05-02-01-s-v01.qmd) | Decide, Act | Memilih jenis grafik dan membuat infografik v1.0 |
+| [P-V01 Scientific Visual Designer](../03-ai-prompts/05-03-01-p-v01.qmd) | Decide, Act | Meminta alternatif visual dari AI tanpa membiarkan AI menambah angka |
+| [K-V02 Presentasi akademik, storytelling, dan TAIDA](../01-knowledge/05-01-02-k-v02.qmd) | Act (Tim 10) | Menyusun alur cerita presentasi |
+| [S-V02 Presentasi akademik lima menit](../02-skills/05-02-02-s-v02.qmd) | Act (Tim 10) | Mengubah infografik menjadi presentasi lima menit |
+| [P-V02 Academic Presentation Coach](../03-ai-prompts/05-03-02-p-v02.qmd) | Learn (Tim 10) | Latihan dan umpan balik presentasi |
+| [Infografik v1.1](../../../visuals/05-visualization-presentation/infografik-freeman-v1.1.png) | Act, Learn | Versi akhir yang menjadi acuan case ini: v1.0 yang diuji ke pembaca dengan satu kalimat Dasar Data dikoreksi (Tabel jejak no. 5). [v1.0](../../../visuals/05-visualization-presentation/infografik-freeman-v1.0.png) dan draf [v0.2](../../../visuals/05-visualization-presentation/infografik-freeman-v0.2.png) beserta sumber SVG-nya disimpan sebagai riwayat perbaikan |
+
+> Catatan: saat draf ini disusun, keenam artefak tema masih berstatus draf. Tahap Decide dan Act memakai prinsip-prinsipnya. Setelah artefak final, tahap Act diulang dengan S-V01 dan P-V01 versi final (lihat Evaluasi dan tindak lanjut).
+
+## Visual Knowledge Specification (VKS)
+
+VKS disusun sebelum layout dibuat. Setiap elemen paper dipetakan ke bentuk visual dan bukti sumbernya.
+
+| Elemen paper | Isi | Terjemahan visual | Bukti sumber |
+| --- | --- | --- | --- |
+| Masalah → tujuan | Apakah kuliah ceramah memaksimalkan belajar dibanding active learning? | Pertanyaan pembuka di diagram proses (A → B) | Abstract |
+| Definisi | Active learning: melibatkan mahasiswa lewat aktivitas dan/atau diskusi di kelas; ceramah: penjelasan terus-menerus oleh dosen | Catatan definisi di diagram proses | Materials and Methods |
+| Metode | Meta-analisis 225 studi mata kuliah STEM sarjana | Kotak sumber data di diagram; subjudul infografik | Abstract |
+| Cabang data | 158 studi nilai ujian/concept inventory; 67 studi tingkat kegagalan | Dua cabang di diagram proses | Abstract; Materials and Methods |
+| Hasil 1 | Tingkat gagal 33,8% (ceramah) vs 21,8% (active learning) | Icon array 100 orang per kelompok | Results; Fig. 1B |
+| Hasil 2 | Rasio risiko 1,5 (dari odds ratio 1,95) | Angka besar dengan keterangan | Abstract; Results |
+| Hasil 3 | +0,47 SD; penulis memperkirakan sekitar 6% nilai ujian | Angka besar + label "perkiraan penulis" | Results; Discussion |
+| Batasan | Studi kegagalan bukan uji acak; dosen ikut sukarela | Kotak batasan di infografik dan diagram | Discussion |
+
+## Diagram proses studi
+
+```{mermaid}
+flowchart TD
+  Q["Pertanyaan: apakah kuliah ceramah<br/>memaksimalkan belajar?"] --> D["Meta-analisis 225 studi<br/>mata kuliah STEM sarjana"]
+  D --> E["158 studi:<br/>nilai ujian & concept inventory"]
+  D --> F["67 studi:<br/>tingkat kegagalan"]
+  E --> E1["+0,47 SD<br/>(penulis: sekitar 6% nilai ujian)"]
+  F --> F1["Gagal 33,8% (ceramah)<br/>vs 21,8% (active learning)<br/>rasio risiko 1,5"]
+  E1 --> K["Kesimpulan penulis: active learning<br/>meningkatkan performa di disiplin STEM"]
+  F1 --> K
+  K --> L["Batasan: studi kegagalan bukan uji acak;<br/>dosen ikut secara sukarela"]
+```
+
+Panah berarti "menghasilkan" (dari data ke hasil ke kesimpulan). Diagram ini menyederhanakan analisis heterogenitas (per disiplin, ukuran kelas, jenis asesmen), yang tidak ditampilkan.
+
+## Rencana tahapan (A → B)
+
+| Stage | Dari → Ke | Engine | Prasyarat | Waktu | Sumber daya | Risiko | Bukti milestone |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | A → M1: angka dan VKS | Manusia + AI (membaca, merangkum) | Paper terunduh | 1 hari | Paper PMC, K-V01 | AI salah membaca angka | VKS dan Tabel verifikasi angka |
+| 2 | M1 → M2: diagram proses dan infografik draf | AI (draf SVG/Mermaid) + manusia | VKS selesai | 1 hari | S-V01, P-V01 | Klaim dilebih-lebihkan saat diringkas | Infografik v0.2, diagram proses |
+| 3 | M2 → M3: verifikasi manusia dan v1.0 | Manusia (Obert) + Canva/Figma | M2 | 1–2 hari | Paper asli, Tabel verifikasi | Angka tidak dicek ulang | Kolom "Dicek manusia" terisi; v1.0 |
+| 4 | M3 → M4: presentasi 6–10 slide | Tim 10 + P-V02 | v1.0 | 2 hari | K-V02, S-V02 | Angka slide berbeda dari infografik | Slide + catatan audit angka |
+| 5 | M4 → B: uji pembaca dan revisi | Penguji U01, U02 | M3, M4 | 1–2 hari | 5 pertanyaan uji pembaca | Penguji dibantu berlebihan | Catatan uji, revisi, uji ulang |
+
+**Perbandingan rute:** rute 1 (dipilih) membangun VKS dulu, baru visual. Rute 2 langsung membuat infografik dari abstrak dengan template, lalu dicek di akhir. Rute 2 lebih cepat, tetapi kesalahan baru ketahuan setelah desain jadi dan batasan studi mudah hilang. Rute 1 dipilih karena Tema 5 mewajibkan angka berasal dari paper dan ada jejak validasi.
+
+## Infografik v1.1
+
+![Infografik v1.1: tingkat kegagalan 33,8% di kuliah ceramah dan 21,8% di kelas active learning, rasio risiko 1,5, dan kenaikan nilai ujian 0,47 SD, dari meta-analisis Freeman dkk. (2014). Seluruh angka telah diverifikasi secara manual terhadap naskah asli.](../../../visuals/05-visualization-presentation/infografik-freeman-v1.1.png){fig-alt="Infografik perbandingan hasil belajar dari Freeman dkk. (2014) yang menampilkan grafik batang tingkat kegagalan 33,8% pada kuliah ceramah tradisional dibandingkan 21,8% pada kelas active learning, disertai sorotan rasio risiko 1,5 kali, kenaikan nilai ujian +0,47 SD, serta kotak dasar data dan batasan studi." width="70%"}
+
+Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: v1.1 (angka terverifikasi manusia; kalimat Dasar Data dikoreksi 7 Desember 2026), bukan bukti faktual baru; semua angka berasal dari paper.
+
+## Presentasi lima menit
+
+Presentasi 7 slide (alur TAIDA, naskah di catatan pembicara): [PPTX](../../../visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx) dan [PDF](../../../visuals/05-visualization-presentation/presentasi-freeman-v0.1.pdf).
+
+Sumber data: Freeman dkk. (2014), PNAS, open access; angka diambil dari Tabel verifikasi angka di bawah. Status: v0.1, belum dilatih dengan timer dan belum direview tim lain. Draf dibantu AI dan angkanya dicocokkan manual.
 
 ## Alternatif dan keputusan
-[ISI: opsi, risiko, biaya/manfaat, alasan pilihan.]
+
+### Keputusan 1: cara membuat infografik
+
+| Opsi | Kelebihan | Risiko / biaya | Keputusan |
+| --- | --- | --- | --- |
+| A. Minta AI membuat infografik langsung dari abstrak | Paling cepat | Abstrak tidak memuat batasan studi; AI bisa menambah atau membulatkan angka tanpa jejak | Ditolak |
+| B. Pakai template infografik siap pakai, isi angka dari abstrak | Tampilan rapi | Template mendorong "angka besar" tanpa konteks; batasan hilang | Ditolak |
+| C. Ambil angka dari bagian Results, catat lokasi tiap angka, baru rancang visual dengan bantuan AI, lalu dicek manusia | Setiap angka bisa ditelusuri; kesalahan AI bisa tertangkap | Butuh waktu lebih lama | **Dipilih** |
+
+### Keputusan 2: cara menampilkan tingkat kegagalan
+
+| Opsi | Kelebihan | Risiko | Keputusan |
+| --- | --- | --- | --- |
+| Diagram batang dua kolom (33,8% vs 21,8%) | Umum dan mudah dibuat | Jika sumbu tidak mulai dari 0, selisih tampak berlipat; pembaca awam sulit membayangkan "persen" | Ditolak |
+| Ikon 100 orang per kelompok (icon array) | Mudah dipahami pembaca awam ("34 dari 100 orang"); skala tidak bisa dipotong | Perlu pembulatan ke orang terdekat | **Dipilih**, dengan persentase asli ditulis di bawah ikon |
+
+### Keputusan 3: cara menampilkan efek pada nilai ujian
+
+| Opsi | Kelebihan | Risiko | Keputusan |
+| --- | --- | --- | --- |
+| Hanya tulis "nilai naik 6%" | Mudah dipahami | Menyajikan perkiraan penulis seolah hasil ukur langsung | Ditolak |
+| Tulis "+0,47 SD" dan jelaskan bahwa penulis memperkirakannya setara sekitar 6% | Akurat dan tetap bisa dipahami | Istilah SD perlu penjelasan singkat | **Dipilih** |
+
+**Alasan umum:** tujuan case ini adalah visual yang akurat, bukan visual yang paling dramatis. Setiap pilihan di atas mengorbankan sedikit kesederhanaan demi keterlacakan ke sumber.
 
 ## Proses pengujian dan data
-[ISI: percobaan yang dapat direproduksi dan keterbatasan.]
+
+### Siklus PUDAL
+
+| Tahap | Yang dilakukan | Hasil |
+| --- | --- | --- |
+| **P**erceive | Membaca abstrak, lalu Results, Discussion, dan Fig. 1–3. Mencatat angka kunci beserta lokasinya | 12 angka kunci dengan lokasi sumber |
+| **U**nderstand | Memeriksa makna tiap angka dengan K-V01: mana hasil ukur, mana perkiraan, mana rasio | "6%" ditandai sebagai perkiraan; "1,5×" ditandai sebagai rasio risiko yang diturunkan dari odds ratio 1,95 |
+| **D**ecide | Membandingkan alternatif visual (lihat Alternatif dan keputusan) | Icon array untuk kegagalan; angka besar + penjelasan untuk nilai ujian |
+| **A**ct | Membuat infografik v0.1 dengan bantuan AI, lalu memeriksa ulang setiap kalimat terhadap paper | v0.1 → v0.2 → v1.0 → v1.1 (lihat Tabel jejak perbaikan) |
+| **L**earn | Verifikasi manusia 12 angka (Obert), pembuatan infografik v1.0, uji pembaca ke U01 dan U02 (Sarah), dan pengecekan ulang kalimat v1.0 | 12/12 angka terverifikasi; U01 dan U02 lulus uji pembaca 5/5; satu kalimat v1.0 dikoreksi menjadi v1.1 (Tabel jejak no. 5) |
+
+### Tabel verifikasi angka
+
+Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diisi setelah Obert mencocokkan sendiri ke paper.
+
+| No | Angka di infografik | Lokasi di paper | Catatan | Dicek manusia |
+| --- | --- | --- | --- | --- |
+| 1 | 225 studi | Abstract | Total studi dalam meta-analisis | ✓ |
+| 2 | 158 studi (nilai ujian) | Abstract; Materials and Methods | | ✓ |
+| 3 | 67 studi (tingkat kegagalan) | Abstract; Materials and Methods | | ✓ |
+| 4 | 33,8% gagal (ceramah) | Results; Fig. 1B | Ikon dibulatkan menjadi 34 dari 100 | ✓ |
+| 5 | 21,8% gagal (active learning) | Results; Fig. 1B | Ikon dibulatkan menjadi 22 dari 100 | ✓ |
+| 6 | 1,5× lebih mungkin gagal | Abstract; Results | Rasio risiko; penulis menurunkannya dari odds ratio 1,95 | ✓ |
+| 7 | Odds ratio 1,95 | Results | | ✓ |
+| 8 | Kenaikan tingkat gagal 55% | Results | Konsisten: 33,8 ÷ 21,8 ≈ 1,55 | ✓ |
+| 9 | +0,47 SD | Results; Discussion | Rata-rata terbobot standardized mean difference | ✓ |
+| 10 | Sekitar 6% nilai rata-rata ujian | Abstract; Discussion | **Perkiraan penulis**, konversi dari analisis 3 mata kuliah pengantar STEM | ✓ |
+| 11 | 29.300 mahasiswa (kelas ceramah, analisis kegagalan) | Discussion | Tercatat pada bagian Discussion (analisis 67 perlakuan ceramah); total mahasiswa analisis nilai ujian tidak dicantumkan | ✓ |
+| 12 | Tidak berbeda signifikan antar disiplin | Results (uji heterogenitas; Fig. 2) | Lihat koreksi no. 1 di Tabel jejak perbaikan | ✓ |
+
+### Tabel jejak perbaikan
+
+| No | Versi | Masalah | Cara ditemukan | Perbaikan | Dampak ke isi |
+| --- | --- | --- | --- | --- | --- |
+| 1 | v0.1 | Kalimat "Efek terlihat di semua disiplin STEM yang diteliti" melebih-lebihkan isi paper | Mencocokkan kalimat dengan Results: paper menyatakan tidak ada variasi signifikan antar disiplin, dan efek signifikan pada disiplin dengan lebih dari 10 eksperimen | Diganti menjadi "Besar efek tidak berbeda signifikan antar disiplin STEM" | Klaim di infografik sesuai dengan yang benar-benar diuji paper |
+| 2 | v0.1 | Keterangan "persentase asli tertulis di bawah" ambigu | Membaca ulang hasil render | Diubah menjadi "di bawah ikon" | Pembaca tahu letak angka asli |
+| 3 | v0.2 | Verifikasi manual seluruh 12 angka ke paper asli dan penyesuaian lokasi rujukan (angka 29.300 mahasiswa berada di Discussion) serta penyusunan layout final v1.0 di Canva | Pengecekan langsung ke naskah PMC4060654 (Abstract, Results, Discussion, Fig. 1–2) | Memperbarui lokasi rujukan angka #11 ke Discussion dan merapikan layout menjadi infografik v1.0 | Seluruh 12 angka dan 2 batasan studi terverifikasi akurat sebelum uji pembaca |
+| 4 | v1.0 | U02 awalnya mengira +0,47 SD dan "sekitar 6%" bermakna sama | Uji pembaca dan T4 oleh U02, 6 Desember 2026 | Infografik tidak diubah karena keduanya sudah diberi label berbeda dan U02 menjawab benar setelah membaca labelnya. Saran U02 dicatat untuk P-V01: minta pengguna mengklasifikasikan setiap angka dan larang konversi SD menjadi persen | Label "perkiraan penulis" terbukti perlu dipertahankan |
+| 5 | v1.0 | Kalimat "Besarnya efek berbeda secara signifikan antarbidang STEM" di bagian Dasar Data bertentangan dengan Results (tidak ada variasi signifikan antar disiplin). Kesalahan koreksi no. 1 muncul kembali saat layout ulang di Canva | Pengecekan ulang kalimat v1.0 oleh Azka dengan bantuan AI, 7 Desember 2026. Lima pertanyaan uji pembaca tidak menanyakan butir ini, jadi U01 dan U02 tidak menangkapnya | Diganti menjadi "Besar efek tidak berbeda signifikan antarbidang STEM" dan diunggah sebagai v1.1 (7 Desember 2026); kalimat dicocokkan ulang ke Results. Angka dan bagian lain tidak berubah | Klaim keliru tidak sampai ke pembaca berikutnya; pengecekan kalimat perlu diulang setiap kali layout diubah |
+
+### Keterbatasan pengujian
+
+- Kasus ini memakai satu paper, jadi belum menunjukkan apakah alur yang sama berhasil untuk paper dengan data yang lebih rumit.
+- Draf infografik v0.1–v0.2 disusun dengan bantuan AI. Yang diuji adalah apakah **proses verifikasi** menangkap kesalahan, bukan kemampuan mendesain tanpa AI.
+- Lokasi angka dicatat per bagian paper (Abstract, Results, Discussion, Fig.), belum per halaman cetak.
+- Uji pembaca hanya melibatkan dua penguji dari prodi dan angkatan yang sama (STEI-K 2025), jadi hasilnya belum mewakili pembaca dari bidang lain.
+- Gambar infografik yang dilampirkan Sarah berlabel Draf v0.2, sedangkan jawaban penguji menyebut "selisih 12 poin persen" yang hanya tertulis di v1.0. Versi yang dibaca penguji masih perlu dikonfirmasi Sarah. Keempat angka yang ditanyakan (33,8%, 21,8%, +0,47 SD, sekitar 6%) dan kedua batasan studi sama di kedua versi.
+- Pertanyaan uji pembaca tidak mencakup kalimat Dasar Data, sehingga kesalahan no. 5 di Tabel jejak perbaikan tidak tertangkap oleh uji.
 
 ## TAIDA, nilai, dan dampak
-[ISI: perubahan kesadaran hingga tindakan, plus kualitas relasi.]
+
+| TAIDA | Bagi pengguna kasus ini |
+| --- | --- |
+| **Target** | Paket visual paper yang bisa dipertanggungjawabkan, bukan sekadar menarik |
+| **Attention** | Satu kalimat yang terdengar wajar di draf AI ternyata melebih-lebihkan isi paper (koreksi no. 1) |
+| **Interest** | Perbedaan "hasil ukur" dan "perkiraan penulis" (6%) jarang disadari, padahal mengubah cara angka boleh ditulis |
+| **Desire** | Infografik yang setiap angkanya bisa ditunjukkan sumbernya membuat penyaji percaya diri saat ditanya |
+| **Action** | Sebelum membuat visual dari paper: (1) catat angka beserta lokasinya, (2) tandai mana perkiraan, (3) pilih visual yang tidak bisa memotong skala, (4) cocokkan setiap kalimat ke paper sebelum dibagikan |
+
+### TAIDA di presentasi lima menit
+
+Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verifikasi angka. Alurnya mengikuti TAIDA dengan perkiraan waktu bicara berikut.
+
+| TAIDA | Slide | Waktu | Yang disampaikan |
+| --- | --- | --- | --- |
+| **Target** | 1 | 0:00–0:30 | Pengguna: mahasiswa S1 yang meringkas paper menjadi visual. Kemampuan yang dituju: menyajikan temuan paper tanpa melebih-lebihkan. |
+| **Attention** | 2 | 0:30–1:00 | Satu kalimat draf AI yang terdengar wajar ("semua disiplin") ternyata melebih-lebihkan isi paper (koreksi no. 1). |
+| **Interest** | 3–4 | 1:00–3:00 | Tingkat gagal 33,8% vs 21,8%, rasio risiko 1,5, dan +0,47 SD. Ditekankan bahwa "sekitar 6%" adalah perkiraan penulis, bukan hasil ukur langsung. |
+| **Desire** | 5 | 3:00–3:40 | Batasan studi (bukan uji acak, dosen sukarela) ikut tampil, sehingga penyaji dapat menjawab pertanyaan karena setiap angka punya sumber. |
+| **Action** | 6–7 | 3:40–5:00 | Empat langkah sebelum membagikan visual, lalu ajakan menjawab lima pertanyaan uji pembaca dan memberi umpan balik lewat Issue atau PR. |
+
+**Catatan penerapan:** pembagian waktu di atas adalah rencana. **[ISI – Olsen/Lana setelah latihan]** waktu aktual, bagian yang terlalu panjang, dan perubahan yang dibuat. Jangan mengisi bagian ini sebelum latihan dilakukan.
+
+**Hubungan dengan PUDAL:** slide 2 mewakili Perceive, slide 3–4 Understand, slide 5 Decide, slide 6 Act, dan latihan serta uji pembaca mewakili Learn.
+
+**Nilai bagi komunitas:** Tabel verifikasi angka bisa dipakai ulang sebagai templat oleh siapa pun yang membuat visual dari paper.
+
+**Kualitas relasi:** case ini dikerjakan dua tim (09 dan 10) dan ditinjau Tim 10 sesuai governance/team-roster.csv, oleh anggota yang tidak ikut menulis case ini. Usulan pembagian kerja dan paper dikirim ke Tim 10 pada 23 November 2026, tetapi respons baru didapat setelah grup koordinasi gabungan Tim 09–10 dibentuk pada 5 Desember 2026. Karena itu, bagian Tim 09 (VKS, diagram, infografik, verifikasi) dikerjakan lebih dulu sebagai draf, dan bagian presentasi menyusul. Pelajaran untuk tim berikutnya: buat kanal koordinasi gabungan sejak hari pertama dan catat setiap kesepakatan secara tertulis.
 
 ## Evaluasi dan tindak lanjut
-[ISI: bukti hasil, umpan balik, revisi berikutnya.]
+
+**Status kasus saat ini: bagian infografik selesai; bagian presentasi menunggu latihan.** Stage 1–3 selesai: VKS, draf infografik v0.2, verifikasi manusia 12 angka, infografik v1.0, dan koreksi kalimat menjadi v1.1 (Tabel jejak no. 5). Stage 5 (uji pembaca) sudah dijalankan pada 6 Desember 2026: U01 dan U02 lulus 5/5. Yang tersisa: Stage 4 (presentasi draf v0.1 dari Tim 10) belum dilatih dengan waktu aktual.
+
+**Bukti hasil sementara:** 12 dari 12 angka di infografik v1.0 punya lokasi sumber di paper dan sudah dicocokkan manusia (Obert). Pemeriksaan selama v0.1–v1.0 menemukan dan memperbaiki klaim yang dilebih-lebihkan serta lokasi rujukan yang keliru (lihat Tabel jejak perbaikan). Target uji pembaca tercapai: 2 dari 2 penguji di luar tim menjawab benar 5 dari 5 pertanyaan. Pengecekan ulang setelah uji menemukan satu kalimat di v1.0 yang keliru dan sudah dikoreksi di v1.1; angkanya sendiri tidak terdampak.
+
+**Yang belum tercapai:**
+
+- Latihan presentasi dengan waktu aktual dan hasil penggunaan S-V02/P-V02 (draf slide sudah ada).
+- Audit dua arah oleh orang selain penyusun.
+
+**Tindak lanjut:**
+
+1. **[Selesai – Obert]** 12 angka sudah dicocokkan langsung ke paper Freeman dkk. (2014), kolom "Dicek manusia" terisi, infografik v1.0 selesai dibuat, dan perubahan dicatat di Tabel jejak perbaikan.
+2. **[Selesai – Sarah]** Uji ke dua mahasiswa di luar Tim 09–10 (U01, U02) pada 6 Desember 2026 dengan lima pertanyaan uji pembaca. Keduanya menjawab 5/5; catatan dan bukti ada di [U01](catatan-uji-T4-CaseCV01-U01.md) dan [U02](catatan-uji-T4-CaseCV01-U02.md). Versi infografik yang dibaca penguji perlu dikonfirmasi (lihat Keterbatasan pengujian).
+3. **[Draf – Olsen; TODO – Lana]** Draf presentasi 7 slide sudah disusun dan angkanya dicocokkan ke Tabel verifikasi angka. Yang belum dilakukan: menjalankan S-V02 dan P-V02 untuk latihan presentasi dan mencatat hasilnya **[TODO – Lana]**, mencocokkan ulang angka setelah infografik direvisi, serta latihan lima menit dengan waktu aktual **[TODO – Olsen]**.
+4. **[Sebagian – Azka]** Tabel target dan status evaluasi diperbarui ke v1.0 pada 7 Desember 2026 setelah review Tim 10. Baris uji pembaca dan Tabel jejak no. 4–5 diisi pada 7 Desember 2026.
+5. **[Selesai – Azka]** Kalimat Dasar Data dikoreksi sesuai Tabel jejak no. 5 dan diunggah sebagai v1.1; tautan artefak sudah diperbarui.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI generatif (Claude) dipakai untuk merangkum angka dari paper, menyusun draf infografik v0.1–v0.2 dalam bentuk SVG, dan menyusun draf teks case study ini.
+- **Pengecekan:** setiap kalimat infografik dicocokkan ulang ke bagian paper sebelum v0.2; pemeriksaan ini menemukan koreksi no. 1. Verifikasi manusia atas 12 angka oleh Obert sudah selesai (lihat Tabel verifikasi angka). Pengecekan ulang kalimat v1.0 dengan bantuan AI pada 7 Desember 2026 menemukan koreksi no. 5, lalu dicocokkan manual ke Results.
+- **Data:** paper bersifat open access. Tidak ada data pribadi. Hasil wawancara dan uji pengguna hanya ditulis dengan kode anonim (R01–R05, U01–U02).
+- **Batasan:** AI cenderung meringkas temuan dengan kalimat yang lebih umum dari aslinya (misalnya "semua disiplin"). Setiap kalimat ringkasan perlu dicocokkan ke paper, bukan hanya angkanya.
+- **Presentasi:** AI generatif (Claude) membantu menyusun draf slide dan naskah presentasi; angka dan kalimat dicocokkan manual ke Tabel verifikasi angka oleh Olsen. Model dan tanggal uji prompt latihan tercatat di P-V02.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Jevon Cleverivello Aritonang (Tim 10, [@jevoncleverr](https://github.com/jevoncleverr)), anggota Tim 10 yang tidak ikut menulis case ini, sesuai governance/team-roster.csv. Review diberikan 7 Desember 2026 dengan status *changes requested*.
+- **Bukti uji:** Tabel verifikasi angka dan Tabel jejak perbaikan di atas; catatan uji pembaca [U01](catatan-uji-T4-CaseCV01-U01.md) dan [U02](catatan-uji-T4-CaseCV01-U02.md) beserta tangkapan layar jawabannya
+- **Temuan dan revisi:**
+
+  | Temuan reviewer | Tindakan |
+  | --- | --- |
+  | Bagian "Yang belum tercapai" masih mencantumkan verifikasi 12 angka, padahal tabel verifikasi dan tindak lanjut menyatakan sudah selesai | Diperbaiki: butir itu dihapus dan status evaluasi diselaraskan |
+  | Beberapa bagian masih menyebut v0.2 sebagai hasil saat ini atau artefak yang diuji | Diperbaiki: tabel target, daftar artefak, dan status evaluasi kini menunjuk v1.0 sebagai acuan akhir; v0.2 hanya disebut sebagai riwayat |
+  | Uji U01 dan U02 masih TODO | Dipertahankan sebagai TODO sampai uji dilakukan, sesuai saran reviewer. Uji dijalankan Sarah pada 6 Desember 2026, dan hasilnya dicatat setelah review |
+  | Bagian reviewer, temuan, dan revisi belum diisi | Diperbaiki: bagian ini diisi dengan nama reviewer, temuan, dan tindakannya |
+- **Tautan PR/Issue:** [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) (case ini); terkait [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) (Agent Package), [PR #25](https://github.com/azral1962/kipp-triune-academic-commons/pull/25) (K-V01), [PR #27](https://github.com/azral1962/kipp-triune-academic-commons/pull/27) (S-V01), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) (P-V01), dan [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26) (S-V02, Tim 10)
+
+**Refleksi tim:**
+
+- **Azka (Tim 09):** pelajaran terbesar dari case ini adalah verifikasi tidak cukup dilakukan sekali. Kalimat "semua disiplin" yang sudah dikoreksi di v0.1 muncul lagi dalam bentuk lain saat layout ulang di Canva, dan uji pembaca tidak menangkapnya karena pertanyaannya tidak menyentuh kalimat itu. Ke depan, setiap perubahan desain harus diikuti pengecekan ulang seluruh kalimat, bukan hanya angkanya. Koordinasi dengan Tim 10 juga baru lancar setelah grup gabungan dibuat, jadi kanal bersama sebaiknya dibuat sejak hari pertama.
+- **[TODO – Obert, Olsen, Lana]** refleksi masing-masing.

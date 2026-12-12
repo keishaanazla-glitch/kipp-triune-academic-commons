@@ -22,7 +22,7 @@ title: "Katalog 42 Artefak"
 | 02.04.01 | C-R01 | [Sintesis lima paper yang terverifikasi](topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) | AI for Literature Research | cases | P2 | Tim 03+04 | draft |
 | 03.01.01 | K-W01 | [Struktur karya ilmiah dan argumentasi](topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd) | AI for Academic Writing | knowledge | P0 | Tim 05 | draft |
 | 03.01.02 | K-W02 | [Integritas akademik, sitasi, dan atribusi AI](topics/03-academic-writing/01-knowledge/03-01-02-k-w02.qmd) | AI for Academic Writing | knowledge | P0 | Tim 06 | draft |
-| 03.02.01 | S-W01 | [Membuat outline dari pertanyaan penelitian](topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd) | AI for Academic Writing | skills | P1 | Tim 05 | draft |
+| 03.02.01 | S-W01 | [Membuat outline dari pertanyaan penelitian](topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd) | AI for Academic Writing | skills | P1 | Tim 05 | reviewed |
 | 03.02.02 | S-W02 | [Revisi paragraf, koherensi, dan argumentasi](topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd) | AI for Academic Writing | skills | P1 | Tim 06 | draft |
 | 03.03.01 | P-W01 | [Academic Outline Coach](topics/03-academic-writing/03-ai-prompts/03-03-01-p-w01.qmd) | AI for Academic Writing | prompts | P1 | Tim 05 | draft |
 | 03.03.02 | P-W02 | [Critical Writing Reviewer](topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd) | AI for Academic Writing | prompts | P1 | Tim 06 | draft |
@@ -30,7 +30,7 @@ title: "Katalog 42 Artefak"
 | 04.01.01 | K-C01 | [Pemrograman berbantuan AI dan debugging](topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd) | AI for Coding & Data Analysis | knowledge | P0 | Tim 07 | draft |
 | 04.01.02 | K-C02 | [Analisis data, validasi, dan reproduksibilitas](topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd) | AI for Coding & Data Analysis | knowledge | P0 | Tim 08 | draft |
 | 04.02.01 | S-C01 | [Notebook Python dari masalah ke pengujian](topics/04-coding-data/02-skills/04-02-01-s-c01.qmd) | AI for Coding & Data Analysis | skills | P1 | Tim 07 | draft |
-| 04.02.02 | S-C02 | [Notebook Pandas dan Matplotlib](topics/04-coding-data/02-skills/04-02-02-s-c02.qmd) | AI for Coding & Data Analysis | skills | P1 | Tim 08 | draft |
+| 04.02.02 | S-C02 | [Notebook Pandas dan Matplotlib](topics/04-coding-data/02-skills/04-02-02-s-c02.qmd) | AI for Coding & Data Analysis | skills | P1 | Tim 08 | reviewed |
 | 04.03.01 | P-C01 | [Coding Tutor and Debugging Assistant](topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd) | AI for Coding & Data Analysis | prompts | P1 | Tim 07 | draft |
 | 04.03.02 | P-C02 | [Data Analysis and Result Verification](topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd) | AI for Coding & Data Analysis | prompts | P1 | Tim 08 | draft |
 | 04.04.01 | C-C01 | [Analisis dataset akademik dengan verifikasi](topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) | AI for Coding & Data Analysis | cases | P2 | Tim 07+08 | draft |

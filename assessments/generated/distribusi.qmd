@@ -1,0 +1,10 @@
+| Huruf | Jumlah mahasiswa |
+|---|---|
+| A | 11 |
+| AB | 21 |
+| B | 13 |
+| BC | 4 |
+| C | 0 |
+| D | 0 |
+| E | 0 |
+| BT | 14 |

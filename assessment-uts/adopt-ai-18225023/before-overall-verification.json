@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "date": "2026-12-12",
+  "sheets": [
+    "Sheet-1",
+    "Sheet-2",
+    "Sheet-3",
+    "Sheet-4"
+  ],
+  "CSV_rows_preserved": 65,
+  "numeric_CPMK": [
+    58,
+    52,
+    57,
+    60
+  ],
+  "final_grades": 49,
+  "BT_students": 14,
+  "letter_counts": {
+    "AB": 21,
+    "A": 11,
+    "BC": 4,
+    "B": 13,
+    "BT": 14
+  },
+  "native_links": 445,
+  "formula_errors": 0,
+  "four_CPMK_required_for_final": true,
+  "latest_change": {
+    "passed": true,
+    "nim": "18225079",
+    "source": "Usulan AI diadopsi dosen 12 Desember 2026",
+    "nilai_sesi": [
+      75.0,
+      83.33333333333334,
+      91.66666666666666,
+      "BT",
+      "BT"
+    ],
+    "CPMK2_4": 3.0,
+    "CPMK4_UTS_4": 3.5,
+    "CPMK4_UTS_sesi_terukur": 2,
+    "CPMK4_semester_4": 3.590625,
+    "nilai_akhir": 85.63585069444444,
+    "huruf": "AB",
+    "UTS_administratif": "BT — makalah belum bernilai",
+    "other_students_unchanged": true,
+    "weekly_and_UAS_unchanged": true,
+    "formula_errors": 0,
+    "letter_counts": {
+      "AB": 21,
+      "A": 11,
+      "BC": 4,
+      "B": 13,
+      "BT": 14
+    }
+  },
+  "full_reconciliation": "Latest adoption independently reconciled against previous workbook; see assessment-uts/adopt-ai-18225079/verification.json. Book snapshot intentionally unchanged.",
+  "book_updated": false
+}

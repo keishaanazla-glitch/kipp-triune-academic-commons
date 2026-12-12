@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "rows": 65,
+  "students": 63,
+  "partial_scores": 59,
+  "students_without_individual_evidence": 4,
+  "nonstudents": 2,
+  "criterion_rows": 390,
+  "artifacts": 48,
+  "source_entries": 438,
+  "hyperlinks": 436,
+  "formula_errors": 0,
+  "csv_preserved": true,
+  "editable_driver_test": "Passed in builder: oral3 yields70, audience0 yields58.75, restoring BT restores missing full grade; neighbor unchanged."
+}

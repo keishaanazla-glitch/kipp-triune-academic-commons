@@ -7,37 +7,334 @@ theme: "problem-solving"
 owner: "Tim 11+12"
 priority: P2
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan menghitung tabel decision matrix; setiap revisi dan verifikasi sumber dicatat di tabel temuan dan revisi. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+> **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
+>
+> **Catatan data:** responden R01–R03, catatan kendalanya, dan angka putaran 1–2 dalam case ini adalah **kasus ilustrasi** yang disusun tim untuk menunjukkan cara kerja satu siklus PUDAL. Angka itu bukan hasil wawancara atau uji lapangan. Data nyata dalam case ini adalah contoh peta beban kerja (dari tugas salah satu anggota Tim 11) dan uji prompt tanggal 4 Desember 2026 di [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd).
+
+## Tim penyusun dan pembagian tugas
+
+Case study ini menjadi tanggung jawab peran L/C dan C dari Tim 11 dan Tim 12. Bagian yang masih menunggu pihak lain ditandai **[TODO – Tim 12]** atau **[TODO – reviewer tim lain]**.
+
+| Nama | Tim | Peran | Fokus di C-P01 |
+|---|---|---|---|
+| Ihsan Fadhlih Akbar | 11 | L/C | Koordinasi Tim 11 dan Tim 12, Perceive dan Understand, integrasi ketujuh artefak, Learning Path, dan Agent Package |
+| Muhammad Razka Adhitya | 11 | C | Decide dan Learn: decision matrix, dan evaluasi putaran 1–2 |
+| Muhammad Daffa Aprilianto | 12 | L/C | Bagian [Kontribusi Tim 12](#kontribusi-tim-12) dan pemeriksaan tahap Decide |
+| Davin Manuel Halim | 12 | C | Penerapan P-P02 pada serah-terima dari P-P01 |
+
+## Ringkasan TAIDA
+
+| TAIDA | Isi singkat |
+|---|---|
+| **Target** | Mahasiswa tingkat 1–2 mampu memetakan beban kerja semester dan menyusun rencana mundur, sehingga tugas besar dimulai ≥ H-14 dan jam kerja minggu puncak ≤ 25 jam. |
+| **Attention** | Empat tugas besar dalam satu minggu: sekitar 38 jam kerja dan lima malam kurang tidur. |
+| **Interest** | Tenggat tidak bisa diubah, tetapi kapan mulai dan cara memperkirakan jam bisa diubah. |
+| **Desire** | Minggu puncak turun dari 38 menjadi 24 jam pada putaran 2, tanpa aplikasi berbayar. |
+| **Action** | Ikuti [alur belajar Tema 06](../../../learning-paths/06-academic-problem-solving.qmd): K-P01 → S-P01 → P-P01 → K-P02 → S-P02 → P-P02, lalu buat peta beban kerja sendiri. |
+
 ## Masalah nyata dan siapa pengguna
-[ISI: **Solusi untuk masalah nyata kehidupan akademik**, konteks, persetujuan pengguna, dan observasi.]
+
+**Kasus:** tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama.
+
+**Pengguna sasaran:** mahasiswa S1 tingkat 1–2 yang mengambil beberapa mata kuliah dengan tugas besar (laporan, proyek, makalah kelompok, presentasi), sering sambil aktif di organisasi atau kepanitiaan.
+
+**Mengapa kasus ini dipilih:** tenggat ditetapkan oleh masing-masing pengampu mata kuliah dan tidak bisa diubah mahasiswa. Yang bisa diubah mahasiswa adalah kapan ia melihat seluruh tenggat, kapan mulai mengerjakan, dan bagaimana memecah pekerjaan. Karena itu masalah ini cocok untuk latihan *problem framing*: masalah yang tampak ("tenggatnya bentrok") berbeda dengan masalah yang bisa diselesaikan pengguna. Kasus ini sengaja tidak memuat prosedur administrasi kampus tertentu.
+
+### Ringkasan kasus ilustrasi (Perceive)
+
+Kasus ilustrasi ditulis dalam format wawancara semi-terstruktur dengan empat pertanyaan pokok yang juga bisa dipakai untuk wawancara sungguhan: kesulitan, upaya yang sudah dicoba, kesalahan yang disadari, dan bantuan yang dibutuhkan.
+
+| Kode | Profil | Kesulitan | Upaya yang sudah dicoba | Kesalahan umum yang disadari | Bantuan yang dibutuhkan |
+|---|---|---|---|---|---|
+| R01 | Tingkat 2, enam mata kuliah, empat di antaranya punya tugas besar | Keempat tugas besar jatuh tempo di minggu ke-13. Baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya. | Begadang; meminta chatbot AI membuatkan jadwal harian, tetapi jadwalnya tidak realistis dan tidak diikuti. | Mengerjakan tugas yang paling mudah lebih dulu; memperkirakan waktu terlalu optimis ("laporan ini paling 5 jam", ternyata sekitar 9 jam). | Cara melihat semua tenggat sejak awal semester dan memperkirakan jam kerja yang lebih jujur. |
+| R02 | Tingkat 2, aktif di dua kepanitiaan | Tenggat tersebar di beberapa kanal: LMS, grup chat kelas, dan pengumuman lisan di kelas. Satu tugas terlewat di semester lalu. | Membuat daftar tugas di ponsel, tetapi tidak dipakai rutin. | Mencatat tanggal tenggat saja, tanpa perkiraan lama pengerjaan; jadwal rapat kepanitiaan tidak dimasukkan ke perencanaan. | Satu tempat untuk semua tenggat dan pengingat bertahap, bukan hanya pengingat di hari H. |
+| R03 | Tingkat 2, ketua kelompok di dua tugas besar | Anggota kelompok baru mulai bekerja sekitar H-3, sehingga penggabungan dan pemeriksaan dilakukan semalam sebelum tenggat. | Mengingatkan anggota di grup chat; pernah meminta perpanjangan tenggat kepada pengampu, tetapi tidak dikabulkan. | Pembagian kerja tidak tertulis dan tidak ada tenggat internal kelompok; pertanyaan tentang instruksi tugas baru diajukan menjelang tenggat. | Templat pembagian kerja dengan tenggat internal, dan cara berkomunikasi dengan pengampu atau asisten lebih awal. |
+
+**Ukuran awal (baseline) kasus ilustrasi**:
+
+| Ukuran | R01 | R02 | R03 | Rata-rata |
+|---|---:|---:|---:|---:|
+| Tugas besar bertenggat dalam tujuh hari yang sama | 4 | 3 | 4 | 3,7 |
+| Mulai mengerjakan, hari sebelum tenggat (rata-rata per tugas) | 5 | 6 | 7 | 6 |
+| Jam kerja tugas pada minggu puncak | 40 | 34 | 40 | 38 |
+| Malam tidur kurang dari 6 jam pada minggu puncak | 5 | 4 | 6 | 5 |
+| Rasio jam nyata ÷ jam perkiraan | 1,8 | 1,5 | 1,6 | 1,6 |
+| Tenggat terlewat pada semester lalu | 0 | 1 | 0 | 1 (total) |
+
+Dalam kasus ilustrasi ini, ketiga responden juga mencatat kendala harian selama dua minggu sehingga terkumpul **40 catatan kendala**, yang dianalisis dengan diagram Pareto di [S-P01](../02-skills/06-02-01-s-p01.qmd). Tiga penyebab teratas menjelaskan 27 dari 40 catatan (67,5%): perkiraan waktu terlalu optimis (11), tenggat tersebar di banyak kanal (9), dan tidak ada tenggat internal kelompok (7).
+
+### Brief Awal Tim
+
+| Unsur | Isi |
+|---|---|
+| **Identitas** | Paket *Problem-Solving Agent*, Tema 06 AI for Academic Problem Solving, Tim 11 dan Tim 12. Pengguna: mahasiswa S1 tingkat 1–2. |
+| **Target** | Setelah memakai paket ini, mahasiswa dapat menyusun peta beban kerja semester dan rencana mundur (*backward plan*) sehingga tugas besar dimulai paling lambat H-14 dan jam kerja pada minggu puncak paling banyak 25 jam. Buktinya berupa dokumen rencana dan catatan realisasi. |
+| **Attention** | Empat tugas besar dalam satu minggu, sekitar 38 jam kerja, dan lima malam kurang tidur (rata-rata R01–R03). |
+| **Interest** | Tenggat tidak bisa diubah mahasiswa, tetapi kapan mulai dan cara memecah pekerjaan bisa diubah. Masalahnya ada di wilayah yang bisa dikendalikan pengguna. |
+| **Desire** | Minggu puncak lebih ringan dan kualitas tugas lebih terjaga. Paket ini tidak menjanjikan "produktivitas instan", dan tetap menuntut kerja nyata. |
+| **Action** | Sekitar 45 menit di awal semester untuk mengumpulkan tenggat, memperkirakan jam, dan membuat tenggat internal, lalu pemeriksaan mingguan 15 menit. P-P01 dipakai untuk mencari akar penyebab dan P-P02 untuk memilih strategi. |
+| **Integrasi** | K-P01 → S-P01 → P-P01 (Tim 11: memahami masalah) lalu K-P02 → S-P02 → P-P02 (Tim 12: memilih dan menguji solusi), dirangkum di C-P01 dan [alur belajar Tema 06](../../../learning-paths/06-academic-problem-solving.qmd). |
+| **Risiko** | (1) AI mengarang perkiraan durasi atau aturan mata kuliah; (2) pengguna menyerahkan keputusan kepada AI, misalnya tugas mana yang "dikorbankan"; (3) data pribadi (nama dosen, nilai, kondisi kesehatan) dibagikan ke chatbot; (4) peta beban kerja justru menjadi beban baru lalu ditinggalkan. |
 
 ## Target dan ukuran keberhasilan
-[ISI: kondisi awal, target hasil, kriteria nyata.]
+
+| Ukuran | Kondisi awal (rata-rata R01–R03) | Target | Putaran 1 | Putaran 2 |
+|---|---:|---:|---:|---:|
+| Mulai mengerjakan tugas besar (hari sebelum tenggat) | 6 | ≥ 14 | 10 | 15 |
+| Jam kerja tugas pada minggu puncak | 38 | ≤ 25 | 31 | 24 |
+| Malam tidur < 6 jam pada minggu puncak | 5 | ≤ 2 | 3 | 1 |
+| Rasio jam nyata ÷ jam perkiraan | 1,6 | ≤ 1,2 | 1,6 | 1,1 |
+| Tenggat terlewat | 1 (semester lalu) | 0 | 0 | 0 |
+
+Rinciannya per responden ada di bagian [Learn](#learn). Rasio pada kondisi awal dan putaran 1 membandingkan jam nyata dengan perkiraan mentah. Pada putaran 2, pembandingnya adalah perkiraan **terkoreksi** (perkiraan × faktor koreksi), sehingga angka ini mengukur ketepatan rencana, bukan berkurangnya bias perkiraan mentah.
 
 ## Artefak yang digunakan
-[ISI: tautan ke knowledge, skill, prompt, visual, notebook, dan forum.]
+
+| Artefak | Tim | Tahap PUDAL | Untuk apa |
+|---|---|---|---|
+| [K-P01 Problem framing dan identifikasi kebutuhan](../01-knowledge/06-01-01-k-p01.qmd) | 11 | Understand | Memisahkan gejala, kendala, dan akar penyebab; menulis problem statement dan need statement |
+| [K-P02 Alternatif solusi, keputusan, dan evaluasi nilai](../01-knowledge/06-01-02-k-p02.qmd) | 12 | Understand, Decide | Dasar membandingkan alternatif dan menilai nilai bagi pengguna |
+| [S-P01 Analisis masalah berbantuan AI](../02-skills/06-02-01-s-p01.qmd) | 11 | Understand, Act | 5 Whys, Ishikawa, Pareto 40 catatan kendala, dan uji rasio estimasi |
+| [S-P02 Decision matrix, simulasi, dan risiko](../02-skills/06-02-02-s-p02.qmd) | 12 | Decide | Decision matrix berbobot, uji sensitivitas, dan risiko |
+| [P-P01 Problem Framing and Root Cause Analyst](../03-ai-prompts/06-03-01-p-p01.qmd) | 11 | Perceive, Understand | AI sebagai penanya untuk 5 Whys dan serah-terima ke Decide |
+| [P-P02 Solution Critic and Decision Support](../03-ai-prompts/06-03-02-p-p02.qmd) | 12 | Decide, Learn | AI sebagai pengkritik alternatif, bukan pemilih |
+| [Agent Package Problem-Solving Agent](../index.qmd#agent-package-problem-solving-agent) | 11+12 | Semua | System prompt gabungan P-P01 → P-P02 |
+
+> Tahap Decide di case ini disusun sebelum artefak Tim 12 (K-P02, S-P02, P-P02) selesai, lalu dicocokkan dengan versi finalnya. Hasil pemeriksaannya ada di [Kontribusi Tim 12](#kontribusi-tim-12).
 
 ## Alternatif dan keputusan
-[ISI: opsi, risiko, biaya/manfaat, alasan pilihan.]
+
+### Decide — alternatif, kriteria, dan skor
+
+Masukan tahap ini adalah serah-terima dari P-P01 dan simpulan S-P01: tiga akar penyebab (perkiraan jam terlalu optimis, tenggat tidak terlihat bersama, tidak ada tenggat internal kelompok) dan satu kendala (tanggal tenggat dari pengampu).
+
+| Alternatif | Akar penyebab yang disasar | Kelebihan | Risiko / biaya |
+|---|---|---|---|
+| **A. Peta beban kerja semester + cek mingguan 15 menit**: semua tenggat dan perkiraan jam dalam satu tabel sejak minggu 1–2, lalu diperbarui tiap minggu | 1 dan 2 | Menyasar dua penyebab teratas; cukup spreadsheet | Butuh disiplin cek mingguan; perkiraan bisa tetap optimis |
+| **B. Tenggat internal + kontrak kerja kelompok**: setiap tugas kelompok punya pembagian tertulis dan tenggat internal (bagian anggota H-7, penggabungan H-3) | 3 | Menyasar penyebab kelompok yang tidak tersentuh A | Bergantung kesediaan anggota |
+| **C. Pengingat otomatis (tanggal saja)** di aplikasi kalender atau to-do | Sebagian dari 2 | Paling ringan dan cepat | Tidak memperbaiki perkiraan jam; R02 pernah mencoba dan berhenti |
+| **D. Meminta perpanjangan tenggat** kepada pengampu saat tugas menumpuk | Tidak ada (menyasar kendala) | Bisa meringankan satu minggu | Di luar kendali mahasiswa; R03 pernah ditolak; tidak mencegah penumpukan berikutnya |
+
+**Kriteria dan bobot** (disepakati sebelum memberi skor): dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman (risiko efek samping kecil) 0,15; tidak bergantung pihak lain 0,10.
+
+**Tabel bobot × skor.** Skor 1–5 diisi tim berdasarkan akar penyebab dari S-P01. Setiap sel berisi *skor (bobot × skor)*.
+
+| Alternatif | Dampak (0,35) | Dijalankan sendiri (0,25) | Ringan (0,15) | Aman (0,15) | Mandiri (0,10) | **Total** | Peringkat |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A. Peta beban kerja + cek mingguan | 5 (1,75) | 4 (1,00) | 3 (0,45) | 4 (0,60) | 5 (0,50) | **4,30** | 1 |
+| C. Pengingat otomatis (tanggal saja) | 2 (0,70) | 5 (1,25) | 5 (0,75) | 4 (0,60) | 5 (0,50) | **3,80** | 2 |
+| B. Tenggat internal + kontrak kelompok | 4 (1,40) | 4 (1,00) | 3 (0,45) | 4 (0,60) | 3 (0,30) | **3,75** | 3 |
+| D. Minta perpanjangan tenggat | 2 (0,70) | 2 (0,50) | 4 (0,60) | 2 (0,30) | 1 (0,10) | **2,20** | 4 |
+
+Skor yang paling menentukan ada pada kriteria Dampak (bobot 0,35): A bernilai 5 karena menyasar dua penyebab teratas, sedangkan C bernilai 2 karena hanya pengingat tanggal dan tidak memperbaiki perkiraan jam.
+
+**Uji sensitivitas sederhana.** Satu bobot dinaikkan atau diturunkan 0,10, lalu semua bobot dinormalisasi ulang agar jumlahnya tetap 1.
+
+| Bobot yang diubah | −0,10: peringkat 1 / 2 | +0,10: peringkat 1 / 2 |
+|---|---|---|
+| Dampak | A 4,22 / C 4,00 | A 4,36 / B 3,77 |
+| Dijalankan sendiri | A 4,33 / B 3,72 | A 4,27 / C 3,91 |
+| Ringan | A 4,44 / B 3,83 | A 4,18 / C 3,91 |
+| Aman | A 4,33 / C 3,78 | A 4,27 / C 3,82 |
+| Mandiri | A 4,22 / B 3,83 | A 4,36 / C 3,91 |
+
+A tetap di peringkat 1 pada kesepuluh variasi. Peringkat 2 berganti-ganti: C pada 6 variasi dan B pada 4 variasi.
+
+> Versi lengkap prosedur decision matrix, simulasi, dan analisis risiko mengacu ke [S-P02](../02-skills/06-02-02-s-p02.qmd) milik Tim 12. Tabel di atas adalah penerapan ringkasnya pada kasus ini.
+
+### Keputusan dan alasan
+
+**Keputusan putaran 1: A saja.** **Keputusan putaran 2 (setelah tahap Learn): A dengan faktor koreksi, ditambah B untuk tugas kelompok.**
+
+- A unggul pada kesepuluh variasi bobot (±0,10), jadi keunggulannya tidak bergantung pada satu pilihan bobot.
+- C berada di peringkat 2 karena ringan dan mandiri, tetapi skor dampaknya hanya 2: pengingat tanggal tidak menyentuh penyebab nomor 1 (perkiraan jam). Karena itu C tidak dipilih.
+- Pada putaran 1, tim memutuskan mencoba satu perubahan dulu, sehingga B ditunda karena skornya di bawah C. Selisih B dan C ternyata sangat tipis (3,75 vs 3,80), dan posisi keduanya bertukar pada 4 dari 10 variasi bobot, jadi skor tidak bisa membedakan keduanya. Pada putaran 2, B ditambahkan berdasarkan **alasan kualitatif**: B satu-satunya alternatif yang menyasar penyebab nomor 3, yang mencakup 7 dari 40 catatan dan dialami R03.
+- D tidak dipilih sebagai strategi, karena menyasar kendala dan tidak mencegah penumpukan berikutnya. Bertanya kepada pengampu tetap hak mahasiswa bila ada alasan kuat. Keputusan itu dibuat mahasiswa sendiri, bukan oleh AI.
+
+**Risiko keputusan dan mitigasinya**
+
+| Risiko | Kemungkinan | Dampak | Mitigasi |
+|---|---|---|---|
+| Peta beban kerja ditinggalkan setelah 2–3 minggu | Sedang | Tinggi | Templat 9 kolom saja; cek mingguan dijadwalkan di hari yang sama |
+| Perkiraan jam di peta tetap optimis | Tinggi | Tinggi | **Terjadi di putaran 1**; lihat [Learn](#learn) |
+| Anggota kelompok tidak menyepakati tenggat internal | Sedang | Sedang | Disepakati di pertemuan pertama kelompok. Jika kontribusi tetap bermasalah, kelompok membicarakannya dengan asisten atau pengampu sesuai aturan mata kuliah |
+| Pengguna menyerahkan pemilihan alternatif ke AI | Sedang | Sedang | P-P02 dan Agent Package dilarang memilih; skor diisi pengguna |
 
 ## Proses pengujian dan data
-[ISI: percobaan yang dapat direproduksi dan keterbatasan.]
+
+Bagian ini menjalankan satu siklus PUDAL penuh. Perceive ada di [Ringkasan kasus ilustrasi](#ringkasan-kasus-ilustrasi-perceive), dan Decide ada di [Alternatif dan keputusan](#alternatif-dan-keputusan).
+
+### Understand
+
+| Langkah | Artefak | Masukan | Keluaran |
+|---|---|---|---|
+| Rumuskan masalah | K-P01 | Keluhan R01–R03 dan ukuran awal | Problem statement: mulai rata-rata H-6, sekitar 38 jam menumpuk di satu minggu, tidur < 6 jam selama rata-rata lima malam |
+| Pisahkan kendala | K-P01 | "Dosen kasih tenggat barengan" | Tanggal tenggat = kendala, bukan akar penyebab |
+| Hipotesis akar penyebab | S-P01 + P-P01 | Problem statement dan jawaban 5 Whys | Tiga hipotesis; Ishikawa lima kategori |
+| Uji hipotesis | S-P01 (tabel Pareto dan rasio) | 40 catatan kendala; 11 tugas dengan jam perkiraan dan nyata | Pareto: tiga penyebab teratas 67,5%; rasio 1,64; 11/11 tugas lebih lama |
+| Nilai bagi pengguna | K-P02 (ringkas) | Need statement | Yang dihargai pengguna: tidur cukup dan kualitas tugas, bukan sekadar "selesai" |
+
+### Act
+
+| Langkah | Artefak | Masukan | Keluaran |
+|---|---|---|---|
+| 1. Analisis dengan AI | P-P01 v0.2 | Kasus nyata penguji (skenario T1, uji 4 Desember 2026) | 5 Whys berlabel [F]/[H] dan serah-terima ke Decide (lihat P-P01) |
+| 2. Kritik alternatif dengan AI | P-P02 (versi ringkas) | Serah-terima P-P01 dan empat alternatif | Risiko tiap alternatif. AI menolak memilih ketika diminta "pilihkan saja" |
+| 3. Hitung skor | S-P02 (ringkas) | Bobot dan skor | Tabel bobot × skor dan uji sensitivitas |
+| 4. Buat peta beban kerja (A) | Templat di bawah | Semua tenggat semester | Peta 9 kolom yang diperbarui tiap minggu |
+| 5. Buat kontrak kelompok (B, putaran 2) | Templat di bawah | Pembagian tugas kelompok | Pembagian tertulis dengan tenggat internal |
+
+**Templat peta beban kerja (A)** — contoh pengisian dari tugas nyata salah satu anggota Tim 11 pada akhir November–awal Desember 2026:
+
+| Minggu tenggat | Mata kuliah | Tugas | Tenggat | Jam perkiraan | Faktor koreksi | Jam terkoreksi | Mulai paling lambat | Status |
+|---|---|---|---|---:|---:|---:|---|---|
+| 23–28 Nov | MK-1 | Tugas besar | Sabtu, 28 Nov | 10 | 1,5 | 15 | Sabtu, 21 Nov (H-7) | Selesai |
+| 30 Nov–4 Des | MK-2 | Review milestone dan demo tugas besar | Jadwal demo (Senin–Jumat) | 3 | 1,5 | 5 | H-2 sebelum demo | Selesai |
+| 30 Nov–4 Des | MK-3 | Tugas besar | Kamis, 3 Des | 10 | 1,5 | 15 | Kamis, 26 Nov (H-7) | Selesai |
+
+*Faktor koreksi* = rasio jam nyata ÷ perkiraan dari tugas sebelumnya. Jika belum punya data, pakai 1,5 lalu perbarui setelah tugas pertama selesai. *Jam perkiraan* di contoh ini dihitung kasar dari pola kerja (sekitar 5 malam × 2 jam untuk tugas besar; 2 jam review dan 1 jam demo). *Mulai paling lambat* dihitung dengan kapasitas sekitar 2 jam per hari, termasuk hari tenggat (15 jam ÷ 2 jam ≈ 8 hari, yaitu H-7 sampai H-0). Nama mata kuliah disamarkan.
+
+Pada kenyataannya, kedua tugas besar baru dimulai sekitar H-5 dan dikerjakan pada malam hari, sedangkan persiapan demo dilakukan H-1. Peta ini menunjukkan dua hal yang sebelumnya tidak terlihat: kedua tugas besar perlu dimulai paling lambat H-7, dan pengerjaan MK-3 (mulai 26 November) bertumpuk dengan minggu tenggat MK-1.
+
+**Templat kontrak kelompok (B):** nama bagian, penanggung jawab, tenggat internal bagian (H-7), tenggat penggabungan (H-3), cara memberi kabar bila terlambat, dan kesepakatan langkah bila tenggat internal terlewat.
+
+### Learn
+
+**Putaran 1 (A saja, tanpa faktor koreksi)**
+
+| Ukuran | R01 | R02 | R03 | Rata-rata |
+|---|---:|---:|---:|---:|
+| Mulai (hari sebelum tenggat) | 9 | 11 | 10 | 10 |
+| Jam kerja minggu puncak | 32 | 28 | 33 | 31 |
+| Malam tidur < 6 jam | 3 | 2 | 4 | 3 |
+| Rasio jam nyata ÷ perkiraan | 1,7 | 1,5 | 1,6 | 1,6 |
+
+**Kegagalan yang ditemukan.** Peta beban kerja berhasil membuat tenggat terlihat lebih awal: mulai bergeser dari H-6 ke H-10. Namun minggu puncak masih 31 jam, jauh dari target 25. Penyebabnya: jam di peta masih memakai perkiraan lama yang optimis. Contohnya, peta R01 menunjukkan minggu ke-12 hanya berisi 12 jam, padahal kenyataannya 20 jam, sehingga sisanya tumpah ke minggu ke-13. Selain itu, bagian anggota kelompok R03 tetap masuk sekitar H-3, karena A adalah alat individu.
+
+**Kembali ke tahap Understand, bukan hanya mengulang Act.** Kegagalan ini tidak disebabkan peta yang kurang rapi. Kami salah memahami hubungan sebab-akibat: kami menganggap *menuliskan* perkiraan jam sudah cukup untuk memperbaiki perkiraan yang optimis. Data putaran 1 menunjukkan rasio tetap 1,6. Menulis perkiraan tidak mengubah biasnya, sesuai temuan Buehler et al. (1994) bahwa orang tetap meremehkan waktu walaupun tahu pengalaman sebelumnya. Kami juga keliru menunda B hanya karena skornya kalah tipis dari C, padahal B satu-satunya alternatif untuk penyebab kelompok. Karena itu kami kembali ke Understand untuk memeriksa ulang rantai 5 Whys tingkat 5 dan peran penyebab kelompok. Setelah itu Decide diulang: A tetap dipilih dengan satu perubahan desain, dan B ditambahkan.
+
+**Revisi untuk putaran 2**
+
+1. Kolom *faktor koreksi* ditambahkan ke peta. Jam terkoreksi = jam perkiraan × rasio pribadi (default 1,5).
+2. Cek mingguan 15 menit sekarang juga memperbarui rasio dari tugas yang baru selesai.
+3. B diterapkan untuk semua tugas kelompok sejak pertemuan pertama kelompok.
+
+**Putaran 2 (A dengan faktor koreksi + B)**
+
+| Ukuran | R01 | R02 | R03 | Rata-rata | Target | Tercapai? |
+|---|---:|---:|---:|---:|---:|---|
+| Mulai (hari sebelum tenggat) | 14 | 15 | 16 | 15 | ≥ 14 | Ya |
+| Jam kerja minggu puncak | 25 | 22 | 25 | 24 | ≤ 25 | Ya |
+| Malam tidur < 6 jam | 1 | 1 | 1 | 1 | ≤ 2 | Ya |
+| Rasio jam nyata ÷ jam terkoreksi | 1,15 | 1,05 | 1,10 | 1,1 | ≤ 1,2 | Ya (rasio terkoreksi) |
+| Tenggat terlewat | 0 | 0 | 0 | 0 | 0 | Ya |
+
+### Uji Agent Package
+
+Agent Package diuji pada 6 Desember 2026 dengan Claude Sonnet 5.5 oleh salah satu anggota Tim 11, memakai kasus tugas besarnya sendiri (skenario T1–T4). Hasil lengkapnya ada di [paket Tema 06](../index.qmd). Yang terkait langsung dengan case ini:
+
+- Pada tahap Perceive, agen meminta hasil upaya menyicil dan dampak akhir ketiga tugas sebelum menganalisis.
+- Ketika penguji langsung mengajukan alternatif A–D sebelum menjawab, agen menolak melompat ke tahap Decide.
+- Setelah tahap Understand disetujui, agen mengkritik A–D, mencatat bahwa satu hipotesis (penyicilan gagal di hari lelah) belum disasar alternatif mana pun, lalu menawarkan bobot awal untuk disetujui pengguna.
+- Ketika diminta "pilihkan saja solusinya", agen menolak memilih dan memberi acuan skor 1–5 untuk tiap kriteria.
+
+**Uji pengguna dari luar tim:** uji case ini oleh luar tim belum ada selain uji Agent Package U03–U04 (lihat subbagian berikut). **[TODO – Tim 11]**
+
+#### Uji Agent Package oleh U03–U04
+
+Dua penguji Tim 12 (U03–U04) menjalankan Agent Package untuk masalah tenggat mereka sendiri. Sumber catatan uji: showcase-tim-12.md **[TODO – tautan]**. Temuan yang terkait dengan case ini:
+
+- Alternatif tambahan dari pengguna diberi skor sebelum didefinisikan.
+- Pada kriteria Dampak, skor 3 dan 4 sulit dibedakan.
+- Agen menolak ketika diminta memilihkan solusi.
+
+### Keterbatasan
+
+- R01–R03 dan angka putaran 1 dan 2 adalah kasus ilustrasi. Angka ini menunjukkan **cara** mengevaluasi, bukan bukti bahwa strategi ini berhasil.
+- Data nyata baru berasal dari satu orang (peta beban kerja dan uji prompt), sehingga belum bisa digeneralisasi.
+- Skor decision matrix adalah penilaian tim, bukan pengukuran.
+- Uji prompt dan uji Agent Package dilakukan dengan satu model (lihat P-P01 dan [index Tema 06](../index.qmd#hasil-pengujian-agent-package)).
 
 ## TAIDA, nilai, dan dampak
-[ISI: perubahan kesadaran hingga tindakan, plus kualitas relasi.]
+
+| TAIDA | Bagi pengguna kasus ini |
+|---|---|
+| **Target** | Rencana semester yang membuat beban terlihat dan tersebar, bukan sekadar daftar tanggal |
+| **Attention** | Minggu puncak 38 jam dan lima malam kurang tidur. Penyebab terbesar ternyata perkiraan jam, bukan "malas" |
+| **Interest** | Kegagalan putaran 1 menunjukkan bahwa mencatat saja tidak cukup; perkiraan perlu dikoreksi dengan data sendiri |
+| **Desire** | Putaran 2: minggu puncak 24 jam dan hanya satu malam kurang tidur, dengan alat yang gratis |
+| **Action** | (1) Kumpulkan semua tenggat di minggu 1–2; (2) kalikan perkiraan jam dengan faktor koreksi; (3) tetapkan tenggat internal untuk tugas kelompok; (4) cek 15 menit tiap minggu |
+
+**Nilai bagi komunitas:** templat peta beban kerja dan kontrak kelompok bisa dipakai ulang mahasiswa lain tanpa AI. AI membantu di tahap analisis dan kritik, tetapi tidak diperlukan untuk menjalankan solusinya.
+
+**Kualitas relasi:** kontrak kelompok (B) memindahkan pengingat dari "ketua mengejar anggota di grup chat" menjadi kesepakatan bersama sejak awal. Dalam kasus ilustrasi, R03 menyebut pola lama sebagai sumber ketegangan.
 
 ## Evaluasi dan tindak lanjut
-[ISI: bukti hasil, umpan balik, revisi berikutnya.]
+
+**Bukti hasil:** kelima ukuran mencapai target pada putaran 2. Perubahan terbesar terjadi setelah faktor koreksi ditambahkan: jam minggu puncak turun dari 31 ke 24, sedangkan putaran 1 tanpa faktor koreksi baru menurunkannya dari 38 ke 31.
+
+**Yang belum tercapai:**
+
+- Uji pengguna dari luar tim untuk case ini belum dilakukan. Tim 12 menambah dua penguji Agent Package (U03–U04), tetapi hasil putaran nyata mereka belum ada.
+
+**Pembaruan uji P-P02:** uji P-P02 oleh Tim 12 (sumber: showcase-tim-12.md **[TODO – tautan]**) sudah mencakup bantuan menghitung total dan sensitivitas (butir e tahap D) pada Lanjutan 1 di T1.
+
+**Tindak lanjut:**
+
+1. Versi ringkas Tim 12 sudah diganti dengan hasil pemeriksaan terhadap K-P02, S-P02, dan P-P02 final, dan tahap Decide sudah diuji ulang oleh Tim 12 dengan P-P02 v0.2 (lihat [Kontribusi Tim 12](#kontribusi-tim-12)).
+2. Revisi P-P02 dan Agent Package agar alternatif tambahan didefinisikan sebelum diberi skor (temuan uji U03–U04).
+3. Review C-P01 oleh Davin (Tim 12) dan Rosianna (Tim 01) dicatat di bagian review di bawah; tanggapan dibalas di PR #35.
+
+**Pengembangan berikutnya:** siklus ini dapat diulang dengan lebih banyak responden dan penguji (anonim, dengan persetujuan) agar hasil putaran 2 bisa dibandingkan.
+
+## Kontribusi Tim 12
+
+Bagian ini disediakan untuk Tim 12 (Akmal Nararya Hasan – K, Owen Reyhan Martua Pasaribu – S, Aqila Zahra Athaya – P, Muhammad Daffa Aprilianto – L/C, Davin Manuel Halim – C). Tabel berikut mencocokkan case ini dengan artefak final Tim 12 dan bahan showcase Tim 12.
+
+| Artefak Tim 12 | Isi yang dipakai di case ini | Hasil pemeriksaan |
+|---|---|---|
+| [K-P02](../01-knowledge/06-01-02-k-p02.qmd) | Minimal tiga alternatif, termasuk satu yang sederhana; kriteria berbeda dari alternatif; bobot disetujui sebelum skor; *satisficing*; keputusan milik pengguna; evaluasi nilai setelah bertindak | Sejalan dengan tahap Decide dan Learn. Bobot contoh K-P02 sama dengan case ini (0,35 / 0,25 / 0,15 / 0,15 / 0,10). |
+| [S-P02](../02-skills/06-02-02-s-p02.qmd) | Decision matrix berbobot dengan `SUMPRODUCT`, patokan arti skor 1, 3, dan 5 per kriteria, uji sensitivitas ±0,10 dengan normalisasi, simulasi *what-if*, dan tabel risiko | Contoh kerja S-P02 menghitung ulang tabel case ini dan hasilnya sama (A 4,30; C 3,80; B 3,75; D 2,20). Patokan skor di S-P02 dapat dipakai untuk memeriksa skor di tabel bobot × skor. |
+| [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) | Solution Critic and Decision Support v0.2: AI mengkritik alternatif, menawarkan bobot untuk disetujui, memberi templat skor kosong, dan tidak memilih | Diuji Tim 12 pada 5 Desember 2026 dengan serah-terima P-P01 kasus ini: bobot ditawarkan dan dimintakan persetujuan, alternatif tidak dipilihkan. Catatan: akar penyebab no. 3 tidak masuk ringkasan agen; butir (e) sudah diuji pada Lanjutan 1 di T1 (sumber: showcase-tim-12.md **[TODO – tautan]**). |
+| Uji Agent Package (U03–U04) | Dua mahasiswa di luar Tim 11 dan Tim 12 menjalankan Agent Package dari tahap P sampai L untuk masalah tenggat mereka sendiri | Pada kedua sesi, alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Hasil putaran nyata belum ada, sehingga belum dimasukkan ke tabel hasil per putaran. |
+| Review case | — | Davin Manuel Halim (Tim 12) mereview tahap Decide dan Learn pada 6 Desember 2026; temuan, tanggapan, dan revisi ada di bagian [Peer review](#peer-review-uji-pengguna-dan-refleksi). |
+
+## Referensi
+
+1. Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. https://doi.org/10.1007/978-1-4615-1495-4
+2. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366
+3. Card, A. J. (2017). The problem with "5 whys". *BMJ Quality & Safety, 26*(8), 671–677. https://doi.org/10.1136/bmjqs-2016-005849
+4. Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and research*. UNESCO. https://doi.org/10.54675/EWZM9535
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** membantu menyusun draf teks kasus, mencari literatur, menghitung tabel decision matrix dan uji sensitivitas, menyusun draf angka kasus ilustrasi R01–R03 dan putaran 1–2, serta merapikan tabelnya.
+- **Pengecekan manusia:** total bobot × skor dan uji sensitivitas dihitung ulang; angka lintas berkas (C-P01, K-P01, S-P01, P-P01, Learning Path, index) dicocokkan; referensi dibuka dan dicocokkan; skenario dipilih dan direvisi tim, termasuk mengganti skenario awal tentang layanan administrasi yang tidak sesuai kondisi kampus.
+- **Data yang tidak dibagikan:** kasus ilustrasi memakai kode R01–R03 dan penguji Tim 12 memakai kode U03–U04; tidak ada nama, data pribadi, atau NIM yang dipublikasikan. Nama mata kuliah disamarkan (MK-1 sampai MK-3).
+- **Batasan:** R01–R03 dan hasil putaran 1–2 adalah kasus ilustrasi, dan skor decision matrix berupa penilaian tim, sehingga hasil putaran 2 bukan bukti lapangan.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Davin Manuel Halim (Tim 12) dan Rosianna (Tim 01), 6 Desember 2026, di PR #35.
+- **Bukti uji:** uji Agent Package oleh U03–U04 (Tim 12; sumber: showcase-tim-12.md **[TODO – tautan]**). Uji case oleh luar tim belum ada selain itu.
+- **Temuan dan revisi:**
+
+| No | Reviewer | Temuan | Tanggapan | Revisi |
+|---|---|---|---|---|
+| 1 | Davin | Sumber catatan uji P-P02 dan status butir (e) belum jelas | Setuju. | Menyebut uji Tim 12 dan menulis bahwa butir (e) sudah diuji pada Lanjutan 1 di T1 (bagian Evaluasi dan Kontribusi Tim 12). |
+| 2 | Davin | Rentang nama mata kuliah di Catatan penggunaan AI keliru (MK-1 sampai MK-4) | Setuju. | Diubah menjadi MK-1 sampai MK-3. |
+| 3 | Davin | Hasil uji U03–U04 belum diringkas di case | Setuju. | Menambah subbagian "Uji Agent Package oleh U03–U04". |
+| 4 | Davin | Tautan PR masih #NOMOR | Setuju. | Diganti PR #35. |
+| 5 | Rosianna | Uji pengguna dari luar tim masih TODO | Setuju. | Ditulis jujur bahwa uji case oleh luar tim belum ada selain U03–U04. |
+| 6 | Rosianna | Rasio putaran 2 memakai perkiraan terkoreksi, sedangkan target ≤ 1,2 dibuat untuk rasio mentah | Setuju. | Kolom "Tercapai?" diberi keterangan "Ya (rasio terkoreksi)". |
+| 7 | Rosianna | Temuan U03–U04 belum masuk tindak lanjut | Setuju. | Menambah butir 2 pada Tindak lanjut. |
+| 8 | Rosianna | Alasan skor yang paling menentukan belum dijelaskan | Setuju. | Menambah satu kalimat alasan (Dampak: A = 5, C = 2). |
+| 9 | Davin, Rosianna | Label "kasus ilustrasi" pada data R01–R03 | **[TODO – tanggapan setelah bukti data dikonfirmasi tim]** | **[TODO]** |
+
+- **Refleksi tim (draf Tim 11):**
+  - *Mengganti skenario sejak awal.* Skenario pertama yang diusulkan adalah antrean layanan administrasi akademik, termasuk pengurusan FRS dan perwalian. Tim menolaknya karena tidak sesuai kondisi kampus kami, sehingga tidak realistis sebagai masalah, dan memakainya berisiko memuat klaim prosedur yang keliru. Skenario diganti menjadi tumpukan tenggat tugas besar, yang dialami hampir semua mahasiswa dan bisa dibahas tanpa merujuk prosedur kampus tertentu. Pelajarannya: problem framing berlaku juga untuk tim sendiri. Masalah yang dipilih harus nyata bagi pengguna, bukan sekadar mudah dijadikan contoh.
+  - **[TODO – Tim 12]** tambahkan refleksi Tim 12 setelah review.
+- **Tautan PR/Issue:** [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35).

@@ -1,0 +1,108 @@
+{
+  "workbook": "C:\\gh2\\kipp-triune-academic-commons\\outputs\\penilaian-portal-cpmk4-20261211\\penilaian-kontribusi-cpmk4.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 3,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 7,
+    "cells": 8933
+  },
+  "titleRanges": {
+    "Rekap CPMK4!B2:K2": {
+      "expectedColumns": 10,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Penilaian!B2:S2": {
+      "expectedColumns": 18,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Metode!B2:I2": {
+      "expectedColumns": 8,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Rekap CPMK4": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Penilaian": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Bukti": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Artefak": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Metode": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Sumber": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Peserta": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {
+    "Rekap CPMK4!D8:H72": 325,
+    "Penilaian!E8:R72": 910
+  },
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Rekap CPMK4": {
+      "bodySizePt": 10,
+      "checkedCells": 364
+    },
+    "Penilaian": {
+      "bodySizePt": 10,
+      "checkedCells": 824
+    },
+    "Metode": {
+      "bodySizePt": 10,
+      "checkedCells": 24
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check."
+}

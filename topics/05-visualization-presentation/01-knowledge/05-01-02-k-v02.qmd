@@ -10,34 +10,578 @@ status: draft
 ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
 ---
 
+
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **presentasi akademik, storytelling, dan taida** dan memeriksa contoh.]
+
+Setelah mempelajari materi ini, peserta diharapkan mampu:
+
+1. Menjelaskan pengertian, tujuan, dan karakteristik presentasi akademik.
+2. Mengidentifikasi karakteristik audiens serta menyesuaikan pesan dengan kebutuhan audiens.
+3. Menyusun struktur presentasi akademik yang logis, sistematis, dan mudah diikuti.
+4. Menerapkan prinsip storytelling untuk menyampaikan permasalahan, metode, hasil, dan kesimpulan penelitian.
+5. Menjelaskan serta menerapkan kerangka TAIDA (Target, Attention, Interest, Desire, Action) dalam merancang alur komunikasi presentasi.
+6. Memilih elemen visualisasi dan desain slide yang relevan, akurat, dan mendukung pemahaman audiens.
+7. Mengevaluasi kualitas presentasi berdasarkan kejelasan pesan, kekuatan bukti, alur penyampaian, dan kesesuaian visual.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+### Permasalahan dalam presentasi akademik
+
+Presentasi akademik merupakan salah satu bentuk komunikasi yang umum digunakan dalam kegiatan pendidikan, penelitian, dan pengembangan teknologi. Mahasiswa sering kali perlu menyampaikan hasil penelitian, proyek, maupun gagasan dalam waktu yang terbatas.
+
+Namun, penyampaian informasi akademik tidak selalu berjalan efektif. Beberapa permasalahan yang sering ditemukan antara lain:
+
+1. **Terlalu banyak informasi dalam slide.** Presenter memasukkan hampir seluruh isi makalah ke dalam slide sehingga audiens kesulitan menentukan informasi yang paling penting.
+2. **Alur presentasi kurang sistematis.** Materi disampaikan tanpa hubungan yang jelas antara latar belakang, permasalahan, metode, hasil, dan kesimpulan.
+3. **Tidak memperhatikan karakteristik audiens.** Istilah teknis dan penjelasan yang terlalu kompleks dapat membuat audiens yang belum memahami topik kehilangan konteks.
+4. **Visualisasi kurang tepat.** Grafik, tabel, gambar, atau diagram digunakan tanpa mempertimbangkan informasi yang ingin disampaikan.
+5. **Tidak memiliki narasi yang kuat.** Presenter hanya membacakan poin-poin pada slide tanpa menjelaskan alasan penelitian dilakukan dan bagaimana hasilnya menjawab permasalahan.
+6. **Kesimpulan tidak didukung bukti.** Klaim yang disampaikan tidak selalu memiliki hubungan langsung dengan data atau hasil penelitian.
+
+Permasalahan tersebut menunjukkan bahwa presentasi akademik bukan sekadar kegiatan memindahkan isi makalah ke dalam slide. Presenter perlu mengolah informasi, menentukan pesan utama, dan menyampaikannya dengan cara yang dapat dipahami oleh audiens.
+
+### Relevansi dalam bidang teknologi
+
+Kemampuan presentasi akademik sangat relevan dalam pengembangan teknologi karena hasil pekerjaan teknis perlu dikomunikasikan kepada berbagai pihak.
+
+Sebagai contoh, seorang mahasiswa mengembangkan sistem klasifikasi sampah menggunakan *Convolutional Neural Network* (CNN). Sistem tersebut mungkin memiliki penjelasan teknis berupa arsitektur model, proses pelatihan, dataset, dan metrik evaluasi.
+
+Namun, kebutuhan setiap audiens berbeda:
+
+- Dosen atau peneliti membutuhkan penjelasan metodologi, validitas eksperimen, dan keterbatasan penelitian.
+- Mahasiswa membutuhkan pemahaman konsep dan cara kerja sistem.
+- Pihak industri membutuhkan informasi mengenai manfaat, kebutuhan implementasi, serta potensi penerapan sistem.
+- Masyarakat umum membutuhkan penjelasan yang sederhana mengenai masalah yang diselesaikan oleh teknologi tersebut.
+
+Dengan demikian, presenter perlu mempertahankan ketepatan informasi sekaligus menyesuaikan cara penyampaian dengan kebutuhan audiens.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Pengertian presentasi akademik
+
+Presentasi akademik adalah kegiatan menyampaikan informasi, gagasan, hasil penelitian, atau pengetahuan secara terstruktur kepada audiens dalam lingkungan pendidikan maupun ilmiah.
+
+Presentasi akademik memiliki beberapa karakteristik:
+
+- **Berbasis bukti:** informasi dan klaim didukung data, hasil penelitian, atau referensi yang dapat dipertanggungjawabkan.
+- **Terstruktur:** materi memiliki pendahuluan, pembahasan, dan kesimpulan yang saling berkaitan.
+- **Objektif:** presenter membedakan fakta, interpretasi, asumsi, dan opini.
+- **Jelas:** informasi disampaikan dengan bahasa yang sesuai dengan tingkat pemahaman audiens.
+- **Relevan:** setiap bagian presentasi berkontribusi terhadap tujuan komunikasi.
+
+Tujuan presentasi akademik meliputi:
+
+1. Menjelaskan hasil penelitian atau proyek.
+2. Menyampaikan gagasan dan argumentasi ilmiah.
+3. Membantu audiens memahami konsep atau permasalahan.
+4. Mempertahankan dan mendiskusikan hasil penelitian.
+5. Mendorong diskusi serta pertukaran pengetahuan.
+
+Presentasi yang efektif tidak harus memuat seluruh informasi dari makalah. Presenter perlu memilih informasi yang paling relevan dengan tujuan dan waktu penyampaian.
+
+### 2. Analisis audiens dan tujuan komunikasi
+
+Sebelum menyusun presentasi, presenter perlu memahami siapa yang akan menerima informasi.
+
+Analisis audiens dapat dilakukan dengan memperhatikan beberapa aspek:
+
+| Aspek | Pertanyaan yang perlu dijawab |
+|---|---|
+| Pengetahuan awal | Seberapa jauh audiens memahami topik? |
+| Kebutuhan | Informasi apa yang ingin diketahui audiens? |
+| Tujuan | Apakah audiens perlu memahami, mengevaluasi, atau menerapkan informasi? |
+| Konteks | Apakah presentasi dilakukan dalam kelas, seminar, atau forum profesional? |
+| Bahasa | Seberapa banyak istilah teknis yang dapat digunakan? |
+
+Contohnya, ketika mempresentasikan sistem deteksi penyakit tanaman menggunakan computer vision, mahasiswa dapat memberikan penjelasan arsitektur model secara mendalam kepada audiens teknis.
+
+Sebaliknya, kepada petani atau masyarakat umum, presenter dapat lebih menekankan masalah yang dihadapi, manfaat sistem, cara penggunaan, dan keterbatasannya.
+
+**Prinsip utama:** informasi ilmiah harus tetap akurat, tetapi kedalaman dan cara penyampaiannya dapat disesuaikan dengan audiens.
+
+### 3. Struktur presentasi akademik
+
+Struktur presentasi membantu audiens mengikuti hubungan antara masalah, pendekatan penelitian, dan hasil yang diperoleh.
+
+Struktur umum presentasi terdiri atas:
+
+**A. Pendahuluan**
+
+Bagian ini digunakan untuk memperkenalkan topik dan membangun konteks.
+
+Isi yang dapat disampaikan:
+- Judul dan topik penelitian.
+- Latar belakang permasalahan.
+- Alasan topik penting untuk dibahas.
+- Rumusan masalah atau pertanyaan penelitian.
+- Tujuan penelitian.
+
+**B. Pembahasan**
+
+Bagian ini merupakan inti presentasi yang menjelaskan proses dan hasil penelitian.
+
+Isi yang dapat disampaikan:
+- Landasan teori atau konsep utama.
+- Metode dan pendekatan yang digunakan.
+- Data atau objek penelitian.
+- Hasil eksperimen.
+- Analisis dan interpretasi hasil.
+- Keterbatasan penelitian.
+
+**C. Penutup**
+
+Bagian ini merangkum informasi penting dan menjawab tujuan penelitian.
+
+Isi yang dapat disampaikan:
+- Kesimpulan utama.
+- Kontribusi penelitian.
+- Keterbatasan dan peluang pengembangan.
+- Rekomendasi atau pekerjaan selanjutnya.
+- Sesi tanya jawab.
+
+Urutan tersebut dapat disesuaikan dengan kebutuhan presentasi. Namun, hubungan antara permasalahan, metode, bukti, dan kesimpulan harus tetap jelas.
+
+### 4. Storytelling dalam presentasi akademik
+
+Storytelling adalah teknik menyusun informasi dalam bentuk narasi yang memiliki alur sehingga audiens dapat memahami hubungan antara suatu permasalahan, pendekatan penyelesaian, dan hasil yang diperoleh.
+
+Dalam konteks akademik, storytelling bukan berarti membuat cerita fiktif atau melebih-lebihkan hasil penelitian. Storytelling digunakan untuk menjelaskan penelitian secara lebih terarah tanpa mengubah fakta.
+
+Elemen storytelling dalam presentasi akademik meliputi:
+
+1. **Context:** memperkenalkan situasi dan latar belakang permasalahan.
+2. **Problem:** menjelaskan kesenjangan, tantangan, atau pertanyaan yang ingin diselesaikan.
+3. **Approach:** menjelaskan pendekatan atau metode yang digunakan.
+4. **Evidence:** menunjukkan data, hasil eksperimen, atau temuan yang relevan.
+5. **Resolution:** menjelaskan kesimpulan dan bagaimana hasil tersebut menjawab permasalahan.
+
+Contoh penerapan:
+
+Sebuah penelitian mengembangkan sistem klasifikasi sampah menggunakan CNN.
+
+- Context: pemilahan sampah merupakan salah satu bagian penting dalam pengelolaan limbah.
+- Problem: proses identifikasi sampah secara manual dapat membutuhkan waktu dan konsistensi pengamatan.
+- Approach: penelitian menggunakan CNN untuk mengenali kategori sampah berdasarkan citra.
+- Evidence: presenter menunjukkan dataset, metode pengujian, dan hasil evaluasi yang benar-benar tercantum dalam penelitian.
+- Resolution: presenter menjelaskan kemampuan sistem, keterbatasan, dan kemungkinan penerapannya.
+
+Alur tersebut membuat audiens memahami alasan penelitian dilakukan, bukan hanya mengetahui teknologi yang digunakan.
+
+### 5. Kerangka TAIDA
+
+TAIDA merupakan kerangka yang digunakan dalam materi ini untuk menyusun tahapan komunikasi secara bertahap, yaitu:
+
+- **Target**
+- **Attention**
+- **Interest**
+- **Desire**
+- **Action**
+
+Kerangka ini membantu presenter memikirkan siapa audiensnya, bagaimana menarik perhatian, bagaimana mempertahankan ketertarikan, dan tindakan apa yang diharapkan setelah presentasi.
+
+| Tahap | Pengertian | Penerapan dalam presentasi akademik |
+|---|---|---|
+| Target | Menentukan sasaran audiens dan tujuan komunikasi. | Mengidentifikasi pengetahuan awal dan kebutuhan audiens. |
+| Attention | Menarik perhatian audiens terhadap topik. | Menggunakan pertanyaan, fakta, ilustrasi, atau permasalahan yang relevan. |
+| Interest | Mempertahankan ketertarikan audiens. | Menjelaskan konteks, alasan penelitian, dan pendekatan yang digunakan. |
+| Desire | Membangun pemahaman mengenai nilai atau manfaat informasi. | Menunjukkan kontribusi, implikasi, dan manfaat hasil penelitian berdasarkan bukti. |
+| Action | Mengarahkan audiens pada tindakan atau respons yang relevan. | Mengajak audiens berdiskusi, mengevaluasi temuan, atau mempertimbangkan penerapan teknologi. |
+
+Contoh penerapan TAIDA pada presentasi sistem klasifikasi sampah:
+
+1. Target: mahasiswa dan dosen yang tertarik pada penerapan kecerdasan buatan.
+2. Attention: membuka presentasi dengan pertanyaan, "Bagaimana komputer dapat membedakan jenis sampah hanya melalui gambar?"
+3. Interest: menjelaskan permasalahan klasifikasi sampah dan memperkenalkan pendekatan CNN.
+4. Desire: menunjukkan hasil evaluasi penelitian dan menjelaskan potensi manfaat teknologi tersebut.
+5. Action: mengajak audiens mendiskusikan keterbatasan sistem dan kemungkinan pengembangan lebih lanjut.
+
+TAIDA dalam materi ini digunakan sebagai kerangka pembelajaran untuk merancang komunikasi. Kerangka tersebut tidak menggantikan kewajiban presenter dalam menyampaikan bukti secara akurat.
+
+### 6. Desain slide dan visualisasi informasi
+
+Slide merupakan media pendukung yang membantu audiens memahami pesan utama. Slide sebaiknya tidak berfungsi sebagai naskah lengkap yang dibacakan oleh presenter.
+
+Beberapa prinsip desain slide yang perlu diperhatikan:
+
+**A. Clarity (kejelasan)**
+
+Informasi utama harus mudah ditemukan dan dipahami. Hindari penggunaan kalimat panjang yang tidak diperlukan.
+
+**B. Simplicity (kesederhanaan)**
+
+Gunakan elemen visual seperlunya. Hapus dekorasi yang tidak membantu penyampaian pesan.
+
+**C. Consistency (konsistensi)**
+
+Gunakan tipografi, warna, ukuran judul, dan tata letak yang konsisten.
+
+**D. Visual hierarchy (hierarki visual)**
+
+Informasi paling penting perlu memiliki penekanan visual lebih besar dibandingkan informasi pendukung.
+
+**E. Relevance (relevansi)**
+
+Setiap gambar, grafik, dan tabel harus memiliki hubungan yang jelas dengan topik yang dibahas.
+
+**F. Accuracy (akurasi)**
+
+Angka, label, satuan, skala grafik, dan sumber data harus benar. Visualisasi tidak boleh mengubah persepsi audiens terhadap hasil penelitian.
+
+#### Prinsip multimedia learning
+
+Mayer (2017) menjelaskan sejumlah prinsip pembelajaran multimedia yang dapat menjadi dasar dalam merancang materi visual.
+
+Beberapa prinsip yang relevan untuk presentasi adalah:
+
+| Prinsip | Penjelasan | Contoh penerapan |
+|---|---|---|
+| Coherence | Menghilangkan elemen yang tidak relevan. | Menghapus gambar dekoratif yang tidak berkaitan dengan materi. |
+| Signaling | Memberikan petunjuk pada informasi penting. | Menggunakan warna atau penanda untuk menyoroti hasil utama. |
+| Redundancy | Menghindari penyajian informasi verbal yang berlebihan secara bersamaan. | Tidak menampilkan seluruh naskah presentasi ketika presenter membacakan penjelasan yang sama. |
+| Spatial contiguity | Menempatkan teks dekat dengan visual yang dijelaskan. | Label komponen diagram diletakkan di dekat komponennya. |
+| Temporal contiguity | Menyampaikan penjelasan bersamaan dengan visual terkait. | Menjelaskan diagram arsitektur ketika diagram tersebut ditampilkan. |
+
+Prinsip-prinsip tersebut membantu mengurangi pemrosesan informasi yang tidak diperlukan. Penerapannya tetap perlu mempertimbangkan karakteristik audiens dan jenis materi.
+
+#### Memilih bentuk visualisasi
+
+Jenis visualisasi perlu disesuaikan dengan informasi yang ingin ditampilkan.
+
+| Jenis visualisasi | Kegunaan | Contoh |
+|---|---|---|
+| Bar chart | Membandingkan nilai antar kategori. | Membandingkan jumlah sampel setiap kategori sampah. |
+| Line chart | Menunjukkan perubahan atau tren. | Menampilkan perubahan loss selama proses pelatihan model. |
+| Pie chart | Menunjukkan komposisi bagian terhadap keseluruhan dalam kategori terbatas. | Menampilkan proporsi kategori data. |
+| Diagram alir | Menjelaskan urutan proses. | Menampilkan alur preprocessing hingga klasifikasi. |
+| Diagram arsitektur | Menjelaskan hubungan komponen sistem. | Menunjukkan alur input citra menuju model CNN dan hasil klasifikasi. |
+| Tabel | Menampilkan informasi terstruktur secara rinci. | Membandingkan parameter eksperimen. |
+
+Tidak semua informasi perlu disajikan sebagai grafik. Pemilihan visualisasi harus mempertimbangkan jenis data dan pesan yang ingin disampaikan.
+
+### 7. Hubungan storytelling, TAIDA, dan desain slide
+
+Storytelling, TAIDA, dan desain slide memiliki fungsi yang saling melengkapi.
+
+- Storytelling membantu menyusun alur narasi.
+- TAIDA membantu merancang perjalanan komunikasi berdasarkan audiens dan respons yang diharapkan.
+- Desain slide dan visualisasi membantu menyampaikan informasi secara jelas.
+
+Ketiganya dapat digunakan secara bersamaan untuk menghasilkan presentasi yang terstruktur dan mudah dipahami.
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+### Hubungan konsep presentasi akademik
+
+```mermaid
+flowchart TD
+    A["Tujuan Presentasi Akademik"] --> B["Analisis Audiens"]
+    B --> C["Penyusunan Struktur"]
+    C --> D["Storytelling"]
+    D --> E["Penerapan TAIDA"]
+    E --> F["Desain Slide dan Visualisasi"]
+    F --> G["Penyampaian Presentasi"]
+    G --> H["Evaluasi dan Umpan Balik"]
+    H --> I["Perbaikan Presentasi"]
+    I --> G
+```
+
+**Caption:** Diagram menunjukkan alur penyusunan presentasi akademik. Presenter memulai dengan menentukan tujuan dan menganalisis audiens, kemudian menyusun struktur, narasi, dan strategi komunikasi. Informasi selanjutnya disajikan melalui desain slide dan visualisasi yang relevan. Evaluasi dan umpan balik digunakan untuk memperbaiki kualitas presentasi.
+
+### Peta hubungan storytelling dan TAIDA
+
+| Storytelling | TAIDA | Hubungan |
+|---|---|---|
+| Context | Target dan Attention | Menentukan audiens serta memperkenalkan konteks. |
+| Problem | Attention dan Interest | Menarik perhatian melalui permasalahan yang relevan. |
+| Approach | Interest | Mempertahankan ketertarikan dengan menjelaskan solusi. |
+| Evidence | Desire | Menunjukkan nilai dan kekuatan pendekatan berdasarkan bukti. |
+| Resolution | Action | Menyampaikan kesimpulan dan mendorong respons yang sesuai. |
+
+Hubungan tersebut bersifat pemetaan praktis, bukan kesetaraan definisi yang mutlak. Satu elemen storytelling dapat mendukung lebih dari satu tahap TAIDA.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+### Studi kasus: Presentasi penelitian klasifikasi sampah menggunakan CNN
+
+#### 1. Gambaran kasus
+
+Seorang mahasiswa melakukan penelitian mengenai penggunaan *Convolutional Neural Network* (CNN) untuk mengklasifikasikan sampah berdasarkan citra digital.
+
+Mahasiswa tersebut perlu mempresentasikan hasil penelitiannya kepada dosen dan mahasiswa dalam waktu sekitar 10 menit.
+
+Makalah penelitian memiliki banyak informasi teknis, seperti:
+
+- Latar belakang pengelolaan sampah.
+- Dataset citra sampah.
+- Proses preprocessing.
+- Arsitektur CNN.
+- Proses pelatihan model.
+- Hasil pengujian.
+- Metrik evaluasi.
+- Keterbatasan penelitian.
+
+Tantangannya adalah menyampaikan informasi paling penting tanpa menghilangkan ketepatan ilmiah.
+
+#### 2. Mengidentifikasi informasi utama
+
+Sebelum membuat slide, presenter mengidentifikasi informasi dari makalah.
+
+| Komponen | Informasi yang perlu diambil |
+|---|---|
+| Latar belakang | Permasalahan klasifikasi sampah. |
+| Tujuan | Mengembangkan sistem klasifikasi citra sampah. |
+| Dataset | Sumber, jumlah, dan kategori data berdasarkan makalah. |
+| Metode | Arsitektur CNN dan tahapan pengolahan data. |
+| Evaluasi | Metrik dan hasil pengujian yang benar-benar dilaporkan. |
+| Kesimpulan | Temuan utama dan keterbatasan penelitian. |
+
+Semua angka dan hasil harus diambil dari makalah asli. Jika informasi tidak tersedia, presenter tidak boleh mengarang nilai untuk melengkapi slide.
+
+#### 3. Menentukan audiens
+
+Audiens utama adalah dosen dan mahasiswa yang memiliki pemahaman dasar tentang teknologi informasi.
+
+Dengan demikian, presenter perlu:
+
+- Menjelaskan CNN secara ringkas sebelum membahas arsitektur.
+- Menggunakan diagram untuk menggambarkan alur sistem.
+- Menjelaskan metrik evaluasi yang digunakan.
+- Mempertahankan detail metodologi yang relevan.
+- Menghindari penjelasan teknis yang tidak berkontribusi pada tujuan presentasi.
+
+#### 4. Menerapkan storytelling
+
+Narasi yang digunakan:
+
+- Context: pengelolaan sampah membutuhkan proses identifikasi dan pemilahan.
+- Problem: identifikasi kategori sampah dari citra merupakan permasalahan yang dapat diteliti menggunakan pendekatan computer vision.
+- Approach: penelitian menggunakan CNN untuk mempelajari karakteristik citra.
+- Evidence: hasil eksperimen digunakan untuk mengevaluasi kemampuan model.
+- Resolution: presenter menjelaskan hasil, keterbatasan, dan potensi pengembangan sistem.
+
+#### 5. Menerapkan TAIDA
+
+| Tahap | Penerapan |
+|---|---|
+| Target | Dosen dan mahasiswa bidang teknologi. |
+| Attention | Membuka dengan pertanyaan mengenai kemampuan komputer mengenali jenis sampah. |
+| Interest | Menjelaskan permasalahan dan cara kerja CNN. |
+| Desire | Menunjukkan hasil penelitian serta potensi pemanfaatannya. |
+| Action | Mengajak audiens mengevaluasi hasil dan mendiskusikan pengembangan sistem. |
+
+#### 6. Menyusun rancangan slide
+
+Berikut contoh rancangan presentasi 8 slide untuk durasi sekitar 10 menit.
+
+| Slide | Isi utama | Tujuan |
+|---|---|---|
+| 1. Judul | Judul penelitian dan identitas peneliti. | Memperkenalkan topik. |
+| 2. Latar belakang | Permasalahan pengelolaan sampah. | Membangun konteks. |
+| 3. Rumusan masalah | Tantangan klasifikasi citra sampah. | Menjelaskan masalah penelitian. |
+| 4. Metode | Dataset dan arsitektur CNN. | Menjelaskan pendekatan. |
+| 5. Alur sistem | Diagram preprocessing, training, dan klasifikasi. | Mempermudah pemahaman proses. |
+| 6. Hasil eksperimen | Grafik atau tabel hasil pengujian asli. | Menyampaikan bukti. |
+| 7. Diskusi | Interpretasi hasil dan keterbatasan. | Menjelaskan makna temuan. |
+| 8. Kesimpulan | Ringkasan dan pengembangan selanjutnya. | Menutup presentasi. |
+
+#### 7. Mengevaluasi hasil presentasi
+
+Sebelum presentasi disampaikan, presenter melakukan pemeriksaan:
+
+- Apakah tujuan penelitian sudah dijelaskan?
+- Apakah alur dari permasalahan hingga kesimpulan sudah logis?
+- Apakah setiap klaim didukung bukti?
+- Apakah grafik dan tabel dapat dibaca?
+- Apakah visualisasi sesuai dengan data?
+- Apakah slide tidak terlalu padat?
+- Apakah presentasi sesuai dengan durasi yang tersedia?
+
+Studi kasus ini merupakan ilustrasi pembelajaran. Tidak ada hasil eksperimen atau angka performa model yang diklaim sebagai hasil penelitian nyata.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+### Latihan 1: Pemahaman konsep
+
+**Pertanyaan:**
+
+Jelaskan perbedaan storytelling dan TAIDA dalam konteks presentasi akademik. Berikan satu contoh penerapan keduanya dalam presentasi penelitian teknologi.
+
+**Indikator jawaban benar:**
+
+- Storytelling menjelaskan cara menyusun narasi dan alur informasi.
+- TAIDA menjelaskan tahapan komunikasi berdasarkan target audiens dan respons yang diharapkan.
+- Contoh menunjukkan hubungan antara permasalahan, metode, bukti, dan tindakan yang relevan.
+
+### Latihan 2: Evaluasi desain slide
+
+**Pertanyaan:**
+
+Sebuah slide presentasi penelitian memiliki 3 paragraf panjang, 2 grafik tanpa judul, 5 gambar dekoratif, dan tidak mencantumkan sumber data.
+
+Identifikasi minimal empat masalah dan berikan perbaikannya.
+
+**Indikator jawaban benar:**
+
+1. Paragraf terlalu panjang: ubah menjadi poin utama dan penjelasan lisan.
+2. Grafik tanpa judul: tambahkan judul, label sumbu, satuan, dan keterangan.
+3. Gambar dekoratif tidak relevan: hapus atau ganti dengan visual pendukung.
+4. Sumber data tidak tersedia: cantumkan sumber data yang digunakan.
+5. Hierarki visual tidak jelas: atur ukuran dan penempatan informasi utama.
+
+### Latihan 3: Penerapan TAIDA
+
+**Kasus:**
+
+Kamu diminta mempresentasikan penelitian tentang sistem deteksi penyakit tanaman menggunakan computer vision kepada mahasiswa dan dosen.
+
+Susun penerapan lima tahap TAIDA untuk presentasi tersebut.
+
+**Indikator jawaban benar:**
+
+- Target: mahasiswa dan dosen yang tertarik pada teknologi pertanian.
+- Attention: membuka dengan permasalahan identifikasi penyakit tanaman.
+- Interest: menjelaskan bagaimana computer vision digunakan.
+- Desire: menunjukkan manfaat dan hasil penelitian yang didukung bukti.
+- Action: mengajak audiens berdiskusi tentang pengembangan sistem.
+
+### Latihan 4: Tugas integratif
+
+Pilih satu artikel ilmiah yang membahas penerapan teknologi, misalnya artificial intelligence, machine learning, computer vision, atau data engineering.
+
+Buat rancangan presentasi dengan ketentuan:
+
+1. Identifikasi tujuan dan audiens presentasi.
+2. Ringkas masalah, metode, hasil, dan kesimpulan artikel.
+3. Susun alur storytelling.
+4. Petakan tahap TAIDA.
+5. Buat rancangan minimal lima slide.
+6. Gunakan minimal satu bentuk visualisasi yang relevan.
+7. Cantumkan sumber informasi dan periksa kesesuaian klaim dengan artikel asli.
+
+### Rubrik penilaian latihan integratif
+
+| Kriteria | Bobot |
+|---|---:|
+| Pemahaman isi artikel | 20% |
+| Struktur dan alur presentasi | 20% |
+| Penerapan storytelling dan TAIDA | 20% |
+| Kualitas desain slide dan visualisasi | 20% |
+| Akurasi informasi dan referensi | 20% |
+| **Total** | **100%** |
+
+Rubrik ini merupakan usulan evaluasi pembelajaran untuk artefak K-V02, bukan rubrik resmi penilaian UAS.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+Referensi berikut digunakan sebagai landasan penyusunan materi. Referensi yang membahas multimedia learning mendukung prinsip desain visual, sedangkan sumber mengenai presentasi lisan mendukung struktur dan storytelling.
+
+1. Mayer, R. E. (2017). Using multimedia for e-learning. *Journal of Computer Assisted Learning, 33*(5), 403–423. https://doi.org/10.1111/jcal.12197
+
+   **Relevansi:** Membahas prinsip pembelajaran multimedia, termasuk coherence, signaling, redundancy, spatial contiguity, dan temporal contiguity.
+
+2. Fiorella, L., & Mayer, R. E. (2021). Principles for Reducing Extraneous Processing in Multimedia Learning. Dalam R. E. Mayer & L. Fiorella (Eds.), *The Cambridge Handbook of Multimedia Learning* (hlm. 185–198). Cambridge University Press. https://doi.org/10.1017/9781108894333.019
+
+   **Relevansi:** Menjelaskan prinsip untuk mengurangi pemrosesan informasi yang tidak diperlukan dalam materi multimedia.
+
+3. *Talking the talk: tips for effective oral presentations in biomedical research*. (2022). *American Journal of Physiology-Regulatory, Integrative and Comparative Physiology*. https://doi.org/10.1152/ajpregu.00179.2022
+
+   **Relevansi:** Membahas persiapan presentasi, penyederhanaan cerita penelitian, pengurangan informasi yang tidak diperlukan, dan penyesuaian presentasi dengan audiens.
+
+4. University of Illinois Library. (n.d.). *Presenting Your Research: Getting Started*. https://guides.library.illinois.edu/presentation
+
+   **Relevansi:** Memberikan panduan dalam menyusun presentasi penelitian, memilih informasi utama, membangun pembuka, dan mengakhiri presentasi dengan kesimpulan yang berkaitan dengan narasi awal.
+
+**Catatan mengenai TAIDA:** Penjabaran TAIDA dalam materi ini mengikuti kerangka pembelajaran yang digunakan pada tugas K-V02. Materi ini tidak mengklaim bahwa TAIDA merupakan standar universal presentasi akademik. Definisi dan penerapan akhirnya perlu dicocokkan dengan pedoman atau materi perkuliahan yang diberikan dosen.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+### Penggunaan AI dalam penyusunan materi
+
+AI digunakan sebagai alat bantu dalam proses penyusunan dan pengembangan materi K-V02.
+
+Penggunaan AI meliputi:
+
+1. Membantu menyusun kerangka pembahasan.
+2. Membantu merangkum dan menyederhanakan konsep presentasi akademik.
+3. Membantu mengembangkan contoh penerapan storytelling dan TAIDA.
+4. Membantu menyusun latihan dan indikator evaluasi.
+5. Membantu memeriksa konsistensi struktur dan bahasa.
+
+### Peran dan batasan AI
+
+AI tidak digunakan sebagai pengganti sumber ilmiah primer. Informasi akademik harus tetap diperiksa berdasarkan jurnal, buku, DOI, atau sumber institusi yang relevan.
+
+Hal-hal yang perlu diperiksa oleh mahasiswa:
+
+- Kesesuaian definisi dengan sumber asli.
+- Ketepatan informasi dan referensi.
+- Kebenaran data serta angka yang dicantumkan.
+- Kesesuaian contoh dengan konteks pembelajaran.
+- Tidak adanya klaim yang dibuat tanpa bukti.
+- Kesesuaian hasil akhir dengan pedoman perkuliahan.
+
+### Pengungkapan penggunaan AI
+
+Dalam penyusunan draf artefak ini, ChatGPT (GPT-6) digunakan sebagai alat bantu untuk pengembangan kerangka, penyusunan materi, contoh, latihan, dan penyuntingan bahasa.
+
+Seluruh materi, referensi, dan klaim yang digunakan tetap menjadi tanggung jawab mahasiswa dan perlu diperiksa kembali sebelum artefak diajukan untuk review.
+
+Tidak ada data pribadi, informasi rahasia, atau dokumen internal yang perlu dibagikan kepada AI untuk penyusunan materi ini.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+
+### Status peer review
+
+- Reviewer dari tim lain: Belum ditentukan.
+- Bukti uji: Belum dilakukan.
+- Temuan dan revisi: Menunggu proses peer review.
+- Tautan PR/Issue: Diisi setelah Pull Request dibuat.
+
+### Rencana peer review
+
+Peer review direncanakan dengan melibatkan mahasiswa dari tim lain untuk mengevaluasi kualitas materi K-V02.
+
+Aspek yang akan diperiksa:
+
+1. **Kelengkapan materi:** apakah seluruh konsep penting sudah dijelaskan?
+2. **Kejelasan bahasa:** apakah materi mudah dipahami oleh mahasiswa?
+3. **Ketepatan konsep:** apakah definisi dan penerapan sesuai dengan sumber?
+4. **Kualitas contoh:** apakah contoh relevan dengan bidang teknologi?
+5. **Kualitas latihan:** apakah latihan mengukur pemahaman peserta?
+6. **Referensi:** apakah sumber dapat diakses dan mendukung pembahasan?
+
+### Rencana uji pengguna
+
+Uji pengguna direncanakan dengan meminta beberapa mahasiswa membaca materi dan mencoba latihan yang tersedia.
+
+Hal yang akan dievaluasi:
+
+- Kemudahan memahami materi.
+- Kejelasan hubungan storytelling dan TAIDA.
+- Kemampuan menerapkan konsep pada contoh teknologi.
+- Kesesuaian tingkat kesulitan latihan.
+- Bagian materi yang masih membingungkan.
+
+### Refleksi
+
+Beberapa pertanyaan refleksi yang dapat digunakan setelah proses review:
+
+1. Apakah materi sudah membantu pembaca memahami cara menyusun presentasi akademik?
+2. Bagian mana yang paling sulit dipahami?
+3. Apakah contoh penerapan teknologi sudah cukup relevan?
+4. Apakah kerangka TAIDA dapat diterapkan secara jelas?
+5. Perubahan apa yang perlu dilakukan berdasarkan masukan reviewer?
+
+Hasil peer review, uji pengguna, dan revisi akan dicatat setelah kegiatan tersebut benar-benar dilaksanakan.
+
+## Kesimpulan
+
+Presentasi akademik merupakan keterampilan komunikasi yang membutuhkan pemahaman materi, penyusunan struktur, dan kemampuan menyampaikan informasi secara jelas.
+
+Storytelling membantu membangun alur narasi yang menghubungkan konteks, permasalahan, pendekatan, bukti, dan kesimpulan. TAIDA membantu presenter merancang tahapan komunikasi mulai dari menentukan target audiens hingga mengarahkan respons yang diharapkan. Sementara itu, desain slide dan visualisasi berperan dalam memperjelas informasi serta membantu audiens memahami pesan utama.
+
+Ketiga pendekatan tersebut dapat digunakan secara terpadu untuk menghasilkan presentasi yang sistematis, menarik, dan tetap bertanggung jawab secara akademik.
+
+Pada akhirnya, keberhasilan presentasi tidak hanya ditentukan oleh tampilan slide atau kemampuan berbicara, tetapi juga oleh kemampuan presenter dalam menyampaikan informasi yang benar, relevan, dan dapat dipertanggungjawabkan.
 
 > **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.

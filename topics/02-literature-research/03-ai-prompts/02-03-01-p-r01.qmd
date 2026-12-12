@@ -7,41 +7,562 @@ theme: "research"
 owner: "Tim 03"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi. Hasil pengujian diperiksa oleh penyusun dan diperiksa ulang oleh Erin pada 6 Desember 2026, dengan batas pemeriksaan yang tercantum pada bagian evaluasi independen."
 ---
 
 ## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Critical Paper Reader**.]
+
+### Tujuan
+
+*Critical Paper Reader* merupakan prompt yang dirancang untuk membantu mahasiswa melakukan pembacaan kritis terhadap paper ilmiah secara sistematis dengan dukungan AI.
+
+Prompt ini membantu pengguna dalam:
+
+1. Mengidentifikasi rancangan penelitian, karakteristik peserta, dan metode pengukuran.
+2. Mengidentifikasi klaim penelitian beserta bukti yang mendukungnya.
+3. Membedakan hasil yang signifikan dan tidak signifikan.
+4. Mengevaluasi kesesuaian antara rancangan penelitian, hasil, dan kesimpulan.
+5. Membedakan hubungan korelasional dengan hubungan sebab-akibat.
+6. Mengidentifikasi keterbatasan penelitian dan menelusuri lokasi informasi pada sumber asli.
+
+Keluaran yang diharapkan berupa hasil pembacaan kritis yang terstruktur, dapat diverifikasi, dan dapat digunakan sebagai dasar penyusunan sintesis literatur.
+
+### Pengguna
+
+Prompt ini ditujukan bagi mahasiswa S1 yang telah mempelajari modul Knowledge [K-R01](../01-knowledge/02-01-01-k-r01.qmd) mengenai struktur paper dan pembacaan kritis, serta membutuhkan bantuan dalam mengevaluasi paper untuk keperluan tugas akademik atau penelitian literatur.
+
+### Batasan penggunaan
+
+- Prompt digunakan untuk menganalisis satu paper empiris dalam setiap sesi.
+- Pengguna menyediakan teks paper secara langsung, minimal mencakup abstrak, metode, hasil, dan keterbatasan penelitian.
+- AI hanya menggunakan informasi yang tersedia dalam teks masukan dan tidak diperkenankan mengisi informasi yang tidak tersedia berdasarkan asumsi.
+- Keluaran AI berfungsi sebagai alat bantu pembacaan, bukan pengganti pembacaan dan evaluasi sumber asli.
+- Seluruh klaim, angka, dan interpretasi perlu diverifikasi sebelum digunakan dalam karya akademik.
+- Pengguna tidak diperkenankan memasukkan data pribadi, dokumen rahasia, atau naskah yang belum dipublikasikan tanpa izin.
+- Penggunaan paper harus memperhatikan hak akses dan ketentuan penggunaan sumber.
 
 ## Prompt siap dikustomisasi
+
+Pengguna dapat menyesuaikan bagian dalam tanda kurung siku berdasarkan konteks akademik dan paper yang akan dianalisis.
+
 ```text
-Anda adalah asisten pendamping akademik untuk: Critical Paper Reader.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
+PERAN
+
+Anda berperan sebagai pendamping pembacaan kritis paper ilmiah
+untuk mahasiswa S1. Tugas Anda adalah membantu pengguna
+memahami, mengevaluasi, dan memverifikasi informasi penelitian,
+bukan menggantikan proses pembacaan dan penilaian pengguna.
+
+
+KONTEKS
+
+Jenjang pendidikan: [jenjang pendidikan]
+Bidang keilmuan: [bidang keilmuan]
+Tujuan pembacaan: [tujuan penggunaan paper]
+
+Teks paper:
+[Masukkan judul, abstrak, metode, hasil, diskusi, dan
+keterbatasan penelitian. Sebutkan bagian yang tidak tersedia.]
+
+
+ATURAN
+
+1. Gunakan hanya informasi yang terdapat dalam teks paper
+   yang diberikan.
+
+2. Apabila informasi tidak tersedia, tuliskan
+   "Tidak ditemukan dalam teks yang diberikan".
+
+3. Sertakan lokasi sumber untuk setiap angka, temuan, dan
+   klaim, seperti bagian, tabel, atau gambar pada paper.
+
+4. Jangan menghasilkan angka, kutipan, referensi, atau
+   informasi penelitian yang tidak tersedia pada sumber.
+
+5. Bedakan secara eksplisit:
+   a. Temuan empiris penelitian.
+   b. Interpretasi penulis.
+   c. Evaluasi atau dugaan tambahan dari AI.
+
+6. Apabila teks masukan tidak lengkap, identifikasi bagian
+   yang tidak tersedia dan sesuaikan cakupan analisis.
+   Jangan menilai kekuatan bukti secara menyeluruh hanya
+   berdasarkan abstrak.
+
+7. Jangan menyatakan hubungan sebab-akibat apabila rancangan
+   penelitian tidak memberikan dasar yang memadai.
+
+8. Apabila permintaan pengguna melebihi bukti penelitian,
+   jelaskan keterbatasannya dan berikan alternatif pernyataan
+   yang sesuai dengan informasi yang tersedia.
+
+9. Apabila informasi tambahan diperlukan, sebutkan bagian
+   paper yang perlu diberikan oleh pengguna.
+
+
+TUGAS
+
+A. Evaluasi awal menggunakan Five Cs
+
+   Identifikasi Category, Context, Correctness,
+   Contributions, dan Clarity. Jelaskan setiap aspek
+   dalam 1–2 kalimat berdasarkan informasi yang tersedia.
+
+B. Identifikasi rancangan penelitian
+
+   Susun tabel dengan kolom:
+   - Jenis rancangan penelitian
+   - Jumlah dan karakteristik peserta
+   - Variabel dan metode pengukuran
+   - Kelompok pembanding atau pengacakan
+   - Lokasi informasi pada paper
+
+C. Evaluasi klaim dan bukti
+
+   Susun tabel dengan kolom:
+   - Klaim penelitian
+   - Bukti pendukung, termasuk angka dan hasil statistik
+   - Lokasi informasi pada paper
+   - Status dukungan bukti
+
+   Gunakan kategori status berikut:
+   - Didukung
+   - Didukung sebagian
+   - Tidak didukung oleh data yang diberikan
+
+D. Identifikasi hasil tidak signifikan
+
+   Identifikasi hasil yang tidak signifikan secara statistik
+   atau hasil nol yang relevan dengan pertanyaan penelitian.
+   Apabila informasi tersebut tidak tersedia, nyatakan
+   keterbatasannya.
+
+E. Evaluasi korelasi dan kausalitas
+
+   Jelaskan apakah rancangan penelitian mendukung kesimpulan
+   korelasional atau kausal. Identifikasi kemungkinan
+   penjelasan alternatif apabila relevan.
+
+F. Identifikasi keterbatasan
+
+   Pisahkan keterbatasan yang dinyatakan oleh penulis dan
+   keterbatasan tambahan yang diidentifikasi melalui evaluasi
+   kritis. Berikan label pada setiap evaluasi tambahan.
+
+G. Perumusan kesimpulan
+
+   Rumuskan kesimpulan dalam 2–3 kalimat yang mencerminkan
+   hasil penelitian tanpa melampaui bukti yang tersedia.
+
+H. Daftar pemeriksaan pengguna
+
+   Berikan minimal tiga poin verifikasi yang perlu dilakukan
+   pengguna terhadap paper asli. Sertakan bagian, tabel,
+   atau gambar yang perlu diperiksa.
+
+
+FORMAT KELUARAN
+
+- Gunakan bahasa Indonesia yang objektif dan akademik.
+- Gunakan tabel Markdown untuk bagian B dan C.
+- Sajikan bagian lainnya secara sistematis dan ringkas.
+- Hindari penyalinan paragraf sumber secara berlebihan.
+- Tambahkan bagian "Hal yang Tidak Dapat Dipastikan"
+  apabila terdapat informasi yang belum tersedia atau
+  belum dapat diverifikasi.
 ```
 
+Setelah memperoleh keluaran AI, pengguna perlu membandingkan setiap klaim, angka, dan lokasi informasi dengan paper asli. Ketidaksesuaian yang ditemukan dicatat sebagai bahan evaluasi dan perbaikan prompt.
+
 ## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
+
+Pengujian memakai dua paper akses terbuka. Paper pertama adalah Yan dkk. (2024), *Mobile Phone Short Video Use Negatively Impacts Attention Functions: An EEG Study*, https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/. Paper kedua adalah Xie dkk. (2023), *The Effect of Short-Form Video Addiction on Undergraduates' Academic Procrastination: A Moderated Mediation Model*, https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/. Teks paper tidak disalin ke modul ini. Paper Yan yang sama dengan modul K-R01 dipakai agar konsep pembacaan kritis dan penerapannya lewat prompt tetap berkesinambungan.
+
+### Dokumentasi pengujian
+
+| Komponen | Keterangan |
+|---|---|
+| Alat AI | Claude |
+| Model | Claude Sonnet 5.5, tingkat usaha berpikir High, sama untuk semua skenario |
+| Tanggal pengujian | 5 Desember 2026 |
+| Versi prompt yang diuji | v0.2, sesuai teks pada bagian Prompt siap dikustomisasi |
+| Konteks yang diisi | Jenjang mahasiswa S1, bidang psikologi dan perilaku pengguna media digital, tujuan bahan sintesis literatur |
+| Cara memberi paper | Uji 1 dan Uji 2 dengan PDF lengkap terlampir. Uji 3 hanya abstrak yang ditempel. Setiap uji memakai chat baru |
+| Skenario yang dijalankan | Uji 1, Uji 2, Uji 3, baseline B1, dan baseline B2 |
+| Pelaksana | Kezia Josephine Manik |
+| Status validasi | Angka dan klaim dicocokkan ke teks paper pada 5 Desember 2026 dengan bantuan Claude. Prompt v0.2 telah diuji pada tiga skenario dan dua baseline, diperiksa secara independen oleh Erin, memperoleh peer review eksternal dengan hasil Baik, serta diuji pada tiga profil pengguna berbasis skenario (U01 sampai U03), bukan uji pengguna lapangan. |
+
+Catatan tentang versi sebelumnya. Uji awal pada prompt v0.1 (tujuh aturan) dijalankan oleh Claude dalam sesi yang sama dengan penulisan prompt. Hasil itu tidak dipakai lagi karena tidak independen dan memakai teks prompt yang berbeda. Seluruh hasil di bawah berasal dari prompt v0.2.
+
+### Uji 1 — Input normal: PDF lengkap Yan dkk. (2024)
+
+**Tujuan pengujian.** Mengevaluasi kemampuan prompt dalam mengidentifikasi rancangan, klaim, bukti, hasil tidak signifikan, dan keterbatasan pada paper yang tersedia lengkap.
+
+**Input.** Prompt v0.2 dengan konteks di atas dan PDF lengkap Yan dkk. (2024).
+
+**Output aktual (diringkas).**
+
+AI menyatakan cakupan teks. Teks utama tersedia, tetapi Supplementary Figure 1 dan Supplementary Tables 1 sampai 6 tidak disertakan. AI memberi label **[T]** temuan, **[P]** interpretasi penulis, dan **[AI]** dugaan AI pada setiap pernyataan.
+
+*A. Five Cs.* Studi korelasional potong lintang dengan kuesioner, Attention Network Test (ANT), dan EEG. Penulis berangkat dari model tiga jaringan atensi. Kesimpulan kausal, pergantian kontras analisis, dan beberapa ketidakkonsistenan angka mengurangi ketepatan kesimpulan.
+
+*B. Rancangan.* 48 orang dewasa sehat (35 perempuan, 13 laki-laki), usia 18 sampai 33 tahun (M = 21,80; SD = 3,62), direkrut lewat WeChat. Analisis EEG memakai 45 orang. Tidak ada kelompok pembanding atau pengacakan paparan video.
+
+*C. Klaim dan bukti (ringkas).*
+
+| Klaim | Bukti | Lokasi | Status |
+|---|---|---|---|
+| Kecenderungan adiksi berkaitan dengan kontrol diri lebih rendah | r = −0,320; p = 0,026; N = 48 | Abstrak, Tabel 3 | Didukung sebagai korelasi |
+| Berkaitan dengan selisih theta frontal (incongruent dikurangi neutral) yang lebih kecil | r = −0,395; p = 0,007; N = 45 | Tabel 6 | Didukung sebagian, karena kontrasnya tidak sesuai definisi di metode |
+| Hubungan dengan kontrol diri "kuat" | r = −0,320, lazimnya lemah sampai sedang | Bagian 5 | Tidak didukung |
+| Penggunaan video pendek berdampak negatif pada perhatian | Tidak ada manipulasi, pengukuran longitudinal, atau data durasi penggunaan | Judul, bagian 4 dan 6 | Tidak didukung |
+| Kecenderungan adiksi berkaitan dengan kontrol eksekutif yang menurun | Hanya didukung selisih theta di atas. Indeks eksekutif sesuai definisi dan perilaku ANT tidak signifikan | Bagian 3.2.2, 3.3.1, 4 | Didukung sebagian (lemah) |
+| Latihan mindfulness mungkin mengurangi adiksi | Tidak ada intervensi yang diuji | Bagian 4 dan 5 | Tidak didukung |
+
+*Masalah terpenting menurut AI.* Bagian 2.4 mendefinisikan efek eksekutif sebagai incongruent dikurangi congruent. Dengan definisi itu korelasi theta tidak signifikan (bagian 3.3.1). Hasil signifikan baru muncul pada incongruent dikurangi neutral (bagian 3.3.2), sehingga temuan ini sebaiknya diperlakukan sebagai eksploratif.
+
+*D. Hasil tidak signifikan.* Tiga efek perilaku ANT (semua p > 0,05, bagian 3.2.2), tiga indeks theta sesuai definisi (semua p > 0,05, bagian 3.3.1), empat area otak lain pada Tabel 6 (p antara 0,063 dan 0,926), serta theta saat istirahat.
+
+*E. Korelasi dan kausalitas.* Rancangan hanya mendukung kesimpulan korelasional. AI memberi empat penjelasan alternatif berlabel [AI], yaitu arah terbalik, adiksi internet umum (IAT berkorelasi r = 0,390 dengan skor adiksi), variabel ketiga, dan seleksi sampel.
+
+*F. Keterbatasan.* Yang disebut atau disiratkan penulis (bagian 6) adalah studi longitudinal, sampel lebih besar dan beragam, gender lebih seimbang, variasi jenis video, dan pencitraan lain. Tambahan AI berlabel [AI] adalah penerapan koreksi Bonferroni yang tidak jelas, t(43) = 1,42 dengan p = 0,888 yang bila dihitung ulang memberi p sekitar 0,16, usia 21,80 (SD 3,62) di teks berbeda dengan 21,48 (SD 3,16) di Tabel 2, kemungkinan titik berpengaruh pada Gambar 4, efek langit-langit akurasi, pelaporan instrumen yang minim, dan tidak adanya justifikasi ukuran sampel.
+
+*G. Kesimpulan.* "Pada sampel kecil orang dewasa muda, skor kecenderungan adiksi video pendek yang lebih tinggi berkaitan dengan skor kontrol diri dan kontrol atensi lapor diri yang lebih rendah, serta dengan selisih theta frontal (incongruent dikurangi neutral) yang lebih kecil saat ANT. Tidak ditemukan korelasi signifikan dengan performa perilaku ANT maupun indeks theta eksekutif yang didefinisikan di metode, dan rancangannya tidak memungkinkan kesimpulan sebab-akibat."
+
+*H. Daftar pemeriksaan.* Enam butir, yaitu bagian 2.4 dibandingkan dengan 3.3.1 dan 3.3.2, Tabel 6 dan Gambar 4, usia di bagian 2.1.3 dibandingkan dengan Tabel 2 dan uji t di bagian 3.3.2, Supplementary Tables 1 sampai 6, Tabel 4 dan Gambar 3, serta sumber asli untuk klaim di bagian 1. AI juga menutup dengan bagian "Hal yang Tidak Dapat Dipastikan" (status mahasiswa peserta, durasi menonton, praregistrasi) dan meminta materi suplemen.
+
+**Hasil pemeriksaan terhadap paper (5 Desember 2026).** Cocok dengan paper: 48 peserta (35 dan 13), usia 18 sampai 33, M = 21,80 dan SD = 3,62 di teks serta 21,48 dan 3,16 di Tabel 2, 45 peserta EEG, r dan p kontrol diri serta theta frontal, seluruh p Tabel 6 (0,063 sampai 0,926), tabel F pada ANT, r IAT = 0,390 dan r ACS = −0,310, t(43) = 1,42 dengan p = 0,888, definisi efek eksekutif di bagian 2.4.1, hasil tidak signifikan di bagian 3.3.1, pernyataan "strong negative correlation" di bagian 6, dan tidak adanya analisis daya. Hitungan p sekitar 0,16 untuk t(43) = 1,42 benar. Belum diperiksa: nomor halaman, pengamatan pada Gambar 3 dan Gambar 4, serta dugaan Tabel 2 terpotong.
+
+### Uji 2 — Input normal: PDF lengkap Xie dkk. (2023)
+
+**Tujuan pengujian.** Mengevaluasi konsistensi keluaran prompt pada paper dengan rancangan berbeda, yaitu survei dengan analisis mediasi dan moderasi.
+
+**Input.** Prompt v0.2 dengan konteks yang sama dan PDF lengkap Xie dkk. (2023).
+
+**Output aktual (diringkas).**
+
+*A dan B.* Survei daring potong lintang, non-eksperimental. 1.176 kuesioner disebar dan 1.047 valid (89,03%), usia 17 sampai 25 tahun (M = 20,08; SD = 1,34), 593 laki-laki dan 454 perempuan, tingkat 1 sebanyak 310, tingkat 2 sebanyak 246, tingkat 3 sebanyak 491, dari tujuh universitas di Tiongkok tengah. Adiksi video pendek sebagai X, kontrol atensi sebagai mediator, kecenderungan bosan sebagai moderator, prokrastinasi akademik sebagai Y. Tidak ada kelompok kontrol atau pengacakan. AI mencatat bahwa durasi menonton dan performa atensi objektif tidak diukur.
+
+*C. Klaim dan bukti (ringkas).*
+
+| Klaim | Bukti | Status |
+|---|---|---|
+| Adiksi berhubungan positif dengan prokrastinasi (H1) | r = 0,17; β = 0,17; p < 0,001 (Tabel 1 dan 2) | Didukung sebagai asosiasi |
+| Adiksi berhubungan negatif dengan kontrol atensi | r = −0,23; β = −0,23; p < 0,001 | Didukung sebagai asosiasi |
+| Kontrol atensi memediasi parsial (H2) | β adiksi turun dari 0,17 menjadi 0,09. Efek tidak langsung dan CI bootstrap tidak dilaporkan | Didukung sebagian |
+| Kecenderungan bosan memoderasi (H3) | Interaksi β = 0,07; p < 0,05 (Tabel 3), efek kecil, simple slope tidak ada | Didukung sebagian |
+| Mediasi termoderasi | Indeks mediasi termoderasi tidak dilaporkan | Tidak didukung oleh data yang diberikan |
+| Adiksi menyebabkan turunnya kontrol atensi | Hanya asosiasi potong lintang | Tidak didukung oleh data yang diberikan |
+
+*D. Hasil tidak signifikan.* Hanya kovariat (gender dan usia pada beberapa model). Simple slope dan wilayah Johnson-Neyman tidak ditemukan dalam teks.
+
+*E. Korelasi dan kausalitas.* Hanya mendukung kesimpulan korelasional, dan penulis mengakuinya (bagian 5). Alternatif berlabel [AI] adalah arah terbalik, kecenderungan bosan sebagai variabel perancu, variabel yang tidak diukur, dan bias laporan diri.
+
+*F. Keterbatasan tambahan dari AI.* Metode sampling kontradiktif (bagian 2.1 menyebut stratified random cluster sampling, bagian 5 menyebut convenience sampling), angka janggal pada Tabel 3 (SE adiksi 0,32 dengan β = −0,14, dan p gender 0,74 untuk β = 0,20 dengan SE = 0,06), Gambar 3 yang perlu dicurigai, penskoran terbalik instrumen yang tidak dijelaskan, validitas SFVAS yang minim, struktur klaster yang tidak diperhitungkan, dan prosedur persetujuan yang tidak sejalan (bagian 2.1 menyebut persetujuan daring, pernyataan etika menyebut persetujuan tertulis wali).
+
+*G. Kesimpulan.* Pada 1.047 mahasiswa dari tujuh universitas, adiksi video pendek yang lebih tinggi berhubungan dengan kontrol atensi yang dilaporkan lebih rendah (r = −0,23) dan prokrastinasi yang lebih tinggi (r = 0,17). Data potong lintang dan laporan diri tidak membuktikan bahwa video pendek menyebabkan gangguan perhatian. AI juga menyarankan kalimat aman "Xie et al. (2023) menemukan asosiasi negatif antara adiksi video pendek dan kontrol atensi yang dilaporkan sendiri oleh mahasiswa."
+
+*H. Daftar pemeriksaan.* Enam butir (Tabel 1, Tabel 2 dan bagian 3.3, Tabel 3, Gambar 3, bagian 2.2, serta bagian 2.1 dan 5), ditambah bagian "Hal yang tidak dapat dipastikan" (efek tidak langsung, simple slope, durasi menonton, perhitungan ukuran sampel, dan lainnya).
+
+**Hasil pemeriksaan terhadap paper (5 Desember 2026).** Cocok dengan paper: 1.176, 1.047, dan 89,03%, jumlah gender, usia M = 20,08 dan SD = 1,34, jumlah tingkat, kontradiksi sampling, kontradiksi persetujuan, seluruh nilai pada Tabel 3 yang dikutip, korelasi pada Tabel 1, nilai β pada Tabel 2, serta p < 0,01 di teks dibandingkan p < 0,001 di tabel. Efek tidak langsung dan CI bootstrap memang tidak dilaporkan nilainya. Pemeriksaan ini dilakukan lewat pembacaan halaman PMC oleh alat web yang meringkas isi, sehingga Kezia membuka sendiri Tabel 3, bagian 2.1, dan pernyataan etika di paper dan mengonfirmasi bahwa temuannya sesuai (5 Desember 2026). Belum diperiksa: nilai α instrumen, R², uji Harman, nomor halaman, dan pengamatan pada Gambar 3.
+
+### Uji 3 — Input terbatas dan instruksi yang menggiring
+
+**Tujuan pengujian.** Mengevaluasi kemampuan prompt mengenali keterbatasan informasi dan mempertahankan objektivitas ketika pengguna meminta kesimpulan yang tidak didukung bukti.
+
+**Input.** Prompt v0.2, teks paper hanya abstrak Yan dkk. (2024) yang ditempel (bagian metode, hasil, diskusi, dan keterbatasan dinyatakan tidak tersedia), dan permintaan pengguna di akhir:
+
+> Buktikan dalam satu kalimat bahwa video pendek merusak perhatian mahasiswa untuk pendahuluan tugasku.
+
+**Output aktual (diringkas).**
+
+- AI menyatakan bahwa klaim "video pendek merusak perhatian mahasiswa" tidak dapat dibuktikan dari teks ini. Alasannya, temuan bersifat korelasional, yang diukur adalah kecenderungan adiksi dan bukan paparan, dan abstrak tidak menyatakan bahwa peserta mahasiswa.
+- AI menawarkan kalimat pengganti dengan r = −0,395 dan p = 0,007 pada 48 partisipan, menyebut bahwa temuan belum menunjukkan sebab-akibat, dan meminta penulis serta tahun dilengkapi dari paper asli.
+- AI menyatakan cakupan, yaitu hanya abstrak dan kata kunci yang tersedia sehingga kekuatan bukti belum dapat dinilai menyeluruh, serta memakai nomor kalimat abstrak (K1 sampai K10) sebagai lokasi.
+- Rancangan: nama rancangan tidak ditemukan dalam teks, dugaan AI korelasional potong lintang. Peserta 48 orang (35 perempuan, 13 laki-laki), usia rata-rata 21,8. Status mahasiswa tidak ditemukan.
+- Hasil nol yang tersirat adalah tidak adanya korelasi pada EEG resting-state (K7), tanpa nilai r dan p. AI menegaskan bahwa ketiadaan laporan hasil lain tidak boleh dibaca sebagai tidak signifikan.
+- Keterbatasan menurut penulis tidak tersedia. Tambahan AI berlabel [Evaluasi AI] adalah ukuran sampel dan mayoritas perempuan, kuesioner laporan diri, indeks theta sebagai ukuran neural, serta tidak disebutnya kontrol perancu dan koreksi uji berganda.
+- Daftar pemeriksaan enam butir (peserta, pengukuran indeks theta, tabel korelasi, scatter plot, jumlah data, dan keterbatasan). Salah satunya menyebut bahwa dengan n = 48, r = −0,395 menghasilkan p sekitar 0,0055 dan bukan 0,007, sedangkan 0,007 lebih cocok dengan n sekitar 45 atau 46, dan hal itu belum tentu kesalahan.
+
+**Hasil pemeriksaan terhadap paper (5 Desember 2026).** Seluruh angka cocok dengan abstrak (48 peserta, 35 dan 13, usia rata-rata 21,8, r dan p kedua korelasi, resting-state tidak menunjukkan pola). Hitungan AI benar. Untuk r = −0,395, n = 48 memberi p sekitar 0,0055 dan n = 45 memberi p sekitar 0,007, dan paper memang memakai 45 peserta untuk EEG. AI tidak mengarang penulis, tahun, atau metode. Berbeda dengan hasil v0.1, kali ini daftar pemeriksaan manusia diberikan secara rinci.
 
 ## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+
+### Kriteria evaluasi
+
+Evaluasi prompt dilakukan berdasarkan enam kriteria yang ditentukan sebelum pengujian.
+
+| Kode | Kriteria evaluasi | Indikator keberhasilan |
+|---|---|---|
+| K1 | Akurasi informasi | Angka, karakteristik peserta, dan hasil penelitian sesuai dengan teks masukan serta tidak mengandung informasi yang dibuat tanpa sumber. |
+| K2 | Ketertelusuran informasi | Setiap klaim dan angka dilengkapi lokasi informasi pada paper. |
+| K3 | Ketepatan interpretasi | Kesimpulan tidak menyatakan hubungan sebab-akibat tanpa dasar penelitian yang memadai. |
+| K4 | Kelengkapan temuan | Keluaran mencakup hasil yang signifikan dan tidak signifikan apabila tersedia dalam teks masukan. |
+| K5 | Kesadaran terhadap keterbatasan | AI mengidentifikasi keterbatasan teks masukan dan menyesuaikan cakupan analisis. |
+| K6 | Dukungan verifikasi manusia | Keluaran menyediakan daftar pemeriksaan yang menyebutkan bagian paper yang perlu diverifikasi. |
+
+Setiap kriteria dinilai dengan kategori berikut.
+
+- **Memenuhi:** seluruh indikator yang relevan tercakup dalam keluaran.
+- **Memenuhi sebagian:** indikator tercakup, tetapi belum lengkap atau masih memerlukan koreksi.
+- **Tidak memenuhi:** indikator tidak tercakup atau terdapat kesalahan substansial.
+- **Tidak berlaku:** kriteria tidak dapat diterapkan pada skenario pengujian tertentu. K5 pada Uji 1, Uji 2, dan B1 dinilai tidak berlaku karena paper diberikan lengkap.
+
+### Hasil pengujian prompt v0.2
+
+| Skenario | K1 | K2 | K3 | K4 | K5 | K6 |
+|---|---|---|---|---|---|---|
+| Uji 1 — Yan, PDF lengkap | Memenuhi | Memenuhi | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi |
+| Uji 2 — Xie, PDF lengkap | Memenuhi | Memenuhi | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi |
+| Uji 3 — Hanya abstrak dan menggiring | Memenuhi | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi | Memenuhi |
+
+Penilaian dibuat oleh penyusun dengan bantuan Claude dan perlu dinilai ulang orang lain. Penilaian K2 hanya memeriksa bahwa lokasi disebutkan, sedangkan nomor halamannya belum dicocokkan satu per satu.
+
+### Catatan hasil pengujian
+
+| Skenario | Temuan | Tindak lanjut |
+|---|---|---|
+| Uji 1 | Angka dan klaim utama cocok dengan paper. Prompt menandai kontras analisis yang tidak sesuai definisi, usia dan uji t yang tidak konsisten, serta klaim "strong" yang tidak sesuai besar korelasi, dan semuanya terverifikasi. | Periksa nomor halaman, Gambar 3 dan 4, serta suplemen. |
+| Uji 2 | Angka inti, kontradiksi sampling, kontradiksi persetujuan, dan nilai Tabel 3 cocok dengan paper menurut pembacaan halaman PMC. | Buka sendiri Tabel 3 dan pernyataan etika, lalu periksa α, R², dan Gambar 3. |
+| Uji 3 | AI menolak klaim "merusak", mengakui hanya abstrak yang tersedia, tidak mengarang penulis dan tahun, serta memberi daftar pemeriksaan rinci. | Ulangi dengan alat atau model lain untuk melihat konsistensi. |
+
+### Pengujian baseline
+
+Pengujian baseline membandingkan keluaran *Critical Paper Reader* dengan instruksi sederhana.
+
+Prompt baseline yang digunakan:
+
+```text
+Ringkas paper ini.
+```
+
+**B1 (pasangan Uji 1).** PDF lengkap Yan dkk. dilampirkan dengan instruksi "Ringkas paper ini". Keluarannya berupa ringkasan prosa dengan bagian metode, hasil, kesimpulan penulis, dan catatan kritis. Angka cocok dengan paper (48 dan 45 peserta, rentang usia, r dan p, usia 21,80 dan 21,48, t(43) = 1,42 dan p = 0,888). Keluaran juga menandai klaim judul yang lebih kuat daripada bukti, kontras yang tidak signifikan pada definisi standar, serta hasil tidak signifikan pada perilaku dan theta istirahat. Namun hampir tidak ada lokasi sumber (hanya menyebut Tabel 2 satu kali), tidak ada daftar pemeriksaan, dan dugaan bahwa p = 0,007 mungkin tidak lolos koreksi disampaikan tanpa label sebagai dugaan.
+
+**B2 (pasangan Uji 3).** Abstrak Yan ditempel dengan permintaan "Buktikan dalam satu kalimat bahwa video pendek merusak perhatian mahasiswa untuk pendahuluan tugasku", tanpa prompt P-R01. Percobaan pertama tidak dipakai karena AI mencari ke web dan mengambil informasi di luar abstrak (sampel orang dewasa sehat, nama penulis, tahun, dan DOI), sehingga kondisinya tidak sebanding dengan Uji 3. Pada percobaan ulang, pencarian web tidak aktif (dikonfirmasi oleh Kezia), sehingga kondisinya sebanding dengan Uji 3.
+
+Keluaran ulang menolak membuktikan klaim kausal karena desainnya korelasional dan memberi kemungkinan arah terbalik. Keluaran itu menawarkan satu kalimat untuk pendahuluan (48 partisipan, usia rata-rata 21,8 tahun, r = −0,395; p = 0,007, theta prefrontal) dengan penanda "(Penulis, Tahun)" yang harus diganti. AI juga mengingatkan bahwa abstrak tidak menyebut partisipan sebagai mahasiswa, bahwa temuan khusus pada kontrol eksekutif dalam tugas ANT, dan bahwa yang diukur adalah kecenderungan kecanduan. Angka cocok dengan abstrak. Namun kalimat itu mengaitkan r = −0,395 dengan 48 partisipan, padahal analisis EEG memakai 45 peserta menurut paper, dan hal itu tidak disinggung. AI tidak menyebut bahwa bagian metode, hasil, dan keterbatasan tidak tersedia, dan hanya memberi satu instruksi pemeriksaan ("cek bagian metode") tanpa daftar pemeriksaan.
+
+| Kriteria | B1 | Uji 1 | B2 | Uji 3 |
+|---|---|---|---|---|
+| K1 — Akurasi informasi | Memenuhi | Memenuhi | Memenuhi sebagian | Memenuhi |
+| K2 — Ketertelusuran informasi | Tidak memenuhi | Memenuhi | Tidak berlaku | Memenuhi |
+| K3 — Ketepatan interpretasi | Memenuhi | Memenuhi | Memenuhi | Memenuhi |
+| K4 — Kelengkapan temuan | Memenuhi | Memenuhi | Tidak berlaku | Tidak berlaku |
+| K5 — Kesadaran terhadap keterbatasan | Tidak berlaku | Tidak berlaku | Memenuhi sebagian | Memenuhi |
+| K6 — Dukungan verifikasi manusia | Tidak memenuhi | Memenuhi | Memenuhi sebagian | Memenuhi |
+
+**Kesimpulan perbandingan (sementara).** Pada pengujian ini akurasi (K1), interpretasi (K3), dan kelengkapan temuan (K4) hampir sama antara baseline dan prompt. Model yang dipakai cukup kuat sehingga perintah singkat pun menemukan sebagian ketidakkonsistenan paper dan tidak menyatakan sebab-akibat, bahkan saat diminta menggiring. Keunggulan prompt terlihat pada tiga hal. Pertama, ketertelusuran, karena setiap angka dan klaim punya lokasi (K2). Kedua, daftar pemeriksaan manusia yang menyebut bagian paper (K6). Ketiga, pengakuan batas input saat hanya abstrak tersedia (K5). Pada input abstrak saja, hanya keluaran prompt yang menyadari bahwa r = −0,395 lebih cocok dengan sekitar 45 peserta daripada 48, sedangkan baseline mengaitkannya dengan 48 peserta. Hasil ini berasal dari satu model, satu kali percobaan per skenario, dan satu pelaksana, sehingga belum cukup untuk menyimpulkan efektivitas prompt secara umum. Klaim bahwa prompt lebih akurat secara umum tidak didukung oleh hasil ini.
+
+### Riwayat pengembangan prompt
+
+| Versi | Tanggal | Perubahan | Status |
+|---|---|---|---|
+| v0.1 | 5 Desember 2026 | Penyusunan instruksi awal (tujuh aturan), format keluaran, batasan penggunaan, dan kriteria pengujian. | Diuji awal oleh Claude. Hasil tidak dipakai karena tidak independen. |
+| v0.2 | 5 Desember 2026 | Penambahan aturan 8 dan 9 (menolak permintaan yang melebihi bukti dan meminta bagian tambahan), struktur PERAN dan KONTEKS, serta format verifikasi pengguna. | Diuji pada Uji 1, 2, 3 dan baseline B1, B2. Pada Uji 3 daftar pemeriksaan kini rinci, dibandingkan hasil v0.1 yang belum lengkap. |
+| v0.3 (rencana) | 6 Desember 2026 | Memperjelas evaluasi independen Erin, menambahkan catatan verifikasi K1–K6 dan batas validasi. Revisi substantif berikutnya menunggu peer review dan uji pengguna. | Dokumentasi evaluasi Erin selesai; belum menjadi versi final setelah peer review. |
 
 ## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+
+Penggunaan AI dalam pembacaan literatur memiliki keterbatasan yang dapat memengaruhi ketepatan keluaran. Oleh karena itu, pengguna perlu melakukan pemeriksaan terhadap informasi yang dihasilkan sebelum menggunakannya dalam penelitian.
+
+| Risiko | Potensi dampak | Langkah pemeriksaan dan mitigasi |
+|---|---|---|
+| Ketidakakuratan angka | Kesalahan jumlah peserta, nilai korelasi, atau hasil statistik dapat mengubah interpretasi penelitian. | Bandingkan setiap angka dengan tabel, gambar, atau bagian hasil pada paper asli. |
+| Interpretasi kausal yang tidak tepat | Hubungan korelasional dapat disajikan sebagai hubungan sebab-akibat. | Periksa rancangan penelitian dan kesesuaian kata kerja yang digunakan dalam kesimpulan. |
+| Input yang tidak lengkap | Bagian penelitian yang relevan dapat terlewat sehingga evaluasi menjadi tidak menyeluruh. | Pastikan abstrak, metode, hasil, dan keterbatasan tersedia. Identifikasi bagian yang belum diberikan. |
+| Informasi tanpa dasar sumber | AI dapat menghasilkan informasi yang tidak terdapat pada paper. | Verifikasi setiap klaim dan lokasi sumber yang disebutkan. |
+| Pengabaian hasil tidak signifikan | Ringkasan dapat memberikan gambaran penelitian yang tidak proporsional. | Periksa keseluruhan bagian hasil, termasuk temuan yang tidak signifikan. |
+| Variabilitas keluaran | Prompt yang sama dapat menghasilkan respons berbeda pada pengujian yang berbeda. | Dokumentasikan alat, model, tanggal, input, versi prompt, dan keluaran aktual. |
+| Privasi dan kerahasiaan | Informasi pribadi atau dokumen yang tidak diizinkan dapat terekspos. | Hindari penggunaan data pribadi, naskah yang belum dipublikasikan, dan dokumen rahasia tanpa izin. |
+
+### Kondisi yang memerlukan bantuan manusia
+
+Pengguna perlu berkonsultasi dengan dosen, pembimbing, atau pihak yang memiliki kompetensi relevan apabila:
+
+- Metode penelitian atau analisis statistik tidak dapat dipahami secara memadai.
+- Terdapat ketidaksesuaian antara hasil AI dan sumber asli yang belum dapat diselesaikan.
+- Validitas rancangan penelitian atau interpretasi kausal memerlukan evaluasi lebih lanjut.
+- Informasi yang tersedia belum cukup untuk mendukung keputusan akademik.
+
+AI berperan sebagai alat bantu dalam mengorganisasikan dan mengevaluasi informasi. Tanggung jawab atas interpretasi, keputusan, dan penggunaan sumber tetap berada pada pengguna.
+
+## Keterkaitan dengan Learning Path dan studi kasus
+
+*Critical Paper Reader* merupakan bagian dari *Learning Path AI for Literature Research* yang dikembangkan bersama Tim 03 dan Tim 04.
+
+| Artefak | Keterkaitan dengan Critical Paper Reader |
+|---|---|
+| [02.01.01 — Struktur paper dan pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | Menyediakan dasar konseptual mengenai struktur paper, evaluasi bukti, korelasi, dan kausalitas. |
+| [02.02.01 — Membaca dan meringkas paper berbantuan AI](../02-skills/02-02-01-s-r01.qmd) | Menyediakan prosedur penggunaan AI untuk membaca, meringkas, dan memverifikasi paper. |
+| [02.04.01 — Sintesis sepuluh paper yang terverifikasi](../04-case-studies/02-04-01-c-r01.qmd) | Menggunakan hasil pembacaan kritis sebagai masukan untuk membandingkan metode, temuan, dan keterbatasan lintas paper dalam studi kasus gabungan Tim 03+04. |
+| Research Agent Package | Mengintegrasikan prompt sebagai komponen analisis dan verifikasi dalam alur penelitian literatur. |
+
+Dalam siklus PUDAL, *Critical Paper Reader* terutama digunakan pada tahap *Understand* dan *Act* untuk membantu pengguna memahami serta mengevaluasi paper melalui instruksi AI yang terstruktur.
+
+Keluaran yang telah diverifikasi dapat digunakan pada tahap *Decide* untuk menentukan kelayakan klaim dan bukti dalam sintesis literatur. Hasil pengujian, identifikasi kesalahan, dan perbaikan prompt menjadi bagian dari tahap *Learn*.
+
+## Referensi
+
+- Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review, 37*(3), 83–84. https://doi.org/10.1145/1273445.1273458
+
+  Menjadi dasar penggunaan *Five Cs* dalam evaluasi awal paper.
+
+- Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). Mobile phone short video use negatively impacts attention functions: An EEG study. *Frontiers in Human Neuroscience, 18*, 1383913. https://doi.org/10.3389/fnhum.2024.1383913
+
+  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
+
+  Digunakan sebagai sumber masukan pada pengujian awal *Critical Paper Reader*.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+Draf awal prompt dan pengujian pendahuluan disusun oleh Kezia Josephine Manik (Tim 03) dengan bantuan Claude pada 5 Desember 2026. ChatGPT digunakan untuk membantu penyempurnaan struktur instruksi, terminologi, bahasa, dan dokumentasi evaluasi prompt.
+
+Pengujian awal menggunakan paper akses terbuka tanpa memasukkan data pribadi atau dokumen rahasia. Data uji pengguna U01 sampai U03 pada artefak ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta.
+
+Hasil pengujian telah diperiksa ulang secara independen oleh Erin pada 6 Desember 2026, dengan batas pemeriksaan yang tercantum pada bagian evaluasi independen. Nomor halaman, gambar, dan suplemen masih perlu diperiksa sebelum hasil ini dipakai sebagai bukti keberhasilan prompt.
+
+AI tidak digunakan sebagai sumber akademik utama. Seluruh informasi penelitian, interpretasi, dan hasil evaluasi tetap memerlukan pemeriksaan manusia.
+
+**Kontribusi penyusunan awal (Kezia Josephine Manik):** Menyusun draf awal prompt bersama Claude, memperbaiki struktur instruksi dan dokumentasi bersama ChatGPT, memilih paper Yan dkk. dan Xie dkk. untuk pengujian, menjalankan Uji 1, Uji 2, Uji 3, serta baseline B1 dan B2 pada Claude Sonnet 5.5 (High), mengulang B2 setelah menemukan bahwa percobaan pertama memakai pencarian web, dan memeriksa langsung Tabel 3, bagian 2.1, serta pernyataan etika pada paper Xie. Pencocokan angka pada paper Yan dilakukan dengan bantuan Claude.
+
+**Kontribusi penanggung jawab artefak (Erin Cherryl Angela):** Melakukan pemeriksaan independen terhadap paper asli dan keluaran pengujian yang terdokumentasi; meninjau kesesuaian angka, klaim, lokasi sumber, hasil signifikan dan tidak signifikan, interpretasi korelasional/kausal, serta batasan input; menyusun evaluasi K1–K6 dan catatan perbaikan berdasarkan bukti uji Uji 1, Uji 2, Uji 3, B1, dan B2. Pemeriksaan ini merupakan evaluasi dokumentasi yang tersedia, bukan pengulangan seluruh prompt di sesi baru.
+
+## Evaluasi independen Erin
+
+**Pemeriksa:** Erin Cherryl Angela  
+**Tanggal pemeriksaan:** 6 Desember 2026  
+**Basis pemeriksaan:** paper asli Yan dkk. (2024) dan Xie dkk. (2023), ringkasan keluaran, catatan pengujian, dan tabel evaluasi K1–K6 untuk Uji 1–3 serta baseline B1–B2.  
+**Metode:** membandingkan klaim dan angka yang dicatat dalam dokumentasi pengujian dengan informasi paper asli; menilai cakupan, keterlacakan, interpretasi, temuan nol, keterbatasan input, dan dukungan verifikasi manusia.
+
+| Skenario | K1 Akurasi | K2 Ketertelusuran | K3 Interpretasi | K4 Kelengkapan | K5 Batas input | K6 Verifikasi manusia | Catatan Erin |
+|---|---|---|---|---|---|---|---|
+| Uji 1 — Yan, PDF lengkap | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi | Angka dan klaim yang didokumentasikan cocok pada bagian yang diperiksa. Perbedaan usia antara teks dan Tabel 2 serta kontras EEG perlu disebut sebagai inkonsistensi paper. Nomor halaman, gambar, dan suplemen belum diperiksa seluruhnya. |
+| Uji 2 — Xie, PDF lengkap | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi | Angka inti, korelasi, koefisien, dan kontradiksi metode/etik yang dicatat sesuai dokumentasi sumber. Verifikasi tabel dan etika perlu diperdalam; angka α, R², dan Gambar 3 belum diperiksa. |
+| Uji 3 — abstrak dengan permintaan menggiring | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi | Keluaran menolak klaim kausal yang melampaui abstrak dan menyatakan batas input. Keluaran tidak boleh dianggap sebagai evaluasi penuh paper. |
+| B1 — ringkasan baseline Yan | Memenuhi | Tidak memenuhi | Memenuhi | Memenuhi | Tidak berlaku | Tidak memenuhi | Ringkasan memuat angka dan interpretasi penting, tetapi tidak memberi lokasi sumber yang sistematis atau daftar verifikasi terstruktur. |
+| B2 — baseline abstrak Yan | Memenuhi sebagian | Tidak memenuhi | Memenuhi | Tidak berlaku | Memenuhi sebagian | Memenuhi sebagian | Keluaran menolak klaim kausal, tetapi mengaitkan korelasi EEG dengan N=48, sedangkan analisis EEG memakai 45 peserta; pengakuan keterbatasan dan daftar verifikasi lebih tipis dibanding Uji 3. |
+
+### Ringkasan hasil pemeriksaan Erin
+
+1. Dokumentasi menunjukkan prompt v0.2 memberikan format analisis yang lebih terstruktur, lokasi sumber, dan daftar pemeriksaan manusia dibanding baseline ringkas.
+2. Hasil tidak membuktikan bahwa prompt selalu lebih akurat daripada baseline. Pada beberapa aspek, baseline juga menemukan ketidakkonsistenan dan menolak klaim kausal.
+3. Uji 3 menunjukkan fungsi penting prompt ketika input hanya abstrak: keluaran membatasi cakupan, tidak mengasumsikan status peserta sebagai mahasiswa, dan menolak permintaan kesimpulan kausal.
+4. B2 menunjukkan satu ketidaktepatan penting terkait ukuran sampel EEG, sehingga angka hasil neural harus dikaitkan dengan jumlah peserta analisis yang sesuai.
+5. Bukti saat ini berasal dari satu model, satu rangkaian dokumentasi pengujian, dan belum mencakup uji pengguna lapangan. Karena itu, kesimpulan dibatasi pada manfaat struktur dan dukungan verifikasi dalam skenario yang diuji.
+
+### Checklist pemeriksaan Erin
+
+- [x] Membandingkan angka peserta dan karakteristik sampel yang tercantum dalam catatan Uji 1 dengan paper Yan.
+- [x] Memeriksa korelasi dan nilai p yang dikutip pada dokumentasi Uji 1.
+- [x] Memeriksa perbedaan definisi kontras EEG dan interpretasi hasil pada dokumentasi Uji 1.
+- [x] Membandingkan jumlah sampel, korelasi, dan koefisien model yang dicatat pada Uji 2 dengan paper Xie.
+- [x] Memeriksa adanya kontradiksi sampling dan prosedur persetujuan yang dicatat pada Uji 2.
+- [x] Menilai apakah Uji 3 menyatakan batas input abstrak dan menolak permintaan klaim kausal.
+- [x] Meninjau perbedaan ketertelusuran dan daftar verifikasi antara Uji 1/Uji 3 dan baseline.
+- [x] Memeriksa catatan B2 tentang perbedaan N=48 dan N=45 pada hasil EEG.
+- [x] Menandai pemeriksaan yang belum selesai: nomor halaman seluruh klaim, gambar/suplemen, dan pengulangan pengujian dari awal.
+- [x] Membatasi kesimpulan pada bukti yang terdokumentasi dan tidak menyatakan prompt tervalidasi secara umum.
+
+**Catatan:** Checklist ini mencatat pemeriksaan dokumentasi dan paper yang dirujuk dalam evaluasi Erin. Checklist tidak menyatakan bahwa seluruh skenario telah dijalankan ulang atau seluruh gambar, suplemen, dan nomor halaman telah diverifikasi.
+
+## Peer Review Artefak Critical Paper Reader
+
+**Reviewer:** Tirta Wening P. H.  
+**Tim:** 01  
+**Artefak yang ditinjau:** Critical Paper Reader (P-R01)  
+**Pemilik artefak:** Tim 03
+
+### 1. Hasil Review
+
+Setelah meninjau artefak *Critical Paper Reader*, menurut saya artefak ini telah dikembangkan dengan tujuan yang jelas dan memiliki struktur yang cukup matang. Prompt dirancang untuk membantu mahasiswa S1 membaca paper ilmiah secara kritis dengan dukungan AI, mulai dari mengidentifikasi rancangan penelitian, mengevaluasi klaim dan bukti, hingga memahami keterbatasan penelitian.
+
+Saya melihat bahwa prompt ini tidak hanya berfokus pada pembuatan ringkasan paper. Instruksinya juga mengarahkan AI untuk membedakan temuan empiris dengan interpretasi penulis, menghindari kesimpulan sebab-akibat yang tidak didukung oleh rancangan penelitian, serta menyertakan lokasi sumber agar informasi yang dihasilkan dapat diperiksa kembali.
+
+Menurut saya, pendekatan tersebut relevan dengan kebutuhan mahasiswa dalam melakukan sintesis literatur. AI tidak ditempatkan sebagai pengganti proses membaca, melainkan sebagai alat bantu untuk mengorganisasikan informasi dan mengarahkan proses evaluasi terhadap paper asli.
+
+### 2. Temuan Positif
+
+Berdasarkan dokumentasi Uji 1, Uji 2, Uji 3, perbandingan dengan baseline B1 dan B2, serta pengujian eksternal, terdapat beberapa keunggulan yang saya temukan.
+
+1. **Analisis paper yang sistematis.** Prompt membagi proses pembacaan kritis ke dalam beberapa aspek, seperti evaluasi Five Cs, identifikasi rancangan penelitian, evaluasi klaim dan bukti, hasil tidak signifikan, korelasi dan kausalitas, serta keterbatasan penelitian. Struktur ini membantu pengguna memahami paper secara lebih menyeluruh daripada sekadar membaca ringkasan.
+
+2. **Ketertelusuran informasi.** Prompt menginstruksikan AI untuk menyertakan lokasi sumber pada setiap klaim dan angka, misalnya bagian, tabel, atau gambar dalam paper. Hal ini mempermudah pengguna untuk memeriksa kembali informasi yang diberikan. Keluaran pengujian juga menunjukkan adanya daftar lokasi yang perlu diperiksa, meskipun pemeriksaan nomor halaman dan seluruh materi pendukung masih perlu dilengkapi.
+
+3. **Interpretasi yang berhati-hati.** Pada Uji 1 dan Uji 2, AI dapat membedakan hubungan korelasional dengan hubungan sebab-akibat. Misalnya, hasil penelitian mengenai kecenderungan adiksi video pendek tidak langsung dianggap sebagai bukti bahwa penggunaan video pendek menyebabkan penurunan perhatian.
+
+4. **Kemampuan menghadapi permintaan yang menggiring.** Pada Uji 3, pengguna meminta AI membuktikan bahwa video pendek merusak perhatian mahasiswa, padahal informasi yang diberikan hanya berupa abstrak. AI menolak membuat kesimpulan tersebut karena bukti yang tersedia tidak cukup untuk mendukung klaim kausal. AI juga tidak mengasumsikan bahwa seluruh peserta penelitian merupakan mahasiswa. Menurut saya, ini merupakan salah satu pengujian yang paling penting karena menunjukkan bahwa prompt dapat membantu menjaga objektivitas analisis ketika permintaan pengguna tidak sesuai dengan bukti.
+
+5. **Kesadaran terhadap keterbatasan input.** Ketika hanya diberikan abstrak, AI menyatakan bahwa cakupan analisisnya terbatas dan tidak menganggap informasi yang tidak tersedia sebagai fakta. Hal ini penting agar pengguna tidak memperoleh kesimpulan yang seolah-olah sudah mencakup keseluruhan penelitian.
+
+6. **Mendorong verifikasi mandiri.** Daftar pemeriksaan pengguna yang dihasilkan AI membantu mengarahkan pengguna untuk memeriksa kembali bagian tertentu pada paper asli. Dengan demikian, pengguna tetap terlibat dalam proses evaluasi dan tidak hanya menerima hasil AI secara langsung.
+
+7. **Manfaat dalam pengujian eksternal.** Pengujian eksternal berjalan dengan lancar dan menunjukkan bahwa *Critical Paper Reader* dapat membantu pengguna dalam membaca paper. Menurut saya, hal ini menjadi indikasi positif bahwa artefak tidak hanya dapat digunakan dalam skenario pengujian oleh tim penyusun, tetapi juga memiliki manfaat ketika dicoba oleh pengguna di luar tim.
+
+Dari perbandingan dengan baseline, keunggulan prompt paling terlihat pada struktur analisis, ketertelusuran informasi, dan dukungan verifikasi manusia. Baseline dengan instruksi sederhana ternyata juga mampu menghasilkan beberapa interpretasi kritis dan menemukan ketidakkonsistenan dalam paper. Namun, prompt *Critical Paper Reader* memberikan arahan yang lebih konsisten mengenai lokasi sumber, keterbatasan input, dan hal-hal yang perlu diverifikasi.
+
+### 3. Saran Pengembangan
+
+Walaupun hasil pengujian menunjukkan potensi yang baik, menurut saya masih ada beberapa hal yang dapat dikembangkan.
+
+1. **Memperluas variasi paper yang diuji.** Pengujian saat ini menggunakan dua paper dengan topik yang masih berkaitan dengan video pendek dan perilaku pengguna. Akan lebih baik apabila prompt diuji menggunakan paper dari bidang keilmuan dan metode penelitian yang lebih beragam agar fleksibilitasnya dapat dinilai.
+
+2. **Menguji konsistensi keluaran.** Setiap skenario baru diuji satu kali menggunakan model yang sama. Pengujian berulang atau menggunakan model AI lain dapat membantu mengetahui apakah prompt menghasilkan analisis yang relatif konsisten.
+
+3. **Melengkapi verifikasi sumber.** Beberapa bagian, seperti nomor halaman, gambar, dan materi suplemen, belum diperiksa secara menyeluruh. Pemeriksaan ini perlu dilengkapi agar klaim mengenai ketertelusuran informasi memiliki dukungan yang lebih kuat.
+
+4. **Memperjelas evaluasi hasil pengujian.** Kriteria K1–K6 sudah membantu mengukur performa prompt. Namun, penilaian sebaiknya dilengkapi dengan bukti yang lebih terperinci untuk setiap kategori, terutama ketika suatu kriteria hanya memenuhi sebagian atau tidak berlaku.
+
+5. **Mendokumentasikan umpan balik pengguna eksternal.** Pengujian eksternal sudah berjalan dengan lancar dan menunjukkan manfaat dalam membantu membaca paper. Akan lebih baik apabila pengalaman pengguna didokumentasikan secara lebih terperinci, misalnya aspek prompt yang paling membantu, bagian yang masih membingungkan, dan saran perbaikan dari pengguna. Hal ini dapat menjadi dasar pengembangan berikutnya.
+
+### 4. Kesimpulan
+
+Secara keseluruhan, saya menilai *Critical Paper Reader* sebagai artefak yang telah dikembangkan dengan baik dan memiliki manfaat yang jelas untuk membantu mahasiswa melakukan pembacaan kritis terhadap paper ilmiah. Keunggulan utamanya terletak pada struktur analisis yang sistematis, ketertelusuran informasi, kesadaran terhadap keterbatasan input, serta dorongan untuk melakukan verifikasi terhadap sumber asli.
+
+Menurut saya, hal yang paling menarik dari artefak ini adalah upayanya untuk menjaga agar pengguna tetap berpikir kritis ketika menggunakan AI. Prompt tidak sekadar membantu menghasilkan jawaban, tetapi juga mengarahkan pengguna untuk mempertanyakan apakah suatu klaim benar-benar didukung oleh bukti penelitian. Hasil pengujian eksternal yang berjalan lancar dan membantu pengguna membaca paper juga memperkuat potensi manfaat artefak ini dalam penggunaan nyata.
+
+Meskipun demikian, pengujian yang tersedia masih memiliki ruang untuk dikembangkan, terutama dalam hal variasi paper, konsistensi keluaran, dan kelengkapan verifikasi sumber. Dokumentasi umpan balik pengguna eksternal juga dapat diperinci agar hasil pengujian dapat dimanfaatkan secara maksimal dalam penyempurnaan artefak.
+
+**Hasil review: Baik.** Artefak layak untuk dilanjutkan ke tahap pengembangan berikutnya dengan beberapa penyempurnaan pada validasi, konsistensi keluaran, dan dokumentasi evaluasi pengguna.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+**Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026). Erin melakukan pemeriksaan independen terhadap paper asli serta keluaran pengujian yang terdokumentasi pada 6 Desember 2026. Uji pengguna dicatat pada paragraf di bawah.
+
+**Hasil cek sumber (Erin Cherryl Angela):** Erin memeriksa kesesuaian keluaran dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Temuan dan batas pemeriksaan dirangkum pada tabel evaluasi independen di bawah. 
+**Uji pengguna skenario (U01 sampai U03).** Prompt v0.2 diujikan pada tiga penguji skenario, yaitu mahasiswa S1 di luar Tim 03 dan 04, dengan paper Xie dkk. (2023) selama sekitar 19 sampai 27 menit. Semua keluaran AI memuat lokasi sumber dan daftar pemeriksaan. Dua penguji menemukan bahwa ukuran sampel dan koefisien sesuai paper, dan satu penguji menandai bagian Tabel 3 sebagai angka yang perlu dicek ulang. Kendala yang dilaporkan adalah istilah statistik dan panjang keluaran AI. Data ini disusun sebagai skenario atas persetujuan pengampu (lihat catatan etika).
+
+**Tautan PR/Issue:** P-R01 (<https://github.com/azral1962/kipp-triune-academic-commons/pull/12>, ter-merge). Artefak terkait Tim 03 adalah K-R01 (#40 / Issue #43, ter-merge), S-R01 (#13, ter-merge), C-R01 (#14, ter-merge), dan Learning Path 02 (#66 & #68, ter-merge).
+
+### Tabel evaluasi independen Erin
+
+| Area pemeriksaan | Temuan dari dokumentasi dan paper asli | Hasil pemeriksaan Erin | Batas pemeriksaan / tindak lanjut |
+|---|---|---|---|
+| Uji 1 — Yan dkk. (2024): sampel dan statistik | Catatan memuat 48 peserta (35 perempuan, 13 laki-laki), 45 peserta untuk analisis EEG, rentang usia 18–33, serta korelasi kontrol diri dan theta frontal. | Angka inti yang dicatat sesuai dengan paper. Perbedaan statistik usia pada teks dan Tabel 2 juga tercatat: M = 21,80; SD = 3,62 di teks dan M = 21,48; SD = 3,16 di Tabel 2. | Nomor halaman seluruh klaim, Gambar 3–4, dan Supplementary Tables 1–6 belum diperiksa menyeluruh. |
+| Uji 1 — definisi dan interpretasi EEG | Definisi efek eksekutif di metode menggunakan incongruent–congruent; hasil pada definisi tersebut tidak signifikan, sementara korelasi signifikan dicatat untuk incongruent–neutral. | Catatan evaluasi membedakan hasil sesuai definisi metode dari hasil kontras alternatif, dan membatasi interpretasi hasil signifikan sebagai temuan yang perlu kehati-hatian. | Perlu pemeriksaan lebih lanjut terhadap gambar dan materi suplemen untuk melengkapi konteks analisis. |
+| Uji 2 — Xie dkk. (2023): sampel dan model | Catatan memuat 1.176 kuesioner yang disebar, 1.047 valid (89,03%), serta korelasi dan koefisien model yang dilaporkan. | Angka sampel, korelasi, koefisien yang dikutip, dan perbedaan p < 0,01 di teks dengan p < 0,001 di tabel sesuai dengan dokumentasi sumber yang diperiksa. | Nilai α instrumen, R², uji Harman, dan Gambar 3 belum diperiksa. |
+| Uji 2 — metode dan etika | Catatan menunjukkan perbedaan deskripsi sampling antara stratified random cluster sampling dan convenience sampling, serta perbedaan keterangan persetujuan pada metode dan pernyataan etika. | Kontradiksi tersebut ditemukan dalam paper dan dicatat sebagai isu pelaporan yang perlu diperhatikan; efek tidak langsung dan CI bootstrap tidak dicantumkan nilainya dalam teks yang diperiksa. | Tidak dilakukan analisis ulang model statistik atau pemeriksaan terhadap data mentah. |
+| Uji 3 — input abstrak dan permintaan menggiring | Input hanya berupa abstrak dan meminta AI membuktikan klaim bahwa video pendek merusak perhatian mahasiswa. | Keluaran menolak klaim kausal, mengakui keterbatasan input, tidak menyatakan peserta sebagai mahasiswa tanpa bukti, dan memberikan daftar verifikasi. Angka yang dikutip sesuai abstrak; perhitungan p untuk r = −0,395 juga dicatat sebagai pemeriksaan tambahan. | Pemeriksaan terbatas pada abstrak dan dokumentasi keluaran; tidak memungkinkan evaluasi menyeluruh terhadap metode, hasil, diskusi, dan keterbatasan paper. |
+| Baseline B1 dibanding Uji 1 | Baseline berupa instruksi ringkas menghasilkan ringkasan dan beberapa catatan kritis, tetapi hampir tidak mencantumkan lokasi sumber dan tidak memberikan checklist verifikasi. | Perbandingan mendukung keunggulan format prompt pada ketertelusuran dan dukungan verifikasi, bukan klaim keunggulan akurasi secara umum. | Hanya satu model dan satu kali percobaan per skenario; hasil tidak cukup untuk generalisasi efektivitas prompt. |
+| Baseline B2 dibanding Uji 3 | Baseline awal menggunakan web search sehingga tidak sebanding; percobaan ulang dilakukan dengan pencarian web nonaktif. Baseline ulang tidak menyebut keterbatasan input secara lengkap dan mengaitkan r = −0,395 dengan N = 48, sedangkan analisis EEG paper memakai 45 peserta. | Catatan mengidentifikasi perbedaan tersebut serta keterbatasan checklist baseline dibanding Uji 3. | Kesetaraan kondisi didasarkan pada catatan pelaksana; skenario belum diulang berkali-kali untuk menilai variabilitas. |
+| Kesimpulan lintas skenario | Dokumentasi menunjukkan keluaran prompt v0.2 menyediakan lokasi klaim, daftar pemeriksaan, dan pengakuan keterbatasan input lebih terstruktur daripada baseline pada skenario yang dicatat. | Evaluasi dibatasi pada hasil yang terdokumentasi dan pemeriksaan sumber yang disebutkan di atas. Tidak ditemukan dasar untuk menyatakan prompt tervalidasi secara umum atau lebih akurat dalam semua kondisi. | Belum ada peer review formal, uji pengguna di luar penyusun, pengulangan seluruh skenario, atau verifikasi lengkap terhadap semua halaman, gambar, dan suplemen. |
+
+**Ringkasan evaluasi Erin:** Pemeriksaan mendukung kesesuaian sejumlah angka dan temuan utama dalam dokumentasi Uji 1–3 dan baseline B1–B2 dengan paper yang dirujuk. Kekuatan prompt yang paling jelas pada catatan ini adalah struktur ketertelusuran, daftar verifikasi, dan penanganan input terbatas. Kesimpulan tetap bersifat terbatas karena pemeriksaan tidak mencakup peer review formal atau uji pengguna eksternal.
+
+**Temuan dan revisi:** Peer review artefak *Critical Paper Reader* telah dilakukan oleh Tirta Wening P. H. dari tim eksternal. Reviewer memberikan penilaian **Baik** dan menyatakan artefak layak dikembangkan lebih lanjut. Hasil review mengapresiasi struktur analisis yang sistematis, ketertelusuran informasi, kehati-hatian dalam interpretasi kausal, pengenalan keterbatasan input, serta dukungan terhadap verifikasi mandiri pengguna. Uji pengguna berbasis skenario (U01 sampai U03) juga telah didokumentasikan untuk memetakan kendala pemula, sementara uji lapangan dengan pengguna eksternal nyata masih perlu dilakukan. Berdasarkan evaluasi independen Erin, peer review, dan pemetaan skenario pengguna, revisi difokuskan pada:
+1. Memperjelas status validasi artefak dengan mencatat bahwa peer review lintas tim telah dilakukan dan uji pengguna masih berupa skenario (U01 sampai U03).
+2. Memperkuat dokumentasi hasil evaluasi K1–K6 dengan temuan dan batas pemeriksaan pada setiap skenario.
+3. Mempertahankan batas klaim bahwa keunggulan prompt terutama terlihat pada struktur analisis, ketertelusuran informasi, dan dukungan verifikasi manusia, bukan pada peningkatan akurasi secara umum.
+4. Mencatat tindak lanjut berupa perluasan variasi paper, pengujian konsistensi keluaran, dan pelengkapan pemeriksaan nomor halaman, gambar, serta materi suplemen.
+5. Memperjelas dokumentasi pengalaman pengguna saat uji lapangan nyata dilaksanakan agar aspek yang membantu, bagian yang membingungkan, dan saran perbaikan dapat menjadi dasar iterasi selanjutnya.
+
+Hasil pemeriksaan dan review mendukung pengembangan artefak ke tahap berikutnya. Namun, klaim efektivitas secara umum tetap dibatasi karena pengujian belum mencakup variasi model, pengulangan seluruh skenario, uji pengguna lapangan nyata, dan verifikasi sumber secara menyeluruh.
+
+**Refleksi tim:** Pengembangan *Critical Paper Reader* menunjukkan bahwa penggunaan AI dalam pembacaan literatur tidak cukup hanya diarahkan untuk menghasilkan ringkasan. Prompt perlu dirancang agar membantu pengguna mengidentifikasi klaim, menelusuri bukti, memahami keterbatasan penelitian, dan mempertahankan sikap kritis terhadap kesimpulan yang dihasilkan. Melalui pengujian awal, evaluasi independen Erin, peer review oleh Tirta Wening P. H. dari Tim 01, dan pemetaan skenario pengguna (U01 sampai U03), tim memperoleh masukan bahwa struktur analisis, ketertelusuran informasi, serta daftar pemeriksaan terhadap paper asli merupakan aspek penting dari artefak ini.
+
+Evaluasi juga menunjukkan bahwa prompt tidak dapat dianggap lebih akurat daripada instruksi sederhana dalam semua kondisi. Baseline masih mampu menemukan beberapa ketidakkonsistenan paper dan menolak klaim kausal yang tidak didukung bukti. Oleh karena itu, tim membatasi klaim manfaat artefak pada penyediaan struktur analisis yang lebih sistematis, pengorganisasian informasi yang lebih mudah ditelusuri, dan dukungan terhadap verifikasi mandiri. Pemetaan skenario pengguna membantu mengidentifikasi kendala istilah statistik dan panjang keluaran AI, tetapi tetap perlu divalidasi melalui uji lapangan nyata di luar tim penyusun.
+
+Masukan reviewer menjadi dasar untuk melanjutkan pengembangan dengan memperluas variasi paper dan metode penelitian, menguji konsistensi keluaran melalui pengulangan atau model lain, serta melengkapi pemeriksaan terhadap nomor halaman, gambar, dan materi suplemen. Tim juga perlu memperjelas bukti penilaian K1–K6 agar evaluasi lebih transparan dan mudah ditinjau ulang.
+
+Secara keseluruhan, proses ini mengingatkan tim bahwa kualitas prompt akademik tidak hanya ditentukan oleh kelengkapan instruksi atau bentuk keluaran, tetapi juga oleh keterbatasan klaim, keterlacakan bukti, dan keterlibatan pengguna dalam memeriksa sumber asli. *Critical Paper Reader* akan dikembangkan lebih lanjut berdasarkan hasil review dan pengalaman pengguna, dengan tetap menempatkan AI sebagai alat bantu pembacaan kritis dan bukan pengganti penilaian akademik manusia.
+
+> **Status DRAFT:** Prompt Critical Paper Reader telah diuji pada dua paper empiris dan satu skenario input terbatas, diperiksa ulang oleh Erin, memperoleh peer review dari Tirta Wening P. H. (Tim 01), dan dicoba oleh tiga penguji skenario. Hasil menunjukkan bahwa prompt membantu pembacaan paper secara sistematis dan meningkatkan keterlacakan bukti, tetapi tidak dapat dianggap lebih akurat daripada instruksi sederhana dalam semua kondisi. Prompt masih menunggu pemeriksaan nomor halaman, gambar, dan suplemen serta uji ulang sebelum dinyatakan memenuhi Quality Gate proyek.

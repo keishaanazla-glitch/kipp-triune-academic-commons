@@ -1,0 +1,17 @@
+| Sumber | Awal SHA256 (16 karakter) |
+|---|---|
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `ce2c33a83511db2c` |
+| outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
+| rubrik.md | `d007e49107474587` |
+| peserta.csv | `17cf7e81826b9ec9` |
+| assessments/ bahan/ Mata Kuliah _ SIX.pdf | `b8d7dcd96963be73` |
+| assessments/ bahan/ nilai-sementara.md | `ea38055a4f31633d` |
+| assessment-uts/ recheck-cpmk2/ decisions.json | `b5330df22b58c205` |
+| assessment-uts/ recheck-cpmk2/ verification.json | `8e42f1c5bd75cf50` |
+| assessment-portal/ final-data.json | `fdfad6ec168b811d` |
+| assessment-portal/ workbook-data.json | `6c3159cf5b252043` |
+| assessment-taida/ build_report.py | `6185064cbd3cf16c` |
+| assessment-uts/ adopt-ai-18225059/ adoption.json | `16a20bd28c8ee038` |
+| assessment-uts/ adopt-ai-18225047/ adoption.json | `b22b3b93420f5e49` |
+| assessment-uts/ adopt-ai-18225021/ adoption.json | `71a60a2dc3331f83` |
+| assessment-uts/ adopt-ai-18225061/ adoption.json | `577ba8e7ec91bb26` |

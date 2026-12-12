@@ -6,38 +6,206 @@ type: "knowledge"
 theme: "writing"
 owner: "Tim 06"
 priority: P0
-status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+status: in-review
+ai_usage: "AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, templat, dan contoh; seluruh kebijakan, format sitasi, dan angka dicek ke sumber asli (COPE, Nature, APA Style/McAdoo, Walters & Wilder)."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **integritas akademik, sitasi, dan atribusi ai** dan memeriksa contoh.]
+
+Setelah mempelajari materi ini, peserta mampu:
+
+1. Membedakan bentuk pelanggaran integritas akademik dalam menulis: plagiarisme, fabrikasi, dan falsifikasi.
+2. Menyitasi sumber dengan benar dan memverifikasi bahwa setiap sitasi benar-benar ada dan isinya cocok dengan klaim.
+3. Menyatakan penggunaan AI generatif secara jujur dan spesifik, sesuai pedoman yang berlaku.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+AI generatif membuat menulis lebih cepat, tetapi menambah dua risiko integritas:
+
+- **Referensi palsu atau keliru.** Chatbot bisa "mengarang" referensi yang terlihat meyakinkan. Studi Walters dan Wilder (2023) terhadap 636 sitasi buatan ChatGPT menemukan 55% sitasi GPT-3.5 dan 18% sitasi GPT-4 adalah fabrikasi; bahkan di antara sitasi yang benar-benar ada, 43% (GPT-3.5) dan 24% (GPT-4) masih memuat kesalahan substantif pada penulis, judul, tahun, atau halaman.
+- **Penggunaan AI yang tidak dinyatakan.** Mahasiswa sering tidak tahu apakah, di mana, dan bagaimana menyatakan bantuan AI.
+
+Akibatnya, tulisan bisa memuat klaim yang tidak bisa ditelusuri, dan mahasiswa bisa terkena masalah integritas tanpa menyadarinya.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Tiga pelanggaran utama dalam menulis
+
+| Pelanggaran | Arti | Contoh terkait AI |
+| --- | --- | --- |
+| **Plagiarisme** | Memakai kata, ide, data, atau karya orang lain tanpa atribusi | Menyalin paragraf buatan AI yang ternyata mirip teks sumber lain, tanpa menyebut sumbernya |
+| **Fabrikasi** | Mengarang data atau sumber yang tidak ada | Mencantumkan referensi buatan AI tanpa mengecek bahwa paper itu ada |
+| **Falsifikasi** | Mengubah atau memilih data/temuan sehingga tidak sesuai kenyataan | Menulis angka dari ringkasan AI yang salah konteks, atau mengubah "berkaitan" menjadi "menyebabkan" |
+
+**Batas etis memakai AI dalam menulis (pendamping vs pengganti):**
+
+| Boleh (AI sebagai pendamping) | Tidak boleh (AI sebagai pengganti / melanggar etika) |
+| --- | --- |
+| Mencari ide awal topik, pertanyaan pemantik, atau sudut pandang yang terlewat | Menyuruh AI menulis seluruh draf lalu mengumpulkannya sebagai tulisan sendiri |
+| Meminta kritik atas kejelasan argumen, alur paragraf, atau tata bahasa | Menyalin sitasi atau angka dari AI tanpa membuka dan memeriksa sumber aslinya |
+| Memeriksa alternatif struktur kalimat setelah ide dan bukti disusun penulis | Menggunakan AI pada tugas yang secara eksplisit melarang AI oleh dosen |
+| Menyusun draf templat catatan/tabel, lalu diverifikasi dan disunting manusia | Menyembunyikan peran AI atau mencantumkan AI sebagai penulis |
+
+### 2. Sitasi yang benar
+
+Sitasi punya dua bagian: **sitasi dalam teks** (misalnya: Walters & Wilder, 2023) dan **daftar referensi** di akhir tulisan. Gaya yang umum dipakai adalah APA edisi ke-7, kecuali dosen meminta gaya lain.
+
+Sitasi yang benar memenuhi tiga syarat:
+
+1. **Ada.** Sumbernya benar-benar terbit dan bisa ditemukan (DOI, laman penerbit, katalog perpustakaan).
+2. **Akurat.** Penulis, tahun, judul, dan data terbitan sesuai sumber aslinya.
+3. **Cocok.** Isi sumber benar-benar mendukung klaim yang ditulis, bukan hanya topiknya mirip.
+
+**Tanda bahaya (*red flags*) sitasi buatan AI:**
+
+- Judul paper terasa "terlalu pas" kata demi kata dengan pertanyaanmu, tetapi tidak muncul di Google Scholar.
+- Nama penulis terkenal dipasangkan dengan judul atau jurnal di luar bidangnya.
+- Tautan DOI berujung halaman *error* (404) atau mengarah ke artikel lain yang judul dan penulisnya berbeda.
+- Nomor volume, edisi, atau halaman tampak acak atau tidak sesuai tahun terbit jurnal.
+
+**Protokol cek sitasi (wajib untuk setiap referensi yang diberikan AI):**
+
+1. Salin judul atau DOI ke Google Scholar atau https://doi.org/.
+2. Cocokkan penulis, tahun, jurnal, volume, dan halaman.
+3. Buka abstrak atau teks lengkap, lalu pastikan isinya mendukung klaimmu.
+4. Jika tidak ditemukan atau tidak cocok, **hapus atau ganti** sumbernya. Jangan dipertahankan.
+5. Jika teks lengkap terkunci *paywall*, cari versi *open access* (preprint, repositori kampus) atau ganti dengan sumber yang bisa dibuka.
+
+**Membedakan referensi yang "benar-benar relevan" vs. "sekadar mirip topik":**
+
+Jangan berhenti hanya karena judul paper memuat kata kunci yang sama. Cek tiga pertanyaan cepat berikut di abstrak/hasil:
+
+- **Apa yang diukur?** Jika klaimmu menyebut *kenaikan skor tes*, paper yang hanya mengukur *persepsi/pendapat mahasiswa* baru sekadar mirip topik, belum cocok sebagai bukti skor.
+- **Siapa konteksnya?** Paper tentang *siswa SD/SMP* atau *bidang kedokteran* belum tentu berlaku langsung untuk klaim tentang *mahasiswa teknik*.
+- **Apa jenis temuannya?** Studi *korelasi* atau *survei* hanya mendukung hubungan/pola, bukan klaim sebab-akibat.
+
+**Templat tabel cek sitasi** (dipakai di akhir tulisan sebelum dikumpulkan):
+
+| Klaim di tulisan | Sumber yang direncanakan | Tautan DOI / laman resmi | Hasil cek (Ada · Akurat · Cocok?) | Keputusan |
+| --- | --- | --- | --- | --- |
+| *(Tulis klaimmu)* | *(Penulis, Tahun)* | *(https://doi.org/...)* | *(Ya/Tidak + catatan singkat)* | *(Dipakai / Direvisi / Dihapus)* |
+
+### 3. Atribusi penggunaan AI
+
+Pedoman utama yang berlaku di dunia publikasi:
+
+- **AI tidak bisa menjadi penulis.** Menurut COPE (2023), AI tidak memenuhi syarat kepengarangan karena tidak bisa bertanggung jawab atas karya, dan penulis yang memakai AI harus menyatakan alat apa yang dipakai dan bagaimana memakainya.
+- **Penggunaan dinyatakan secara terbuka.** Nature (2023) menetapkan bahwa LLM tidak boleh dicantumkan sebagai penulis, dan penggunaannya harus didokumentasikan di bagian metode atau ucapan terima kasih.
+- **Cara menyitasi.** APA Style (McAdoo, 2023) memberi format untuk menyitasi ChatGPT dan alat AI lain, serta menyarankan penulis menjelaskan bagaimana AI dipakai (serta mencantumkan prompt yang dipakai di teks atau lampiran bila relevan).
+- **Tanggung jawab tetap pada penulis.** Kesalahan dalam bagian yang dibantu AI tetap menjadi tanggung jawab penulis.
+
+Di lingkungan kuliah, **aturan dosen dan kampus didahulukan**. Jika dosen melarang AI untuk tugas tertentu, larangan itu yang berlaku.
+
+**Contoh format sitasi AI menurut APA edisi ke-7 (McAdoo, 2023):**
+
+- **Sitasi dalam teks:** `(OpenAI, 2023)` atau `OpenAI (2023)`
+- **Daftar referensi:** `OpenAI. (2023). *ChatGPT* (Mar 14 version) [Large language model]. https://chat.openai.com` *(sesuaikan pembuat, nama alat, tanggal versi, dan URL alat AI yang dipakai).*
+
+**Pernyataan penggunaan AI yang baik** menjawab tiga hal:
+
+1. AI **apa** yang dipakai (sebutkan alat atau kategorinya, misalnya "AI generatif" atau nama model/alat jika diminta).
+2. Untuk **apa** AI dipakai (mencari ide, menyusun outline, memberi kritik, merapikan bahasa, menulis kode).
+3. Apa yang **dicek sendiri** oleh penulis.
+
+**Templat pernyataan penggunaan AI (2–4 kalimat, siap pakai):**
+
+> Dalam menyusun tugas ini, saya menggunakan [nama alat / AI generatif] untuk [tujuan spesifik, mis. merapikan ejaan dan meminta kritik struktur argumen]. Seluruh fakta, angka, dan referensi saya periksa sendiri melalui [DOI / teks lengkap sumber asli], dan [bagian yang ditolak/diubah] telah saya perbaiki. Seluruh argumen utama dan kesimpulan merupakan tanggung jawab saya sebagai penulis.
+
+Jika tidak memakai AI sama sekali dan dosen meminta pernyataan, tuliskan secara jujur: *"Saya tidak menggunakan alat AI generatif dalam penyusunan maupun penyuntingan tugas ini."*
+
+### 4. Miskonsepsi umum
+
+| Miskonsepsi | Yang benar |
+| --- | --- |
+| "Kalau AI yang menulis, bukan plagiarisme." | Teks AI tetap bukan karya kita. Menyerahkannya sebagai karya sendiri tanpa pernyataan melanggar integritas. |
+| "Referensi dari AI pasti benar karena ada DOI-nya." | DOI juga bisa dikarang atau salah. Setiap DOI harus dibuka. |
+| "Cukup tulis 'dibantu AI' di akhir." | Pernyataan perlu spesifik: untuk apa dan apa yang dicek sendiri. |
+| "Parafrase dari AI bebas dari sitasi." | Ide dari sumber lain tetap harus disitasi meskipun kalimatnya diparafrase AI. |
+| "AI detector bilang 0% (atau >0%), jadi pasti aman (atau pasti curang)." | Pendeteksi teks AI tidak 100% akurat dan bisa keliru (*false positive*/*negative*). Bukti integritas yang utama adalah jejak proses revisi, cek sitasi, pernyataan AI jujur, dan pemahaman penulis atas isinya. |
+| "Dosen tidak melarang AI di silabus, berarti bebas dipakai untuk menulis seluruh tugas." | Jika tidak diatur khusus, standar kejujuran akademik tetap berlaku: penulis tetap harus menyusun karya sendiri, memverifikasi klaim, dan menyatakan bantuan AI. |
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+```{mermaid}
+flowchart LR
+  S["Sumber / bantuan AI"] --> C{"Sitasi ada,<br/>akurat, cocok?"}
+  C -- Ya --> U["Pakai dan sitasi<br/>dengan benar"]
+  C -- Tidak --> X["Hapus atau ganti<br/>sumber"]
+  U --> D["Nyatakan penggunaan AI:<br/>apa · untuk apa · apa yang dicek"]
+  X --> S
+  D --> R["Penulis bertanggung jawab<br/>atas seluruh isi"]
+```
+
+*Gambar 1.* Alur memakai sumber dan bantuan AI secara berintegritas. Diagram disusun tim berdasarkan COPE (2023), Nature (2023), dan McAdoo (2023).
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+**Situasi:** Seorang mahasiswa meminta chatbot "3 referensi tentang dampak AI pada kemampuan menulis, lengkap dengan DOI". Chatbot memberi tiga referensi.
+
+1. **Cek referensi 1** di doi.org → terbuka, judul dan penulis cocok, abstrak relevan → **dipakai**.
+2. **Cek referensi 2** → DOI mengarah ke paper lain dengan judul berbeda → **dihapus**; ini contoh sitasi fabrikasi atau keliru.
+3. **Cek referensi 3** → paper ada, tetapi isinya tentang matematika SMA, bukan menulis → **dihapus dan diganti** dengan sumber yang membahas menulis (atau hanya dipakai jika memang relevan sebagai analogi dan dinyatakan jujur).
+4. **Rekam di tabel cek sitasi:**
+
+| Klaim di tulisan | Sumber dari AI | Cek DOI / Google Scholar | Ada · Akurat · Cocok? | Keputusan |
+| --- | --- | --- | --- | --- |
+| AI memengaruhi kualitas draf menulis mahasiswa | Referensi 1 (terverifikasi) | DOI terbuka; judul, penulis, abstrak sesuai | Ada · Akurat · Cocok | **Dipakai** |
+| Mahasiswa sering terlalu percaya pada draf AI | Referensi 2 (DOI acak) | DOI mengarah ke artikel lain yang tidak terkait | Ada (DOI lain) · Tidak akurat · Tidak cocok | **Dihapus** |
+| AI menurunkan kemampuan menulis kritis | Referensi 3 (topik matematika SMA) | Paper ada & metadata akurat, tetapi membahas matematika SMA | Ada · Akurat · Tidak cocok dengan klaim | **Dihapus dan diganti** |
+
+**Contoh kasus tambahan (judul mirip topik, tetapi ukuran berbeda):**
+
+- **Klaim di draf:** *"Penggunaan AI generatif terbukti menaikkan nilai UTS menulis mahasiswa teknik sebesar 20%."*
+- **Sumber yang disarankan AI:** Artikel berjudul *"Students' voices on generative AI: perceptions, benefits, and challenges in higher education"* (membahas AI generatif di perguruan tinggi, **judul mirip topik**).
+- **Hasil cek abstrak/metode:** Paper tersebut mengukur **persepsi dan kekhawatiran mahasiswa lewat survei**, bukan mengukur kenaikan nilai UTS mahasiswa teknik.
+- **Keputusan:** **Dihapus dan diganti** untuk klaim kenaikan nilai UTS (atau hanya dipakai bila klaimnya diubah menjadi klaim tentang persepsi mahasiswa).
+
+5. **Bandingkan pernyataan penggunaan AI:**
+
+- **Kurang tepat (terlalu umum):** *"Tugas ini dibuat dengan bantuan ChatGPT."*
+- **Tepat (spesifik dan jujur):**
+
+> Dalam menyusun tugas ini, saya memakai AI generatif untuk mencari ide awal referensi dan merapikan bahasa. Semua referensi saya cek melalui DOI dan laman penerbit; dua referensi yang tidak akurat/tidak cocok saya hapus dan ganti dengan sumber yang diverifikasi. Isi argumen dan kesimpulan adalah hasil pemikiran saya.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+**Soal 1.** Seorang mahasiswa menulis bahwa "penggunaan ponsel berat menyebabkan rabun jauh dengan risiko naik 80%", berdasarkan ringkasan AI dari sebuah studi korelasional. Pelanggaran apa yang terjadi, dan bagaimana memperbaikinya?
+
+> **Kunci/indikator benar:** Termasuk **falsifikasi/overclaim**: studi korelasional tidak membuktikan sebab-akibat, dan angka dari ringkasan AI belum dicek ke teks lengkap. Perbaikannya: buka teks lengkap, cocokkan angkanya, dan ubah klaim menjadi hubungan ("berkaitan dengan"), sesuai temuan sumber.
+
+**Soal 2.** Mana pernyataan penggunaan AI yang paling sesuai pedoman? (a) "Tugas ini dibantu AI." (b) "Tugas ini ditulis oleh ChatGPT dan saya." (c) "Saya memakai AI generatif untuk menyusun outline awal dan memeriksa tata bahasa; semua referensi saya cek ke DOI."
+
+> **Kunci:** (c). Pilihan (a) tidak spesifik; pilihan (b) menempatkan AI sebagai penulis, padahal AI tidak memenuhi syarat kepengarangan.
+
+**Soal 3.** Saat mengecek sitasi dari AI untuk klaim *"chatbot meningkatkan skor esai mahasiswa teknik sebesar 25%"*, kamu menemukan DOI-nya bisa dibuka, nama penulis dan tahunnya sama persis, tetapi abstraknya membahas *persepsi mahasiswa* tanpa mengukur skor esai. Syarat sitasi mana yang tidak terpenuhi, dan apa tindakan yang benar?
+
+> **Kunci/indikator benar:** Syarat **Ada** dan **Akurat** terpenuhi, tetapi syarat **Cocok** tidak terpenuhi. Tindakan yang benar: jangan memaksakan sitasi tersebut untuk mendukung klaim skor esai 25%; hapus atau ganti dengan sumber yang benar-benar mengukur skor esai, atau sesuaikan klaim dengan temuan asli paper (persepsi mahasiswa) setelah membaca bagian hasilnya.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+- Committee on Publication Ethics. (2023, February 13). *Authorship and AI tools* [Position statement]. https://publicationethics.org/cope-position-statements/ai-author Dipakai untuk: AI tidak bisa menjadi penulis; kewajiban menyatakan alat dan cara pemakaian.
+- McAdoo, T. (2023, April 7). *How to cite ChatGPT*. APA Style. https://apastyle.apa.org/blog/how-to-cite-chatgpt Dipakai untuk: format sitasi AI generatif (daftar referensi dan sitasi dalam teks) serta saran menjelaskan cara pemakaian.
+- Nature. (2023). Tools such as ChatGPT threaten transparent science; here are our ground rules for their use [Editorial]. *Nature, 613*(7945), 612. https://doi.org/10.1038/d41586-023-00191-1 Dipakai untuk: aturan bahwa LLM tidak menjadi penulis dan penggunaannya didokumentasikan.
+- Walters, W. H., & Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. *Scientific Reports, 13*, 14045. https://doi.org/10.1038/s41598-023-41032-5 Dipakai untuk: persentase sitasi fabrikasi (55% GPT-3.5; 18% GPT-4) dan kesalahan substantif pada sitasi nyata (43% GPT-3.5; 24% GPT-4).
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, templat pernyataan/cek sitasi, dan contoh kasus.
+- **Pengecekan manusia:** Keempat referensi dicek ke laman resmi (COPE, APA Style, Nature, Scientific Reports/PubMed Central). Angka 636 sitasi, 55% & 18% fabrikasi, serta 43% & 24% kesalahan substantif dicocokkan dengan temuan Walters & Wilder (2023); format sitasi APA dicocokkan dengan McAdoo (2023). Contoh pada Soal 1 diadaptasi dari temuan uji pengguna C-W01 (U02), tanpa data pribadi.
+- **Batasan:** Format atribusi dan batas izin AI di tiap mata kuliah tetap mengikuti aturan dosen pengampu. Contoh tabel cek sitasi dan soal latihan dibuat sebagai ilustrasi pembelajaran.
+- **Data yang tidak dibagikan:** Tidak ada data pribadi dalam artefak ini.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- Kontributor: draf awal disusun oleh Grasella (L/C Tim 05) pada 6 Desember 2026; dilengkapi dan disunting oleh Muhammad Rizqi Azhar (Tim 06) pada bagian batas etis pemakaian AI, temuan kesalahan substantif sitasi nyata (Walters & Wilder, 2023), tanda bahaya (*red flags*) sitasi AI, contoh format sitasi APA & templat pernyataan atribusi AI, miskonsepsi tambahan, tabel cek sitasi pada contoh penerapan, serta Soal 3.
+- Reviewer dari tim lain: Faiq Fadhlul Bahri (K-W01, Tim 05).
+- Bukti uji: 1 mahasiswa di luar Tim 06 (`U04`, anonim, izin dokumentasi anonim disetujui pada 6 Desember 2026) membaca modul lalu mengerjakan Soal 1–3 tanpa melihat kunci serta mengecek 3 simulasi sitasi AI memakai protokol cek sitasi. **Hasil:**
+  - *Soal 1–3:* terjawab tepat seluruhnya (Soal 1 mengidentifikasi *overclaim* korelasi vs. sebab-akibat serta perlunya cek angka 80% ke sumber asli; Soal 2 memilih `(c)`; Soal 3 mengidentifikasi syarat kecocokan isi tidak terpenuhi dan menyarankan mengganti sumber).
+  - *Cek 3 referensi:* Ref A (`Dipakai`, DOI/penulis/isi sesuai klaim), Ref B (`Dihapus dan diganti`, DOI mengarah ke artikel lain), dan Ref C (`Dihapus dan diganti`, artikel nyata tentang IMRAD bukan skor esai mahasiswa teknik) seluruhnya diidentifikasi dengan tepat.
+  - *Umpan balik penguji:* protokol cek sitasi paling membantu karena menunjukkan bahwa DOI valid belum tentu isinya cocok dengan klaim; bagian yang masih membingungkan adalah membedakan referensi yang benar-benar relevan dengan yang sekadar punya judul/topik mirip, dan penguji menyarankan penambahan contoh kasus.
+- Temuan dan revisi:
+  1. Istilah keputusan pada Referensi 3 di bagian *Contoh penerapan* (poin 3 "dihapus" vs. tabel "Diganti") → diselaraskan menjadi **"dihapus dan diganti"** pada teks langkah maupun tabel cek sitasi.
+  2. Kelengkapan bagian *Peer review, uji pengguna, dan refleksi* → nama reviewer lintas tim, tautan PR #41, dan hasil uji pengguna nyata (`U04`) telah dicatat lengkap.
+  3. Status metadata YAML → diperbarui menjadi `in-review` bersamaan dengan `ARTIFACT_REGISTER.csv` dan `catalog.qmd` agar lolos validasi `scripts/check_artifacts.py` (menunggu persetujuan final reviewer sebelum dinaikkan ke `reviewed`).
+  4. Tindak lanjut umpan balik `U04` → ditambahkan panduan 3 pertanyaan pembeda referensi *"benar-benar relevan"* vs. *"sekadar mirip topik"* di Subbab 2 serta 1 contoh kasus tambahan di *Contoh penerapan*.
+- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/41

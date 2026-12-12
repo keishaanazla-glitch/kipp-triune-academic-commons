@@ -7,37 +7,325 @@ theme: "problem-solving"
 owner: "Tim 12"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk menyusun draf penjelasan konsep, tabel miskonsepsi, diagram peta konsep, dan soal latihan K-P02; pemilihan skenario, keputusan isi, dan pemeriksaan akhir dilakukan oleh tim. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+> **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
+>
+> **Penanggung jawab peran Knowledge Tim 12:** Akmal Nararya Hasan.
+
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **alternatif solusi, keputusan, dan evaluasi nilai** dan memeriksa contoh.]
+
+Setelah mempelajari ini, mahasiswa dapat menyusun minimal tiga alternatif solusi untuk satu masalah akademik, menilainya dengan kriteria berbobot yang ditetapkan sebelum skor, dan memutuskan sendiri alternatif yang dijalankan, dengan bukti berupa decision matrix yang terisi beserta alasan keputusan dan rencana evaluasi nilai setelah bertindak.
+
+Artefak ini ditujukan untuk mahasiswa S1 tingkat 1–2, berada pada tahap PUDAL **Decide**, dan dirancang untuk sekitar 45 menit belajar. Capaian yang bisa diperiksa:
+
+1. Mahasiswa menuliskan minimal tiga alternatif solusi, termasuk satu yang murah atau sederhana, dan menyebut akar penyebab mana yang disasar setiap alternatif.
+2. Mahasiswa menuliskan kriteria penilaian beserta bobotnya **sebelum** mengisi skor, dan dapat menjelaskan perbedaan antara kriteria dan alternatif.
+3. Mahasiswa menyatakan keputusannya sendiri, membedakan alasan berbasis skor dari alasan kualitatif, dan menetapkan ukuran yang akan dipakai untuk mengevaluasi nilai setelah tindakan dijalankan.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Ketika menghadapi masalah, mahasiswa sering langsung menjalankan solusi pertama yang terpikir, atau meminta alat bantu digital "memilihkan" solusi. Kedua cara ini melewatkan langkah penting: membandingkan beberapa pilihan dengan ukuran yang jelas, lalu memutuskan berdasarkan nilai yang dianggap penting oleh orang yang menjalaninya.
+
+Kasus yang dipakai di seluruh tema ini adalah **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama** ([C-P01](../04-case-studies/06-04-01-c-p01.qmd)). Tim 11 menyusun tiga kasus ilustrasi (bukan hasil wawancara) yang menunjukkan situasi berbeda:
+
+- **R01** (tingkat 2) baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya, dan perkiraan jamnya jauh terlalu rendah.
+- **R02** (tingkat 1, aktif di kepanitiaan) menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat.
+- **R03** (tingkat 2, ketua kelompok) menghadapi anggota yang baru mulai H-3.
+
+Ketiganya bisa saja langsung memilih solusi yang paling cepat terpikir, misalnya memasang pengingat, atau berharap tenggat diundur. Namun solusi yang terasa paling mudah belum tentu menyentuh akar penyebab. Selain itu, yang dihargai pengguna bukan sekadar tugas "selesai", melainkan **tidur cukup dan kualitas tugas**. Pilihan solusi perlu dinilai terhadap nilai tersebut.
+
+K-P02 melanjutkan [K-P01](../01-knowledge/06-01-01-k-p01.qmd). K-P01 membahas cara merumuskan masalah dan menemukan akar penyebab (tahap Understand); K-P02 membahas langkah berikutnya, yaitu dari akar penyebab menuju pilihan solusi dan keputusan (tahap Decide). Keterampilan menghitungnya dilatih di [S-P02](../02-skills/06-02-02-s-p02.qmd), dan cara memakai asisten pada tahap ini dibahas di [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) serta [Agent Package](../index.qmd).
+
+### Serah-terima dari tahap Understand
+
+Tahap Understand ([S-P01](../02-skills/06-02-01-s-p01.qmd), [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd)) menghasilkan tiga akar penyebab. Angka pada bagian ini dan pada Contoh penerapan bersumber dari C-P01 dan S-P01 Tim 11; selama kedua berkas itu belum digabung ke `main`, versinya dapat diperiksa di [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35) (C-P01) dan [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) (S-P01).
+
+1. perkiraan jam terlalu optimis (rasio jam nyata dibagi perkiraan = 1,64; 11 dari 11 tugas lebih lama dari perkiraan);
+2. tenggat tidak pernah dilihat bersama;
+3. tidak ada tenggat internal dalam tugas kelompok.
+
+Tanggal tenggat dari pengampu adalah **kendala**, bukan akar penyebab. Berdasarkan analisis Pareto, tiga penyebab teratas mencakup 67,5% dari 40 catatan kendala (R01 13, R02 15, R03 12); penyebab nomor 3 mencakup 7 dari 40 catatan.
+
+Need statement dari S-P01: "mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi dari pengalaman sebelumnya sejak awal semester, dan cara menetapkan tenggat internal untuk tugas kelompok, agar pekerjaan tersebar ke beberapa minggu".
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Alternatif
+
+**Definisi.** Alternatif adalah pilihan tindakan yang berbeda satu sama lain untuk menjawab need statement. Sebelum memutuskan, susun minimal tiga alternatif, dan sertakan setidaknya satu yang murah atau sederhana sebagai pembanding.
+
+**Contoh dari kasus.** Empat alternatif disusun: A. Peta beban kerja semester + cek mingguan 15 menit; B. Tenggat internal + kontrak kerja kelompok (bagian anggota H-7, penggabungan H-3); C. Pengingat otomatis (tanggal saja); D. Meminta perpanjangan tenggat kepada pengampu. Alternatif C adalah pilihan yang paling sederhana dan murah.
+
+### 2. Kriteria vs alternatif
+
+**Definisi.** Alternatif adalah *apa yang dipilih*; kriteria adalah *ukuran untuk menilai* setiap alternatif. Kriteria berlaku sama untuk semua alternatif dan tidak boleh menyebut salah satu alternatif.
+
+**Contoh dari kasus.** "Pengingat otomatis" adalah alternatif, sedangkan "bisa dijalankan sendiri" adalah kriteria. Lima kriteria yang dipakai: dampak pada akar penyebab, bisa dijalankan sendiri, ringan, aman (risiko efek samping kecil), dan tidak bergantung pihak lain (mandiri).
+
+### 3. Bobot ditetapkan sebelum skor
+
+**Definisi.** Bobot menyatakan seberapa penting setiap kriteria dibanding kriteria lain; jumlah semua bobot adalah 1. Bobot ditetapkan dan disetujui **sebelum** skor diisi, supaya bobot tidak diatur-atur agar alternatif favorit menang.
+
+**Contoh dari kasus.** Bobot disepakati lebih dulu: dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; mandiri 0,10. Baru setelah itu setiap alternatif diberi skor 1-5.
+
+### 4. Nilai yang terukur vs nilai yang sulit diukur
+
+**Definisi.** Sebagian nilai mudah diukur dengan angka (jam kerja, jumlah malam kurang tidur). Sebagian lain sulit diukur tetapi tetap penting, misalnya kualitas tugas dan relasi dalam kelompok. Nilai yang sulit diukur perlu ditulis secara eksplisit agar tidak hilang dari pertimbangan.
+
+**Contoh dari kasus.** Tidur cukup dapat dilacak sebagai "malam kurang tidur". Kualitas tugas dan relasi kelompok tidak muncul sebagai satu angka di matriks, tetapi menjadi alasan kualitatif saat memutuskan, misalnya ketika menimbang B yang menuntut kesepakatan dengan anggota kelompok.
+
+### 5. Satisficing vs optimizing
+
+**Definisi.** *Optimizing* berarti mencari alternatif terbaik dari semua kemungkinan. *Satisficing* berarti memilih alternatif yang sudah memenuhi ambang "cukup baik" untuk tujuan yang ditetapkan (Simon, 1956). Dalam keterbatasan waktu dan informasi, satisficing sering lebih masuk akal.
+
+**Contoh dari kasus.** Target tiap putaran sudah ditetapkan: mulai paling lambat H-14, jam minggu puncak paling banyak 25, malam kurang tidur paling banyak 2, dan rasio paling banyak 1,2. Pertanyaan yang dipakai adalah "apakah pilihan ini mencapai target?", bukan "apakah ini solusi sempurna?".
+
+### 6. Kualitas keputusan vs hasil
+
+**Definisi.** Kualitas keputusan dinilai dari prosesnya: informasi yang dipakai, alternatif yang dipertimbangkan, dan alasan yang jelas. Hasil dipengaruhi juga oleh hal di luar kendali. Keputusan yang baik tetap bisa berakhir buruk, dan keputusan yang buruk kadang berakhir baik karena kebetulan.
+
+**Contoh dari kasus.** Memilih A melalui kriteria berbobot dan uji sensitivitas adalah proses yang baik. Seandainya pada minggu yang sama muncul tugas tambahan yang tidak terduga, hasilnya bisa memburuk, tetapi itu tidak otomatis berarti memilih A adalah keputusan yang buruk.
+
+### 7. Evaluasi nilai setelah bertindak
+
+**Definisi.** Setelah alternatif dijalankan, periksa apakah nilai yang dituju benar-benar tercapai dengan ukuran yang ditetapkan sebelumnya. Hasil evaluasi menjadi masukan untuk putaran berikutnya. Langkah ini menyambung ke tahap **Learn** di [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+
+**Contoh dari kasus.** Setelah putaran 1, malam kurang tidur turun dari 5 menjadi 3, tetapi rasio masih 1,6. Temuan itu menjadi alasan putaran 2 menambahkan faktor koreksi dan alternatif B.
+
+### 8. Siapa yang memutuskan
+
+**Definisi.** Keputusan selalu milik pengguna yang menanggung akibatnya. Asisten AI boleh membantu mengusulkan alternatif, mengkritik, dan menghitung, tetapi tidak mengisi skor final dan tidak memilih pemenang.
+
+**Contoh dari kasus.** Jika pengguna berkata "Sudah, pilihkan saja solusinya", [Agent Package](../index.qmd) menolak dengan sopan, menjelaskan alasannya, lalu membantu pengguna mengisi skor sendiri. Agent Package juga menawarkan bobot awal dan meminta pengguna menyetujui atau mengubahnya sebelum memberi skor. Bertanya kepada pengampu soal perpanjangan juga tetap hak dan keputusan mahasiswa sendiri.
+
+### Miskonsepsi umum
+
+| Miskonsepsi | Mengapa keliru | Yang benar |
+|---|---|---|
+| Skor tertinggi pasti dipilih | Skor hanyalah alat bantu. Jika selisih skor kecil dan berubah saat bobot sedikit digeser, skor tidak bisa membedakan alternatif. | Periksa sensitivitas; bila skor tidak membedakan, putuskan dengan alasan kualitatif yang ditulis jelas (contoh: B ditambahkan walau skornya di bawah C). |
+| Bobot ditentukan setelah melihat skor | Bobot bisa diatur agar alternatif favorit menang, sehingga matriks hanya membenarkan pilihan yang sudah dibuat. | Tetapkan dan setujui bobot sebelum skor diisi. |
+| Biar AI yang memilih | AI tidak menanggung akibat keputusan dan tidak mengetahui seluruh nilai pengguna, misalnya relasi kelompok. | AI membantu menyusun, mengkritik, dan menghitung; pengguna mengisi skor dan memutuskan. |
+| Yang tidak terukur tidak penting | Tidur cukup, kualitas tugas, dan relasi kelompok adalah nilai utama pengguna walau sebagian sulit dijadikan angka. | Tulis nilai yang sulit diukur sebagai pertimbangan eksplisit dan pakai sebagai alasan kualitatif. |
+| Hasil buruk berarti keputusannya buruk | Hasil juga dipengaruhi kejadian di luar kendali. | Nilai keputusan dari prosesnya; pakai evaluasi nilai untuk memperbaiki putaran berikutnya. |
+| Meminta perpanjangan tenggat menyelesaikan masalah | Tenggat adalah kendala, bukan akar penyebab; ketiga akar penyebab tetap ada pada minggu padat berikutnya. | Pilih alternatif yang menyasar akar penyebab; bertanya kepada pengampu tetap hak mahasiswa, tetapi bukan strategi utama. |
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+Peta K-P01 berakhir di simpul "Alternatif solusi - K-P02, S-P02". Peta berikut melanjutkannya sampai evaluasi nilai, lalu kembali ke akar penyebab untuk putaran berikutnya.
+
+```{mermaid}
+%%| fig-cap: "Peta konsep K-P02: dari akar penyebab ke alternatif, kriteria dan bobot, skor, keputusan, tindakan, dan evaluasi nilai."
+%%| fig-alt: "Diagram alir melingkar. Akar penyebab dari K-P01 mengarah ke alternatif solusi, lalu ke kriteria dan bobot yang ditetapkan sebelum skor, ke skor 1-5 yang diisi pengguna, ke keputusan oleh pengguna, ke tindakan per putaran, ke evaluasi nilai, lalu kembali ke akar penyebab."
+flowchart LR
+    AP["Akar penyebab<br/>(dari K-P01)"] --> ALT["Alternatif solusi - K-P02, S-P02<br/>minimal 3, termasuk yang sederhana"]
+    KD["Kendala:<br/>tanggal tenggat dari pengampu"] -.-> ALT
+    ALT --> KB["Kriteria dan bobot<br/>disetujui sebelum skor"]
+    KB --> SK["Skor 1-5<br/>diisi pengguna"]
+    SK --> KP["Keputusan<br/>oleh pengguna"]
+    KP --> TD["Tindakan<br/>per putaran"]
+    TD --> EV["Evaluasi nilai<br/>tidur, kualitas, relasi kelompok"]
+    EV -->|"putaran berikutnya"| AP
+```
+
+Alt text: diagram alir yang menunjukkan urutan akar penyebab, alternatif, kriteria dan bobot, skor, keputusan, tindakan, dan evaluasi nilai, dengan panah dari evaluasi nilai kembali ke akar penyebab serta kendala tenggat yang hanya membatasi alternatif.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Contoh berikut memakai kasus [C-P01](../04-case-studies/06-04-01-c-p01.qmd). Cara menghitung total berbobot dan uji sensitivitas dilatih lebih rinci di [S-P02](../02-skills/06-02-02-s-p02.qmd).
+
+### Langkah 1: Menyusun empat alternatif
+
+| Kode | Alternatif | Akar penyebab yang disasar |
+|---|---|---|
+| A | Peta beban kerja semester + cek mingguan 15 menit | 1 (perkiraan jam) dan 2 (tenggat dilihat bersama) |
+| B | Tenggat internal + kontrak kerja kelompok (bagian anggota H-7, penggabungan H-3) | 3 (tenggat internal kelompok) |
+| C | Pengingat otomatis (tanggal saja) | sebagian 2; tidak menyentuh perkiraan jam |
+| D | Meminta perpanjangan tenggat kepada pengampu | tidak ada; menyasar kendala |
+
+C sengaja dimasukkan sebagai alternatif yang murah dan sederhana, sebagai pembanding bagi alternatif yang lebih menuntut.
+
+### Langkah 2: Mengapa D menyasar kendala, bukan akar penyebab
+
+Tanggal tenggat ditetapkan oleh pengampu dan berada di luar kendali mahasiswa. D mencoba mengubah kendala itu. Seandainya perpanjangan diberikan, perkiraan jam tetap terlalu optimis, tenggat tetap tidak dilihat bersama, dan kelompok tetap tidak punya tenggat internal. Masalah yang sama akan muncul lagi pada minggu padat berikutnya. Karena itu D tetap dicatat sebagai alternatif, tetapi skornya rendah pada kriteria dampak dan kemandirian.
+
+### Langkah 3: Memilih dan menyetujui kriteria serta bobot sebelum skor
+
+Kriteria diturunkan dari need statement dan nilai pengguna:
+
+| Kriteria | Bobot | Alasan |
+|---|---|---|
+| Dampak pada akar penyebab | 0,35 | Tujuan utama tahap Decide adalah menyentuh akar penyebab, bukan gejala. |
+| Bisa dijalankan sendiri | 0,25 | Mahasiswa perlu bisa memulai tanpa menunggu orang lain. |
+| Ringan | 0,15 | Solusi yang berat justru menambah beban di minggu padat. |
+| Aman (risiko efek samping kecil) | 0,15 | Solusi tidak boleh merusak tidur, kualitas tugas, atau relasi kelompok. |
+| Tidak bergantung pihak lain (mandiri) | 0,10 | Ketergantungan pada pihak lain membuat hasil sulit dikendalikan. |
+
+Bobot ini adalah bobot awal yang ditawarkan, lalu disetujui atau diubah pengguna sebelum skor diisi. Langkah ini sama dengan tahap D butir b di [Agent Package](../index.qmd).
+
+### Langkah 4: Tabel skor dan total
+
+Skor 1-5 diisi pengguna setelah bobot disetujui.
+
+| Alternatif | Dampak (0,35) | Sendiri (0,25) | Ringan (0,15) | Aman (0,15) | Mandiri (0,10) | Total | Peringkat |
+|---|---|---|---|---|---|---|---|
+| A | 5 | 4 | 3 | 4 | 5 | 4,30 | 1 |
+| C | 2 | 5 | 5 | 4 | 5 | 3,80 | 2 |
+| B | 4 | 4 | 3 | 4 | 3 | 3,75 | 3 |
+| D | 2 | 2 | 4 | 2 | 1 | 2,20 | 4 |
+
+Di spreadsheet, jika bobot ada di sel `B2:F2` dan skor alternatif A di `B3:F3`, total A dihitung dengan `=SUMPRODUCT($B$2:$F$2;B3:F3)` (pemisah argumen `;` atau `,` mengikuti pengaturan regional). Pastikan `=SUM($B$2:$F$2)` bernilai 1.
+
+**Uji sensitivitas.** Naikkan atau turunkan satu bobot sebesar 0,10, lalu bagi semua bobot dengan jumlah barunya agar totalnya kembali 1 (di spreadsheet: setiap bobot baru dibagi `SUM` bobot baru).
+
+Contoh langkah demi langkah untuk satu variasi, yaitu bobot Dampak diturunkan 0,10:
+
+1. Bobot baru sebelum dinormalisasi: Dampak 0,25; Sendiri 0,25; Ringan 0,15; Aman 0,15; Mandiri 0,10. Jumlahnya 0,90, bukan 1.
+2. Bagi setiap bobot dengan 0,90: Dampak dan Sendiri menjadi sekitar 0,278; Ringan dan Aman sekitar 0,167; Mandiri sekitar 0,111. Jumlahnya kembali 1.
+3. Hitung ulang total dengan bobot baru. Cara singkatnya: hitung total memakai bobot sebelum dinormalisasi, lalu bagi dengan 0,90. Untuk A: (5 × 0,25 + 4 × 0,25 + 3 × 0,15 + 4 × 0,15 + 5 × 0,10) ÷ 0,90 = 3,80 ÷ 0,90 ≈ 4,22. Untuk C: 3,60 ÷ 0,90 = 4,00.
+4. Urutkan totalnya. Hasil ini menjadi sel "Dampak, -0,10" pada tabel di bawah. Ulangi langkah 1-4 untuk sembilan variasi lainnya, atau ikuti prosedur spreadsheet di [S-P02](../02-skills/06-02-02-s-p02.qmd).
+
+| Bobot yang diubah | -0,10 (peringkat 1 / peringkat 2) | +0,10 (peringkat 1 / peringkat 2) |
+|---|---|---|
+| Dampak | A 4,22 / C 4,00 | A 4,36 / B 3,77 |
+| Sendiri | A 4,33 / B 3,72 | A 4,27 / C 3,91 |
+| Ringan | A 4,44 / B 3,83 | A 4,18 / C 3,91 |
+| Aman | A 4,33 / C 3,78 | A 4,27 / C 3,82 |
+| Mandiri | A 4,22 / B 3,83 | A 4,36 / C 3,91 |
+
+Cara membacanya: A tetap peringkat 1 pada kesepuluh variasi. Peringkat 2 diisi C pada 6 variasi dan B pada 4 variasi. Artinya, skor tidak bisa membedakan B dan C (3,75 vs 3,80).
+
+### Langkah 5: Mengapa A dipilih untuk putaran 1
+
+A memiliki total tertinggi dan tetap peringkat 1 pada kesepuluh variasi bobot yang diuji, sehingga keunggulannya tidak bergantung pada bobot tertentu. A juga menyasar dua akar penyebab sekaligus: perkiraan jam yang terlalu optimis dan tenggat yang tidak pernah dilihat bersama. Keputusan putaran 1: **A saja**.
+
+### Langkah 6: Mengapa B ditambahkan di putaran 2 walau skornya di bawah C
+
+Karena skor tidak bisa membedakan B dan C, keputusan diambil dengan **alasan kualitatif**: B adalah satu-satunya alternatif yang menyasar penyebab nomor 3, yaitu tidak adanya tenggat internal dalam tugas kelompok. Ini relevan dengan situasi R03, yang anggotanya baru mulai H-3. C hanya mengingatkan tanggal dan tidak mengoreksi perkiraan jam.
+
+Keputusan putaran 2: **A dengan faktor koreksi** (default 1,5 jika belum ada data), **ditambah B untuk tugas kelompok**.
+
+D tidak dipilih sebagai strategi. Bertanya kepada pengampu tetap hak dan keputusan mahasiswa sendiri.
+
+### Langkah 7: Evaluasi nilai setelah bertindak
+
+| Kondisi | Mulai | Jam minggu puncak | Malam kurang tidur | Rasio |
+|---|---|---|---|---|
+| Kondisi awal | H-6 | 38 | 5 | 1,6 |
+| Putaran 1 | H-10 | 31 | 3 | 1,6 |
+| Putaran 2 | H-15 | 24 | 1 | 1,1 |
+| Target | >= H-14 | <= 25 | <= 2 | <= 1,2 |
+
+Evaluasi nilai:
+
+- **Putaran 1** memperbaiki waktu mulai dan mengurangi malam kurang tidur dari 5 menjadi 3, tetapi belum mencapai target. Rasio tetap 1,6, yang menunjukkan bahwa melihat semua tenggat saja belum mengoreksi perkiraan jam.
+- **Putaran 2** mencapai keempat target. Malam kurang tidur turun menjadi 1, sesuai nilai pengguna bahwa tidur cukup lebih penting daripada sekadar selesai. Rasio turun menjadi 1,1 setelah faktor koreksi dipakai.
+- Kualitas tugas dan relasi kelompok tidak tercermin langsung di tabel ini, sehingga tetap perlu diperiksa secara kualitatif pada tahap Learn di C-P01.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+**Soal 1.** Seorang mahasiswa menulis daftar berikut untuk kasus tumpukan tenggat: "pengingat otomatis", "murah", "jadwal belajar bersama", "tidak bergantung teman", dan "minta perpanjangan". Pisahkan mana yang alternatif dan mana yang kriteria, lalu jelaskan mengapa bobot kriteria perlu ditetapkan sebelum skor diisi.
+
+Indikator jawaban benar:
+
+- Mengelompokkan "pengingat otomatis", "jadwal belajar bersama", dan "minta perpanjangan" sebagai alternatif, serta "murah" dan "tidak bergantung teman" sebagai kriteria.
+- Menyebut bahwa kriteria adalah ukuran yang berlaku sama untuk semua alternatif.
+- Menjelaskan bahwa bobot yang ditetapkan setelah melihat skor bisa diatur agar alternatif favorit menang.
+
+**Soal 2.** Pilih satu masalah akademikmu sendiri. Tuliskan satu akar penyebabnya, lalu susun tiga alternatif solusi, termasuk satu yang murah atau sederhana. Untuk setiap alternatif, sebutkan akar penyebab yang disasar dan satu risikonya.
+
+Indikator jawaban benar:
+
+- Terdapat minimal tiga alternatif yang benar-benar berbeda, dan salah satunya jelas murah atau sederhana.
+- Setiap alternatif dikaitkan dengan akar penyebab tertentu; alternatif yang hanya menyasar kendala diberi tanda demikian.
+- Setiap alternatif disertai satu risiko atau efek samping yang masuk akal.
+
+Catatan penilaian: ketiga alternatif boleh menyasar akar penyebab yang sama, asalkan caranya berbeda. Karena masalahnya milik mahasiswa sendiri, jawaban akan berbeda-beda; nilai jawaban dengan ketiga indikator di atas, bukan dengan mencocokkan isi contoh di bawah.
+
+::: {.callout-note collapse="true" title="Contoh jawaban Soal 2 (salah satu kemungkinan)"}
+**Masalah:** laporan praktikum sering dikumpulkan mepet tenggat. **Akar penyebab:** penulisan laporan baru dimulai setelah semua data terkumpul.
+
+| Alternatif | Akar penyebab yang disasar | Risiko |
+|---|---|---|
+| Menulis bagian dasar teori dan metode sebelum praktikum | Penulisan menunggu data lengkap | Bagian metode perlu disesuaikan bila prosedur berubah |
+| Templat laporan berisi judul bagian dan daftar periksa (sederhana) | Penulisan menunggu data lengkap | Templat dipakai tanpa dibaca ulang |
+| Menulis bagian hasil langsung setelah setiap sesi pengambilan data | Penulisan menunggu data lengkap | Menambah pekerjaan di hari praktikum |
+:::
+
+**Soal 3.** Pada uji sensitivitas kasus C-P01, peringkat 2 berganti-ganti antara B dan C. Seorang teman berkata, "C skornya lebih tinggi, jadi B tidak usah dipakai." Tanggapi pendapat itu. Lalu jelaskan: jika setelah putaran 2 ternyata malam kurang tidur naik lagi karena ada tugas tambahan mendadak, apakah keputusan memilih A dan B otomatis buruk?
+
+Indikator jawaban benar:
+
+- Menyatakan bahwa skor tidak bisa membedakan B dan C, sehingga keputusan perlu alasan kualitatif, yaitu B satu-satunya alternatif yang menyasar penyebab nomor 3.
+- Membedakan kualitas keputusan dari hasil: hasil buruk akibat kejadian di luar kendali tidak otomatis berarti prosesnya buruk.
+- Mengusulkan evaluasi nilai sebagai masukan untuk putaran berikutnya, bukan langsung membuang keputusan.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+1. Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. https://doi.org/10.1007/978-1-4615-1495-4
+   Mendukung penggunaan decision matrix berbobot, pembedaan kriteria dan alternatif, penetapan bobot, serta analisis sensitivitas pada Konsep inti dan Contoh penerapan.
+
+2. Simon, H. A. (1956). Rational choice and the structure of the environment. *Psychological Review, 63*(2), 129-138. https://doi.org/10.1037/h0042769
+   Mendukung konsep satisficing, yaitu memilih alternatif yang cukup baik terhadap ambang tertentu, bukan selalu yang optimal.
+
+3. Keeney, R. L. (1992). *Value-focused thinking: A path to creative decisionmaking*. Harvard University Press. https://search.worldcat.org/title/799272781
+   Mendukung gagasan bahwa nilai dan tujuan dirumuskan lebih dulu sebelum alternatif, dan bahwa nilai yang sulit diukur seperti tidur cukup dan relasi kelompok tetap penting.
+
+4. Edwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. *Organizational Behavior and Human Decision Processes, 60*(3), 306-325. https://doi.org/10.1006/obhd.1994.1087
+   Mendukung metode sederhana memberi bobot pada kriteria dan menjumlahkan skor berbobot, seperti perhitungan total pada tabel skor.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** Claude dipakai untuk menyusun draf penjelasan konsep, tabel miskonsepsi, diagram peta konsep, dan soal latihan K-P02, serta draf revisi tanggapan review Tim 01 (contoh normalisasi bobot dan contoh jawaban Soal 2) dan spreadsheet hitung ulang.
+- **Pengecekan manusia:** Akmal Nararya Hasan membuka setiap tautan referensi, menghitung ulang setiap angka, dan mencocokkannya dengan C-P01.
+- **Data yang tidak dibagikan:** tidak ada data pribadi atau NIM. Kasus ilustrasi R01-R03 dikutip dari C-P01 (Tim 11), dan penguji luar tim ditulis dengan kode anonim U05.
+- **Batasan:** R01-R03, skor 1-5, dan hasil per putaran pada contoh adalah kasus ilustrasi dari C-P01, bukan data lapangan, sehingga angka-angkanya menunjukkan cara kerja tahap Decide dan tidak dapat dibaca sebagai bukti efektivitas alternatif A atau B. Uji pengguna luar tim baru dilakukan pada satu penguji (U05).
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+**Reviewer dari tim lain:** Farrel (Tim 01), review 6 Desember 2026 di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28).
+
+**Bukti uji:**
+
+**User Test — K-P02**
+
+**Penguji luar tim:** U05 (Tim 09)
+
+**Tanggal:** 6 Desember 2026
+
+**Tujuan tugas:** Mengerjakan soal latihan K-P02 setelah membaca dan memahami materi mengenai alternatif solusi, pengambilan keputusan, dan evaluasi nilai.
+
+**Kondisi awal:** Sudah memahami konsep dasar pengambilan keputusan, tetapi belum terlalu mendalami penggunaan decision matrix berbobot dan uji sensitivitas dalam menyelesaikan masalah akademik.
+
+**Langkah yang diuji:** Membaca materi K-P02, memahami contoh penerapan, kemudian menjawab tiga soal latihan.
+
+**Bantuan yang diberikan:** Tidak ada; penguji hanya menerima tautan K-P02 dan soal latihan.
+
+**Hasil dan bukti:**
+
+- Soal 1: Berhasil membedakan alternatif dan kriteria serta menjelaskan alasan penetapan bobot sebelum pemberian skor.
+- Soal 2: Berhasil menyusun tiga alternatif solusi untuk masalah tugas pemrograman, termasuk alternatif sederhana, serta mengidentifikasi akar penyebab dan risiko setiap alternatif.
+- Soal 3: Berhasil menjelaskan pentingnya pertimbangan kualitatif, membedakan kualitas keputusan dengan hasil, serta memahami fungsi evaluasi nilai pada tahap Learn.
+- Jawaban tertulis U05 dirapikan formatnya menjadi PDF oleh penanggung jawab K-P02 tanpa mengubah isi jawaban.
+
+**Apa yang membingungkan:** Konsep uji sensitivitas dan normalisasi bobot berpotensi membutuhkan penjelasan tambahan, terutama bagi mahasiswa yang belum terbiasa menggunakan decision matrix. Contoh perhitungan secara bertahap dapat membantu memperjelas materi tersebut.
+
+**Perubahan yang dilakukan:** Menambahkan contoh normalisasi bobot langkah demi langkah untuk satu variasi pada bagian Uji sensitivitas di Langkah 4, beserta rujukan ke S-P02 untuk latihan hitungan lengkap.
+
+**Izin untuk mendokumentasikan:** Penguji mengizinkan hasil pengujian didokumentasikan secara anonim menggunakan kode U05.
+
+| No | Temuan reviewer | Tanggapan | Revisi |
+|---|---|---|---|
+| 1 | Sisa instruksi "[ISI: ...]" di bawah beberapa heading | Baris tersebut adalah baris templat yang dihapus (ditandai merah pada tampilan diff), sehingga tidak ada di berkas | Tidak perlu revisi |
+| 2 | Tanda TODO Tim 11 pada need statement | Dicocokkan dengan kalimat lengkap di S-P01 (PR #31) | Need statement dilengkapi dan tanda TODO dihapus |
+| 3 | Blok review kedua setelah "Status DRAFT" | Catatan "Status DRAFT" juga baris templat yang dihapus; bagian peer review hanya satu | Tidak perlu revisi |
+| 4 | Status in-review bertentangan dengan "kerangka awal" | Sama dengan poin 3; yang tersisa hanya status in-review | Tidak perlu revisi |
+| 5 | Angka kasus belum bisa dicocokkan karena C-P01 di `main` masih kerangka | Sumber angka ditautkan | Ditambahkan tautan PR #35 (C-P01) dan PR #31 (S-P01) di bagian Serah-terima |
+| 6 | Saran: "kesepuluh variasi yang diuji" di Langkah 5 | Diterima | Kalimat Langkah 5 diubah |
+| 7 | Saran: contoh jawaban atau cara menilai Soal 2 | Diterima | Ditambahkan catatan penilaian dan satu contoh jawaban |
+| 8 | Saran: bukti hitung ulang | Diterima | Dilampirkan [spreadsheet hitung ulang](https://github.com/eckmeel/repo/blob/main/portfolio/UAS/bukti/hitung-ulang-k-p02.xlsx) berisi rumus `SUMPRODUCT` untuk total berbobot dan kesepuluh variasi uji sensitivitas, beserta kolom pencocokan dengan angka K-P02 |
+
+**Refleksi:** diisi setelah review lintas tim.
+
+**Tautan PR/Issue:** [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28).
